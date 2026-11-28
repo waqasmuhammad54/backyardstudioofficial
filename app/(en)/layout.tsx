@@ -1,12 +1,6 @@
 import type { Metadata } from "next";
-import { headers } from "next/headers";
 import "../globals.css";
-import DeferredAnalytics from "@/components/analytics/DeferredAnalytics";
-import Navbar from "@/components/layout/Navbar";
-import Footer from "@/components/layout/Footer";
-import WhatsAppButton from "@/components/shared/WhatsAppButton";
-import CustomCursor from "@/components/shared/CustomCursor";
-import { organizationSchema, localBusinessSchema } from "@/lib/structuredData";
+import EnglishSiteShell from "@/components/layout/EnglishSiteShell";
 
 const GA_ID = process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID || "G-MES1TPW4VC";
 
@@ -108,54 +102,5 @@ export const metadata: Metadata = {
 };
 
 export default function EnglishLayout({ children }: { children: React.ReactNode }) {
-  const pathname = headers().get("x-pathname") || "";
-
-  // Admin screens are private application UI, not marketing pages. Keeping
-  // them outside GA4 and global marketing schema prevents internal activity
-  // from inflating acquisition and engagement reports.
-  if (pathname.startsWith("/admin")) return <>{children}</>;
-
-  return (
-    <>
-      {/* Organization schema */}
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(organizationSchema()) }}
-      />
-
-      {/* LocalBusiness schema */}
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(localBusinessSchema()) }}
-      />
-
-      {/* WebSite schema. Do not advertise a SearchAction unless the site has a
-          working internal search endpoint; /blog currently has no query UI. */}
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{
-          __html: JSON.stringify({
-            "@context": "https://schema.org",
-            "@type": "WebSite",
-            "@id": "https://www.backyardstudioofficial.com/#website",
-            name: "Backyard Studio Official",
-            url: "https://www.backyardstudioofficial.com",
-            description: "Dubai production studio for commercial video, events, weddings, photography, social media and aerial production across all seven UAE emirates.",
-            publisher: {
-              "@id": "https://www.backyardstudioofficial.com/#organization",
-            },
-            inLanguage: ["en", "ar", "ru", "zh"],
-          }),
-        }}
-      />
-
-      <CustomCursor />
-      <Navbar />
-      <main>{children}</main>
-      <Footer />
-      <WhatsAppButton />
-
-      {GA_ID ? <DeferredAnalytics measurementId={GA_ID} /> : null}
-    </>
-  );
+  return <EnglishSiteShell measurementId={GA_ID}>{children}</EnglishSiteShell>;
 }
