@@ -21,45 +21,6 @@ export const metadata: Metadata = {
 };
 
 export default function IndianWeddingRuPage() {
-  const faqSchema = {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    mainEntity: [
-      {
-        "@type": "Question",
-        name: "Сколько стоит фотограф на индийскую свадьбу в Дубае?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "Базовый пакет на один день индийской свадьбы начинается от AED 5 000 (1 фотограф, 8–10 часов). Полный пакет на 2–3 дня (мехенди + сангит + церемония + рецепшн) с двумя фотографами и видеографом — от AED 18 000 до AED 40 000.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "Вы снимаете все события многодневной индийской свадьбы?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "Да. Мы снимаем полный цикл: мехенди (нанесение хны), халди (куркумный ритуал), сангит (вечер музыки и танцев), бараат (процессия жениха), никах или церемонию, свадебный рецепшн. Каждый формат требует отдельного подхода, и наша команда знает визуальный язык каждой традиции.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "Нужен ли отдельный видеограф или можно объединить с фотографом?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "Для индийских свадеб настоятельно рекомендуем отдельные команды фото и видео — особенно на многодневных торжествах. Событий слишком много, чтобы один человек успевал снимать и фото, и видео. Мы предлагаем объединённые пакеты с отдельными специалистами.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "Умеет ли ваша команда снимать бараат и процессии в движении?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "Да — бараат (процессия жениха с танцами, музыкой и ДиДжеем) это один из сложнейших форматов для съёмки. Мы используем стабилизаторы и дроны, снимаем в ночных условиях и умеем работать в толпе, не мешая гостям. Дрон-съёмка барааттной процессии — наш фирменный элемент.",
-        },
-      },
-    ],
-  };
-
   const articleSchema = {
     "@context": "https://schema.org",
     "@type": "Article",
@@ -74,8 +35,7 @@ export default function IndianWeddingRuPage() {
 
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }} />
+<script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }} />
 
       <article style={{ fontFamily: "Inter, sans-serif", maxWidth: "860px", margin: "0 auto", padding: "4rem 2rem", color: "var(--cream)", lineHeight: "1.85" }}>
         <nav style={{ fontSize: "0.8rem", color: "rgba(245,240,225,0.45)", marginBottom: "2rem" }}>

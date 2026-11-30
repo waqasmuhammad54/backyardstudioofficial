@@ -20,37 +20,6 @@ export const metadata: Metadata = {
 };
 
 export default function CorporateVideoZhPage() {
-  const faqSchema = {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    mainEntity: [
-      {
-        "@type": "Question",
-        name: "迪拜企业宣传片制作费用是多少？",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "迪拜企业视频制作费用从AED 8,000起（2-3分钟基础企业介绍片）。包含多个访谈、B-Roll素材和动态字幕的完整品牌影片通常在AED 15,000至AED 35,000之间。大型广告级制作视具体需求定制报价。",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "企业视频制作通常需要多少时间？",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "从预制作到最终交付，标准企业影片通常需要2-4周。这包括：创意策划与脚本（3-5天）、拍摄（1-2天）、粗剪（3-5天）、客户修改（2-3轮）、精修与音乐混音（2-3天）。如有急件需求，最快可10天内完成。",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "你们能提供中英双语的企业视频吗？",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "可以。我们为需要覆盖中文和英文受众的企业提供双语版本服务，包括：双语字幕、中英文版本独立剪辑、配音或同期声版本。适合针对华人商业社区或内地市场的企业传播需求。",
-        },
-      },
-    ],
-  };
-
   const articleSchema = {
     "@context": "https://schema.org",
     "@type": "Article",
@@ -65,8 +34,7 @@ export default function CorporateVideoZhPage() {
 
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }} />
+<script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }} />
 
       <article style={{ fontFamily: "'Noto Sans SC', 'Inter', sans-serif", maxWidth: "860px", margin: "0 auto", padding: "4rem 2rem", color: "var(--cream)", lineHeight: "1.9" }}>
         <nav style={{ fontSize: "0.8rem", color: "rgba(245,240,225,0.45)", marginBottom: "2rem" }}>

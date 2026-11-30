@@ -20,45 +20,6 @@ export const metadata: Metadata = {
 };
 
 export default function IndianWeddingPhotoRuPage() {
-  const faqSchema = {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    mainEntity: [
-      {
-        "@type": "Question",
-        name: "Сколько стоит фотосъёмка индийской свадьбы в Дубае?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "Фотосъёмка индийской свадьбы в Дубае начинается от AED 5 000 на один день (1 фотограф, 8–10 часов). Комплексный пакет на 3 дня — мехенди, сангит, церемония и рецепшн — с двумя фотографами и видеографом стоит от AED 18 000.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "Снимаете ли вы все церемонии многодневной индийской свадьбы?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "Да, мы снимаем полный цикл: мехенди (вечер хны), халди (куркумный ритуал), сангит (вечер танцев), бараат (процессия жениха), никах или ведийскую церемонию, и свадебный рецепшн. Каждый формат требует своего подхода.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "Используете ли вы дрон на индийских свадьбах в Дубае?",
-        acceptedAnswer: {
-          "@type": "Answer",
- text: "Да, аэросъёмка выполняется по действующей лицензии на коммерческую аэросъёмку. Дрон-съёмка процессии бараат добавляет кинематографический размах, который невозможно получить наземными камерами.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "Когда нужно бронировать фотографа на индийскую свадьбу в Дубае?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "Рекомендуем бронировать за 8–12 месяцев, особенно на сезон свадеб (октябрь–март). Лучшие фотографы Дубая расписаны заранее, а трёхдневные торжества — особенно высокий спрос.",
-        },
-      },
-    ],
-  };
-
   const articleSchema = {
     "@context": "https://schema.org",
     "@type": "Article",
@@ -73,8 +34,7 @@ export default function IndianWeddingPhotoRuPage() {
 
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }} />
+<script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }} />
 
       <article style={{ fontFamily: "Inter, sans-serif", maxWidth: "860px", margin: "0 auto", padding: "4rem 2rem", color: "var(--cream)", lineHeight: "1.85" }}>
         <nav style={{ fontSize: "0.8rem", color: "rgba(245,240,225,0.45)", marginBottom: "2rem" }}>

@@ -20,45 +20,6 @@ export const metadata: Metadata = {
 };
 
 export default function SportsPhotographerRuPage() {
-  const faqSchema = {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    mainEntity: [
-      {
-        "@type": "Question",
-        name: "Сколько стоит спортивный фотограф в Дубае?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "Спортивная фотосессия в Дубае начинается от AED 1 500 за съёмку одного события или матча (3–4 часа, 60–80 обработанных фото). Фотосессия персонального тренера или атлета для портфолио и соцсетей — от AED 1 200 за 2 часа. Съёмка спортивного мероприятия (турнир, забег) — от AED 2 500/день.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "Вы снимаете тренировки в залах и фитнес-центрах?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "Да. Мы снимаем контент для фитнес-брендов, персональных тренеров, кроссфит-залов, студий йоги и боевых искусств. Студийная фитнес-съёмка включает динамичные кадры упражнений, портреты тренеров и lifestyle-контент для Instagram и TikTok.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "Вы используете дрон для съёмки спортивных событий?",
-        acceptedAnswer: {
-          "@type": "Answer",
- text: "Да — аэросъёмка выполняется по действующей лицензии для коммерческих полётов в ОАЭ. Дроновая съёмка марафонов, пляжных турниров и открытых стадионов добавляет масштаб и кинематографичность. Уточняйте разрешения по конкретным объектам заранее.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "Как быстро вы доставляете фото после спортивного события?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "Стандартный срок — 48–72 часа после съёмки (выбор + обработка). Для срочных событий (пресс, соцсети) мы можем доставить предварительный сет из 15–20 снимков уже в день съёмки.",
-        },
-      },
-    ],
-  };
-
   const articleSchema = {
     "@context": "https://schema.org",
     "@type": "Article",
@@ -73,8 +34,7 @@ export default function SportsPhotographerRuPage() {
 
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }} />
+<script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }} />
 
       <article style={{ fontFamily: "Inter, sans-serif", maxWidth: "860px", margin: "0 auto", padding: "4rem 2rem", color: "var(--cream)", lineHeight: "1.85" }}>
         <nav style={{ fontSize: "0.8rem", color: "rgba(245,240,225,0.45)", marginBottom: "2rem" }}>

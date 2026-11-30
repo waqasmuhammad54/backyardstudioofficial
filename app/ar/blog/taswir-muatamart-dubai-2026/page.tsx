@@ -20,45 +20,6 @@ export const metadata: Metadata = {
 };
 
 export default function ConferencePhotographyArPage() {
-  const faqSchema = {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    mainEntity: [
-      {
-        "@type": "Question",
-        name: "كم تكلفة تصوير المؤتمرات في دبي؟",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "تبدأ أسعار تصوير المؤتمرات في دبي من AED 3,500 ليوم تصوير كامل مع مصور واحد. الفعاليات الكبرى التي تتطلب فريقاً متعدد الكاميرات وفيديو هايلايت تتراوح بين AED 8,000 وAED 20,000.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "هل توفرون هايلايت سوشيال في نفس يوم المؤتمر؟",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "نعم، نقدم خدمة الهايلايت السريع — مقطع فيديو 60-90 ثانية جاهز للنشر على السوشيال ميديا خلال ساعات من انتهاء الفعالية. هذا الخيار مناسب للشركات التي تريد تغطية فورية.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "هل تصوّرون في مركز دبي للمؤتمرات DWTC؟",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "نعم، لدينا خبرة واسعة في التصوير بمركز دبي التجاري العالمي DWTC، وفندق مدينة جميرا، وأتلانتيس ذا بالم، وسائر المواقع الكبرى في دبي. نعرف خصائص إضاءة كل قاعة مسبقاً.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "هل تصوّرون حفلات الشركات والغالا الليلية؟",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "نعم، نغطي كامل دورة الفعاليات التجارية — من المؤتمرات النهارية إلى حفلات الغالا الليلية وحفلات الجوائز. لدينا خبرة في التصوير في إضاءات المسرح والقاعات المظلمة.",
-        },
-      },
-    ],
-  };
-
   const articleSchema = {
     "@context": "https://schema.org",
     "@type": "Article",
@@ -82,8 +43,7 @@ export default function ConferencePhotographyArPage() {
 
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }} />
+<script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }} />
 
       <article dir="rtl" lang="ar" style={{ fontFamily: "Cairo, sans-serif", maxWidth: "860px", margin: "0 auto", padding: "4rem 2rem", color: "var(--cream)", lineHeight: "1.9" }}>
         <nav style={{ fontSize: "0.8rem", color: "rgba(245,240,225,0.45)", marginBottom: "2rem" }}>

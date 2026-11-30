@@ -20,45 +20,6 @@ export const metadata: Metadata = {
 };
 
 export default function ArabicWeddingPhotoRuPage() {
-  const faqSchema = {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    mainEntity: [
-      {
-        "@type": "Question",
-        name: "Сколько стоит фотосъёмка арабской свадьбы в Дубае?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "Фотосъёмка арабской свадьбы в Дубае начинается от AED 6 000 за одно торжество (1 фотограф или 1 фотограф, 6 часов). Комплексный пакет с покрытием мужского и женского залов — от AED 12 000.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "Снимаете ли вы раздельные мужской и женский залы?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "Да, это наш стандартный подход для арабских свадеб с раздельными торжествами. У нас есть как фотографы-мужчины для мужского маджлиса, так и фотографы-женщины для женского зала, что обеспечивает полное покрытие обоих мероприятий.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "Снимаете ли вы вечер хны и традиционные церемонии?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "Да — вечер хны, мужской маджлис, основное торжество и валима. Каждый этап документируется в стиле, соответствующем атмосфере — от интимных домашних моментов до торжественных банкетных залов.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "Используете ли вы дрон на арабских свадьбах в Дубае?",
-        acceptedAnswer: {
-          "@type": "Answer",
- text: "Да, при наличии разрешения от площадки. Аэросъёмка выполняется по действующей лицензии и заранее координируем всё с администрацией отеля или зала. Аэросъёмка добавляет элегантность и масштаб свадебным кадрам.",
-        },
-      },
-    ],
-  };
-
   const articleSchema = {
     "@context": "https://schema.org",
     "@type": "Article",
@@ -73,8 +34,7 @@ export default function ArabicWeddingPhotoRuPage() {
 
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }} />
+<script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }} />
 
       <article style={{ fontFamily: "Inter, sans-serif", maxWidth: "860px", margin: "0 auto", padding: "4rem 2rem", color: "var(--cream)", lineHeight: "1.85" }}>
         <nav style={{ fontSize: "0.8rem", color: "rgba(245,240,225,0.45)", marginBottom: "2rem" }}>

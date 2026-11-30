@@ -20,45 +20,6 @@ export const metadata: Metadata = {
 };
 
 export default function ProductPhotoRuPage() {
-  const faqSchema = {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    mainEntity: [
-      {
-        "@type": "Question",
-        name: "Сколько стоит предметная съёмка товаров в Дубае?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "Предметная съёмка товаров в Дубае начинается от AED 800 за пакет из 10 продуктов на белом фоне. Коммерческая съёмка с образом жизни (lifestyle context) и несколькими фонами — от AED 2 500. Крупные каталоги обсуждаются индивидуально.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "Снимаете ли вы для Amazon и Noon?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "Да — мы знаем технические требования этих маркетплейсов: белый фон, минимальный размер изображения, ограничения на текст и логотипы. Доставляем файлы в правильных форматах сразу без доработок.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "Нужно ли привозить товар в студию?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "Для большинства товаров — да, нужно привезти в наш Дубайскую студию. Для крупногабаритных товаров (мебель, автомобили, оборудование) мы выезжаем на место. Курьерская доставка и самовывоз тоже возможны.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "Сколько времени занимает предметная съёмка?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "10 простых товаров на белом фоне — примерно 3–4 часа. Коммерческая съёмка с разными фонами и контекстом — полный рабочий день. Обработка занимает 2–4 рабочих дня, срочная — 24 часа (с доплатой).",
-        },
-      },
-    ],
-  };
-
   const articleSchema = {
     "@context": "https://schema.org",
     "@type": "Article",
@@ -73,8 +34,7 @@ export default function ProductPhotoRuPage() {
 
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }} />
+<script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }} />
 
       <article style={{ fontFamily: "Inter, sans-serif", maxWidth: "860px", margin: "0 auto", padding: "4rem 2rem", color: "var(--cream)", lineHeight: "1.85" }}>
         <nav style={{ fontSize: "0.8rem", color: "rgba(245,240,225,0.45)", marginBottom: "2rem" }}>

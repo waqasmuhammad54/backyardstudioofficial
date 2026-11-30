@@ -20,50 +20,9 @@ export const metadata: Metadata = {
 };
 
 export default function BirthdayPhotographerArPage() {
-  const faqSchema = {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    mainEntity: [
-      {
-        "@type": "Question",
-        name: "كم تكلفة مصور عيد الميلاد في دبي؟",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "تبدأ أسعار تصوير حفلات أعياد الميلاد في دبي من AED 800 لساعتين من التصوير مع 50 صورة محررة. الحفلات الكبيرة أو الطويلة تبدأ من AED 1,500 لليوم الكامل.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "هل تصوّرون أعياد ميلاد الأطفال وكذلك البالغين؟",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "نعم، نغطي أعياد ميلاد لجميع الأعمار — من الأول وحتى السبعين. للأطفال لدينا مصورون متخصصون في التعامل معهم. للبالغين، نركز على اللحظات التلقائية والتفاصيل التي تحكي قصة الاحتفال.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "هل تحتاجون إلى حد أدنى من الوقت في الحفلة؟",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "نوصي بساعتين على الأقل للحصول على تغطية شاملة — الضيوف في وصولهم، التفاصيل، قطع الكيكة، اللعب، والصور العائلية. الحفلات الكبيرة تحتاج 3 ساعات فأكثر.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "هل يمكن إضافة جلسة بورتريه للمحتفى به/بها بجانب تصوير الحفلة؟",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "بالتأكيد. كثير من عملائنا يطلبون جلسة بورتريه قبل الحفلة بساعة — نصور المحتفى بها بلباسها وإكسسواراتها قبل أن تبدأ ضجة الحفلة، ثم ننتقل لتغطية الحدث.",
-        },
-      },
-    ],
-  };
-
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
-
-      <article dir="rtl" lang="ar" style={{ fontFamily: "Cairo, sans-serif", maxWidth: "860px", margin: "0 auto", padding: "4rem 2rem", color: "var(--cream)", lineHeight: "1.9" }}>
+<article dir="rtl" lang="ar" style={{ fontFamily: "Cairo, sans-serif", maxWidth: "860px", margin: "0 auto", padding: "4rem 2rem", color: "var(--cream)", lineHeight: "1.9" }}>
         <nav style={{ fontSize: "0.8rem", color: "rgba(245,240,225,0.45)", marginBottom: "2rem" }}>
           <a href="/ar" style={{ color: "rgba(245,240,225,0.45)", textDecoration: "none" }}>الرئيسية</a>{" / "}
           <a href="/ar/blog" style={{ color: "rgba(245,240,225,0.45)", textDecoration: "none" }}>المدوّنة</a>{" / "}

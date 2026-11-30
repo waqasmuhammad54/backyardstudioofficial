@@ -20,50 +20,9 @@ export const metadata: Metadata = {
 };
 
 export default function SocialMediaContentArPage() {
-  const faqSchema = {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    mainEntity: [
-      {
-        "@type": "Question",
-        name: "كم تكلفة إنتاج محتوى السوشيال ميديا في دبي؟",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "تبدأ حزم إنتاج المحتوى من AED 1,200 لجلسة نصف يوم تشمل 20 صورة محررة و3 ريلز. الحزم الشهرية المستمرة تبدأ من AED 3,500 شهرياً وتشمل 4 جلسات و60 قطعة محتوى.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "هل تساعدون في استراتيجية المحتوى أم فقط التصوير؟",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "نقدم خدمة متكاملة: نبدأ بتحليل حسابك الحالي ونضع خطة محتوى شهرية، ثم التصوير والمونتاج والنشر. يمكنك أيضاً الاستعانة بخدمة التصوير فقط إذا كان لديك فريق تسويق داخلي.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "هل تعملون مع المؤثرين في دبي؟",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "نعم، نعمل مع المؤثرين في مراحل مختلفة من مسيرتهم — من النانو إنفلونسر الذي يبني جمهوره إلى المؤثر الكبير الذي يحتاج محتوى بجودة إنتاجية عالية لشراكاته مع العلامات التجارية.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "ما المنصات التي تتخصصون في إنتاج محتوى لها؟",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "إنستغرام (بوست + ريلز + ستوريز)، تيك توك، يوتيوب (شورتس وفيديوهات طويلة)، ولينكد إن للمحتوى المهني. كل منصة لها متطلبات شكلية ومحتوى مختلف ونفهم هذا الفرق جيداً.",
-        },
-      },
-    ],
-  };
-
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
-
-      <article dir="rtl" lang="ar" style={{ fontFamily: "Cairo, sans-serif", maxWidth: "860px", margin: "0 auto", padding: "4rem 2rem", color: "var(--cream)", lineHeight: "1.9" }}>
+<article dir="rtl" lang="ar" style={{ fontFamily: "Cairo, sans-serif", maxWidth: "860px", margin: "0 auto", padding: "4rem 2rem", color: "var(--cream)", lineHeight: "1.9" }}>
         <nav style={{ fontSize: "0.8rem", color: "rgba(245,240,225,0.45)", marginBottom: "2rem" }}>
           <a href="/ar" style={{ color: "rgba(245,240,225,0.45)", textDecoration: "none" }}>الرئيسية</a>{" / "}
           <a href="/ar/blog" style={{ color: "rgba(245,240,225,0.45)", textDecoration: "none" }}>المدوّنة</a>{" / "}

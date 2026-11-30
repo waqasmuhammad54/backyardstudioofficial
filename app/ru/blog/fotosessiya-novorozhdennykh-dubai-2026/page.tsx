@@ -20,50 +20,9 @@ export const metadata: Metadata = {
 };
 
 export default function NewbornSessionRuPage() {
-  const faqSchema = {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    mainEntity: [
-      {
-        "@type": "Question",
-        name: "Когда нужно бронировать фотосессию новорождённого в Дубае?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "Бронируйте за 2 месяца до предполагаемой даты родов. Идеальное время для съёмки — первые 5–14 дней жизни малыша. В этот период новорождённый крепко спит и принимает характерные позы, которые невозможно воссоздать позже.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "Сколько стоит фотосессия новорождённого в Дубае?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "Базовая сессия новорождённого в Дубае начинается от AED 1 200 — 2 часа, 15 обработанных снимков, реквизит студии. Полная сессия с семейными снимками — от AED 1 800.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "Это безопасно для новорождённого?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "Безопасность — наш приоритет номер один. Мы поддерживаем комфортную температуру в студии, не помещаем малыша в опасные позы, и всегда останавливаемся, если ребёнок проявляет дискомфорт. Ни одна поза не выполняется без уверенности в полной безопасности.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "Сколько длится сессия новорождённого?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "От 2 до 4 часов — в зависимости от потребностей малыша. Мы не торопимся. Если нужно кормление, пауза, смена подгузника — берём паузу и продолжаем, когда малыш готов.",
-        },
-      },
-    ],
-  };
-
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
-
-      <article style={{ fontFamily: "Inter, sans-serif", maxWidth: "860px", margin: "0 auto", padding: "4rem 2rem", color: "var(--cream)", lineHeight: "1.85" }}>
+<article style={{ fontFamily: "Inter, sans-serif", maxWidth: "860px", margin: "0 auto", padding: "4rem 2rem", color: "var(--cream)", lineHeight: "1.85" }}>
         <nav style={{ fontSize: "0.8rem", color: "rgba(245,240,225,0.45)", marginBottom: "2rem" }}>
           <a href="/ru" style={{ color: "rgba(245,240,225,0.45)", textDecoration: "none" }}>Главная</a>{" / "}
           <a href="/ru/blog" style={{ color: "rgba(245,240,225,0.45)", textDecoration: "none" }}>Блог</a>{" / "}

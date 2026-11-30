@@ -20,45 +20,6 @@ export const metadata: Metadata = {
 };
 
 export default function FoodPhotoArPage() {
-  const faqSchema = {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    mainEntity: [
-      {
-        "@type": "Question",
-        name: "كم تكلفة تصوير الطعام الاحترافي في دبي؟",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "تبدأ جلسات تصوير الطعام في دبي من AED 1,800 لنصف يوم مع 15–20 لقطة معدّلة. الباقة الشاملة لقائمة المطعم الكاملة تبدأ من AED 4,000 إلى AED 12,000 حسب عدد الأطباق.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "هل تصوّرون داخل المطعم أم في الاستوديو؟",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "كلاهما. تصوير داخل المطعم يعطي أجواء أصيلة وجوية، بينما الاستوديو يمنحنا تحكماً كاملاً في الإضاءة للحصول على نتائج أكثر احترافية. نوصي بالجمع بين الأسلوبين.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "هل تشمل الخدمة تجهيز الطعام وتقديمه (Food Styling)؟",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "نعم، باقاتنا الشاملة تشمل خدمة تجهيز الطعام (Food Stylist) الذي يجعل كل طبق يبدو في أفضل صورته دون تغيير مكوّناته.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "هل تناسب صوركم منصات التواصل الاجتماعي مثل إنستغرام؟",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "هذا تحديداً ما نتخصص فيه. نصوّر بأحجام ونسب متعددة تناسب إنستغرام، سناب شات، تيك توك، وديليفري ستار، مع ألوان وأسلوب يتسقان مع هوية علامتك التجارية.",
-        },
-      },
-    ],
-  };
-
   const articleSchema = {
     "@context": "https://schema.org",
     "@type": "Article",
@@ -73,8 +34,7 @@ export default function FoodPhotoArPage() {
 
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }} />
+<script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }} />
 
       <article style={{ fontFamily: "Inter, sans-serif", maxWidth: "860px", margin: "0 auto", padding: "4rem 2rem", color: "var(--cream)", lineHeight: "1.85" }}>
         <nav style={{ fontSize: "0.8rem", color: "rgba(245,240,225,0.45)", marginBottom: "2rem" }}>

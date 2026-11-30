@@ -20,45 +20,6 @@ export const metadata: Metadata = {
 };
 
 export default function NikahPhotoArPage() {
-  const faqSchema = {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    mainEntity: [
-      {
-        "@type": "Question",
-        name: "كم تكلفة تصوير النكاح في دبي؟",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "تبدأ باقات تصوير النكاح في دبي من AED 2,500 لجلسة 3 ساعات مع مصوّر واحد. الباقة الشاملة مع تصوير فيديو وألبوم رقمي تبدأ من AED 6,000.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "هل تصوّرون النكاح في المسجد؟",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "نعم، مع احترام تام لحرمة المكان وقواعد التصوير في المساجد. نستخدم معدات صامتة وإضاءة طبيعية لا تُربك المراسم.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "هل يمكن تصوير النكاح في المنزل أو في قاعة صغيرة؟",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "بالتأكيد. أجمل لقطات النكاح غالباً تكون في البيئات الحميمة. نجلب إضاءة خفيفة تناسب الأجواء المنزلية ونوثّق اللحظات بشكل طبيعي.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "هل تصوّرون فقرة العقد والتوقيع بشكل خاص؟",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "نعم — لحظة التوقيع على عقد الزواج والقبول والإيجاب من أكثر اللحظات التي يريد الزوجان الاحتفاظ بها. نُعدّ الزوايا مسبقاً لنضمن التقاط هذه اللحظة بأفضل شكل ممكن.",
-        },
-      },
-    ],
-  };
-
   const articleSchema = {
     "@context": "https://schema.org",
     "@type": "Article",
@@ -73,8 +34,7 @@ export default function NikahPhotoArPage() {
 
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }} />
+<script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }} />
 
       <article style={{ fontFamily: "Inter, sans-serif", maxWidth: "860px", margin: "0 auto", padding: "4rem 2rem", color: "var(--cream)", lineHeight: "1.85" }}>
         <nav style={{ fontSize: "0.8rem", color: "rgba(245,240,225,0.45)", marginBottom: "2rem" }}>

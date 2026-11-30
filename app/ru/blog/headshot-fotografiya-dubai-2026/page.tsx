@@ -20,50 +20,9 @@ export const metadata: Metadata = {
 };
 
 export default function HeadshotRuPage() {
-  const faqSchema = {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    mainEntity: [
-      {
-        "@type": "Question",
-        name: "Сколько стоит хедшот фотосессия в Дубае?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "Индивидуальная хедшот сессия в Дубае начинается от AED 900 — 30 минут, 5 обработанных снимков, 2 фона. Профессиональная расширенная сессия (60 минут, 10 снимков) — AED 1 500. Корпоративные съёмки команды — от AED 500 за человека при заказе от 5 человек.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "Чем отличается хедшот от обычного портрета?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "Хедшот — это снимок лица и плеч, оптимизированный для профессионального использования: LinkedIn, корпоративный сайт, визитная карточка. Портрет — шире по кадру и более художественный по задаче. В Backyard Studio мы делаем оба формата.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "Подойдут ли снимки и для LinkedIn, и для актёрского портфолио?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "Да, если заранее спланировать съёмку. Мы делаем несколько серий в разных позах и с разными фонами — одна серия для профессионального делового использования, другая более выразительная для творческих профилей.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "Нужно ли что-то готовить к хедшот-сессии?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "Выберите одежду в деловом стиле без крупных принтов. Однотонные и тёмно-синие цвета работают лучше всего. Свежая стрижка или укладка за день до съёмки. Остальное берём на себя — свет, фон, направление.",
-        },
-      },
-    ],
-  };
-
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
-
-      <article style={{ fontFamily: "Inter, sans-serif", maxWidth: "860px", margin: "0 auto", padding: "4rem 2rem", color: "var(--cream)", lineHeight: "1.85" }}>
+<article style={{ fontFamily: "Inter, sans-serif", maxWidth: "860px", margin: "0 auto", padding: "4rem 2rem", color: "var(--cream)", lineHeight: "1.85" }}>
         <nav style={{ fontSize: "0.8rem", color: "rgba(245,240,225,0.45)", marginBottom: "2rem" }}>
           <a href="/ru" style={{ color: "rgba(245,240,225,0.45)", textDecoration: "none" }}>Главная</a>{" / "}
           <a href="/ru/blog" style={{ color: "rgba(245,240,225,0.45)", textDecoration: "none" }}>Блог</a>{" / "}

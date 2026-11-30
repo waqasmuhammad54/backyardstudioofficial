@@ -20,50 +20,9 @@ export const metadata: Metadata = {
 };
 
 export default function MaternityArPage() {
-  const faqSchema = {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    mainEntity: [
-      {
-        "@type": "Question",
-        name: "متى هو الوقت المثالي لتصوير الحمل؟",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "الشهر السابع أو الثامن من الحمل هو الوقت المثالي. البطن تكون واضحة وجميلة، والأم لا تزال تشعر بالراحة الكافية للتحرك والتعبير. نوصي بتجنب الشهر التاسع لأن الحركة تكون أصعب.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "كم تكلفة تصوير الحمل في دبي؟",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "تبدأ جلسات تصوير الحمل في دبي من AED 1,000 للجلسة الأساسية في الاستديو. الجلسات الخارجية في الشاطئ أو الحدائق تبدأ من AED 1,400.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "ماذا أرتدي في جلسة تصوير الحمل؟",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "الفساتين الطويلة الناعمة تعطي أجمل صور — خاصة الشيفون والحرير بألوان هادئة كالكريمي والأبيض والوردي الفاتح. لدينا في الاستديو مجموعة من الفساتين للاستعارة إذا أردت.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "هل يمكن تصوير الأسرة كاملة في جلسة الحمل؟",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "بالتأكيد. صور مع الزوج وصور مع الأطفال الكبار تضيف بعداً عائلياً رائعاً للجلسة. كثير من عملائنا يطلبون صوراً ثنائية مع الزوج وصوراً مع أشقاء المولود المنتظر.",
-        },
-      },
-    ],
-  };
-
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
-
-      <article dir="rtl" lang="ar" style={{ fontFamily: "Cairo, sans-serif", maxWidth: "860px", margin: "0 auto", padding: "4rem 2rem", color: "var(--cream)", lineHeight: "1.9" }}>
+<article dir="rtl" lang="ar" style={{ fontFamily: "Cairo, sans-serif", maxWidth: "860px", margin: "0 auto", padding: "4rem 2rem", color: "var(--cream)", lineHeight: "1.9" }}>
         <nav style={{ fontSize: "0.8rem", color: "rgba(245,240,225,0.45)", marginBottom: "2rem" }}>
           <a href="/ar" style={{ color: "rgba(245,240,225,0.45)", textDecoration: "none" }}>الرئيسية</a>{" / "}
           <a href="/ar/blog" style={{ color: "rgba(245,240,225,0.45)", textDecoration: "none" }}>المدوّنة</a>{" / "}

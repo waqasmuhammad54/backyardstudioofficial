@@ -20,45 +20,6 @@ export const metadata: Metadata = {
 };
 
 export default function CorporateVideoPricingArPage() {
-  const faqSchema = {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    mainEntity: [
-      {
-        "@type": "Question",
-        name: "كم تكلفة إنتاج فيديو شركاتي في دبي؟",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "تتراوح تكلفة الفيديو الشركاتي في دبي بين AED 5,000 لفيديو بسيط لمدة دقيقتين، وتصل إلى AED 200,000+ للأفلام التوثيقية عالية الإنتاج. أفلام العلامات التجارية الاحترافية تتراوح بين AED 15,000 و AED 60,000 وهو النطاق الأكثر شيوعاً للشركات الإماراتية المعروفة.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "ما الفرق بين DVC والفيديو الشركاتي العادي؟",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "DVC (إعلان الفيديو الرقمي) هو محتوى مُصمَّم أساساً للحملات الإعلانية على منصات مثل ميتا وتيك توك ويوتيوب، مع تركيز على الأداء والتحويل. أما الفيديو الشركاتي فيشمل طيفاً أوسع — من أفلام الثقافة المؤسسية إلى الفيديوهات التعليمية وشهادات العملاء والتقارير السنوية — وهدفه بناء الصورة أكثر من التحويل المباشر.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "ما العوامل التي تحدد تكلفة إنتاج الفيديو في دبي؟",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "أبرز العوامل التي تؤثر على السعر: عدد أيام التصوير، حجم الفريق (مخرج + مصور + تقني صوت + مسؤول إضاءة + منسق إنتاج)، متطلبات المواقع وتصاريح التصوير، الحاجة إلى ممثلين أو مذيعين، مستوى ما بعد الإنتاج (مونتاج + تدرج لوني + موشن جرافيك + ترخيص موسيقى)، والعدد النهائي من النسخ المطلوبة للمنصات المختلفة.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "هل تنتجون فيديوهات شركاتية باللغة العربية؟",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "نعم، ننتج محتوى شركاتياً كاملاً باللغة العربية — سواء ثنائي اللغة (عربي وإنجليزي) أو عربي بالكامل. يشمل ذلك الكتابة الإبداعية بالعربية، توفير مقدمين ناطقين بالعربية، التعليق الصوتي، والترجمة والعناوين بالخط العربي الاحترافي لمختلف اللهجات الخليجية.",
-        },
-      },
-    ],
-  };
-
   const breadcrumbSchema = {
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
@@ -71,8 +32,7 @@ export default function CorporateVideoPricingArPage() {
 
   return (
     <div className="min-h-screen" dir="rtl" lang="ar" style={{ background: "var(--black)", color: "var(--cream)" }}>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
+<script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
 
       <div className="relative pt-32 pb-16 px-6" style={{ background: "linear-gradient(to bottom, #0a0a0a, #111)" }}>
         <div className="max-w-4xl mx-auto">

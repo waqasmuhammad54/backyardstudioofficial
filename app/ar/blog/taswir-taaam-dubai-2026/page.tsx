@@ -20,45 +20,6 @@ export const metadata: Metadata = {
 };
 
 export default function FoodPhotographyArPage() {
-  const faqSchema = {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    mainEntity: [
-      {
-        "@type": "Question",
-        name: "كم تكلفة تصوير الطعام في دبي؟",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "تبدأ أسعار تصوير الطعام في دبي من AED 1,500 لجلسة التصوير الأساسية. تصوير المنيو الكامل للمطاعم يتراوح بين AED 3,500 وAED 12,000 حسب عدد الأطباق والإضاءة المطلوبة.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "هل تصوّرون في موقع المطعم أم في الاستوديو؟",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "نقدم الخيارين. التصوير في موقع المطعم يُعطي صوراً تعكس البيئة الحقيقية ومزاج المكان. الاستوديو يُتيح تحكماً أكبر في الإضاءة وخلفيات نظيفة مثالية للمنيو الرقمي ومحتوى التوصيل.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "هل تصوّرون محتوى منصات التوصيل مثل Talabat و Deliveroo؟",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "نعم، نحن متخصصون في تصوير محتوى منصات التوصيل. الصور تلتزم بمتطلبات كل منصة من حيث الأبعاد والإضاءة وتبرز الطبق بشكل يزيد معدلات الطلب.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "كم من الوقت تستغرق جلسة تصوير المنيو الكامل؟",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "المنيو المتوسط من 20-30 طبقاً يحتاج يوم تصوير كامل (6-8 ساعات). المنيوهات الكبيرة قد تحتاج يومين. نرسل جدول زمنياً مفصلاً قبل اليوم بأسبوع.",
-        },
-      },
-    ],
-  };
-
   const articleSchema = {
     "@context": "https://schema.org",
     "@type": "Article",
@@ -82,8 +43,7 @@ export default function FoodPhotographyArPage() {
 
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }} />
+<script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }} />
 
       <article dir="rtl" lang="ar" style={{ fontFamily: "Cairo, sans-serif", maxWidth: "860px", margin: "0 auto", padding: "4rem 2rem", color: "var(--cream)", lineHeight: "1.9" }}>
         <nav style={{ fontSize: "0.8rem", color: "rgba(245,240,225,0.45)", marginBottom: "2rem" }}>

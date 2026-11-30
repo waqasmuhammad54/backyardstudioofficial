@@ -20,50 +20,9 @@ export const metadata: Metadata = {
 };
 
 export default function KidsPhotographyRuPage() {
-  const faqSchema = {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    mainEntity: [
-      {
-        "@type": "Question",
-        name: "Сколько стоит детская фотография в Дубае?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "Детская фотосессия в Дубае начинается от AED 800 за студийную съёмку (1 час, 20 снимков). Выездная съёмка в парке или на пляже — от AED 1 200. Семейная фотосессия с детьми — от AED 1 500.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "Как вы работаете с непоседами и застенчивыми детьми?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "Терпение и игра — наши главные инструменты. Мы не торопим детей и не заставляем смотреть в камеру. Приносим игрушки и мыльные пузыри, работаем в ритме ребёнка. Лучшие кадры получаются тогда, когда ребёнок забывает о камере.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "Где лучше снимать детей в Дубае — в студии или на природе?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "Студия лучше для детей до 2 лет — управляемая среда, мягкий свет, тепло. Для детей постарше выездная съёмка в парке или на пляже JBR даёт живые и воздушные кадры. Летом снимаем только в студии или крытых локациях.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "Можно ли снять детей вместе с родителями?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "Да — семейные снимки это отдельная ценность. Снимаем сначала детей, затем добавляем родителей. Через 10 лет именно эти снимки становятся самыми дорогими по воспоминаниям.",
-        },
-      },
-    ],
-  };
-
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
-
-      <article style={{ fontFamily: "Inter, sans-serif", maxWidth: "860px", margin: "0 auto", padding: "4rem 2rem", color: "var(--cream)", lineHeight: "1.85" }}>
+<article style={{ fontFamily: "Inter, sans-serif", maxWidth: "860px", margin: "0 auto", padding: "4rem 2rem", color: "var(--cream)", lineHeight: "1.85" }}>
         <nav style={{ fontSize: "0.8rem", color: "rgba(245,240,225,0.45)", marginBottom: "2rem" }}>
           <a href="/ru" style={{ color: "rgba(245,240,225,0.45)", textDecoration: "none" }}>Главная</a>{" / "}
           <a href="/ru/blog" style={{ color: "rgba(245,240,225,0.45)", textDecoration: "none" }}>Блог</a>{" / "}

@@ -20,45 +20,6 @@ export const metadata: Metadata = {
 };
 
 export default function WeddingPhotographerRuPage() {
-  const faqSchema = {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    mainEntity: [
-      {
-        "@type": "Question",
-        name: "Сколько стоит свадебная съёмка в Дубае?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "Цены на свадебную съёмку в Дубае начинаются от AED 3 500 за базовый пакет с одним фотографом на несколько часов. Комплексные пакеты с кинематографическим видео, предсвадебной фотосессией и фотокнигой обойдутся от AED 12 000 до AED 35 000 и выше.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "Чем отличается кинематографическое свадебное видео от репортажного?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "Репортажное видео фиксирует весь день в хронологическом порядке. Кинематографическое монтируется как короткий фильм — с тщательно подобранной музыкой, художественными переходами и акцентом на эмоциональные моменты. Именно его смотрят снова и снова.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "Есть ли в Backyard Studio русскоговорящие сотрудники?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "Наша команда работает с клиентами на русском, арабском и английском языках. Мы понимаем культурные традиции русскоязычных пар и умеем снимать как европейские, так и смешанные церемонии.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "За сколько нужно бронировать свадебного фотографа в Дубае?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "Рекомендуем бронировать минимум за 6 месяцев, а в высокий сезон (октябрь–март) — за год. Ранее бронирование гарантирует вам предпочтительную команду и возможность провести предсвадебную фотосессию.",
-        },
-      },
-    ],
-  };
-
   const articleSchema = {
     "@context": "https://schema.org",
     "@type": "Article",
@@ -81,8 +42,7 @@ export default function WeddingPhotographerRuPage() {
 
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }} />
+<script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }} />
 
       <article
         style={{

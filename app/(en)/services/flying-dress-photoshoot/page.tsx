@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import { ArrowLeft, Check, ArrowUpRight, MapPin } from "lucide-react";
-import { breadcrumbSchema, faqSchema, servicePageSchema, speakableSchema, itemListSchema } from "@/lib/structuredData";
+import { breadcrumbSchema, faqSchema, servicePageSchema, itemListSchema } from "@/lib/structuredData";
 
 const PAGE_URL = "https://www.backyardstudioofficial.com/services/flying-dress-photoshoot";
 
@@ -109,7 +109,6 @@ export default function FlyingDressPhotoshootPage() {
     price: "1499",
   });
   const faqs = faqSchema(FAQS.map((f) => ({ question: f.q, answer: f.a })));
-  const speakable = speakableSchema(PAGE_URL, ["h1", "h2", ".speakable"]);
   const locationsList = itemListSchema(
     LOCATIONS.map((l) => ({ name: l.name, url: PAGE_URL + "#locations", description: l.desc }))
   );
@@ -119,7 +118,6 @@ export default function FlyingDressPhotoshootPage() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumb) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(service) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqs) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(speakable) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(locationsList) }} />
 
       {/* Hero */}

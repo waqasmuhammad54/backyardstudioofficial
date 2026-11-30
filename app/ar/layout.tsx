@@ -9,6 +9,8 @@ import { CLIENTS } from "@/lib/clients";
 import { BRAND_SAME_AS } from "@/lib/structuredData";
 import ArNavbar from "@/components/layout/ArNavbar";
 import ArFooter from "@/components/layout/ArFooter";
+import ContactIntentTracker from "@/components/analytics/ContactIntentTracker";
+import { siteFontVariables } from "@/app/siteFonts";
 
 const GA_ID = process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID || "G-MES1TPW4VC";
 
@@ -105,7 +107,8 @@ const ORGANIZATION_AR = {
 
 export default function ArabicLayout({ children }: { children: React.ReactNode }) {
   return (
-    <>
+    <html lang="ar" dir="rtl" className={siteFontVariables}>
+      <body>
       {/* Cairo font */}
       <link rel="preconnect" href="https://fonts.googleapis.com" />
       <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
@@ -163,6 +166,8 @@ export default function ArabicLayout({ children }: { children: React.ReactNode }
           />
         </>
       )}
-    </>
+        <ContactIntentTracker />
+      </body>
+    </html>
   );
 }

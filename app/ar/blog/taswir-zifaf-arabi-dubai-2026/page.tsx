@@ -21,45 +21,6 @@ export const metadata: Metadata = {
 };
 
 export default function ArabicWeddingArPage() {
-  const faqSchema = {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    mainEntity: [
-      {
-        "@type": "Question",
-        name: "كم تكلفة تصوير حفل الزفاف العربي في دبي؟",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "تبدأ أسعار تصوير الأعراس العربية في دبي من AED 6,000. الحزم الشاملة التي تتضمن فيديو سينمائي وتصوير ما قبل الزفاف وألبوم طباعة تتراوح بين AED 14,000 وAED 35,000.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "هل فريق باكيارد ستوديو خبير بالأعراس اللبنانية؟",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "نعم، صوّرنا مئات الأعراس اللبنانية في دبي. نفهم طبيعة الحفلات اللبنانية — الزفة، الموسيقى الشرقية، الفرح والرقص العفوي. فريقنا يتقن التوقيت الصحيح لالتقاط كل لحظة حيّة.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "هل تصوّرون الأعراس المختلطة بين جنسيات عربية مختلفة؟",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "بالطبع. دبي مدينة متنوعة وكثيراً ما تجمع أعراسها تقاليد من بلدان عربية متعددة. فريقنا يتعامل مع كل هذا التنوع بحساسية واهتمام، ويضمن توثيق كل طقس وكل تقليد بالشكل الصحيح.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "ما أفضل مواقع تصوير الأعراس العربية في دبي؟",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "دبي تمتلئ بمواقع استثنائية للأعراس العربية — المدينة القديمة وسوق البستكية بأجوائها التراثية، شواطئ الجميرة، قصور الأفراح في الخوانيج، والفنادق الفاخرة مثل أتلانتيس وواحة الكمال.",
-        },
-      },
-    ],
-  };
-
   const articleSchema = {
     "@context": "https://schema.org",
     "@type": "Article",
@@ -83,8 +44,7 @@ export default function ArabicWeddingArPage() {
 
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }} />
+<script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }} />
 
       <article
         dir="rtl"

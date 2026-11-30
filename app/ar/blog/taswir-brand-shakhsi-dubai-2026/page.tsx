@@ -20,45 +20,6 @@ export const metadata: Metadata = {
 };
 
 export default function PersonalBrandingArPage() {
-  const faqSchema = {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    mainEntity: [
-      {
-        "@type": "Question",
-        name: "كم تكلفة جلسة تصوير البراند الشخصي في دبي؟",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "تبدأ جلسات تصوير البراند الشخصي في دبي من AED 1,500 لجلسة ساعتين مع تسليم 30 صورة معدّلة. الباقة الشاملة مع عدة خلفيات وملابس تبدأ من AED 3,500.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "ما الفرق بين تصوير البراند الشخصي والتصوير الوظيفي (هيدشوت)؟",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "الهيدشوت صورة بروفايل واحدة على خلفية بسيطة. تصوير البراند الشخصي يشمل مجموعة صور متنوعة تعكس شخصيتك، بيئة عملك، أسلوب حياتك المهني، ومحتوى يصلح للموقع الإلكتروني ووسائل التواصل الاجتماعي.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "من يستفيد من تصوير البراند الشخصي في دبي؟",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "رواد الأعمال، المؤثرون على وسائل التواصل، المديرون التنفيذيون، المحامون، الأطباء، المدرّبون الشخصيون، والمستشارون — أي شخص يبني علامة شخصية ويريد حضوراً مهنياً مقنعاً.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "أين تُجرى جلسات تصوير البراند الشخصي في دبي؟",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "نصوّر في الاستوديو، في مكان عملك، في فنادق دبي الفاخرة، أو في مواقع خارجية مختارة. نساعدك في اختيار الأماكن التي تعكس براندك الشخصي بشكل أفضل.",
-        },
-      },
-    ],
-  };
-
   const articleSchema = {
     "@context": "https://schema.org",
     "@type": "Article",
@@ -73,8 +34,7 @@ export default function PersonalBrandingArPage() {
 
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }} />
+<script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }} />
 
       <article style={{ fontFamily: "Inter, sans-serif", maxWidth: "860px", margin: "0 auto", padding: "4rem 2rem", color: "var(--cream)", lineHeight: "1.85" }}>
         <nav style={{ fontSize: "0.8rem", color: "rgba(245,240,225,0.45)", marginBottom: "2rem" }}>

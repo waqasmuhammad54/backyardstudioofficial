@@ -20,45 +20,6 @@ export const metadata: Metadata = {
 };
 
 export default function HeadshotArPage() {
-  const faqSchema = {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    mainEntity: [
-      {
-        "@type": "Question",
-        name: "كم تكلفة تصوير الهيد شوت الاحترافي في دبي؟",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "تبدأ أسعار تصوير الهيد شوت في دبي من AED 900 للجلسة الفردية (30 دقيقة، 5 صور محررة). جلسات الشركات لفرق العمل تبدأ من AED 500 للشخص الواحد عند حجز 5 أشخاص فأكثر.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "ما الفرق بين تصوير الهيد شوت وتصوير البورتريه؟",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "الهيد شوت هو صورة تركز على الوجه والكتفين، مصممة للاستخدام المهني كلينكد إن وملفات الأعمال. البورتريه أوسع ويشمل تعبيرات وأجواء متنوعة. في باكيارد ستوديو نقدم النوعين بحسب هدفك.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "هل تصلح صور الهيد شوت للينكد إن وملف الممثل معاً؟",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "نعم عند التخطيط المسبق. نأخذ مجموعة صور بخلفيات وأوضاع مختلفة خلال الجلسة الواحدة — بعضها للاستخدام المهني الرسمي وبعضها أكثر حيوية وتعبيراً للملفات الإبداعية.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "كم صورة محررة أحصل عليها في جلسة الهيد شوت؟",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "الجلسة الأساسية تتضمن 5 صور محررة بالكامل. يمكن إضافة صور إضافية بسعر AED 100 للصورة. جلسات الشركات عادة تشمل 10 صور لكل موظف.",
-        },
-      },
-    ],
-  };
-
   const articleSchema = {
     "@context": "https://schema.org",
     "@type": "Article",
@@ -73,8 +34,7 @@ export default function HeadshotArPage() {
 
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }} />
+<script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }} />
 
       <article
         dir="rtl"

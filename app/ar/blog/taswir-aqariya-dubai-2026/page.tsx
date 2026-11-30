@@ -20,45 +20,6 @@ export const metadata: Metadata = {
 };
 
 export default function RealEstatePhotographerArPage() {
-  const faqSchema = {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    mainEntity: [
-      {
-        "@type": "Question",
-        name: "كم تكلفة التصوير العقاري في دبي؟",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "يبدأ التصوير العقاري في دبي من AED 600 لشقة صغيرة (غرفتان، 10–15 صورة). فيلا فاخرة من AED 1,500–3,000 حسب الحجم. تصوير بالطائرة المسيّرة يُضاف من AED 800. مشاريع المطوّرين على الخارطة تُسعَّر حسب الحجم.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "هل تصوّرون العقارات على الخارطة للمطوّرين في دبي؟",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "نعم — نوفّر تصوير شقق العرض والنماذج للمطوّرين العقاريين في دبي. تصوير العقارات على الخارطة يشمل المداخل والمناطق المشتركة والوحدات النموذجية بأعلى معايير التصوير للمواد التسويقية والمبيعات.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "هل تستخدمون الطائرة المسيّرة في تصوير العقارات؟",
-        acceptedAnswer: {
-          "@type": "Answer",
- text: "نعم — التصوير الجوي يُنفَّذ للتصوير الجوي التجاري. التصوير الجوي يُبرز الموقع والمحيط والمساحات الخارجية بشكل لا يمكن تحقيقه من الأرض — ضروري للفلل والمجمعات السكنية الكبيرة.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "ما سرعة تسليم صور العقارات؟",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "نسلّم صور إدراجات الإيجار والبيع في 24–48 ساعة. مشاريع المطوّرين الكبيرة في 3–5 أيام. للوكلاء العقاريين الذين يحتاجون صوراً لإدراج عاجل — اتصلوا بنا مباشرةً لترتيب التسليم السريع.",
-        },
-      },
-    ],
-  };
-
   const articleSchema = {
     "@context": "https://schema.org",
     "@type": "Article",
@@ -73,8 +34,7 @@ export default function RealEstatePhotographerArPage() {
 
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }} />
+<script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }} />
 
       <article style={{ fontFamily: "Inter, sans-serif", maxWidth: "860px", margin: "0 auto", padding: "4rem 2rem", color: "var(--cream)", lineHeight: "1.85" }}>
         <nav style={{ fontSize: "0.8rem", color: "rgba(245,240,225,0.45)", marginBottom: "2rem" }}>

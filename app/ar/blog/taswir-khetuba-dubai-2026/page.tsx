@@ -21,45 +21,6 @@ export const metadata: Metadata = {
 };
 
 export default function EngagementPhotographyArPage() {
-  const faqSchema = {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    mainEntity: [
-      {
-        "@type": "Question",
-        name: "كم تكلفة تصوير جلسة الخطوبة في دبي؟",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "تبدأ أسعار تصوير جلسة الخطوبة في دبي من AED 1,500 للجلسة الأساسية (ساعتان، موقع واحد، 30 صورة محررة). الجلسات الممتدة مع موقعين وجلسة ذهاب الشمس تتراوح بين AED 2,800 وAED 4,500.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "ما أفضل مواقع تصوير الخطوبة في دبي؟",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "أجمل مواقع تصوير الخطوبة في دبي: دبي كريك هاربر بأجواء المدينة الراقية، منطقة البستكية بطابعها التراثي، شواطئ جميرا عند الغروب، منطقة الداون تاون مع برج خليفة خلفية، والمرسى للأجواء الساحلية. نساعدكم في اختيار الموقع المناسب لشخصيتكم.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "متى يُنصح بتصوير جلسة الخطوبة في دبي؟",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "أفضل أوقات التصوير في دبي هي الساعة الأولى بعد الشروق أو الساعة الأخيرة قبل الغروب — الضوء يكون ذهبياً وناعماً. من أكتوبر إلى مارس هو موسم التصوير المثالي بسبب الطقس المعتدل.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "هل يمكن دمج جلسة الخطوبة مع حزمة زفاف؟",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "نعم، عملاؤنا الذين يحجزون حزمة الزفاف يحصلون على جلسة الخطوبة بسعر مخفض. هذا يتيح لنا كذلك التعرف على الزوجين قبل يوم الزفاف لضمان أفضل النتائج.",
-        },
-      },
-    ],
-  };
-
   const articleSchema = {
     "@context": "https://schema.org",
     "@type": "Article",
@@ -83,11 +44,7 @@ export default function EngagementPhotographyArPage() {
 
   return (
     <>
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
-      />
-      <script
+<script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }}
       />

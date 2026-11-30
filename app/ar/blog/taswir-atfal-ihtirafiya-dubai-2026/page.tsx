@@ -20,50 +20,9 @@ export const metadata: Metadata = {
 };
 
 export default function KidsPhotographyArPage() {
-  const faqSchema = {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    mainEntity: [
-      {
-        "@type": "Question",
-        name: "كم تكلفة تصوير الأطفال في دبي؟",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "تبدأ جلسات تصوير الأطفال في دبي من AED 800 للجلسة الاستديو الأساسية (ساعة، 20 صورة). الجلسات الخارجية في الحدائق والشاطئ تبدأ من AED 1,200.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "كيف تتعاملون مع الأطفال الخجولين أو غير المتعاونين؟",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "الصبر وسر العمل مع الأطفال. نبدأ بأنشطة وألعاب لكسر الحاجز، ونسمح للطفل بالتجول والاستكشاف بدلاً من إجباره على الوقوف. أفضل صور الأطفال تأتي حين يكونون منشغلين باللعب لا حين يحاولون الابتسام للكاميرا.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "ما أفضل وقت لتصوير الأطفال في دبي؟",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "الصباح الباكر بعد وجبة الفطور هو الوقت المثالي للأطفال — مزاجهم يكون أفضل ومستوى الطاقة مناسب. للتصوير الخارجي في دبي: من أكتوبر إلى مارس في الصباح (7:30-9:30 صباحاً).",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "هل يمكن تصوير الأطفال مع الأسرة؟",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "بالتأكيد. الصور العائلية المشتركة هي من أكثر الصور قيمة مع مرور الوقت. نبدأ عادة بصور الأطفال وحدهم ثم نضيف الوالدين والأشقاء لصور عائلية طبيعية وجميلة.",
-        },
-      },
-    ],
-  };
-
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
-
-      <article dir="rtl" lang="ar" style={{ fontFamily: "Cairo, sans-serif", maxWidth: "860px", margin: "0 auto", padding: "4rem 2rem", color: "var(--cream)", lineHeight: "1.9" }}>
+<article dir="rtl" lang="ar" style={{ fontFamily: "Cairo, sans-serif", maxWidth: "860px", margin: "0 auto", padding: "4rem 2rem", color: "var(--cream)", lineHeight: "1.9" }}>
         <nav style={{ fontSize: "0.8rem", color: "rgba(245,240,225,0.45)", marginBottom: "2rem" }}>
           <a href="/ar" style={{ color: "rgba(245,240,225,0.45)", textDecoration: "none" }}>الرئيسية</a>{" / "}
           <a href="/ar/blog" style={{ color: "rgba(245,240,225,0.45)", textDecoration: "none" }}>المدوّنة</a>{" / "}

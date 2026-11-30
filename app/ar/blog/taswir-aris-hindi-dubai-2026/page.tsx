@@ -20,45 +20,6 @@ export const metadata: Metadata = {
 };
 
 export default function IndianWeddingArPage() {
-  const faqSchema = {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    mainEntity: [
-      {
-        "@type": "Question",
-        name: "كم تكلفة تصوير زفاف هندي في دبي؟",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "يبدأ تصوير الزفاف الهندي من AED 5,000 ليوم واحد مع مصور واحد لمدة 8–10 ساعات. الحزمة الشاملة لثلاثة أيام (مهندي + سانغيت + حفل الزفاف + ريسبشن) مع مصورَين ومصوّر فيديو تبدأ من AED 18,000.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "هل تصوّرون جميع مراحل الزفاف الهندي المتعدد الأيام؟",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "نعم — نصوّر كامل الاحتفالات: ليلة المهندي، حفل الهالدي، السانغيت، البارات (موكب العريس)، حفل النيكاح أو الزفاف، وحفل الاستقبال. لكل مناسبة أسلوبها الخاص ونحن نعرف كيف نوثّقها بشكل مثالي.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "هل تستخدمون الطائرة المسيّرة في تصوير البارات؟",
-        acceptedAnswer: {
-          "@type": "Answer",
- text: "نعم — التصوير الجوي يُنفَّذللتصوير الجوي التجاري في الإمارات. تصوير البارات من الجو يضيف بُعداً سينمائياً رائعاً لموكب العريس، ونحن من أكثر الفرق خبرةً في هذا الأسلوب بدبي.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "كم مبكراً يجب الحجز لتصوير الزفاف الهندي في دبي؟",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "ننصح بالحجز قبل 8–12 شهراً على الأقل، خاصةً في موسم الأعراس (أكتوبر–مارس). الطلب على أفضل المصورين في دبي كبير جداً والمواعيد تُحجز مبكراً.",
-        },
-      },
-    ],
-  };
-
   const articleSchema = {
     "@context": "https://schema.org",
     "@type": "Article",
@@ -73,8 +34,7 @@ export default function IndianWeddingArPage() {
 
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }} />
+<script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }} />
 
       <article style={{ fontFamily: "Inter, sans-serif", maxWidth: "860px", margin: "0 auto", padding: "4rem 2rem", color: "var(--cream)", lineHeight: "1.85" }}>
         <nav style={{ fontSize: "0.8rem", color: "rgba(245,240,225,0.45)", marginBottom: "2rem" }}>

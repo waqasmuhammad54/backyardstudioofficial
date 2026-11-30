@@ -20,45 +20,6 @@ export const metadata: Metadata = {
 };
 
 export default function RealEstatePhotographyRuPage() {
-  const faqSchema = {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    mainEntity: [
-      {
-        "@type": "Question",
-        name: "Сколько стоит фотосъёмка недвижимости в Дубае?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "Профессиональная фотосъёмка недвижимости в Дубае начинается от AED 1,500 за стандартную квартиру или апартаменты. Съёмка виллы или пентхауса — от AED 2,500. Пакеты с аэросъёмкой дроном, видеотуром и вечерней съёмкой — от AED 3,500 до AED 7,000. Мы предоставляем прозрачный расчёт стоимости в течение 2 часов после запроса.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "Как быстро вы доставляете фотографии объекта?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "Стандартный срок доставки обработанных фотографий — 24 часа после съёмки. Видеотур — 48 часов. Для срочных листингов доступна экспресс-доставка в течение 12 часов за дополнительную плату. Все материалы передаются через защищённую ссылку для скачивания.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "Можно ли снимать дрон для объектов недвижимости в Дубае?",
-        acceptedAnswer: {
-          "@type": "Answer",
- text: "Да, аэросъёмка выполняется по коммерческой лицензии для полётов по всему ОАЭ. Аэросъёмка резко повышает привлекательность листинга — особенно для вилл, пентхаусов и объектов с видом. Все полёты легальны, застрахованы и согласованы с соответствующими органами.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "Какие типы объектов вы снимаете в Дубае?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "Мы снимаем все типы недвижимости: квартиры, виллы, таунхаусы, пентхаусы, коммерческие офисы, торговые площади, отели и сервисные апартаменты, а также шоу-квартиры девелоперов для продажи объектов на стадии строительства.",
-        },
-      },
-    ],
-  };
-
   const breadcrumbSchema = {
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
@@ -71,8 +32,7 @@ export default function RealEstatePhotographyRuPage() {
 
   return (
     <div className="min-h-screen" style={{ background: "var(--black)", color: "var(--cream)" }}>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
+<script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
 
       <div className="relative pt-32 pb-16 px-6" style={{ background: "linear-gradient(to bottom, #0a0a0a, #111)" }}>
         <div className="max-w-4xl mx-auto">

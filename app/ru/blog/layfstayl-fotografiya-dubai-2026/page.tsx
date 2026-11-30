@@ -20,45 +20,6 @@ export const metadata: Metadata = {
 };
 
 export default function LifestylePhotoRuPage() {
-  const faqSchema = {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    mainEntity: [
-      {
-        "@type": "Question",
-        name: "Что такое лайфстайл-фотосессия в Дубае?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "Лайфстайл-фотосессия документирует вашу жизнь в естественном, нестатичном стиле — прогулка в парке, кофе в кафе, шопинг, встреча с друзьями. Это не постановочные позы, а живые кадры, которые транслируют ваш образ жизни в соцсетях.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "Сколько стоит лайфстайл-фотосессия в Дубае?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "Лайфстайл-фотосессия в Дубае начинается от AED 1 200 за 2 часа в одной локации с 25 обработанными фотографиями. Полный день съёмки в нескольких локациях — от AED 3 800.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "Какие локации подходят для лайфстайл-фотосессии в Дубае?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "Дубайская марина, Джумейра-Бич, Блю-Уотерс, пустыня у Аль-Кудры, улочки Аль-Фахиди, крыши даун-тауна, кафе в Д3 или Сити-Уок — мы поможем выбрать локации под ваш стиль и цели контента.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "Подходит ли лайфстайл-съёмка для блогеров и инфлюенсеров?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "Это один из самых популярных запросов от блогеров в Дубае. Мы снимаем в вертикальном формате для Instagram Reels и TikTok, горизонтально для YouTube, фото для ленты — всё за одну сессию. Работаем быстро и не тратим ваше время на переснятые кадры.",
-        },
-      },
-    ],
-  };
-
   const articleSchema = {
     "@context": "https://schema.org",
     "@type": "Article",
@@ -73,8 +34,7 @@ export default function LifestylePhotoRuPage() {
 
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }} />
+<script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }} />
 
       <article style={{ fontFamily: "Inter, sans-serif", maxWidth: "860px", margin: "0 auto", padding: "4rem 2rem", color: "var(--cream)", lineHeight: "1.85" }}>
         <nav style={{ fontSize: "0.8rem", color: "rgba(245,240,225,0.45)", marginBottom: "2rem" }}>

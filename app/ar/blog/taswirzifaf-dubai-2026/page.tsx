@@ -21,45 +21,6 @@ export const metadata: Metadata = {
 };
 
 export default function WeddingPhotographyArPage() {
-  const faqSchema = {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    mainEntity: [
-      {
-        "@type": "Question",
-        name: "كم تكلفة تصوير حفل الزفاف في دبي؟",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "تبدأ أسعار تصوير الأعراس في دبي من AED 3,500 للحزم الأساسية التي تشمل مصور واحد وعدة ساعات تصوير. الحزم الشاملة التي تتضمن فيديو سينمائي وجلسة تصوير ما قبل الزفاف وطباعة ألبوم تتراوح بين AED 12,000 و AED 35,000 أو أكثر حسب عدد الساعات وحجم الفريق.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "ما الفرق بين فيديو الزفاف السينمائي والتقليدي؟",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "فيديو الزفاف التقليدي يوثق الحفل بالترتيب الزمني — من التجهيز حتى نهاية الاحتفال. أما الفيديو السينمائي فيُخرَج كقصة قصيرة مع موسيقى مختارة ولقطات إبداعية وانتقالات سلسة، مما يجعله أقرب لفيلم قصير تشاركه مع الأصدقاء والعائلة لسنوات.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "هل تتوفر خدمة التصوير بالطائرة المسيّرة في حفلات الزفاف بدبي؟",
-        acceptedAnswer: {
-          "@type": "Answer",
- text: "نعم، التصوير الجوي يُنفَّذللتصوير الجوي بالطائرات المسيّرة في جميع إمارات الدولة. يمكن تصوير قصر الأفراح أو فيلا الحفل من الجو لإضافة بُعد استثنائي لألبوم الذكريات.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "متى يجب حجز مصور الأعراس في دبي؟",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "يُنصح بحجز فريق التصوير قبل موعد الزفاف بستة أشهر على الأقل، خاصة في موسم الأعراس من أكتوبر إلى مارس. يضمن الحجز المبكر توافر الفريق المناسب لك وإمكانية تنسيق جلسة تصوير ما قبل الزفاف.",
-        },
-      },
-    ],
-  };
-
   const articleSchema = {
     "@context": "https://schema.org",
     "@type": "Article",
@@ -84,11 +45,7 @@ export default function WeddingPhotographyArPage() {
 
   return (
     <>
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
-      />
-      <script
+<script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }}
       />

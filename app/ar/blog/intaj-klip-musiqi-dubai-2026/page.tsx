@@ -20,45 +20,6 @@ export const metadata: Metadata = {
 };
 
 export default function MusicVideoArPage() {
-  const faqSchema = {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    mainEntity: [
-      {
-        "@type": "Question",
-        name: "كم تكلفة إنتاج كليب موسيقي في دبي؟",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "تبدأ تكلفة إنتاج كليب موسيقي في دبي من AED 8,000 للكليبات الأساسية ذات الموقع الواحد. الكليبات السينمائية المتكاملة مع معالجة إخراجية وتدرج لوني احترافي تتراوح بين AED 18,000 وAED 55,000.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "هل تساعدون الفنانين في التصاريح وإيجاد المواقع في دبي؟",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "نعم، نتولى جميع التصاريح اللازمة في دبي — من تصاريح التصوير في الأماكن العامة إلى تصاريح إغلاق المواقع. نوفر قاعدة بيانات مواقع تصوير متنوعة تشمل الصحراء والمدينة والشواطئ والمباني الحديثة.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "كم يوماً تستغرق كتابة المعالجة الإخراجية والتصوير؟",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "المعالجة الإخراجية (Treatment) تستغرق 3-5 أيام عمل بعد الاجتماع الأول. يوم التصوير يحتاج تحضيراً لمدة أسبوع. التحرير والتدرج اللوني يستغرقان 2-3 أسابيع. إجمالي العملية 4-6 أسابيع.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "هل تنتجون كليبات للفنانين العرب والخليجيين؟",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "نعم، لدينا خبرة واسعة في إنتاج كليبات للفنانين العرب والخليجيين. نفهم الذوق الفني العربي، الإيقاع البصري الملائم للأغاني الشرقية والخليجية والكلاسيكية الحديثة.",
-        },
-      },
-    ],
-  };
-
   const articleSchema = {
     "@context": "https://schema.org",
     "@type": "Article",
@@ -82,8 +43,7 @@ export default function MusicVideoArPage() {
 
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }} />
+<script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }} />
 
       <article dir="rtl" lang="ar" style={{ fontFamily: "Cairo, sans-serif", maxWidth: "860px", margin: "0 auto", padding: "4rem 2rem", color: "var(--cream)", lineHeight: "1.9" }}>
         <nav style={{ fontSize: "0.8rem", color: "rgba(245,240,225,0.45)", marginBottom: "2rem" }}>

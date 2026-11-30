@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowUpRight, Quote } from "lucide-react";
-import { breadcrumbSchema, faqSchema, speakableSchema } from "@/lib/structuredData";
+import { breadcrumbSchema, faqSchema } from "@/lib/structuredData";
 
 const BASE = "https://www.backyardstudioofficial.com";
 const PAGE_URL = `${BASE}/uae-video-production-cost-report-2026`;
@@ -181,7 +181,6 @@ export default function CostReportPage() {
     { name: "How Much Does Video Production Cost? Dubai AED 2026", url: PAGE_URL },
   ]);
   const faq = faqSchema(FAQS.map((f) => ({ question: f.q, answer: f.a })));
-  const speakable = speakableSchema(PAGE_URL, ["h1", "h2", ".speakable"]);
 
   const report = {
     "@context": "https://schema.org",
@@ -217,7 +216,6 @@ export default function CostReportPage() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumb) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(report) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faq) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(speakable) }} />
 
       {/* ── HERO ─────────────────────────────────────────────────────────── */}
       <section className="container-xl pt-14 pb-10" style={{ maxWidth: "72rem" }}>

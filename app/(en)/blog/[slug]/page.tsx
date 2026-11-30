@@ -10,7 +10,7 @@ import {
   getBlogPostFromInventory,
   getRelatedBlogPosts,
 } from "@/lib/blogInventory";
-import { faqSchema, articleSchema, breadcrumbSchema, speakableSchema } from "@/lib/structuredData";
+import { faqSchema, articleSchema, breadcrumbSchema } from "@/lib/structuredData";
 
 const BASE = "https://www.backyardstudioofficial.com";
 
@@ -208,7 +208,6 @@ export default function BlogPostPage({ params }: { params: { slug: string } }) {
     authorName: post.author,
     url: `${BASE}/blog/${post.slug}`,
   });
-  const blogSpeakable = speakableSchema(`${BASE}/blog/${post.slug}`, ["h1", "h2", "h3", ".speakable"]);
   const locationServiceSlug = CATEGORY_SERVICE_MAP[post.category] ?? null;
 
   const sidebarServices = [
@@ -231,7 +230,6 @@ export default function BlogPostPage({ params }: { params: { slug: string } }) {
     <div className="pt-24">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleJsonLd) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(blogSpeakable) }} />
       {faqJsonLd && (
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }} />
       )}

@@ -20,50 +20,9 @@ export const metadata: Metadata = {
 };
 
 export default function SocialMediaContentRuPage() {
-  const faqSchema = {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    mainEntity: [
-      {
-        "@type": "Question",
-        name: "Сколько стоит производство контента для соцсетей в Дубае?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "Разовая контент-сессия в Дубае начинается от AED 1 200 за полдня (20 фото + 3 Reel). Ежемесячный пакет из 4 сессий — от AED 3 500. Комплексное ведение с контент-стратегией и публикациями — от AED 6 000 в месяц.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "Вы только снимаете или помогаете и со стратегией?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "Предлагаем оба варианта. Анализируем ваш текущий аккаунт, составляем контент-план на месяц, снимаем, монтируем и публикуем. Или только съёмка и монтаж, если у вас есть свой маркетинг-отдел.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "Работаете ли вы с инфлюенсерами в Дубае?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "Да, от nano-инфлюенсеров, которые только строят аудиторию, до крупных блогеров, которым нужен продакшн-уровень для брендовых коллабораций. Контент адаптируем под нишу и стиль конкретного блогера.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "Для каких платформ вы производите контент?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "Instagram (посты, Reels, Stories), TikTok, YouTube (Shorts и длинные видео), LinkedIn для профессионального контента. У каждой платформы свои требования к формату — мы их все знаем.",
-        },
-      },
-    ],
-  };
-
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
-
-      <article style={{ fontFamily: "Inter, sans-serif", maxWidth: "860px", margin: "0 auto", padding: "4rem 2rem", color: "var(--cream)", lineHeight: "1.85" }}>
+<article style={{ fontFamily: "Inter, sans-serif", maxWidth: "860px", margin: "0 auto", padding: "4rem 2rem", color: "var(--cream)", lineHeight: "1.85" }}>
         <nav style={{ fontSize: "0.8rem", color: "rgba(245,240,225,0.45)", marginBottom: "2rem" }}>
           <a href="/ru" style={{ color: "rgba(245,240,225,0.45)", textDecoration: "none" }}>Главная</a>{" / "}
           <a href="/ru/blog" style={{ color: "rgba(245,240,225,0.45)", textDecoration: "none" }}>Блог</a>{" / "}

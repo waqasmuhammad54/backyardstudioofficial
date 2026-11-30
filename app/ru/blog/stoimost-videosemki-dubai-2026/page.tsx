@@ -20,50 +20,9 @@ export const metadata: Metadata = {
 };
 
 export default function VideoCostRuPage() {
-  const faqSchema = {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    mainEntity: [
-      {
-        "@type": "Question",
-        name: "Сколько стоит корпоративное видео в Дубае?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "Корпоративное видео в Дубае стоит от AED 8 000 за простой имиджевый ролик (2-3 минуты) до AED 80 000 за полноценный бренд-фильм с постпродакшном и графикой.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "Сколько стоит снять контент для Instagram и TikTok в Дубае?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "Видео для Reels или TikTok в профессиональном исполнении стоит от AED 2 500 за один ролик. Ежемесячные пакеты из 4-8 видео выгоднее — от AED 8 000 в месяц.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "Что входит в стоимость видеосъёмки в Дубае?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "В базовую стоимость входят: съёмочный день, монтаж, цветокоррекция и передача файлов. Дополнительно оплачиваются: разрешения на съёмку в публичных местах, аэросъёмка дроном, актёры или дикторы, лицензионная музыка, анимация и субтитры.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "Можно ли снять рекламный ролик в Дубае за AED 10 000?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "Да, цифровая реклама на 15-30 секунд вполне реализуема за AED 10 000–15 000. Это подходит для digital-кампаний в соцсетях и на YouTube. Телевизионный рекламный ролик потребует бюджет от AED 40 000.",
-        },
-      },
-    ],
-  };
-
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
-
-      <article
+<article
         style={{
           fontFamily: "Inter, sans-serif",
           maxWidth: "860px",
