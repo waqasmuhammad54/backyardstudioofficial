@@ -1,8 +1,40 @@
 import type { Metadata } from "next";
+import { Bebas_Neue, DM_Serif_Display, Inter, Playfair_Display } from "next/font/google";
 import "../globals.css";
 import EnglishSiteShell from "@/components/layout/EnglishSiteShell";
 import ContactIntentTracker from "@/components/analytics/ContactIntentTracker";
-import { siteFontVariables } from "@/app/siteFonts";
+
+const inter = Inter({
+  subsets: ["latin"],
+  weight: ["300", "400", "500", "600", "700", "800"],
+  variable: "--font-inter",
+  display: "swap",
+});
+
+const bebasNeue = Bebas_Neue({
+  subsets: ["latin"],
+  weight: "400",
+  variable: "--font-bebas",
+  display: "swap",
+});
+
+const playfair = Playfair_Display({
+  subsets: ["latin"],
+  weight: ["400", "600", "700"],
+  style: ["normal", "italic"],
+  variable: "--font-playfair",
+  display: "swap",
+});
+
+const dmSerif = DM_Serif_Display({
+  subsets: ["latin"],
+  weight: "400",
+  style: ["normal", "italic"],
+  variable: "--font-dm-serif",
+  display: "swap",
+});
+
+const siteFontVariables = `${inter.variable} ${bebasNeue.variable} ${playfair.variable} ${dmSerif.variable}`;
 
 const GA_ID = process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID || "G-MES1TPW4VC";
 
