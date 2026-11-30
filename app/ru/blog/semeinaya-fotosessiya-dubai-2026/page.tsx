@@ -20,45 +20,6 @@ export const metadata: Metadata = {
 };
 
 export default function FamilyPhotographyRuPage() {
-  const faqSchema = {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    mainEntity: [
-      {
-        "@type": "Question",
-        name: "Сколько стоит семейная фотосессия в Дубае?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "Семейная фотосессия в Дубае стоит от AED 1,200 (1,5 часа, одна локация, 30 обработанных фото). Расширенные сессии с двумя локациями и видео-reels обойдутся от AED 2,200 до AED 3,800.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "Где лучше всего проводить семейную фотосессию в Дубае?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "Лучшие локации для семейной фотосессии в Дубае: Dubai Creek Harbour (современная архитектура + вода), пляж Джумейра на закате, Даун-таун с Бурдж-Халифа, старый Дубай (Al Bastakiya) для атмосферных кадров, и Al Qudra Lakes — пустынный пейзаж в 30 минутах от центра.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "Когда лучше снимать семейные фото в Дубае?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "Оптимальное время — первый час после рассвета или последний час перед закатом. С октября по март температура комфортна весь день. Летом (июнь–сентябрь) только ранние утренние съёмки до 8:00.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "Есть ли у Backyard Studio русскоговорящие фотографы?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "Наша команда работает с русскоязычными семьями на протяжении многих лет. Мы понимаем ваши ожидания и умеем создать комфортную атмосферу — дети расслабляются, и получаются естественные, живые кадры.",
-        },
-      },
-    ],
-  };
-
   const articleSchema = {
     "@context": "https://schema.org",
     "@type": "Article",
@@ -81,8 +42,7 @@ export default function FamilyPhotographyRuPage() {
 
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }} />
+<script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }} />
 
       <article
         style={{

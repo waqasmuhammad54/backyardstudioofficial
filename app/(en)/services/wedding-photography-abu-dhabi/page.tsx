@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import { ArrowLeft, Check, ArrowUpRight, MapPin } from "lucide-react";
-import { breadcrumbSchema, faqSchema, servicePageSchema, speakableSchema } from "@/lib/structuredData";
+import { breadcrumbSchema, faqSchema, servicePageSchema } from "@/lib/structuredData";
 
 const PAGE_URL = "https://www.backyardstudioofficial.com/services/wedding-photography-abu-dhabi";
 
@@ -111,14 +111,12 @@ export default function WeddingPhotographyAbuDhabiPage() {
     price: "1799",
   });
   const faqs = faqSchema(FAQS.map((f) => ({ question: f.q, answer: f.a })));
-  const speakable = speakableSchema(PAGE_URL, ["h1", "h2", ".speakable"]);
 
   return (
     <div className="pt-24">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumb) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(service) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqs) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(speakable) }} />
 
       {/* Hero */}
       <div className="relative h-[55vh] min-h-[400px] overflow-hidden">

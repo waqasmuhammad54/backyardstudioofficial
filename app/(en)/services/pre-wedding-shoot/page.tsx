@@ -3,7 +3,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { ArrowLeft, Check, ArrowUpRight, MapPin } from "lucide-react";
 import VimeoEmbed from "@/components/shared/VimeoEmbed";
-import { breadcrumbSchema, faqSchema, servicePageSchema, speakableSchema, itemListSchema } from "@/lib/structuredData";
+import { breadcrumbSchema, faqSchema, servicePageSchema, itemListSchema } from "@/lib/structuredData";
 
 const PAGE_URL = "https://www.backyardstudioofficial.com/services/pre-wedding-shoot";
 
@@ -112,7 +112,6 @@ export default function PreWeddingShootPage() {
     price: "1500",
   });
   const faqs = faqSchema(FAQS.map((f) => ({ question: f.q, answer: f.a })));
-  const speakable = speakableSchema(PAGE_URL, ["h1", "h2", ".speakable"]);
   const locationsList = itemListSchema(
     LOCATIONS.map((l) => ({ name: l.name, url: PAGE_URL + "#locations", description: l.desc }))
   );
@@ -122,7 +121,6 @@ export default function PreWeddingShootPage() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumb) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(service) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqs) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(speakable) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(locationsList) }} />
 
       {/* Hero */}

@@ -21,45 +21,6 @@ export const metadata: Metadata = {
 };
 
 export default function NewbornPhotographyArPage() {
-  const faqSchema = {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    mainEntity: [
-      {
-        "@type": "Question",
-        name: "كم تكلفة تصوير حديثي الولادة في دبي؟",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "تبدأ أسعار جلسة النيوبورن في دبي من AED 900 للجلسة الأساسية (3 وضعيات، 20 صورة محررة). الجلسات الشاملة مع صور الأسرة وطباعة ألبوم تتراوح بين AED 1,800 وAED 3,200.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "ما أفضل وقت لتصوير المولود الجديد؟",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "أفضل وقت هو بين اليوم الخامس واليوم الرابع عشر من عمر المولود. في هذه الفترة يكون الطفل نائماً معظم الوقت ومرناً بما يكفي للوضعيات الخاصة بجلسة النيوبورن. نوصي بحجز الجلسة قبل الولادة بـ 4 أسابيع لضمان التوفر.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "هل جلسة تصوير المواليد آمنة للطفل؟",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "السلامة أولويتنا الأولى. استديونا مدفأ باستمرار، وجميع الإكسسوارات والأقمشة معقمة وآمنة للجلد الحساس. مصورتنا المتخصصة تُدار وضعيات الطفل بعناية فائقة، ولا نضغط أبداً على جسم الطفل بأي شكل غير طبيعي.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "هل يمكن تصوير أفراد الأسرة في جلسة النيوبورن؟",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "بالتأكيد. جلسة الأسرة الكاملة مشمولة في الحزم المتوسطة والشاملة. نصوّر المولود مع الأم والأب، مع الأشقاء، ومع الأجداد أحياناً — لقطات عائلية لا تُقدَّر بثمن.",
-        },
-      },
-    ],
-  };
-
   const articleSchema = {
     "@context": "https://schema.org",
     "@type": "Article",
@@ -83,11 +44,7 @@ export default function NewbornPhotographyArPage() {
 
   return (
     <>
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
-      />
-      <script
+<script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }}
       />

@@ -20,45 +20,6 @@ export const metadata: Metadata = {
 };
 
 export default function KidsPhotographerArPage() {
-  const faqSchema = {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    mainEntity: [
-      {
-        "@type": "Question",
-        name: "كم تكلفة تصوير الأطفال في دبي؟",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "تبدأ جلسة تصوير الأطفال في الاستوديو من AED 800 (ساعة ونصف، 20–25 صورة معدّلة). الجلسة الخارجية في الحديقة أو الشاطئ من AED 1,200. جلسة الأسرة مع الأطفال من AED 1,500.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "ما أفضل عمر لتصوير الأطفال؟",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "كل مرحلة عمرية لها جمالها الخاص. الرضّع (الأسبوعان الأولان) — أوضاع النوم والتفاصيل الدقيقة. 3–6 أشهر — أول الابتسامات. 9–12 شهراً — الجلوس والزحف. السنة الأولى — قيام وخطوات. ننصح بالتصوير سنوياً لأن الأطفال يتغيّرون بسرعة مذهلة.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "هل يعرف مصوّركم كيف يتعامل مع الأطفال الصعبين؟",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "بالتأكيد — التعامل مع الأطفال مهارة مستقلة يتقنها مصوّرونا. نحوّل الجلسة إلى لعبة، نمشي بإيقاع الطفل، ونصبر حتى تأتي اللحظة الحقيقية. الصور الأجمل دائماً تلك التي يبتسم فيها الطفل من تلقاء نفسه.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "متى أفضل وقت للتصوير الخارجي في دبي مع الأطفال؟",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "الصباح الباكر (7:00–9:00) أو بعد العصر (17:00–19:00) من أكتوبر حتى أبريل. في الصيف، يُفضَّل الاستوديو المكيّف للراحة التامة.",
-        },
-      },
-    ],
-  };
-
   const articleSchema = {
     "@context": "https://schema.org",
     "@type": "Article",
@@ -73,8 +34,7 @@ export default function KidsPhotographerArPage() {
 
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }} />
+<script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }} />
 
       <article style={{ fontFamily: "Inter, sans-serif", maxWidth: "860px", margin: "0 auto", padding: "4rem 2rem", color: "var(--cream)", lineHeight: "1.85" }}>
         <nav style={{ fontSize: "0.8rem", color: "rgba(245,240,225,0.45)", marginBottom: "2rem" }}>

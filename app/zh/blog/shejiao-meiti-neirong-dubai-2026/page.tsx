@@ -20,37 +20,6 @@ export const metadata: Metadata = {
 };
 
 export default function SocialMediaZhPage() {
-  const faqSchema = {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    mainEntity: [
-      {
-        "@type": "Question",
-        name: "在迪拜拍摄Instagram Reels费用是多少？",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "迪拜Instagram Reels拍摄费用从AED 1,800起（半天拍摄，产出3-5条成品视频）。按月套餐（12-16条视频/月）通常在AED 7,500至AED 12,000之间，包含内容策划、拍摄、剪辑和字幕制作。",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "你们是否为中文品牌和博主提供专属内容服务？",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "是的。我们为在迪拜的中文品牌、博主和MCN机构提供内容制作服务，熟悉小红书、抖音海外版等平台的内容逻辑。我们能制作适合华人审美的双语内容。",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "一个拍摄日能产出多少条视频？",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "完整拍摄日（8小时）通常可产出6-10条成品短视频。提前做好分镜脚本，产量可提升至12-15条简洁格式视频。",
-        },
-      },
-    ],
-  };
-
   const articleSchema = {
     "@context": "https://schema.org",
     "@type": "Article",
@@ -65,8 +34,7 @@ export default function SocialMediaZhPage() {
 
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }} />
+<script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }} />
 
       <article style={{ fontFamily: "'Noto Sans SC', 'Inter', sans-serif", maxWidth: "860px", margin: "0 auto", padding: "4rem 2rem", color: "var(--cream)", lineHeight: "1.9" }}>
         <nav style={{ fontSize: "0.8rem", color: "rgba(245,240,225,0.45)", marginBottom: "2rem" }}>

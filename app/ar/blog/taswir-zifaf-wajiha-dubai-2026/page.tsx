@@ -20,45 +20,6 @@ export const metadata: Metadata = {
 };
 
 export default function DestinationWeddingArPage() {
-  const faqSchema = {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    mainEntity: [
-      {
-        "@type": "Question",
-        name: "لماذا تُعدّ دبي وجهة مثالية للأعراس الدولية؟",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "دبي تجمع بين الفنادق الفاخرة، الطقس المثالي (أكتوبر–مارس)، سهولة الوصول من أي مكان في العالم، والمناظر الأيقونية كبرج خليفة والنخلة. كما توفّر المدينة بنية تحتية متكاملة للأعراس الكبيرة والصغيرة على حدٍّ سواء.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "كم تكلفة تصوير زفاف الوجهة في دبي؟",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "تبدأ باقات تصوير أعراس الوجهة في دبي من AED 8,000 ليوم واحد مع مصوّر واحد. الباقة الشاملة مع فيديو سينمائي وطائرة مسيّرة تبدأ من AED 25,000.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "هل يمكنكم التصوير في برج خليفة أو النخلة؟",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "نعم، لدينا خبرة واسعة في التصوير في أبرز مواقع دبي بما فيها برج خليفة، النخلة، الصحراء، وأرقى فنادق المدينة. ننسّق التصاريح اللازمة مسبقاً لضمان سير التصوير بسلاسة.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "هل تساعدون في تنسيق أعراس الوجهة في دبي؟",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "نتعاون مع أفضل منسّقي الأعراس في دبي ويمكننا التوصية بمنسّق يناسب ميزانيتك وذوقك. مهمتنا هي توثيق كل لحظة من لحظات يومك الاستثنائي.",
-        },
-      },
-    ],
-  };
-
   const articleSchema = {
     "@context": "https://schema.org",
     "@type": "Article",
@@ -73,8 +34,7 @@ export default function DestinationWeddingArPage() {
 
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }} />
+<script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }} />
 
       <article style={{ fontFamily: "Inter, sans-serif", maxWidth: "860px", margin: "0 auto", padding: "4rem 2rem", color: "var(--cream)", lineHeight: "1.85" }}>
         <nav style={{ fontSize: "0.8rem", color: "rgba(245,240,225,0.45)", marginBottom: "2rem" }}>

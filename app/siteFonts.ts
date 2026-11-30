@@ -1,6 +1,4 @@
-import "./globals.css";
-import { Inter, Bebas_Neue, Playfair_Display, DM_Serif_Display } from "next/font/google";
-import ContactIntentTracker from "@/components/analytics/ContactIntentTracker";
+import { Bebas_Neue, DM_Serif_Display, Inter, Playfair_Display } from "next/font/google";
 
 const inter = Inter({
   subsets: ["latin"],
@@ -32,14 +30,4 @@ const dmSerif = DM_Serif_Display({
   display: "swap",
 });
 
-export default function RootLayout({ children }: { children: React.ReactNode }) {
-  const fontVars = `${inter.variable} ${bebasNeue.variable} ${playfair.variable} ${dmSerif.variable}`;
-  return (
-    <html lang="en" dir="ltr" className={fontVars}>
-      <body>
-        {children}
-        <ContactIntentTracker />
-      </body>
-    </html>
-  );
-}
+export const siteFontVariables = `${inter.variable} ${bebasNeue.variable} ${playfair.variable} ${dmSerif.variable}`;

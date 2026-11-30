@@ -20,45 +20,6 @@ export const metadata: Metadata = {
 };
 
 export default function EventVideographyArPage() {
-  const faqSchema = {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    mainEntity: [
-      {
-        "@type": "Question",
-        name: "كم تكلفة تصوير فيديو الفعاليات في دبي؟",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "تبدأ أسعار تصوير فيديو الفعاليات في دبي من AED 3,500 لنصف يوم مع مصور فيديو واحد. الفعاليات الكاملة مع كاميرات متعددة وهايلايت جاهز تتراوح بين AED 8,000 وAED 25,000.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "هل يمكن تسليم هايلايت فيديو الفعالية في نفس اليوم؟",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "نعم، نقدم خدمة الهايلايت السريع — مقطع 60-90 ثانية جاهز للنشر على السوشيال ميديا خلال ساعات من انتهاء الفعالية. وهو خيار مثالي لإطلاق المنتجات والفعاليات التي تريد تأثيراً فورياً.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "ما الفرق بين التصوير بكاميرا واحدة ومتعددة الكاميرات؟",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "كاميرا واحدة مناسبة للفعاليات الصغيرة والمتوسطة. كاميرات متعددة تُتيح تصوير المتحدث والحضور وردود الأفعال في آنٍ واحد — مما يُنتج فيديو أغنى وأكثر حيوية لحفلات الغالا والمؤتمرات الكبرى.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "هل تتضمن الخدمة لقطات جوية بالطائرات المسيّرة؟",
-        acceptedAnswer: {
-          "@type": "Answer",
- text: "نعم، فريقنا مرخّص ويمكن إضافة لقطات جوية للفعاليات الخارجية والمواقع التي تسمح بالطيران. اللقطات الجوية تُضيف بُعداً بصرياً استثنائياً لفيديو الفعالية.",
-        },
-      },
-    ],
-  };
-
   const articleSchema = {
     "@context": "https://schema.org",
     "@type": "Article",
@@ -82,8 +43,7 @@ export default function EventVideographyArPage() {
 
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }} />
+<script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }} />
 
       <article dir="rtl" lang="ar" style={{ fontFamily: "Cairo, sans-serif", maxWidth: "860px", margin: "0 auto", padding: "4rem 2rem", color: "var(--cream)", lineHeight: "1.9" }}>
         <nav style={{ fontSize: "0.8rem", color: "rgba(245,240,225,0.45)", marginBottom: "2rem" }}>

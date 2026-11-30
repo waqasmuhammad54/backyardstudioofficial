@@ -8,6 +8,8 @@ import { CLIENTS } from "@/lib/clients";
 import { BRAND_SAME_AS } from "@/lib/structuredData";
 import RuNavbar from "@/components/layout/RuNavbar";
 import RuFooter from "@/components/layout/RuFooter";
+import ContactIntentTracker from "@/components/analytics/ContactIntentTracker";
+import { siteFontVariables } from "@/app/siteFonts";
 
 const GA_ID = process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID || "G-MES1TPW4VC";
 
@@ -109,7 +111,8 @@ const ORGANIZATION_RU = {
 
 export default function RussianLayout({ children }: { children: React.ReactNode }) {
   return (
-    <>
+    <html lang="ru" dir="ltr" className={siteFontVariables}>
+      <body>
       {/* Inter supports Cyrillic */}
       <link rel="preconnect" href="https://fonts.googleapis.com" />
       <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
@@ -158,6 +161,8 @@ export default function RussianLayout({ children }: { children: React.ReactNode 
           />
         </>
       )}
-    </>
+        <ContactIntentTracker />
+      </body>
+    </html>
   );
 }

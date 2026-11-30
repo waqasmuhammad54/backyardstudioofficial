@@ -20,50 +20,9 @@ export const metadata: Metadata = {
 };
 
 export default function FashionPhotographyRuPage() {
-  const faqSchema = {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    mainEntity: [
-      {
-        "@type": "Question",
-        name: "Сколько стоит фэшн фотосессия в Дубае?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "Студийная полудневная фэшн съёмка в Дубае начинается от AED 1 500 (4 часа, 30 обработанных снимков). Выездная съёмка на локациях Дубая — от AED 2 200. Полный съёмочный день — от AED 4 500.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "Работаете ли вы с местными дизайнерами и брендами?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "Да, мы работаем с местными и международными модными брендами, дизайнерами и бутиками в Дубае. Понимаем визуальный язык каждого бренда и выстраиваем съёмку под его идентичность.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "Нужна ли модель из агентства?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "Вы можете привести свою модель или мы поможем с координацией через проверенные модельные агентства Дубая. Стоимость модели добавляется к бюджету съёмки.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "Какие локации для фэшн съёмки лучше всего в Дубае?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "Dubai Creek Harbour — для современной эстетики. Al Bastakiya — для аутентичного восточного фона. Downtown — для глянцевого городского стиля. Индустриальные районы — для стриткас и эджи-фэшн. Каждая локация создаёт свой характер снимка.",
-        },
-      },
-    ],
-  };
-
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
-
-      <article style={{ fontFamily: "Inter, sans-serif", maxWidth: "860px", margin: "0 auto", padding: "4rem 2rem", color: "var(--cream)", lineHeight: "1.85" }}>
+<article style={{ fontFamily: "Inter, sans-serif", maxWidth: "860px", margin: "0 auto", padding: "4rem 2rem", color: "var(--cream)", lineHeight: "1.85" }}>
         <nav style={{ fontSize: "0.8rem", color: "rgba(245,240,225,0.45)", marginBottom: "2rem" }}>
           <a href="/ru" style={{ color: "rgba(245,240,225,0.45)", textDecoration: "none" }}>Главная</a>{" / "}
           <a href="/ru/blog" style={{ color: "rgba(245,240,225,0.45)", textDecoration: "none" }}>Блог</a>{" / "}

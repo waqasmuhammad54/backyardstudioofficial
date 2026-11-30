@@ -20,45 +20,6 @@ export const metadata: Metadata = {
 };
 
 export default function WeddingPhotographerAbuDhabiRuPage() {
-  const faqSchema = {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    mainEntity: [
-      {
-        "@type": "Question",
-        name: "Сколько стоит свадебная съёмка в Абу-Даби?",
-        acceptedAnswer: {
-          "@type": "Answer",
- text: "Свадебная съёмка в Абу-Даби начинается от AED 4,000 за базовый пакет с одним видеографом на полный день и кинематографическим клипом 3–5 минут. Премиум-пакеты с двумя видеографами, дроном ( лицензия), полнометражным фильмом и экспресс-монтажем стоят от AED 9,000 до AED 18,000. Съёмка для роскошных площадок — Emirates Palace, Qasr Al Watan — от AED 15,000.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "Работает ли Backyard Studio в Абу-Даби?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "Да, Backyard Studio Official ведёт съёмку по всем 7 эмиратам ОАЭ, включая Абу-Даби. Мы снимали свадьбы в Emirates Palace, Jumeirah at Saadiyat Island, St. Regis Saadiyat, Yas Viceroy, Al Raha Beach Hotel и других ведущих отелях столицы. Дорога до Абу-Даби включена в стоимость пакетов.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "Как быстро мы получим свадебный клип после съёмки в Абу-Даби?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "Тизер 1–2 минуты для публикации в соцсетях мы передаём в течение 48 часов после свадьбы. Полный кинематографический клип (4–8 минут) — в течение 3–4 недель. Полная запись церемонии и банкета — в течение 6 недель. Экспресс-доставка доступна по запросу.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "Можно ли снимать дрон на свадьбе в Абу-Даби?",
-        acceptedAnswer: {
-          "@type": "Answer",
- text: "Да, аэросъёмка выполняется по коммерческой лицензии на управление дронами по всей территории ОАЭ, включая Абу-Даби. Аэросъёмка Emirates Palace или пляжей Yas Island добавляет эффектный визуальный план, недостижимый с земли. Все полёты полностью легальны и застрахованы.",
-        },
-      },
-    ],
-  };
-
   const breadcrumbSchema = {
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
@@ -71,8 +32,7 @@ export default function WeddingPhotographerAbuDhabiRuPage() {
 
   return (
     <div className="min-h-screen" style={{ background: "var(--black)", color: "var(--cream)" }}>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
+<script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
 
       <div className="relative pt-32 pb-16 px-6" style={{ background: "linear-gradient(to bottom, #0a0a0a, #111)" }}>
         <div className="max-w-4xl mx-auto">

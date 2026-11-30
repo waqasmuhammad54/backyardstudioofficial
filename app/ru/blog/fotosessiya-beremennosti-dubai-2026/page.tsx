@@ -20,45 +20,6 @@ export const metadata: Metadata = {
 };
 
 export default function PregnancyPhotoshootRuPage() {
-  const faqSchema = {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    mainEntity: [
-      {
-        "@type": "Question",
-        name: "Когда лучше делать фотосессию беременности?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "Идеальное время — 30–34 недели беременности. Живот уже хорошо виден и красиво выглядит на фото, при этом женщина ещё чувствует себя комфортно и подвижно. После 36 недель съёмка становится менее удобной, и мы рекомендуем бронировать сессию заранее.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "Сколько стоит фотосессия беременности в Дубае?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "Студийная фотосессия беременности начинается от AED 1 200 (1,5 часа, 25–30 обработанных снимков). Выездная сессия на пляже или в пустыне — от AED 1 600. Сессия с партнёром — плюс AED 300. Дополнительные образы (смена нарядов) — от AED 200 за образ.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "Нужно ли что-то готовить к фотосессии?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "Мы отправляем подготовительный гайд после бронирования. Основные советы: планируйте кожный уход и педикюр за 1–2 дня до съёмки, возьмите 2–3 образа на выбор (лёгкое платье, что-то с голым животом и что-то уютное), хорошо отдохните накануне. Украшения, цветы и реквизит мы можем подготовить в студии.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "Можно ли снять совместную сессию с партнёром и уже родившимися детьми?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "Да, это один из наших любимых форматов. Семейная сессия беременности — когда в кадре и будущая мама, и папа, и старшие дети — получается особенно трогательной. Рекомендуем выделять на такую сессию 2 часа.",
-        },
-      },
-    ],
-  };
-
   const articleSchema = {
     "@context": "https://schema.org",
     "@type": "Article",
@@ -73,8 +34,7 @@ export default function PregnancyPhotoshootRuPage() {
 
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }} />
+<script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }} />
 
       <article style={{ fontFamily: "Inter, sans-serif", maxWidth: "860px", margin: "0 auto", padding: "4rem 2rem", color: "var(--cream)", lineHeight: "1.85" }}>
         <nav style={{ fontSize: "0.8rem", color: "rgba(245,240,225,0.45)", marginBottom: "2rem" }}>

@@ -8,6 +8,8 @@ import { CLIENTS } from "@/lib/clients";
 import { BRAND_SAME_AS } from "@/lib/structuredData";
 import ZhNavbar from "@/components/layout/ZhNavbar";
 import ZhFooter from "@/components/layout/ZhFooter";
+import ContactIntentTracker from "@/components/analytics/ContactIntentTracker";
+import { siteFontVariables } from "@/app/siteFonts";
 
 const GA_ID = process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID || "G-MES1TPW4VC";
 
@@ -105,7 +107,8 @@ const ORGANIZATION_ZH = {
 
 export default function ChineseLayout({ children }: { children: React.ReactNode }) {
   return (
-    <>
+    <html lang="zh-Hans" dir="ltr" className={siteFontVariables}>
+      <body>
       {/* Noto Sans SC for Chinese */}
       <link rel="preconnect" href="https://fonts.googleapis.com" />
       <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
@@ -154,6 +157,8 @@ export default function ChineseLayout({ children }: { children: React.ReactNode 
           />
         </>
       )}
-    </>
+        <ContactIntentTracker />
+      </body>
+    </html>
   );
 }

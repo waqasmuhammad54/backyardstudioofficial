@@ -19,45 +19,6 @@ export const metadata: Metadata = {
 };
 
 export default function FoodPhotoRuPage() {
-  const faqSchema = {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    mainEntity: [
-      {
-        "@type": "Question",
-        name: "Сколько стоит фуд-фотография для ресторана в Дубае?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "Фуд-фотография для ресторана в Дубае начинается от AED 1 800 за 3-часовую сессию (до 20 блюд). Полный пакет съёмки меню с 60+ блюдами, интерьером и атмосферными кадрами — от AED 5 500.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "Снимаете ли вы для Instagram и TikTok ресторанов в Дубае?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "Да — создаём контент, специально адаптированный под Instagram и TikTok: вертикальные Reels с едой, Boomerang-форматы, flat-lay для ленты, видео-контент с процессом приготовления. Всё с учётом текущих алгоритмов.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "Нужно ли заранее готовить блюда?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "Да — мы рекомендуем согласовать меню за 2–3 дня. Ваши повара готовят блюда для съёмки, мы приносим реквизит, пропсы и свет. Идеально начинать съёмку утром, до открытия — так нет помех от гостей.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "Снимаете ли вы интерьер ресторана?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "Да — фотосъёмка ресторана часто включает интерьерные кадры: пустой зал при красивом свете, детали декора, бар, вид из окна. Это создаёт полную визуальную историю заведения для сайта и соцсетей.",
-        },
-      },
-    ],
-  };
-
   const articleSchema = {
     "@context": "https://schema.org",
     "@type": "Article",
@@ -72,8 +33,7 @@ export default function FoodPhotoRuPage() {
 
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }} />
+<script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }} />
 
       <article style={{ fontFamily: "Inter, sans-serif", maxWidth: "860px", margin: "0 auto", padding: "4rem 2rem", color: "var(--cream)", lineHeight: "1.85" }}>
         <nav style={{ fontSize: "0.8rem", color: "rgba(245,240,225,0.45)", marginBottom: "2rem" }}>

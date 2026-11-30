@@ -20,45 +20,6 @@ export const metadata: Metadata = {
 };
 
 export default function SocialMediaRuPage() {
-  const faqSchema = {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    mainEntity: [
-      {
-        "@type": "Question",
-        name: "Сколько стоит съёмка Reels для Instagram в Дубае?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "Цены на съёмку Reels и TikTok в Дубае начинаются от AED 1 800 за одну сессию. Ежемесячные пакеты с 8–12 роликами и регулярными съёмками обходятся от AED 4 500 до AED 12 000 в месяц в зависимости от объёма и сложности контента.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "Что входит в пакет контента для соцсетей от Backyard Studio?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "В наши пакеты входит: разработка контент-плана, съёмка в локациях Дубая или у вас в помещении, монтаж с субтитрами и текстовыми накладками, цветокоррекция, форматирование для каждой платформы (Instagram, TikTok, YouTube Shorts, LinkedIn) и опционально — публикация по расписанию.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "Снимаете ли вы Reels для русскоязычных блогеров в Дубае?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "Да. Мы регулярно работаем с русскоязычными блогерами, инфлюенсерами и брендами в Дубае. Наша команда понимает эстетику и формат, который работает на русскоязычную аудиторию, и умеет создавать контент для двуязычных аккаунтов.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "Сколько роликов можно снять за один съёмочный день?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "За полный съёмочный день в Дубае (8 часов) мы обычно производим 6–10 готовых роликов в зависимости от количества смен локаций и сложности каждого ролика. При предварительном планировании это число может достигать 12–15 простых форматов.",
-        },
-      },
-    ],
-  };
-
   const articleSchema = {
     "@context": "https://schema.org",
     "@type": "Article",
@@ -73,8 +34,7 @@ export default function SocialMediaRuPage() {
 
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }} />
+<script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }} />
 
       <article style={{ fontFamily: "'Inter', sans-serif", maxWidth: "860px", margin: "0 auto", padding: "4rem 2rem", color: "var(--cream)", lineHeight: "1.85" }}>
         <nav style={{ fontSize: "0.8rem", color: "rgba(245,240,225,0.45)", marginBottom: "2rem" }}>

@@ -20,45 +20,6 @@ export const metadata: Metadata = {
 };
 
 export default function LifestylePhotoArPage() {
-  const faqSchema = {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    mainEntity: [
-      {
-        "@type": "Question",
-        name: "ما هو تصوير الليف ستايل (أسلوب الحياة) في دبي؟",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "تصوير الليف ستايل يوثّق الحياة اليومية بأسلوب طبيعي وأصيل — قهوة الصباح، التمارين، التسوق، الأصدقاء، السفر. يختلف عن التصوير الرسمي بكونه يحكي قصة حياتك لا مجرد وقفة أمام الكاميرا.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "كم تكلفة جلسة الليف ستايل في دبي؟",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "تبدأ جلسات الليف ستايل في دبي من AED 1,200 لجلسة ساعتين في موقع واحد مع 25 صورة معدّلة. الجلسة الكاملة ليوم في مواقع متعددة تبدأ من AED 3,500.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "أين تُجرى جلسات الليف ستايل في دبي؟",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "أشهر مواقعنا: الصحراء عند الغروب، مارينا دبي، جميرا بيتش، مدينة جميرا الأريبيان، داون تاون، القرية العالمية موسمياً. نساعدك في اختيار الموقع الذي يناسب أسلوبك وهدفك من الجلسة.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "هل تناسب هذه الجلسات المؤثرين على السوشيال ميديا؟",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "نعم — نصوّر بمحتوى مُهيَّأ لكل منصة: ريلز عمودية لإنستغرام وتيك توك، صور مربعة وأفقية، ستوريز مؤقتة. نعمل مع كثير من المؤثرين العرب المقيمين في دبي.",
-        },
-      },
-    ],
-  };
-
   const articleSchema = {
     "@context": "https://schema.org",
     "@type": "Article",
@@ -73,8 +34,7 @@ export default function LifestylePhotoArPage() {
 
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }} />
+<script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }} />
 
       <article style={{ fontFamily: "Inter, sans-serif", maxWidth: "860px", margin: "0 auto", padding: "4rem 2rem", color: "var(--cream)", lineHeight: "1.85" }}>
         <nav style={{ fontSize: "0.8rem", color: "rgba(245,240,225,0.45)", marginBottom: "2rem" }}>

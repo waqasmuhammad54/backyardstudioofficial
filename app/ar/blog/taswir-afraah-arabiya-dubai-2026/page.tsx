@@ -20,45 +20,6 @@ export const metadata: Metadata = {
 };
 
 export default function ArabicWeddingPhotoArPage() {
-  const faqSchema = {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    mainEntity: [
-      {
-        "@type": "Question",
-        name: "كم تكلفة تصوير الأفراح العربية في دبي؟",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "يبدأ تصوير الأفراح العربية في دبي من AED 6,000 ليوم واحد مع مصوّر واحد. الباقة الشاملة مع مصوّرَين وتغطية جميع المراسم تبدأ من AED 15,000 إلى AED 40,000 للأفراح الفاخرة.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "هل تصوّرون المجالس والحفلات المنفصلة للرجال والنساء؟",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "نعم، نتعامل باحترافية وحساسية ثقافية عالية مع الأفراح التي تفصل بين المجالس. لدينا مصوّرات متخصصات لتصوير قاعة النساء، ومصوّرون لقاعة الرجال، مما يضمن توثيقاً كاملاً لكلا الحفلين.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "هل تصوّرون حفلات الحناء والزفاف التقليدي؟",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "نعم — ليلة الحناء، مجلس العريس، حفل الزفاف الرئيسي وحفل الوليمة. كل مرحلة تُوثَّق بأسلوب يناسب الأجواء سواء كانت حميمة أو احتفالية.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "هل تستخدمون الطائرة المسيّرة في الأفراح العربية؟",
-        acceptedAnswer: {
-          "@type": "Answer",
- text: "نعم حيثما يُسمح بذلك. التصوير الجوي يُنفَّذوننسّق مع إدارة الفندق أو القاعة مسبقاً لضمان الحصول على الإذن اللازم. المشاهد الجوية تضيف فخامة استثنائية للذكريات.",
-        },
-      },
-    ],
-  };
-
   const articleSchema = {
     "@context": "https://schema.org",
     "@type": "Article",
@@ -73,8 +34,7 @@ export default function ArabicWeddingPhotoArPage() {
 
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }} />
+<script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }} />
 
       <article style={{ fontFamily: "Inter, sans-serif", maxWidth: "860px", margin: "0 auto", padding: "4rem 2rem", color: "var(--cream)", lineHeight: "1.85" }}>
         <nav style={{ fontSize: "0.8rem", color: "rgba(245,240,225,0.45)", marginBottom: "2rem" }}>

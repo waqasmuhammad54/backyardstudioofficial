@@ -21,45 +21,6 @@ export const metadata: Metadata = {
 };
 
 export default function NewbornPhotographerRuPage() {
-  const faqSchema = {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    mainEntity: [
-      {
-        "@type": "Question",
-        name: "Сколько стоит съёмка новорождённого в Дубае?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "Съёмка новорождённого в Дубае стоит от AED 900 (3 часа, 3 позы, 20 обработанных фото). Полный пакет с семейными кадрами и фотокнигой — AED 1,800–3,200.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "Когда лучше всего снимать новорождённого?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "Оптимальный возраст — с 5-го по 14-й день жизни. В этот период малыш много спит, тело достаточно гибкое для специальных поз, и ещё нет высыпаний, которые иногда появляются на 3-й неделе.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "Безопасна ли съёмка новорождённых?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "Абсолютно, если её проводит подготовленный специалист. Студия поддерживает температуру 28–30°C, все аксессуары стерилизованы, позы выставляет профессиональный ассистент. Мы никогда не оставляем малыша без поддержки рук.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "Нужно ли что-то приносить с собой?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "Приносите только малыша и его привычные принадлежности (подгузники, смесь/грудное молоко, пустышку). Все реквизиты — корзинки, ткани, повязки, обёртки — предоставляем мы.",
-        },
-      },
-    ],
-  };
-
   const articleSchema = {
     "@context": "https://schema.org",
     "@type": "Article",
@@ -82,8 +43,7 @@ export default function NewbornPhotographerRuPage() {
 
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }} />
+<script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }} />
 
       <article
         style={{

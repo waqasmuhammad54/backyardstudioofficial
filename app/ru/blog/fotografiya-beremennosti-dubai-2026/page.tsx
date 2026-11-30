@@ -20,50 +20,9 @@ export const metadata: Metadata = {
 };
 
 export default function MaternityRuPage() {
-  const faqSchema = {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    mainEntity: [
-      {
-        "@type": "Question",
-        name: "Когда лучше делать матернити-фотосессию в Дубае?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "Оптимальный момент — 7–8 месяц беременности. Живот хорошо виден, выглядит красиво, и при этом будущая мама ещё достаточно мобильна и комфортна. На 9-м месяце двигаться и позировать уже сложнее.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "Сколько стоит матернити-фотосессия в Дубае?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "Студийная матернити-сессия в Дубае начинается от AED 1 000 за базовый пакет (60 минут, 15 снимков, платье из нашей коллекции). Выездная съёмка на пляже или в парке — от AED 1 400.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "Что надеть на матернити-фотосессию?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "Длинные платья из шёлка или шифона в нейтральных тонах (молочный, белый, пудровый розовый) дают самые красивые снимки. В нашей студии есть коллекция платьев для съёмки — можно воспользоваться ими.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "Можно ли взять на сессию мужа и старших детей?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "Конечно — семейные снимки во время беременности самые дорогие по ценности. Снимаем сначала вас одну, затем с партнёром, затем со всей семьёй. Это стандартная структура нашей расширенной сессии.",
-        },
-      },
-    ],
-  };
-
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
-
-      <article style={{ fontFamily: "Inter, sans-serif", maxWidth: "860px", margin: "0 auto", padding: "4rem 2rem", color: "var(--cream)", lineHeight: "1.85" }}>
+<article style={{ fontFamily: "Inter, sans-serif", maxWidth: "860px", margin: "0 auto", padding: "4rem 2rem", color: "var(--cream)", lineHeight: "1.85" }}>
         <nav style={{ fontSize: "0.8rem", color: "rgba(245,240,225,0.45)", marginBottom: "2rem" }}>
           <a href="/ru" style={{ color: "rgba(245,240,225,0.45)", textDecoration: "none" }}>Главная</a>{" / "}
           <a href="/ru/blog" style={{ color: "rgba(245,240,225,0.45)", textDecoration: "none" }}>Блог</a>{" / "}

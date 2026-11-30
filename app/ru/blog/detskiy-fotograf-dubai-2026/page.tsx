@@ -20,45 +20,6 @@ export const metadata: Metadata = {
 };
 
 export default function KidsPhotographerRuPage() {
-  const faqSchema = {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    mainEntity: [
-      {
-        "@type": "Question",
-        name: "Сколько стоит детский фотограф в Дубае?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "Детская фотосессия в Дубае начинается от AED 800 за студийную съёмку (1–1,5 часа, 20–25 обработанных снимков). Выездная сессия в парке или на пляже — от AED 1 200. Семейная съёмка с детьми — от AED 1 500.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "В каком возрасте лучше всего делать детскую фотосессию?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "Каждый возраст даёт свои особые кадры. Новорождённые (первые 2 недели) — свернувшиеся позы и сон. 3–6 месяцев — первые улыбки. 9–12 месяцев — сидение и ползание. Годик — уже можно поставить на ножки. Мы рекомендуем снимать каждый год — дети меняются невероятно быстро.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "Умеет ли ваш фотограф работать с непоседами и капризными детьми?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "Да — работа с детьми это отдельный профессиональный навык. Наши детские фотографы умеют устанавливать контакт, превращать съёмку в игру, работать в ритме ребёнка и терпеливо ждать момента. Мы никогда не торопим детей — и именно поэтому получаем настоящие, живые кадры.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "Где лучше фотографировать детей в Дубае — в студии или на природе?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "Зависит от возраста и характера ребёнка. Студия даёт чистый белый или нейтральный фон, управляемый свет и предсказуемую среду. Природа — пляжи JBR, парки Jumeirah, сады — даёт живые, воздушные кадры. Малышам до 1 года удобнее в студии, дошкольники и школьники прекрасно снимаются на улице.",
-        },
-      },
-    ],
-  };
-
   const articleSchema = {
     "@context": "https://schema.org",
     "@type": "Article",
@@ -73,8 +34,7 @@ export default function KidsPhotographerRuPage() {
 
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }} />
+<script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }} />
 
       <article style={{ fontFamily: "Inter, sans-serif", maxWidth: "860px", margin: "0 auto", padding: "4rem 2rem", color: "var(--cream)", lineHeight: "1.85" }}>
         <nav style={{ fontSize: "0.8rem", color: "rgba(245,240,225,0.45)", marginBottom: "2rem" }}>

@@ -20,50 +20,9 @@ export const metadata: Metadata = {
 };
 
 export default function NewbornArPage() {
-  const faqSchema = {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    mainEntity: [
-      {
-        "@type": "Question",
-        name: "متى أحجز جلسة تصوير المولود الجديد في دبي؟",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "الأفضل حجز الجلسة قبل الولادة بشهرين على الأقل، والتصوير خلال أول 5 إلى 14 يوماً من الولادة. في هذه الفترة يكون المولود أكثر نعاساً وأكثر قابلية للأوضاع اللطيفة المميزة لتصوير المواليد.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "كم تكلفة تصوير المولود الجديد في دبي؟",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "تبدأ جلسات تصوير المواليد من AED 1,200 وتشمل 15 صورة محررة. الجلسات المتكاملة مع صور عائلية وتفاصيل إضافية تبدأ من AED 1,800.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "هل التصوير آمن للمولود؟",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "السلامة أولويتنا الأولى. نحافظ على درجة حرارة الاستديو دافئة للمولود، ولا نضع طفلاً في أي وضع إلا بعد التأكد التام من راحته وأمانه. أي وضعية تبدو محفوفة بالمخاطر يتم تجنبها تماماً.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "كم تستغرق جلسة تصوير المولود؟",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "من ساعتين إلى أربع ساعات بحسب احتياجات المولود. لا نتعجل — إذا احتاج الطفل للرضاعة أو التغيير أو النوم، نتوقف ونكمل عندما يكون جاهزاً.",
-        },
-      },
-    ],
-  };
-
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
-
-      <article
+<article
         dir="rtl"
         lang="ar"
         style={{ fontFamily: "Cairo, sans-serif", maxWidth: "860px", margin: "0 auto", padding: "4rem 2rem", color: "var(--cream)", lineHeight: "1.9" }}

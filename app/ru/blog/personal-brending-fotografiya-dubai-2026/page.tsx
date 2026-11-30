@@ -19,45 +19,6 @@ export const metadata: Metadata = {
 };
 
 export default function PersonalBrandingRuPage() {
-  const faqSchema = {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    mainEntity: [
-      {
-        "@type": "Question",
-        name: "Что такое фотосъёмка для личного бренда?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "Это профессиональная фотосессия, которая создаёт визуальный образ вашего личного бренда — показывает вас как эксперта, человека и личность. В отличие от обычного портрета, personal branding photography рассказывает историю: кто вы, что вы делаете, каким людям помогаете.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "Сколько стоит фотосессия для личного бренда в Дубае?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "Фотосессия личного бренда в Дубае начинается от AED 1 500 за 2-часовую сессию с 30 обработанными фотографиями. Полный пакет с несколькими образами, локациями и видео-контентом — от AED 4 500.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "Кому нужна съёмка личного бренда в Дубае?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "Предпринимателям, коучам, консультантам, спикерам, врачам, юристам, фрилансерам, авторам курсов и всем, кто строит профессиональный образ онлайн. В ОАЭ сильная конкуренция — качественный визуал отличает от сотен других специалистов.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "Нужно ли готовиться к съёмке личного бренда?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "Да — мы проводим 30-минутный бриф перед съёмкой: обсуждаем вашу аудиторию, ценности бренда, ключевые образы, платформы, для которых нужен контент. Это позволяет сделать съёмку целенаправленной, а не просто красивой.",
-        },
-      },
-    ],
-  };
-
   const articleSchema = {
     "@context": "https://schema.org",
     "@type": "Article",
@@ -72,8 +33,7 @@ export default function PersonalBrandingRuPage() {
 
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }} />
+<script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }} />
 
       <article style={{ fontFamily: "Inter, sans-serif", maxWidth: "860px", margin: "0 auto", padding: "4rem 2rem", color: "var(--cream)", lineHeight: "1.85" }}>
         <nav style={{ fontSize: "0.8rem", color: "rgba(245,240,225,0.45)", marginBottom: "2rem" }}>

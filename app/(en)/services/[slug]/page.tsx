@@ -7,7 +7,7 @@ import { ArrowLeft, Check, ArrowUpRight } from "lucide-react";
 import VimeoEmbed from "@/components/shared/VimeoEmbed";
 import VideoProofSection from "@/components/shared/VideoProofSection";
 import type { VIDEOS } from "@/lib/videos";
-import { breadcrumbSchema, faqSchema, servicePageSchema, speakableSchema } from "@/lib/structuredData";
+import { breadcrumbSchema, faqSchema, servicePageSchema } from "@/lib/structuredData";
 import { stripBrandSuffix, withBrand } from "@/lib/seoTitle";
 
 /**
@@ -32,7 +32,7 @@ const SERVICE_YOUTUBE: Record<
 
 // Vimeo video embeds per service slug
 const SERVICE_VIDEOS: Record<string, { id: string; title: string; poster: string }> = {
-  "photo-shoots":          { id: "1194038771", title: "Couple Shoots",  poster: "/images/wedding/wedding-05.webp" },
+  "photo-shoots":          { id: "1194038771", title: "Couple Shoots",  poster: "/images/wedding/wedding-05.webp" },
   "reels":                 { id: "1194038719", title: "Fashion Shoots", poster: "/images/creative/creative-04.webp" },
   "dvcs":                  { id: "1194038719", title: "Fashion Shoots", poster: "/images/creative/creative-04.webp" },
   "social-media-content":  { id: "1194038719", title: "Fashion Shoots", poster: "/images/creative/creative-04.webp" },
@@ -170,7 +170,7 @@ const SERVICE_PRICES: Record<string, string> = {
   // service page.
   "engagement-photography": "1500",
   "anniversary-photoshoot": "1500",
-  "birthday-photography": "1500",
+  "birthday-photography": "1500",
   "event-videography": "2000",
   "event-video-editing": "800",
   "dvcs": "8000",
@@ -1069,13 +1069,11 @@ export default function ServicePage({ params }: { params: { slug: string } }) {
     url: pageUrl,
     price: SERVICE_PRICES[params.slug],
   });
-  const speakable = speakableSchema(pageUrl, ["h1", "h2", ".speakable", ".service-description"]);
 
   return (
     <div className="pt-24">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(serviceBreadcrumb) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(serviceSchema) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(speakable) }} />
       {serviceFaqSchema && (
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(serviceFaqSchema) }} />
       )}

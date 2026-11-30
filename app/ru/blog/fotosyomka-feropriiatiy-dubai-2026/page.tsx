@@ -20,45 +20,6 @@ export const metadata: Metadata = {
 };
 
 export default function EventsPhotoRuPage() {
-  const faqSchema = {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    mainEntity: [
-      {
-        "@type": "Question",
-        name: "Сколько стоит фотограф на корпоратив в Дубае?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "Цены на фотосъёмку корпоративных мероприятий в Дубае начинаются от AED 2 500 за полдня (до 4 часов). Полный день (8 часов) обходится от AED 4 500 до AED 7 500 в зависимости от масштаба события, количества фотографов и требований к скорости обработки материала.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "Как быстро вы доставляете фотографии с мероприятия?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "Хайлайт-пакет из 20–30 обработанных фотографий — в тот же день, в течение 4–6 часов после завершения мероприятия. Полная галерея доставляется в течение 3–5 рабочих дней. Для срочных заказов (24 часа) доступна экспресс-обработка.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "Снимаете ли вы в DWTC и других крупных площадках Дубая?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "Да. Мы регулярно работаем в Dubai World Trade Centre (DWTC), Madinat Jumeirah, Atlantis The Palm, JW Marriott Marquis, Armani Hotel, Conrad Dubai и других ведущих площадках. У нас есть опыт работы с требованиями безопасности и протоколом этих объектов.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "Можно ли заказать и фото, и видео на одно мероприятие?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "Да, и это наш самый востребованный формат. Комбо-пакет «фото + видео» экономически выгоднее раздельного заказа и гарантирует единый визуальный стиль обоих материалов. Подробнее — на странице цен.",
-        },
-      },
-    ],
-  };
-
   const articleSchema = {
     "@context": "https://schema.org",
     "@type": "Article",
@@ -73,8 +34,7 @@ export default function EventsPhotoRuPage() {
 
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }} />
+<script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }} />
 
       <article style={{ fontFamily: "'Inter', sans-serif", maxWidth: "860px", margin: "0 auto", padding: "4rem 2rem", color: "var(--cream)", lineHeight: "1.85" }}>
         <nav style={{ fontSize: "0.8rem", color: "rgba(245,240,225,0.45)", marginBottom: "2rem" }}>

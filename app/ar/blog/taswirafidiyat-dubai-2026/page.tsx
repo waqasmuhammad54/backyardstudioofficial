@@ -21,45 +21,6 @@ export const metadata: Metadata = {
 };
 
 export default function EventPhotographyArPage() {
-  const faqSchema = {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    mainEntity: [
-      {
-        "@type": "Question",
-        name: "كم تكلفة تصوير الفعاليات في دبي؟",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "تبدأ أسعار تصوير الفعاليات في دبي من AED 2,000 لجلسة تصوير 4 ساعات بمصور واحد. التغطية الكاملة ليوم كامل (8 ساعات) تتراوح بين AED 3,500 و AED 5,000. الفعاليات الكبيرة التي تتطلب فريقاً من المصورين والمصورين الفوتوغرافيين تُسعَّر بناءً على الحجم والمدة.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "ما الذي يشمله تصوير الفعاليات الاحترافي في دبي؟",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "التغطية الاحترافية للفعاليات مع باكيارد ستوديو تشمل: مكالمة تحضيرية قبل الفعالية، الوصول المبكر للتجهيز، تصوير جميع اللحظات الرئيسية، تسليم مجموعة مختارة من الصور الجاهزة للنشر خلال 6 ساعات من انتهاء الفعالية، وتسليم المجموعة الكاملة المعدلة خلال 48 ساعة.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "هل تغطون الفعاليات خارج دبي في أبوظبي والشارقة؟",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "نعم، يغطي فريق باكيارد ستوديو الفعاليات في جميع إمارات الدولة السبع. لدينا تجربة واسعة في تصوير الفعاليات في أبوظبي (ADNEC، فندق الإمارات بالاس) والشارقة ورأس الخيمة والفجيرة وعجمان وأم القيوين. تكاليف التنقل مشمولة في معظم الباقات.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "كيف نضمن التقاط جميع اللحظات المهمة في فعاليتنا؟",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "نبدأ بمكالمة تحضيرية مفصلة نستعرض فيها جدول الفعالية ونحدد اللحظات الأساسية التي لا يمكن تفويتها — مثل توزيع الجوائز، كلمات المتحدثين، لقطات الضيوف المميزين. يصل فريقنا قبل الضيوف بـ45-60 دقيقة لتقييم الإضاءة وتجهيز المعدات.",
-        },
-      },
-    ],
-  };
-
   const breadcrumbSchema = {
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
@@ -72,8 +33,7 @@ export default function EventPhotographyArPage() {
 
   return (
     <div className="min-h-screen" dir="rtl" lang="ar" style={{ background: "var(--black)", color: "var(--cream)" }}>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
+<script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
 
       {/* Hero */}
       <div className="relative pt-32 pb-16 px-6" style={{ background: "linear-gradient(to bottom, #0a0a0a, #111)" }}>

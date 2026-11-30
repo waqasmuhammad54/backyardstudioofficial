@@ -20,50 +20,9 @@ export const metadata: Metadata = {
 };
 
 export default function FashionPhotographyArPage() {
-  const faqSchema = {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    mainEntity: [
-      {
-        "@type": "Question",
-        name: "كم تكلفة تصوير الموضة الاحترافي في دبي؟",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "تبدأ جلسات تصوير الموضة في دبي من AED 1,500 للجلسة الاستديو نصف اليوم. جلسات الموضة الخارجية في مواقع دبي تبدأ من AED 2,200. الحزم اليومية الكاملة مع طاقم كامل تبدأ من AED 4,500.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "هل تعملون مع مصممين ومحلات ملابس محلية في دبي؟",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "نعم، نعمل مع مصممي الأزياء، بوتيكات الملابس، والعلامات التجارية المحلية والدولية في دبي. نفهم احتياجات كل علامة ونصمم الجلسة لتعكس هويتها البصرية.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "هل تحتاج العارضة إلى وكالة أم يمكنني إحضار عارضتي؟",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "يمكنك إحضار عارضتك أو نساعدك في التنسيق مع وكالات النماذج في دبي. نعمل مع وكالات معتمدة ويمكن إضافة تكلفة النموذج بالتنسيق معنا مسبقاً.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "ما أفضل مواقع تصوير الموضة في دبي؟",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "دبي كريك هاربر، المدينة القديمة البستكية، شوارع دبي المال، وأسطح المباني في وسط المدينة. لكل موقع جماليته المميزة وكلها تعطي خلفيات استثنائية لصور الموضة.",
-        },
-      },
-    ],
-  };
-
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
-
-      <article dir="rtl" lang="ar" style={{ fontFamily: "Cairo, sans-serif", maxWidth: "860px", margin: "0 auto", padding: "4rem 2rem", color: "var(--cream)", lineHeight: "1.9" }}>
+<article dir="rtl" lang="ar" style={{ fontFamily: "Cairo, sans-serif", maxWidth: "860px", margin: "0 auto", padding: "4rem 2rem", color: "var(--cream)", lineHeight: "1.9" }}>
         <nav style={{ fontSize: "0.8rem", color: "rgba(245,240,225,0.45)", marginBottom: "2rem" }}>
           <a href="/ar" style={{ color: "rgba(245,240,225,0.45)", textDecoration: "none" }}>الرئيسية</a>{" / "}
           <a href="/ar/blog" style={{ color: "rgba(245,240,225,0.45)", textDecoration: "none" }}>المدوّنة</a>{" / "}

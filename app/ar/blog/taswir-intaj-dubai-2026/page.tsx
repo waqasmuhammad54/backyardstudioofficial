@@ -20,45 +20,6 @@ export const metadata: Metadata = {
 };
 
 export default function ProductPhotographyArPage() {
-  const faqSchema = {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    mainEntity: [
-      {
-        "@type": "Question",
-        name: "كم تكلفة تصوير المنتجات في دبي؟",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "يبدأ تصوير المنتجات في دبي من AED 75 للصورة الواحدة (خلفية بيضاء، 3 زوايا، معدّلة). باقة الكتالوج الكاملة من AED 2,500 ليوم استوديو (15–25 منتجاً). تصوير منتج واحد على أمازون من AED 500 (7 صور كاملة).",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "هل تصوّرون المنتجات لأمازون الإمارات ونون؟",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "نعم — نصوّر وفق مواصفات أمازون الدقيقة (خلفية بيضاء نقية، دقة عالية، بدون نص أو شعارات). نغطّي أمازون الإمارات، نون، إضافةً إلى متاجر الويب الخاصة بعلاماتكم التجارية.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "ما أنواع المنتجات التي تصوّرونها في دبي؟",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "نصوّر كل أنواع المنتجات: مجوهرات وعطور وزيت العود، مستحضرات تجميل وعناية بالبشرة، منتجات غذائية ومشروبات، إلكترونيات وأجهزة، ملابس وأزياء، منتجات منزلية، مستحضرات صيدلانية ومكمّلات غذائية.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "ما الفرق بين تصوير المنتج للتجارة الإلكترونية وتصوير الحملات الإعلانية؟",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "تصوير التجارة الإلكترونية يُركّز على الوضوح والدقة على خلفية بيضاء — صورة تُري المنتج كما هو. تصوير الحملات يضع المنتج في سياق إبداعي وبصري يروي قصة العلامة التجارية ويخلق ارتباطاً عاطفياً. الشركات الناجحة تحتاج الاثنين.",
-        },
-      },
-    ],
-  };
-
   const articleSchema = {
     "@context": "https://schema.org",
     "@type": "Article",
@@ -73,8 +34,7 @@ export default function ProductPhotographyArPage() {
 
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }} />
+<script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }} />
 
       <article style={{ fontFamily: "Inter, sans-serif", maxWidth: "860px", margin: "0 auto", padding: "4rem 2rem", color: "var(--cream)", lineHeight: "1.85" }}>
         <nav style={{ fontSize: "0.8rem", color: "rgba(245,240,225,0.45)", marginBottom: "2rem" }}>

@@ -21,45 +21,6 @@ export const metadata: Metadata = {
 };
 
 export default function EmiratiWeddingArPage() {
-  const faqSchema = {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    mainEntity: [
-      {
-        "@type": "Question",
-        name: "كم تكلفة تصوير حفل الزفاف الإماراتي في دبي؟",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "تبدأ أسعار تصوير الأعراس الإماراتية في دبي من AED 8,000 للحزم الأساسية التي تشمل تغطية الليلة والصبحة. الحزم الشاملة مع الفيديو السينمائي وتصوير جلسة الحناء وطيران مسيّر تتراوح بين AED 18,000 وAED 45,000.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "هل فريق باكيارد ستوديو ملم بتقاليد الأعراس الإماراتية؟",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "نعم. فريقنا العربي يعمل في الإمارات منذ سنوات ويفهم كل تفاصيل العرس الإماراتي — من جلسة الحناء وليلة الحنة، إلى الصبحة وطقوس القهوة العربية. نحرص دائماً على احترام الخصوصية وفصل مناطق التصوير.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "هل يمكن تصوير حفل الزفاف الإماراتي بالطائرات المسيّرة؟",
-        acceptedAnswer: {
-          "@type": "Answer",
- text: "نعم، التصوير الجوي يُنفَّذ بموجب ترخيص من الهيئة العامة للطيران المدني الإماراتية لتشغيل الطائرات المسيّرة. اللقطات الجوية لقاعات الأفراح والفلل تُضيف بُعداً استثنائياً، مع مراعاة الأعراف والخصوصية الكاملة.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "كم من الوقت تستغرق معالجة صور وفيديو الزفاف الإماراتي؟",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "نسلّم الصور المعدّلة خلال 21 يوماً والفيديو السينمائي خلال 45 يوماً. نوفر أيضاً خدمة التسليم السريع خلال أسبوع عند الحاجة.",
-        },
-      },
-    ],
-  };
-
   const articleSchema = {
     "@context": "https://schema.org",
     "@type": "Article",
@@ -84,11 +45,7 @@ export default function EmiratiWeddingArPage() {
 
   return (
     <>
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
-      />
-      <script
+<script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }}
       />

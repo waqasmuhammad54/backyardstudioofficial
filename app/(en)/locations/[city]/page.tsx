@@ -4,7 +4,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { MapPin, Camera, ArrowRight } from "lucide-react";
-import { faqSchema, speakableSchema, breadcrumbSchema } from "@/lib/structuredData";
+import { breadcrumbSchema } from "@/lib/structuredData";
 import { EMIRATE_FACTS } from "@/lib/emirateFacts";
 import { COVERAGE_SERVICES, COVERAGE_SERVICE_GROUPS } from "@/lib/serviceCoverage";
 
@@ -339,11 +339,11 @@ export async function generateMetadata({ params }: { params: { city: string } })
     description:
       EMIRATE_FACTS[params.city]?.serpSummary ??
       `Video production, event shoots, weddings, DVCs and Instagram Reels in ${data.name}. All areas covered. Free quote in 2 hours.`,
-    keywords: [`video production ${data.name}`, `event videography ${data.name}`, `DVC ${data.name}`, `Instagram Reels ${data.name} UAE`, `wedding photography ${data.name}`, `production company ${data.name}`],
     alternates: { canonical: pageUrl },
     openGraph: {
       title: `Video & Photography Production in ${data.name} | Backyard Studio Official`,
-      description: `Events, weddings, DVCs, Reels & drone in ${data.name}. UAE's leading production studio. Free quote in 2 hours.`,
+      description: EMIRATE_FACTS[params.city]?.serpSummary ??
+        `Video and photography production in ${data.name}, planned around the location, crew, permissions and required deliverables.`,
       url: pageUrl,
       siteName: "Backyard Studio Official",
       locale: "en_AE",
@@ -363,24 +363,16 @@ export default function CityPage({ params }: { params: { city: string } }) {
   // Same guard as generateMetadata: unknown cities produce a real HTTP 404.
   if (!CITY_DATA[params.city]) notFound();
   const data = CITY_DATA[params.city] || DEFAULT_CITY(params.city);
+  const cityFacts = EMIRATE_FACTS[params.city];
   const pageUrl = `https://www.backyardstudioofficial.com/locations/${params.city}`;
   const cityBreadcrumb = breadcrumbSchema([
     { name: "Home", url: "https://www.backyardstudioofficial.com" },
     { name: "UAE Coverage", url: "https://www.backyardstudioofficial.com/locations" },
     { name: data.name, url: pageUrl },
   ]);
-  const cityFaqSchema = data.faqs?.length > 0
-    ? faqSchema(data.faqs.map((f: { q: string; a: string }) => ({ question: f.q, answer: f.a })))
-    : null;
-  const citySpeakable = speakableSchema(pageUrl, ["h1", "h2", ".speakable"]);
-
   return (
     <div className="pt-24">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(cityBreadcrumb) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(citySpeakable) }} />
-      {cityFaqSchema && (
-        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(cityFaqSchema) }} />
-      )}
       {/* Hero */}
       <section className="relative h-80 flex items-end overflow-hidden">
         <Image src={data.image} alt={`Video production in ${data.name}`} fill className="object-cover" sizes="100vw" />
@@ -400,10 +392,23 @@ export default function CityPage({ params }: { params: { city: string } }) {
       <section className="section-pad bg-[#0a0a0a]">
         <div className="container-xl grid lg:grid-cols-3 gap-12">
           <div className="lg:col-span-2">
-            {/* Description */}
-            {data.description.split("\n\n").map((p, i) => (
-              <p key={i} className="text-[#a0a0a0] leading-relaxed mb-5">{p}</p>
-            ))}
+            <p className="text-[#c0c0c0] text-lg leading-relaxed mb-5">
+              Backyard Studio plans video and photography production across {data.name} for corporate,
+              event, hospitality, real-estate, product, social-media and wedding briefs. Every proposal is
+              scoped to the actual locations, crew, shoot hours, deliverables and approval route instead of
+              promising a generic turnaround or permit timeline.
+            </p>
+            <p className="text-[#a0a0a0] leading-relaxed mb-5">
+              Location access and commercial-filming permissions are confirmed before a date is locked.
+              Aerial filming is quoted only after the relevant property and aviation requirements have been
+              checked for the proposed place, route and shoot date.
+            </p>
+            {cityFacts && (
+              <p className="text-[#a0a0a0] leading-relaxed mb-5">
+                For {data.name}, the practical planning advantage is {cityFacts.knownFor}. The main
+                scheduling consideration is this: {cityFacts.logistics}.
+              </p>
+            )}
 
             {/* Emirate-specific substance. Same block as the city+service
                 pages, and the reason the city hubs read as distinct documents

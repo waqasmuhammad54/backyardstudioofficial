@@ -20,45 +20,6 @@ export const metadata: Metadata = {
 };
 
 export default function CouplePhotographerRuPage() {
-  const faqSchema = {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    mainEntity: [
-      {
-        "@type": "Question",
-        name: "Сколько стоит фотосессия для пары в Дубае?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "Фотосессия для пары в Дубае начинается от AED 1 200 (1,5 часа, 1 локация, 25–35 обработанных снимков). Расширенная сессия с 2 локациями и закатом — от AED 1 800. Студийная портретная сессия для пары — от AED 1 000.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "Какие поводы подходят для парной съёмки?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "Любые! Годовщина отношений или свадьбы, помолвка, день рождения партнёра, приезд в Дубай, просто желание сохранить этот период жизни в красивых снимках. Мы также снимаем парные портреты для профилей в LinkedIn и соцсетях.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "Нужно ли нам специально готовиться к фотосессии?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "Главное — выбрать наряды заранее (желательно сочетающиеся по цвету, но не одинаковые) и хорошо выспаться. Мы пришлём подготовительный гайд с советами по одежде, локациям и тому, что ожидать на съёмке.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "Вы фотографируете ЛГБТК+-пары в Дубае?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "Обратите внимание, что в ОАЭ действуют законы, регулирующие публичное поведение. Мы рекомендуем ознакомиться с действующим законодательством. Для частных студийных сессий обращайтесь к нам напрямую за консультацией.",
-        },
-      },
-    ],
-  };
-
   const articleSchema = {
     "@context": "https://schema.org",
     "@type": "Article",
@@ -73,8 +34,7 @@ export default function CouplePhotographerRuPage() {
 
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }} />
+<script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }} />
 
       <article style={{ fontFamily: "Inter, sans-serif", maxWidth: "860px", margin: "0 auto", padding: "4rem 2rem", color: "var(--cream)", lineHeight: "1.85" }}>
         <nav style={{ fontSize: "0.8rem", color: "rgba(245,240,225,0.45)", marginBottom: "2rem" }}>

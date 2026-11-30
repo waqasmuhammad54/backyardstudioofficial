@@ -20,50 +20,9 @@ export const metadata: Metadata = {
 };
 
 export default function EngagementPhotographerRuPage() {
-  const faqSchema = {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    mainEntity: [
-      {
-        "@type": "Question",
-        name: "Сколько стоит фотограф на помолвку в Дубае?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "Фотосессия помолвки в Дубае начинается от AED 1 500 за 2 часа в одной локации (30 обработанных снимков). Расширенная сессия в 2–3 локациях — от AED 2 500 до AED 4 000.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "Как вы снимаете — постановочно или в документальном стиле?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "Наш стиль — документальный и естественный. Мы не выстраиваем позы. Создаём расслабленную атмосферу, даём простые задания, которые провоцируют настоящие эмоции — и снимаем то, что происходит. Пары всегда удивляются, насколько живыми получаются снимки.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "Какие локации для помолвки лучше в Дубае?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "Dubai Creek Harbour — современная эстетика с видом на воду. Al Bastakiya — тёплый арабский характер. Downtown Dubai с Burj Khalifa — иконический дубайский снимок. Пляжи Jumeirah на закате — для романтической атмосферы. Помогаем выбрать под ваш стиль.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "Мы стесняемся камеры — получится что-то красивое?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "Большинство наших клиентов говорят то же самое. К концу сессии они не хотят останавливаться. Мы умеем создать атмосферу, в которой камера исчезает — и тогда получаются самые честные и красивые снимки.",
-        },
-      },
-    ],
-  };
-
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
-
-      <article style={{ fontFamily: "Inter, sans-serif", maxWidth: "860px", margin: "0 auto", padding: "4rem 2rem", color: "var(--cream)", lineHeight: "1.85" }}>
+<article style={{ fontFamily: "Inter, sans-serif", maxWidth: "860px", margin: "0 auto", padding: "4rem 2rem", color: "var(--cream)", lineHeight: "1.85" }}>
         <nav style={{ fontSize: "0.8rem", color: "rgba(245,240,225,0.45)", marginBottom: "2rem" }}>
           <a href="/ru" style={{ color: "rgba(245,240,225,0.45)", textDecoration: "none" }}>Главная</a>{" / "}
           <a href="/ru/blog" style={{ color: "rgba(245,240,225,0.45)", textDecoration: "none" }}>Блог</a>{" / "}

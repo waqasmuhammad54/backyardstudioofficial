@@ -20,45 +20,6 @@ export const metadata: Metadata = {
 };
 
 export default function ProductPhotoArPage() {
-  const faqSchema = {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    mainEntity: [
-      {
-        "@type": "Question",
-        name: "كم تكلفة تصوير المنتجات في دبي؟",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "يبدأ تصوير المنتجات في دبي من AED 800 لـ 10 منتجات على خلفية بيضاء. الجلسة الكاملة مع تصوير إبداعي وأسلوب حياة (Lifestyle) تبدأ من AED 2,500.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "هل تصوّرون منتجات أمازون والإكومرس؟",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "نعم، نتخصص في تصوير منتجات أمازون UAE والإمارات بمعايير المنصة — خلفية بيضاء بحتة (RGB 255,255,255)، قياسات معتمدة، وزوايا متعددة لكل منتج.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "هل تشمل الخدمة تصوير فيديو المنتج (Unboxing / Reels)؟",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "نعم، نقدم تصوير فيديو المنتج بما يشمل: فيديو 360 درجة، فيديو إبداعي للسوشيال ميديا، فيديو Unboxing، وريلز منتجات للإعلانات على إنستغرام وتيك توك.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "كم منتجاً يمكن تصويره في يوم واحد؟",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "في الاستوديو يمكننا تصوير 20–40 منتجاً في يوم واحد بالأسلوب البسيط (خلفية بيضاء). للتصوير الإبداعي مع تغيير الإعدادات والإضاءة، نصوّر 8–15 منتجاً يومياً.",
-        },
-      },
-    ],
-  };
-
   const articleSchema = {
     "@context": "https://schema.org",
     "@type": "Article",
@@ -73,8 +34,7 @@ export default function ProductPhotoArPage() {
 
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }} />
+<script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }} />
 
       <article style={{ fontFamily: "Inter, sans-serif", maxWidth: "860px", margin: "0 auto", padding: "4rem 2rem", color: "var(--cream)", lineHeight: "1.85" }}>
         <nav style={{ fontSize: "0.8rem", color: "rgba(245,240,225,0.45)", marginBottom: "2rem" }}>

@@ -20,50 +20,9 @@ export const metadata: Metadata = {
 };
 
 export default function BirthdayPhotographerRuPage() {
-  const faqSchema = {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    mainEntity: [
-      {
-        "@type": "Question",
-        name: "Сколько стоит фотограф на день рождения в Дубае?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "Съёмка дня рождения в Дубае начинается от AED 800 за 2 часа (50 обработанных снимков). Расширенная съёмка 3 часа с Reel — AED 1 300. Полный день — от AED 2 200.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "Снимаете ли вы дни рождения и детей, и взрослых?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "Да, снимаем дни рождения для всех возрастов. Для детей у нас есть фотографы с опытом работы с детьми. Для взрослых — фокус на документальный стиль, живые эмоции, детали декора и важные моменты вечера.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "Какой минимальный срок съёмки?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "Рекомендуем минимум 2 часа для полноценного покрытия: приход гостей, декор, торт, свечи, игры, семейные снимки. Для большой вечеринки — от 3 часов.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "Можно добавить портретную сессию именинника?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "Конечно — многие клиенты заказывают портретную мини-сессию за час до начала праздника, пока именинник ещё в идеальном виде и не устал от гостей. Добавляем это к пакету без проблем.",
-        },
-      },
-    ],
-  };
-
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
-
-      <article style={{ fontFamily: "Inter, sans-serif", maxWidth: "860px", margin: "0 auto", padding: "4rem 2rem", color: "var(--cream)", lineHeight: "1.85" }}>
+<article style={{ fontFamily: "Inter, sans-serif", maxWidth: "860px", margin: "0 auto", padding: "4rem 2rem", color: "var(--cream)", lineHeight: "1.85" }}>
         <nav style={{ fontSize: "0.8rem", color: "rgba(245,240,225,0.45)", marginBottom: "2rem" }}>
           <a href="/ru" style={{ color: "rgba(245,240,225,0.45)", textDecoration: "none" }}>Главная</a>{" / "}
           <a href="/ru/blog" style={{ color: "rgba(245,240,225,0.45)", textDecoration: "none" }}>Блог</a>{" / "}

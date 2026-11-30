@@ -19,45 +19,6 @@ export const metadata: Metadata = {
 };
 
 export default function DestinationWeddingRuPage() {
-  const faqSchema = {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    mainEntity: [
-      {
-        "@type": "Question",
-        name: "Почему Дубай — идеальное место для выездной свадьбы?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "Дубай предлагает уникальное сочетание: роскошные отели мирового уровня, идеальный климат с октября по март, легкая доступность из любой точки мира, иконические локации (Бурдж-Халифа, Пальма, пустыня) и развитая свадебная индустрия. Визовая доступность для большинства стран — дополнительный плюс.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "Сколько стоит фотосъёмка выездной свадьбы в Дубае?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "Фотосъёмка выездной свадьбы в Дубае начинается от AED 8 000 за один день (1 фотограф, 10 часов). Премиум-пакет с двумя фотографами, видеографом и дроном — от AED 25 000.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "Можно ли снимать свадьбу у Бурдж-Халифы или на Пальме?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "Да, мы регулярно снимаем на этих локациях. Некоторые точки требуют разрешений, которые мы заранее организуем. Золотой час у Бурдж-Халифы — это кадры, которые невозможно забыть.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "Помогаете ли вы с выбором локаций для свадьбы в Дубае?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "Да — мы знаем все лучшие точки съёмки в Дубае для разного времени суток и разных стилей. После первого разговора мы пришлём подборку локаций с фотографиями и объяснением, почему они подойдут именно вашей свадьбе.",
-        },
-      },
-    ],
-  };
-
   const articleSchema = {
     "@context": "https://schema.org",
     "@type": "Article",
@@ -72,8 +33,7 @@ export default function DestinationWeddingRuPage() {
 
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }} />
+<script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }} />
 
       <article style={{ fontFamily: "Inter, sans-serif", maxWidth: "860px", margin: "0 auto", padding: "4rem 2rem", color: "var(--cream)", lineHeight: "1.85" }}>
         <nav style={{ fontSize: "0.8rem", color: "rgba(245,240,225,0.45)", marginBottom: "2rem" }}>

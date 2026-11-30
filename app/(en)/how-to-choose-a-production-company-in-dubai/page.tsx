@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { Check, X, ArrowUpRight, AlertTriangle } from "lucide-react";
-import { breadcrumbSchema, faqSchema, speakableSchema, itemListSchema } from "@/lib/structuredData";
+import { breadcrumbSchema, faqSchema, itemListSchema } from "@/lib/structuredData";
 
 const BASE = "https://www.backyardstudioofficial.com";
 const PAGE_URL = `${BASE}/how-to-choose-a-production-company-in-dubai`;
@@ -235,7 +235,6 @@ export default function HowToChoosePage() {
     { name: "How to Choose a Production Company in Dubai", url: PAGE_URL },
   ]);
   const faq = faqSchema(FAQS.map((f) => ({ question: f.q, answer: f.a })));
-  const speakable = speakableSchema(PAGE_URL, ["h1", "h2", ".speakable"]);
   const criteriaList = itemListSchema(
     CRITERIA.map((c) => ({ name: c.title, url: `${PAGE_URL}#criterion-${c.n}`, description: c.short }))
   );
@@ -271,7 +270,6 @@ export default function HowToChoosePage() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumb) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(article) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faq) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(speakable) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(criteriaList) }} />
 
       {/* ── HERO ─────────────────────────────────────────────────────────── */}

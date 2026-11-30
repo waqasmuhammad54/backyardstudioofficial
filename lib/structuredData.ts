@@ -345,10 +345,6 @@ export function articleSchema(opts: {
       "@type": "WebPage",
       "@id": opts.url || `${BRAND.url}/blog`,
     },
-    speakable: {
-      "@type": "SpeakableSpecification",
-      cssSelector: ["h1", "h2", ".speakable"],
-    },
   };
 }
 
@@ -424,19 +420,6 @@ export function servicePageSchema(opts: {
       "@type": "OfferCatalog",
       name: opts.name,
       itemListElement: [{ "@type": "Offer", itemOffered: { "@type": "Service", name: opts.name } }],
-    },
-  };
-}
-
-// ─── Speakable Schema ─────────────────────────────────────────────────────────
-export function speakableSchema(url: string, cssSelectors: string[] = ["h1", "h2", ".speakable"]) {
-  return {
-    "@context": "https://schema.org",
-    "@type": "WebPage",
-    url,
-    speakable: {
-      "@type": "SpeakableSpecification",
-      cssSelector: cssSelectors,
     },
   };
 }

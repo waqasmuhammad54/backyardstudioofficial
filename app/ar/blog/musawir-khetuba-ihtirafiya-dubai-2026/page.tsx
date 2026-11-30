@@ -20,50 +20,9 @@ export const metadata: Metadata = {
 };
 
 export default function EngagementPhotographerArPage() {
-  const faqSchema = {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    mainEntity: [
-      {
-        "@type": "Question",
-        name: "كم تكلفة مصور الخطوبة الاحترافي في دبي؟",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "تبدأ جلسات الخطوبة الاحترافية في دبي من AED 1,500 لجلسة ساعتين في موقع واحد مع 30 صورة محررة. الجلسات الممتدة في أكثر من موقع تتراوح بين AED 2,500 وAED 4,000.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "ما الذي يميز أسلوب تصوير الخطوبة لدى باكيارد ستوديو؟",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "أسلوبنا وثائقي وتلقائي — لا نطلب منكم وضعيات مصطنعة. نقود محادثة خفيفة، نعطيكم أنشطة بسيطة تشجع على التفاعل الحقيقي، والكاميرا تلتقط ما يحدث بشكل طبيعي. النتيجة صور تشعرون فيها أنكم أنتم.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "هل يمكن تصوير الخطوبة في مواقع متعددة في دبي؟",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "نعم، جلساتنا الممتدة تشمل موقعين أو ثلاثة — مثلاً البستكية للروح التراثية، ثم دبي كريك هاربر للغروب. نتيجة ذلك تنويع بصري رائع يخدم الاستخدامات المختلفة: إنستغرام، الإعلان عن الخطوبة، بطاقات الدعوة.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "هل تضمنون أن نحصل على صور جميلة حتى لو كنا خجولين أمام الكاميرا؟",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "هذا ما نتخصص فيه. أكثر عملائنا يقولون لنا في البداية أنهم لا يجيدون التصوير — وفي نهاية الجلسة لا يريدون إيقاف الكاميرا. نخلق بيئة مريحة وممتعة تذوب فيها الكاميرا في الخلفية.",
-        },
-      },
-    ],
-  };
-
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
-
-      <article dir="rtl" lang="ar" style={{ fontFamily: "Cairo, sans-serif", maxWidth: "860px", margin: "0 auto", padding: "4rem 2rem", color: "var(--cream)", lineHeight: "1.9" }}>
+<article dir="rtl" lang="ar" style={{ fontFamily: "Cairo, sans-serif", maxWidth: "860px", margin: "0 auto", padding: "4rem 2rem", color: "var(--cream)", lineHeight: "1.9" }}>
         <nav style={{ fontSize: "0.8rem", color: "rgba(245,240,225,0.45)", marginBottom: "2rem" }}>
           <a href="/ar" style={{ color: "rgba(245,240,225,0.45)", textDecoration: "none" }}>الرئيسية</a>{" / "}
           <a href="/ar/blog" style={{ color: "rgba(245,240,225,0.45)", textDecoration: "none" }}>المدوّنة</a>{" / "}

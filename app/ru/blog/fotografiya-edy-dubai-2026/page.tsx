@@ -20,45 +20,6 @@ export const metadata: Metadata = {
 };
 
 export default function FoodPhotoRuPage() {
-  const faqSchema = {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    mainEntity: [
-      {
-        "@type": "Question",
-        name: "Сколько стоит фотосъёмка меню ресторана в Дубае?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "Стоимость фотосъёмки меню ресторана в Дубае начинается от AED 1 500 за полдня (15–25 блюд). Полная съёмка меню из 40–60 позиций обходится от AED 3 500 до AED 6 000 в зависимости от стиля, реквизита и количества сетапов.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "Нужно ли привозить реквизит для фудфотографии?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "Нет — у нас есть собственный реквизит: фоны, текстильные поверхности, посуда, столовые приборы, декоративные элементы. Перед съёмкой мы обсуждаем желаемый стиль и брендинг, чтобы реквизит соответствовал вашей концепции. Вы приносите только блюда.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "Снимаете ли вы контент для Talabat и Deliveroo?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "Да. Мы специализируемся на съёмке для платформ доставки еды — Talabat, Deliveroo и Noon Food. Наши фотографии соответствуют техническим требованиям этих платформ по размеру, фону и соотношению сторон, а также оптимизированы для конверсии на мобильных устройствах.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "Как быстро вы доставляете готовые фотографии?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "Стандартные сроки — 48 часов для пакетов до 30 изображений. Для крупных съёмок меню (60+ позиций) — 3–4 рабочих дня. Экспресс-доставка за 24 часа доступна за дополнительную плату.",
-        },
-      },
-    ],
-  };
-
   const articleSchema = {
     "@context": "https://schema.org",
     "@type": "Article",
@@ -73,8 +34,7 @@ export default function FoodPhotoRuPage() {
 
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }} />
+<script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }} />
 
       <article style={{ fontFamily: "'Inter', sans-serif", maxWidth: "860px", margin: "0 auto", padding: "4rem 2rem", color: "var(--cream)", lineHeight: "1.85" }}>
         <nav style={{ fontSize: "0.8rem", color: "rgba(245,240,225,0.45)", marginBottom: "2rem" }}>

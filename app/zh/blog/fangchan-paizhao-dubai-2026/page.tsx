@@ -20,45 +20,6 @@ export const metadata: Metadata = {
 };
 
 export default function RealEstateZhPage() {
-  const faqSchema = {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    mainEntity: [
-      {
-        "@type": "Question",
-        name: "迪拜房产摄影收费标准是多少？",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "迪拜房产摄影费用从AED 2,500起（普通公寓室内拍摄）。豪华别墅完整套餐（包含无人机航拍、日落时分拍摄及视频导览）通常在AED 6,000至AED 15,000之间，具体取决于物业规模和所需内容类型。",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "房产摄影需要多长时间完成拍摄？",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "一套普通公寓（1-2居室）的室内拍摄通常需要2-3小时。豪华别墅或大型物业可能需要5-8小时，包括外观、室内各空间、游泳池及周边环境拍摄。我们提供48小时标准交付，急件可安排24小时加急交付。",
-        },
-      },
-      {
-        "@type": "Question",
- name: "无人机航拍是否在合法许可下执行？",
-        acceptedAnswer: {
-          "@type": "Answer",
- text: "有。所有航拍作业均在（阿联酋民航局）认证下执行，所有航拍项目均依法合规操作。在迪拜进行无人机拍摄必须持有相关资质，选择未经认证的飞手存在法律风险，请务必向拍摄团队索取证件。",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "房产视频导览与静态照片哪个更有效？",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "两者相辅相成。静态照片适合房源列表展示（Property Finder、Bayut等平台），视频导览则显著提升买家兴趣——数据显示，附有视频的房源比纯图片房源获得多出403%的询盘。建议结合使用：静态图用于平台展示，视频用于社交媒体推广。",
-        },
-      },
-    ],
-  };
-
   const articleSchema = {
     "@context": "https://schema.org",
     "@type": "Article",
@@ -73,8 +34,7 @@ export default function RealEstateZhPage() {
 
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }} />
+<script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }} />
 
       <article style={{ fontFamily: "'Noto Sans SC', 'Inter', sans-serif", maxWidth: "860px", margin: "0 auto", padding: "4rem 2rem", color: "var(--cream)", lineHeight: "1.9" }}>
         <nav style={{ fontSize: "0.8rem", color: "rgba(245,240,225,0.45)", marginBottom: "2rem" }}>

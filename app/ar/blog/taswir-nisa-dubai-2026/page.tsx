@@ -20,45 +20,6 @@ export const metadata: Metadata = {
 };
 
 export default function WomenPhotographerArPage() {
-  const faqSchema = {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    mainEntity: [
-      {
-        "@type": "Question",
-        name: "هل لديكم مصوّرة نسائية في دبي؟",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "نعم — نوفّر مصوّرات نسائيات لجلسات التصوير الخاصة بالنساء. يُرجى الإشارة عند الحجز إذا كنتِ تفضّلين التصوير مع مصوّرة.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "كم تكلفة جلسة تصوير المرأة في دبي؟",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "تبدأ جلسة البورتريه النسائية في الاستوديو من AED 900 (90 دقيقة، 20–25 صورة). جلسة البرسونال براندينج من AED 1,500. جلسة الحمل من AED 1,200. جلسة تذكارية خاصة أو مناسبة من AED 1,000.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "هل بيئة الاستوديو مريحة للنساء المحجبات؟",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "بالتأكيد. استوديونا المغلق يوفّر بيئة آمنة ومريحة تماماً. يمكن طلب مصوّرة وطاقم نسائي لجلسات خاصة. نحترم جميع أساليب اللباس والتفضيلات الشخصية.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "ما المناسبات المناسبة لجلسة تصوير نسائية؟",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "جلسة تصوير نسائية تناسب: البورتريه الشخصي للينكدإن وسوشيال ميديا، البرسونال براندينج لرائدات الأعمال، جلسات الحمل والأمومة، مناسبة خاصة أو هدية لنفسك، وصور لجوازات السفر والوثائق الرسمية.",
-        },
-      },
-    ],
-  };
-
   const articleSchema = {
     "@context": "https://schema.org",
     "@type": "Article",
@@ -73,8 +34,7 @@ export default function WomenPhotographerArPage() {
 
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }} />
+<script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }} />
 
       <article style={{ fontFamily: "Inter, sans-serif", maxWidth: "860px", margin: "0 auto", padding: "4rem 2rem", color: "var(--cream)", lineHeight: "1.85" }}>
         <nav style={{ fontSize: "0.8rem", color: "rgba(245,240,225,0.45)", marginBottom: "2rem" }}>

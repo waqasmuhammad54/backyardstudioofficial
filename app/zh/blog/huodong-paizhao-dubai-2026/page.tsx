@@ -20,37 +20,6 @@ export const metadata: Metadata = {
 };
 
 export default function EventsZhPage() {
-  const faqSchema = {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    mainEntity: [
-      {
-        "@type": "Question",
-        name: "迪拜活动摄影费用是多少？",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "迪拜活动摄影费用从AED 2,500起（半天拍摄）。全天（8小时）拍摄收费在AED 4,500至AED 7,500之间。大型多场馆活动（需要2名摄影师）报价在AED 8,000至AED 11,000之间。",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "多久可以收到活动照片？",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "精选集锦（20-30张精修图）在活动结束后4-6小时内交付，适合当天社交媒体发布。完整图库（300-500张精修图）在3-5个工作日内交付。",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "你们在GITEX和Arab Health等大型展会拍摄经验丰富吗？",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "是的。我们在DWTC的大型行业展会（GITEX、Arab Health、Big 5、Cityscape等）积累了丰富经验，熟悉展会现场的证件办理流程、灯光环境特点和展位拍摄逻辑。",
-        },
-      },
-    ],
-  };
-
   const articleSchema = {
     "@context": "https://schema.org",
     "@type": "Article",
@@ -65,8 +34,7 @@ export default function EventsZhPage() {
 
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }} />
+<script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }} />
 
       <article style={{ fontFamily: "'Noto Sans SC', 'Inter', sans-serif", maxWidth: "860px", margin: "0 auto", padding: "4rem 2rem", color: "var(--cream)", lineHeight: "1.9" }}>
         <nav style={{ fontSize: "0.8rem", color: "rgba(245,240,225,0.45)", marginBottom: "2rem" }}>

@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
 import "../globals.css";
 import EnglishSiteShell from "@/components/layout/EnglishSiteShell";
+import ContactIntentTracker from "@/components/analytics/ContactIntentTracker";
+import { siteFontVariables } from "@/app/siteFonts";
 
 const GA_ID = process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID || "G-MES1TPW4VC";
 
@@ -102,5 +104,12 @@ export const metadata: Metadata = {
 };
 
 export default function EnglishLayout({ children }: { children: React.ReactNode }) {
-  return <EnglishSiteShell measurementId={GA_ID}>{children}</EnglishSiteShell>;
+  return (
+    <html lang="en" dir="ltr" className={siteFontVariables}>
+      <body>
+        <EnglishSiteShell measurementId={GA_ID}>{children}</EnglishSiteShell>
+        <ContactIntentTracker />
+      </body>
+    </html>
+  );
 }

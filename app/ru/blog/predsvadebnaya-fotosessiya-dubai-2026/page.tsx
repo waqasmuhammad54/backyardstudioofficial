@@ -20,45 +20,6 @@ export const metadata: Metadata = {
 };
 
 export default function PreWeddingRuPage() {
-  const faqSchema = {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    mainEntity: [
-      {
-        "@type": "Question",
-        name: "Сколько стоит предсвадебная фотосессия в Дубае?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "Предсвадебная фотосессия в Дубае начинается от AED 1 500 (2 часа, 1 локация, 30–40 обработанных снимков). Многолокационная love story с 3 точками съёмки — от AED 2 500 (3–4 часа, 50–70 фото). Съёмка на закате с дроном — от AED 3 000.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "Когда и где лучше снимать love story в Дубае?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "Лучшее время — золотой час за 1–1,5 часа до заката (октябрь–апрель). Лучшие локации: пустыня Аль-Куудра для драматичных кадров с дюнами, пляж JBR или Ла-Мер для лёгкого морского настроения, Старый Дубай (Аль-Фахиди) для контраста исторической архитектуры, и смотровые площадки с видом на Бурдж-Халифа для иконичного городского фона.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "Нужно ли нам позировать или фотограф всё организует сам?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "Мы даём мягкие направления — движения, взаимодействия, ситуации — но не ставим жёстких поз. Лучшие снимки пар всегда получаются в движении и из живых эмоций. Мы помогаем паре расслабиться и просто быть собой рядом друг с другом.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "Можно совместить предсвадебную съёмку с нашим свадебным пакетом?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "Да — и это наш самый популярный формат. Пары, которые заказывают свадебную съёмку, нередко добавляют предсвадебную со скидкой 10–15%. Снимки из love story используются для свадебных приглашений, украшений зала и слайд-шоу на рецепшне.",
-        },
-      },
-    ],
-  };
-
   const articleSchema = {
     "@context": "https://schema.org",
     "@type": "Article",
@@ -73,8 +34,7 @@ export default function PreWeddingRuPage() {
 
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }} />
+<script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }} />
 
       <article style={{ fontFamily: "Inter, sans-serif", maxWidth: "860px", margin: "0 auto", padding: "4rem 2rem", color: "var(--cream)", lineHeight: "1.85" }}>
         <nav style={{ fontSize: "0.8rem", color: "rgba(245,240,225,0.45)", marginBottom: "2rem" }}>

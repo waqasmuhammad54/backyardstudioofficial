@@ -20,45 +20,6 @@ export const metadata: Metadata = {
 };
 
 export default function SportsPhotographerArPage() {
-  const faqSchema = {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    mainEntity: [
-      {
-        "@type": "Question",
-        name: "كم تكلفة المصوّر الرياضي في دبي؟",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "يبدأ تصوير الفعاليات الرياضية في دبي من AED 1,500 لمباراة أو فعالية واحدة (3–4 ساعات، 60–80 صورة معدّلة). جلسة الرياضي الشخصية للبورتفوليو والسوشيال ميديا من AED 1,200. تصوير يوم كامل للبطولات من AED 2,500.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "هل تصوّرون جلسات اللياقة البدنية في الصالات الرياضية؟",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "نعم — نصوّر محتوى للمدرّبين الشخصيين، صالات الكروسفيت، استوديوهات اليوغا والفنون القتالية. الجلسة تتضمن صور تمارين ديناميكية وبورتريهات احترافية ومحتوى للإنستغرام والتيك توك.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "هل تستخدمون الطائرة المسيّرة في تصوير الفعاليات الرياضية؟",
-        acceptedAnswer: {
-          "@type": "Answer",
- text: "نعم — التصوير الجوي يُنفَّذللتصوير التجاري بالطائرة المسيّرة في الإمارات. تصوير الماراثون والملاعب المفتوحة والفعاليات الشاطئية من الجو يضيف بُعداً استثنائياً.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "ما سرعة التسليم بعد التصوير الرياضي؟",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "التسليم القياسي 48–72 ساعة. للصحافة والسوشيال ميديا العاجلة، نُسلّم مجموعة أولية من 15–20 صورة في نفس يوم التصوير.",
-        },
-      },
-    ],
-  };
-
   const articleSchema = {
     "@context": "https://schema.org",
     "@type": "Article",
@@ -73,8 +34,7 @@ export default function SportsPhotographerArPage() {
 
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }} />
+<script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }} />
 
       <article style={{ fontFamily: "Inter, sans-serif", maxWidth: "860px", margin: "0 auto", padding: "4rem 2rem", color: "var(--cream)", lineHeight: "1.85" }}>
         <nav style={{ fontSize: "0.8rem", color: "rgba(245,240,225,0.45)", marginBottom: "2rem" }}>

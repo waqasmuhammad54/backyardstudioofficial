@@ -20,37 +20,6 @@ export const metadata: Metadata = {
 };
 
 export default function FoodPhotoZhPage() {
-  const faqSchema = {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    mainEntity: [
-      {
-        "@type": "Question",
-        name: "迪拜餐厅菜单摄影费用是多少？",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "迪拜餐厅菜单摄影费用从AED 1,500起（半天拍摄，15-25道菜品）。完整菜单（40-60道菜）拍摄通常在AED 3,500至AED 6,000之间，视造型风格、道具需求和场景数量而定。",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "你们拍摄的照片符合Talabat和Deliveroo的图片规格要求吗？",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "是的。我们熟悉Talabat、Deliveroo和Noon Food的图片技术规格，包括分辨率、宽高比和背景要求。我们的照片经过专门优化，在移动端浏览时呈现最佳转化效果。",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "拍摄美食需要我们提供道具吗？",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "不需要。我们配备完整的道具库，包括各类背景板、餐具、织物和装饰元素。拍摄前我们会与您确认品牌风格和视觉调性，确保道具选择与您的品牌形象一致。您只需带来菜品即可。",
-        },
-      },
-    ],
-  };
-
   const articleSchema = {
     "@context": "https://schema.org",
     "@type": "Article",
@@ -65,8 +34,7 @@ export default function FoodPhotoZhPage() {
 
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }} />
+<script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }} />
 
       <article style={{ fontFamily: "'Noto Sans SC', 'Inter', sans-serif", maxWidth: "860px", margin: "0 auto", padding: "4rem 2rem", color: "var(--cream)", lineHeight: "1.9" }}>
         <nav style={{ fontSize: "0.8rem", color: "rgba(245,240,225,0.45)", marginBottom: "2rem" }}>
