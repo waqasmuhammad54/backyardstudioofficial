@@ -11,6 +11,8 @@ const NOTIFY_EMAILS = [
   "behramshahid.72@gmail.com",
 ];
 
+const escapeHtml = (value: string) => value.replace(/[&<>"']/g, (char) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" } as Record<string, string>)[char]);
+
 function buildRow(label: string, value: string) {
   return `
     <tr style="border-bottom:1px solid #2a2a2a;">
@@ -33,19 +35,19 @@ function buildEmailHTML(d: { name:string; email:string; phone:string; service:st
 <tr><td style="padding:32px;">
   <p style="color:#a0a0a0;font-size:13px;margin:0 0 24px;">A new enquiry was submitted on <strong style="color:#e8c547;">backyardstudioofficial.com</strong>. Respond within 2 hours.</p>
   <table width="100%" cellpadding="0" cellspacing="0" style="border:1px solid #2a2a2a;border-radius:4px;margin-bottom:24px;">
-    ${buildRow("Full Name", d.name)}
-    ${buildRow("Email", `<a href="mailto:${d.email}" style="color:#e8c547;">${d.email}</a>`)}
-    ${buildRow("Phone", d.phone ? `<a href="https://wa.me/${d.phone.replace(/[^0-9]/g,"")}" style="color:#e8c547;">${d.phone}</a>` : "<em style='color:#666;'>Not provided</em>")}
-    ${buildRow("Service", d.service || "<em style='color:#666;'>Not specified</em>")}
-    ${buildRow("Budget", d.budget || "<em style='color:#666;'>Not specified</em>")}
+    ${buildRow("Full Name", escapeHtml(d.name))}
+    ${buildRow("Email", `<a href="mailto:${escapeHtml(d.email)}" style="color:#e8c547;">${escapeHtml(d.email)}</a>`)}
+    ${buildRow("Phone", d.phone ? `<a href="https://wa.me/${d.phone.replace(/[^0-9]/g,"")}" style="color:#e8c547;">${escapeHtml(d.phone)}</a>` : "<em style='color:#666;'>Not provided</em>")}
+    ${buildRow("Service", escapeHtml(d.service) || "<em style='color:#666;'>Not specified</em>")}
+    ${buildRow("Budget", escapeHtml(d.budget) || "<em style='color:#666;'>Not specified</em>")}
   </table>
   <p style="color:#666;font-size:11px;font-weight:700;letter-spacing:3px;text-transform:uppercase;margin:0 0 8px;">PROJECT BRIEF</p>
   <div style="background:#1a1a1a;border:1px solid #2a2a2a;border-left:3px solid #e8c547;border-radius:4px;padding:16px 20px;margin-bottom:24px;">
-    <p style="color:#c0c0c0;font-size:14px;line-height:1.7;margin:0;">${d.message || "<em style='color:#666;'>No message</em>"}</p>
+    <p style="color:#c0c0c0;font-size:14px;line-height:1.7;margin:0;">${escapeHtml(d.message) || "<em style='color:#666;'>No message</em>"}</p>
   </div>
   <table width="100%" cellpadding="0" cellspacing="0"><tr>
     <td style="padding-right:8px;">
-      <a href="mailto:${d.email}?subject=Re%3A%20Your%20Enquiry%20%E2%80%94%20Backyard%20Studio"
+      <a href="mailto:${escapeHtml(d.email)}?subject=Re%3A%20Your%20Enquiry%20%E2%80%94%20Backyard%20Studio"
         style="display:block;background:#e8c547;color:#0a0a0a;text-align:center;padding:12px;font-size:12px;font-weight:700;letter-spacing:2px;text-decoration:none;border-radius:2px;">REPLY BY EMAIL</a>
     </td>
     ${waLink ? `<td style="padding-left:8px;"><a href="${waLink}" style="display:block;background:#25d366;color:#fff;text-align:center;padding:12px;font-size:12px;font-weight:700;letter-spacing:2px;text-decoration:none;border-radius:2px;">WHATSAPP THEM</a></td>` : ""}
@@ -130,7 +132,7 @@ export async function POST(req: NextRequest) {
   <h1 style="margin:4px 0 0;color:#0a0a0a;font-size:22px;font-weight:700;">Brief Received</h1>
 </td></tr>
 <tr><td style="padding:32px;">
-  <p style="color:#c0c0c0;font-size:15px;line-height:1.7;margin:0 0 16px;">Hi ${name},</p>
+  <p style="color:#c0c0c0;font-size:15px;line-height:1.7;margin:0 0 16px;">Hi ${escapeHtml(name)},</p>
   <p style="color:#a0a0a0;font-size:14px;line-height:1.7;margin:0 0 16px;">Thank you for reaching out! We have received your enquiry and our production team will contact you within <strong style="color:#e8c547;">2 hours</strong>.</p>
   <p style="color:#a0a0a0;font-size:14px;line-height:1.7;margin:0 0 24px;">For a faster response, WhatsApp us directly:</p>
   <a href="https://wa.me/971585882685" style="display:inline-block;background:#25d366;color:#fff;padding:14px 28px;font-size:13px;font-weight:700;letter-spacing:2px;text-decoration:none;border-radius:2px;">WhatsApp Us Now</a>
