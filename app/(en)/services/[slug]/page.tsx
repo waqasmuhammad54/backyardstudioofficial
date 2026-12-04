@@ -185,7 +185,7 @@ const SERVICE_PRICES: Record<string, string> = {
   "corporate-videography": "1500",
   "podcast": "1800",
   "youtube-content": "3000",
-  "automotive": "2500",
+  "automotive": "3000",
   "real-estate": "1500",
   "food": "1500",
   "product-shoots": "1500",
@@ -568,15 +568,16 @@ const SERVICE_DATA: Record<string, { title: string; description: string; include
     ],
   },
   "car-commercials": {
-    title: "Car Commercial Production Dubai — Cinematic Automotive Films UAE",
-    description: "Backyard Studio Official produces high-impact car commercials and automotive brand campaigns for UAE dealerships, international automotive brands, and luxury car importers. From cinematic launch films for new model releases to performance-driving sequences in the Hatta mountains, and luxury car lifestyle campaigns that position vehicles as aspirational status symbols — our automotive commercial team understands what makes cars sell on screen.\n\nThe UAE is one of the world's most important automotive markets — and the visual standards expected by UAE car buyers are among the highest on the planet. Our car commercial productions are built to match that standard: cinematic, dynamic, and unmistakably premium.",
-    includes: ["Automotive brand campaign concept & scripting", "Luxury car studio photography & video", "Dynamic on-road filming (camera car, drone, gimbal)", "Drone aerial footage of vehicles", "Night and twilight car photography", "Performance driving sequence production", "Multi-format delivery (TVC, digital, social, OOH)", "Brand-compliant post-production & colour grade"],
+    title: "Car Commercial Production Studio Dubai & UAE",
+    description: "Backyard Studio Official plans and produces car commercials and automotive brand films in Dubai and across the UAE. Car-commercial production starts from AED 25,000 for a defined concept, shoot and edit; the written quote changes with the number of vehicles, locations, road-control or permit needs, talent, specialist rigs, visual effects, usage rights and delivery versions.\n\nHere, \"production studio\" means the end-to-end production team and workflow. It is not a claim that every brief is filmed in an owned drive-in soundstage: a controlled studio or cyclorama is sourced and itemised when the vehicle, lighting plan and campaign require one. Public-road filming, aerial work and restricted locations are considered only after the exact route, date, safety plan and approvals are checked.\n\nFor a useful proposal, send the vehicle make and model, number of vehicles, campaign objective, audience, intended media and usage period, preferred locations, target date, reference films and required master and cut-down formats. The reply should separate what is included, optional and excluded so a brand, dealership or agency can compare the scope rather than a headline price alone.",
+    includes: ["Campaign objective, concept route and practical shot plan", "Vehicle count, hero features and interior-detail coverage", "Static, controlled-movement and location feasibility planning", "Crew, camera, lighting and grip matched to the approved scope", "Studio or location sourcing itemised where required", "Hero master plus agreed vertical, square and short cut-downs", "Music, talent and usage-rights requirements stated in writing", "Delivery schedule, review rounds and exclusions confirmed before booking"],
     faqs: [
-      { q: "Do you produce luxury car commercials in Dubai?", a: "Yes. Backyard Studio Official has produced automotive brand campaigns for luxury and performance car brands across Dubai and the UAE — capturing vehicles against the emirate's iconic urban, coastal, and desert backdrops with cinematic precision." },
-      { q: "Can you shoot performance driving sequences?", a: "Yes. Our automotive team has experience producing performance driving sequences on closed roads, racetracks, and controlled environments across the UAE. We coordinate all required safety, permissions, and support vehicles." },
-      { q: "What makes Dubai a good location for car commercials?", a: "Dubai offers an unmatched combination of environments for automotive production: the Hatta mountain roads, Sheikh Zayed Road's urban canyon, Al Qudra desert highways, coastal Palm roads, and zero-traffic golden-hour shoots on closed roads. Our permit relationships across these locations make Dubai productions fast and efficient." },
-      { q: "Do you shoot interiors for luxury car campaigns?", a: "Yes. Interior car photography and video — capturing the craftsmanship of steering wheels, dashboards, stitching, ambient lighting, and infotainment systems — is a core part of our luxury automotive production offering." },
-      { q: "Can you produce car commercials in Arabic for the Gulf market?", a: "Yes. We produce bilingual automotive campaigns for the UAE and wider GCC market — with Arabic-language scripting, talent, voice-over, and region-specific cultural nuances built into the creative from the brief stage." },
+      { q: "What does car commercial production studio mean here?", a: "It means one production workflow for concept, pre-production, filming, post-production and delivery. If the brief needs a drive-in studio, cyclorama, track or other controlled venue, that facility is sourced and priced in the written proposal rather than implied as a standard inclusion." },
+      { q: "How much does car commercial production cost in Dubai?", a: "Backyard Studio Official publishes a starting price of AED 25,000 for car-commercial production. The final quote depends on vehicle count, shoot days, locations, controlled-driving requirements, crew and rigging, talent, permits, visual effects, music and usage rights, and the number of delivery formats." },
+      { q: "What should an automotive brand include in the brief?", a: "Send the vehicle model and availability, campaign objective, audience, media plan and usage period, must-show features, reference films, preferred setting, target date and required master and cut-down formats. Those details are enough to prepare a useful first scope." },
+      { q: "Can moving vehicles be filmed on UAE roads?", a: "Only when the proposed route, activity and camera method can be carried out safely and with the permissions required for that exact production. A public road, camera vehicle, closure or controlled-driving sequence is never assumed from a reference film; a static or controlled-location alternative is planned when approval is not practical." },
+      { q: "Are the studio, drone, talent and permits included in AED 25,000?", a: "Not automatically. The starting price is an entry point, not a promise that every optional production element is included. Studio hire, aerial work, talent, specialist vehicles, road control, location fees and permit costs appear as separate lines when the approved concept needs them." },
+      { q: "How can we review relevant work before booking?", a: "Ask for a reel or treatment relevant to your vehicle type and intended deliverables. Backyard will distinguish owned work, collaborative credits and visual references, and will not present a design reference or an unverified performance result as a completed client campaign." },
     ],
   },
   "corporate-brand-films": {
@@ -882,8 +883,8 @@ const SERVICE_METADATA: Record<string, { title: string; description: string; key
     keywords: ["TV commercial production Dubai", "TVC production Dubai", "brand commercial Dubai", "commercial ad production UAE", "TV advertisement Dubai", "broadcast production company Dubai"],
   },
   "car-commercials": {
-    title: "Car Commercial Production Dubai",
-    description: "Cinematic car commercials and automotive campaign production in Dubai, including luxury car shoots, controlled driving sequences and multi-format brand films.",
+    title: "Car Commercial Production Studio Dubai",
+    description: "Plan a UAE car commercial from AED 25,000. See scope, cost drivers, studio or location choices, approvals, deliverables and the brief Backyard needs.",
     keywords: ["car commercial production Dubai", "cinematic car commercial", "automotive commercial production UAE", "luxury car photography Dubai", "car launch film UAE", "vehicle commercial production UAE"],
   },
   "corporate-brand-films": {
@@ -1214,8 +1215,11 @@ export default function ServicePage({ params }: { params: { slug: string } }) {
                     <Link href="/services/wedding-photography" className="block text-silver/70 hover:text-gold transition-colors">Wedding Photography →</Link>
                   </>
                 )}
-                {params.slug === "automotive" && (
+                {["automotive", "car-commercials"].includes(params.slug) && (
                   <Link href="/industries/automotive" className="block text-silver/70 hover:text-gold transition-colors">Automotive Industry →</Link>
+                )}
+                {params.slug === "car-commercials" && (
+                  <Link href="/pricing" className="block text-silver/70 hover:text-gold transition-colors">Published Pricing →</Link>
                 )}
               </div>
             </div>
