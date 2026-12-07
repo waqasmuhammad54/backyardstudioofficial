@@ -91,7 +91,7 @@ const SERVICES = [
   // signal for Google to spend crawl budget indexing a new page. This entry is
   // the topical link that was missing.
   { icon: Tv,           slug: "live-streaming",          label: "Live Streaming & Match Coverage",        desc: "Multi-camera live streaming and full match coverage across the UAE, from AED 20,000 depending on crew and format." },
-  { icon: Image,        slug: "photo-shoots",            label: "Wedding & Photo Shoots",                 desc: "Dubai's best wedding shoot company. Pre-wedding, editorial, and lifestyle photography across UAE." },
+  { icon: Image,        slug: "photo-shoots",            label: "Wedding & Photo Shoots",                 desc: "Wedding, editorial, and lifestyle photography across the UAE." },
   { icon: Smartphone,   slug: "social-media-shoots",     label: "Social Media Videography & Photography", desc: "Combined photo + video shoot days for Instagram, TikTok and YouTube — all assets in one session." },
   { icon: Car,          slug: "automotive",              label: "Automotive Videography & Photography",   desc: "Studio and on-road car shoots, dynamic footage, and drone aerials for UAE auto brands." },
   { icon: Home,         slug: "real-estate",             label: "Real Estate Videography & Photography",  desc: "Property walkthroughs, architectural photography, and drone aerials for UAE listings and developers." },
