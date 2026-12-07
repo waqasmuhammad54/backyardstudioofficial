@@ -5,7 +5,7 @@ import { Camera, Film, Video, Smartphone, Megaphone, MessageSquare, ImageIcon, R
 
 const SERVICES = [
   { icon: Camera,        slug: "event-videography",      label: "Event Videography & Photography",       num: "01", desc: "Full-service event coverage — galas, conferences, launches and weddings across all UAE emirates." },
-  { icon: ImageIcon,     slug: "photo-shoots",            label: "Wedding & Photo Shoots",                num: "02", desc: "Dubai's best wedding shoot company. Pre-wedding, editorial, and lifestyle photography across UAE." },
+  { icon: ImageIcon,     slug: "photo-shoots",            label: "Wedding & Photo Shoots",                num: "02", desc: "Wedding, editorial, and lifestyle photography across the UAE." },
   { icon: Smartphone,    slug: "social-media-shoots",     label: "Social Media Videography & Photography",num: "03", desc: "Combined photo + video shoot days for Instagram, TikTok and YouTube — all assets in one session." },
   { icon: Car,           slug: "automotive",              label: "Automotive Videography & Photography",  num: "04", desc: "Studio and on-road car shoots, dynamic footage, and drone aerials for UAE auto brands." },
   { icon: Home,          slug: "real-estate",             label: "Real Estate Videography & Photography", num: "05", desc: "Property walkthroughs, architectural photography, and drone aerials for UAE listings and developers." },

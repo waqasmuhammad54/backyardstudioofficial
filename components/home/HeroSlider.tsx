@@ -9,7 +9,7 @@ const SLIDES = [
   {
     image: "/images/events/event-01.webp",
     eyebrow: "Production Company in Dubai",
-    line1: "Dubai's Best",
+    line1: "Dubai Video",
     line2: "Production",
     line3: "Company.",
     sub: `${PROJECTS_DELIVERED_DISPLAY} projects across all 7 UAE emirates. Aerial coverage available. Free quote in 2 hours.`,
