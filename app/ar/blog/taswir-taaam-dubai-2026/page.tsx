@@ -23,6 +23,8 @@ export default function FoodPhotographyArPage() {
   const articleSchema = {
     "@context": "https://schema.org",
     "@type": "Article",
+    image: "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=1200&q=80",
+    mainEntityOfPage: { "@type": "WebPage", "@id": "https://www.backyardstudioofficial.com/ar/blog/taswir-taaam-dubai-2026" },
     headline: "تصوير الطعام في دبي 2026 — دليل المطاعم والعلامات التجارية",
     author: {
       "@type": "Person",
@@ -43,6 +45,8 @@ export default function FoodPhotographyArPage() {
 
   return (
     <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"الرئيسية\",\"item\":\"https://www.backyardstudioofficial.com/ar\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"المدوّنة\",\"item\":\"https://www.backyardstudioofficial.com/ar/blog\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"تصوير الطعام في دبي 2026 | F&B الإمارات\",\"item\":\"https://www.backyardstudioofficial.com/ar/blog/taswir-taaam-dubai-2026\"}]}" }} />
+
 <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }} />
 
       <article dir="rtl" lang="ar" style={{ fontFamily: "Cairo, sans-serif", maxWidth: "860px", margin: "0 auto", padding: "4rem 2rem", color: "var(--cream)", lineHeight: "1.9" }}>

@@ -64,7 +64,7 @@ function buildRecoveryLinks(f: LeadForm) {
 }
 
 const inputBase =
-  "w-full bg-transparent border-b py-4 text-sm placeholder-[#444] focus:outline-none transition-colors duration-300 focus:border-current";
+  "w-full bg-transparent border-b py-4 text-sm placeholder-[#8e8e8e] focus:outline-none transition-colors duration-300 focus:border-current";
 
 export default function ContactSection() {
   const [submitted, setSubmitted] = useState(false);
@@ -148,16 +148,11 @@ export default function ContactSection() {
             ✦ Work With Us
           </p>
           <h2
-            className="font-display leading-none mb-4"
+            className="font-display leading-none"
             style={{ fontSize: "clamp(3.5rem,10vw,9rem)", color: "var(--cream)" }}
           >
-            LET&apos;S CREATE
-          </h2>
-          <h2
-            className="font-display leading-none gold-text"
-            style={{ fontSize: "clamp(3.5rem,10vw,9rem)" }}
-          >
-            SOMETHING EPIC
+            <span className="block mb-4">LET&apos;S CREATE</span>
+            <span className="block gold-text">SOMETHING EPIC</span>
           </h2>
           <p
             className="mt-8 max-w-xl mx-auto text-base leading-relaxed"
@@ -265,7 +260,7 @@ export default function ContactSection() {
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-x-8">
                   <div className="border-b" style={{ borderColor: "var(--border)" }}>
                     <input
-                      name="name" type="text" value={form.name} onChange={handleChange}
+                      name="name" type="text" autoComplete="name" aria-label="Full Name" value={form.name} onChange={handleChange}
                       required placeholder="Full Name *"
                       className={inputBase}
                       style={{ borderColor: "var(--border)", color: "var(--cream)" }}
@@ -273,7 +268,7 @@ export default function ContactSection() {
                   </div>
                   <div className="border-b" style={{ borderColor: "var(--border)" }}>
                     <input
-                      name="email" type="email" value={form.email} onChange={handleChange}
+                      name="email" type="email" autoComplete="email" aria-label="Email Address" value={form.email} onChange={handleChange}
                       required placeholder="Email Address *"
                       className={inputBase}
                       style={{ borderColor: "var(--border)", color: "var(--cream)" }}
@@ -284,7 +279,7 @@ export default function ContactSection() {
                 {/* Phone */}
                 <div className="border-b" style={{ borderColor: "var(--border)" }}>
                   <input
-                    name="phone" type="tel" value={form.phone} onChange={handleChange}
+                    name="phone" type="tel" autoComplete="tel" aria-label="Phone or WhatsApp Number" value={form.phone} onChange={handleChange}
                     placeholder="+971 58 588 2685"
                     className={inputBase}
                     style={{ borderColor: "var(--border)", color: "var(--cream)" }}
@@ -320,7 +315,7 @@ export default function ContactSection() {
                 {/* Message */}
                 <div className="border-b" style={{ borderColor: "var(--border)" }}>
                   <textarea
-                    name="message" value={form.message} onChange={handleChange} rows={5}
+                    name="message" aria-label="Project brief and details" value={form.message} onChange={handleChange} rows={5}
                     placeholder="Tell us about your project, event, or idea..."
                     className={inputBase + " resize-none"}
                     style={{ borderColor: "var(--border)", color: "var(--cream)" }}

@@ -78,10 +78,15 @@ const SECTIONS = [
 export default function TaswirEmolakDubai2026() {
   return (
     <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"الرئيسية\",\"item\":\"https://www.backyardstudioofficial.com/ar\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"المدوّنة\",\"item\":\"https://www.backyardstudioofficial.com/ar/blog\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"تصوير العقارات في دبي 2026\",\"item\":\"https://www.backyardstudioofficial.com/ar/blog/taswiremolak-dubai-2026\"}]}" }} />
+
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({
         "@context": "https://schema.org",
         "@type": "Article",
+    "image": "https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=1400&q=80",
+    "mainEntityOfPage": { "@type": "WebPage", "@id": "https://www.backyardstudioofficial.com/ar/blog/taswiremolak-dubai-2026" },
+    "dateModified": "2026-05-29",
         "headline": "تصوير العقارات في دبي 2026",
         "author": { "@type": "Person", "name": "سيد مظهر زيدي", "url": "https://www.backyardstudioofficial.com/about" },
         "publisher": { "@type": "Organization", "name": "Backyard Studio Official", "url": "https://www.backyardstudioofficial.com" },

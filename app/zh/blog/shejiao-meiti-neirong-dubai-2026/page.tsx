@@ -23,6 +23,8 @@ export default function SocialMediaZhPage() {
   const articleSchema = {
     "@context": "https://schema.org",
     "@type": "Article",
+    image: "https://images.unsplash.com/photo-1611162617474-5b21e879e113?w=1400&q=80",
+    mainEntityOfPage: { "@type": "WebPage", "@id": "https://www.backyardstudioofficial.com/zh/blog/shejiao-meiti-neirong-dubai-2026" },
     headline: "迪拜社交媒体短视频制作2026：Reels与TikTok拍摄指南",
     author: { "@type": "Person", name: "Syed Mazhar Zaidi", jobTitle: "Director — Backyard Studio Official" },
     publisher: { "@type": "Organization", name: "Backyard Studio Official", url: "https://www.backyardstudioofficial.com" },
@@ -34,6 +36,8 @@ export default function SocialMediaZhPage() {
 
   return (
     <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"首页\",\"item\":\"https://www.backyardstudioofficial.com/zh\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"博客\",\"item\":\"https://www.backyardstudioofficial.com/zh/blog\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"迪拜Reels与TikTok短视频制作2026\",\"item\":\"https://www.backyardstudioofficial.com/zh/blog/shejiao-meiti-neirong-dubai-2026\"}]}" }} />
+
 <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }} />
 
       <article style={{ fontFamily: "'Noto Sans SC', 'Inter', sans-serif", maxWidth: "860px", margin: "0 auto", padding: "4rem 2rem", color: "var(--cream)", lineHeight: "1.9" }}>

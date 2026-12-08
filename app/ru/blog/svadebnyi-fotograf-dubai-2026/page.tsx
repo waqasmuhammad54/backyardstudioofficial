@@ -23,6 +23,8 @@ export default function WeddingPhotographerRuPage() {
   const articleSchema = {
     "@context": "https://schema.org",
     "@type": "Article",
+    image: "https://images.unsplash.com/photo-1519741497674-611481863552?w=1200&q=80",
+    mainEntityOfPage: { "@type": "WebPage", "@id": "https://www.backyardstudioofficial.com/ru/blog/svadebnyi-fotograf-dubai-2026" },
     headline: "Свадебный фотограф и видеограф в Дубае 2026 — как выбрать и сколько стоит",
     author: {
       "@type": "Person",
@@ -42,6 +44,8 @@ export default function WeddingPhotographerRuPage() {
 
   return (
     <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Главная\",\"item\":\"https://www.backyardstudioofficial.com/ru\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Блог\",\"item\":\"https://www.backyardstudioofficial.com/ru/blog\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Свадебный фотограф Дубай 2026\",\"item\":\"https://www.backyardstudioofficial.com/ru/blog/svadebnyi-fotograf-dubai-2026\"}]}" }} />
+
 <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }} />
 
       <article

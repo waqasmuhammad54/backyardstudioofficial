@@ -32,6 +32,8 @@ export default function WeddingPhotographerAbuDhabiRuPage() {
 
   return (
     <div className="min-h-screen" style={{ background: "var(--black)", color: "var(--cream)" }}>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"Article\",\"headline\":\"Свадебный фотограф Абу-Даби 2026\",\"description\":\"Свадебная съёмка в Абу-Даби от AED 4,000. Emirates Palace, Yas Island, Saadiyat. дрон. Backyard Studio — ответ за 2 часа, съёмка по всем 7 эмиратам.\",\"image\":\"https://images.unsplash.com/photo-1511285560929-80b456fea0bc?w=1200&q=80\",\"inLanguage\":\"ru\",\"url\":\"https://www.backyardstudioofficial.com/ru/blog/svadebnyi-fotograf-abu-dhabi-2026\",\"mainEntityOfPage\":{\"@type\":\"WebPage\",\"@id\":\"https://www.backyardstudioofficial.com/ru/blog/svadebnyi-fotograf-abu-dhabi-2026\"},\"author\":{\"@type\":\"Organization\",\"@id\":\"https://www.backyardstudioofficial.com/#organization\",\"name\":\"Backyard Studio Official\",\"url\":\"https://www.backyardstudioofficial.com\"},\"publisher\":{\"@type\":\"Organization\",\"@id\":\"https://www.backyardstudioofficial.com/#organization\",\"name\":\"Backyard Studio Official\",\"url\":\"https://www.backyardstudioofficial.com\",\"logo\":{\"@type\":\"ImageObject\",\"url\":\"https://www.backyardstudioofficial.com/logo-black.png\",\"width\":2475,\"height\":3114}}}" }} />
+
 <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
 
       <div className="relative pt-32 pb-16 px-6" style={{ background: "linear-gradient(to bottom, #0a0a0a, #111)" }}>

@@ -75,10 +75,15 @@ const SECTIONS = [
 export default function SemkaNedvizhimostiDubai2026() {
   return (
     <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Главная\",\"item\":\"https://www.backyardstudioofficial.com/ru\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Блог\",\"item\":\"https://www.backyardstudioofficial.com/ru/blog\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Съёмка недвижимости Дубай 2026\",\"item\":\"https://www.backyardstudioofficial.com/ru/blog/semka-nedvizhimosti-dubai-2026\"}]}" }} />
+
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({
         "@context": "https://schema.org",
         "@type": "Article",
+    "image": "https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=1400&q=80",
+    "mainEntityOfPage": { "@type": "WebPage", "@id": "https://www.backyardstudioofficial.com/ru/blog/semka-nedvizhimosti-dubai-2026" },
+    "dateModified": "2026-05-29",
         "headline": "Съёмка недвижимости в Дубае 2026",
         "author": { "@type": "Person", "name": "Syed Mazhar Zaidi", "url": "https://www.backyardstudioofficial.com/about" },
         "publisher": { "@type": "Organization", "name": "Backyard Studio Official", "url": "https://www.backyardstudioofficial.com" },
