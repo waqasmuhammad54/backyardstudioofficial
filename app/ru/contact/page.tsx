@@ -43,8 +43,18 @@ export default function RuContactPage() {
     })),
   };
 
+  const breadcrumbSchema = {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: [
+      { "@type": "ListItem", position: 1, name: "Главная", item: "https://www.backyardstudioofficial.com/ru" },
+      { "@type": "ListItem", position: 2, name: "Контакты", item: "https://www.backyardstudioofficial.com/ru/contact" },
+    ],
+  };
+
   return (
     <div style={{ fontFamily: "Inter, sans-serif", paddingTop: "6rem" }}>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
 
       {/* Hero */}
@@ -56,7 +66,7 @@ export default function RuContactPage() {
 
       {/* Contact grid */}
       <section style={{ padding: "4rem 2rem", background: "#0a0a0a" }}>
-        <div style={{ maxWidth: "1100px", margin: "0 auto", display: "grid", gridTemplateColumns: "1fr 1fr", gap: "4rem" }}>
+        <div style={{ maxWidth: "1100px", margin: "0 auto", display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(280px, 1fr))", gap: "4rem" }}>
 
           {/* Form */}
           <div>

@@ -88,8 +88,18 @@ export default function ZhPricingPage() {
     })),
   };
 
+  const breadcrumbSchema = {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: [
+      { "@type": "ListItem", position: 1, name: "首页", item: "https://www.backyardstudioofficial.com/zh" },
+      { "@type": "ListItem", position: 2, name: "价格与套餐", item: "https://www.backyardstudioofficial.com/zh/pricing" },
+    ],
+  };
+
   return (
     <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
 
       {/* HEADER */}
@@ -160,7 +170,7 @@ export default function ZhPricingPage() {
               <div key={i} style={{ padding: "1.25rem", background: "#1a1a1a", border: "1px solid rgba(255,255,255,0.07)", borderRadius: "2px" }}>
                 <p style={{ fontFamily: "'Noto Sans SC', sans-serif", color: "rgba(245,240,225,0.5)", fontSize: "0.78rem", marginBottom: "0.4rem" }}>{s.service}</p>
                 <p style={{ fontFamily: "'Noto Sans SC', sans-serif", color: "var(--cream)", fontWeight: 700, fontSize: "1.1rem" }}>{s.from}</p>
-                <p style={{ fontFamily: "'Noto Sans SC', sans-serif", color: "rgba(255,255,255,0.25)", fontSize: "0.65rem", marginTop: "0.25rem" }}>起步价</p>
+                <p style={{ fontFamily: "'Noto Sans SC', sans-serif", color: "rgba(245,240,225,0.68)", fontSize: "0.7rem", marginTop: "0.25rem" }}>起步价</p>
               </div>
             ))}
           </div>
@@ -191,7 +201,7 @@ export default function ZhPricingPage() {
           <a href="https://wa.me/971585882685" target="_blank" rel="noreferrer" style={{ background: "var(--gold)", color: "#000", padding: "0.9rem 2.5rem", fontFamily: "'Noto Sans SC', sans-serif", fontWeight: 700, borderRadius: "2px", textDecoration: "none", fontSize: "1rem" }}>立即WhatsApp咨询</a>
           <a href="/zh/contact" style={{ border: "1px solid rgba(212,175,55,0.4)", color: "var(--gold)", padding: "0.9rem 2.5rem", fontFamily: "'Noto Sans SC', sans-serif", fontWeight: 600, borderRadius: "2px", textDecoration: "none", fontSize: "1rem" }}>填写联系表格</a>
         </div>
-        <p style={{ fontFamily: "'Noto Sans SC', sans-serif", color: "rgba(255,255,255,0.2)", fontSize: "0.72rem", marginTop: "2rem" }}>所有价格以AED计算。适用情况下收取增值税。价格以2026年为准。</p>
+        <p style={{ fontFamily: "'Noto Sans SC', sans-serif", color: "rgba(245,240,225,0.68)", fontSize: "0.75rem", marginTop: "2rem" }}>所有价格以AED计算。适用情况下收取增值税。价格以2026年为准。</p>
       </section>
     </>
   );

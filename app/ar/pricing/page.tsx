@@ -73,7 +73,7 @@ const FAQS_AR = [
   { q: "كم تبلغ أسعار تصوير الأعراس في دبي؟", a: "تتراوح أسعار تصوير وتصوير فيديو الأعراس في دبي من 7,500 درهم للباقة الأساسية (مصوّر + مصوّر فيديو، 3 ساعات تغطية، صور معدّلة + فيديو حفل كامل) وحتى 65,000 درهم للباقة البلاتينية الفاخرة (3 مصوّرين، 3 مصوّري فيديو، ألبومان، فيلم وثائقي، 3–5 ريلز). الباقة الأكثر طلباً (الذهبية) بسعر 22,500 درهم تشمل مصوّرَين ومصوّرَي فيديو وألبوماً وأبرز اللحظات و3 ريلز وجلسة الزوجين وبيانات RAW نفس اليوم." },
   { q: "ما تكلفة الإنتاج الفيديو في دبي والإمارات؟", a: "تتفاوت تكاليف إنتاج الفيديو في دبي حسب النوع: ريلز السوشيال ميديا من 2,500 درهم ليوم التصوير؛ تغطية الفعاليات من 3,000 درهم؛ الأفلام المؤسسية من 15,000 درهم؛ إنتاج DVC من 15,000 درهم رقمياً حتى 150,000+ درهم للإعلانات التلفزيونية الفاخرة. نقدّم عروض أسعار مجانية خلال ساعتين لجميع أحجام المشاريع." },
   { q: "ما تكلفة إعلان DVC في الإمارات؟", a: "تتراوح تكلفة إعلان DVC في الإمارات من 15,000 درهم للإعلانات الرقمية المبسّطة وحتى 150,000+ درهم للأفلام الإعلانية الفاخرة. العوامل الرئيسية للتكلفة: أيام التصوير وحجم الطاقم والمواقع ومتطلبات ما بعد الإنتاج وعدد اللغات." },
- { q: "ما تكلفة التصوير الجوي بطائرة مسيّرة في دبي؟", a: "التصوير الجوي المرخّص بـ في دبي يبدأ من 2,000 درهم إضافة لأي جلسة، و4,500 درهم ليوم طائرة مسيّرة كامل، و12,000+ درهم للحملات متعددة المواقع. جميع جلساتنا تشمل تصاريح الكاملة والتأمين والمواد الملوّنة." },
+  { q: "ما تكلفة التصوير الجوي بطائرة مسيّرة في دبي؟", a: "التصوير الجوي المرخّص متاح ضمن باقات الإنتاج في دبي، وتُحدَّد تكلفته بحسب الموقع ومتطلبات التصاريح الجوية والأرضية لكل مشروع ضمن عرض السعر المفصّل." },
   { q: "ما تكلفة إنتاج محتوى السوشيال ميديا في دبي؟", a: "جلسات السوشيال ميديا في دبي تبدأ من 2,500 درهم لنصف يوم تصوير ينتج 3–4 ريلز و20–30 صورة. يوم المحتوى الكامل 5,500 درهم يُسلّم محتوى شهر كامل عبر إنستغرام وتيك توك ويوتيوب شورتس. الباقات الشهرية تبدأ من 8,000 درهم شهرياً ليومَي تصوير و100+ منتج قابل للتسليم." },
   { q: "هل تقدّمون عروض أسعار مخصّصة لمشاريع غير واردة في الباقات؟", a: "نعم — معظم مشاريعنا تُسعَّر مخصّصاً بناءً على موجز محدد. الباقات أعلاه هي نقاط انطلاق. أرسل لنا موجزك عبر واتساب أو نموذج التواصل وسنردّ بعرض سعر مفصّل خلال ساعتين." },
 ];
@@ -89,8 +89,18 @@ export default function ArPricingPage() {
     })),
   };
 
+  const breadcrumbSchema = {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: [
+      { "@type": "ListItem", position: 1, name: "الرئيسية", item: "https://www.backyardstudioofficial.com/ar" },
+      { "@type": "ListItem", position: 2, name: "الأسعار والباقات", item: "https://www.backyardstudioofficial.com/ar/pricing" },
+    ],
+  };
+
   return (
     <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
 
       {/* HEADER */}
@@ -161,7 +171,7 @@ export default function ArPricingPage() {
               <div key={i} style={{ padding: "1.25rem", background: "#1a1a1a", border: "1px solid rgba(255,255,255,0.07)", borderRadius: "2px" }}>
                 <p style={{ fontFamily: "Cairo, sans-serif", color: "rgba(245,240,225,0.5)", fontSize: "0.78rem", marginBottom: "0.4rem" }}>{s.service}</p>
                 <p style={{ fontFamily: "Cairo, sans-serif", color: "var(--cream)", fontWeight: 700, fontSize: "1.1rem" }}>{s.from}</p>
-                <p style={{ fontFamily: "Cairo, sans-serif", color: "rgba(255,255,255,0.25)", fontSize: "0.65rem", marginTop: "0.25rem" }}>ابتداءً من</p>
+                <p style={{ fontFamily: "Cairo, sans-serif", color: "rgba(245,240,225,0.68)", fontSize: "0.7rem", marginTop: "0.25rem" }}>ابتداءً من</p>
               </div>
             ))}
           </div>
@@ -192,7 +202,7 @@ export default function ArPricingPage() {
           <a href="https://wa.me/971585882685" target="_blank" rel="noreferrer" style={{ background: "var(--gold)", color: "#000", padding: "0.9rem 2.5rem", fontFamily: "Cairo, sans-serif", fontWeight: 700, borderRadius: "2px", textDecoration: "none", fontSize: "1rem" }}>واتساب الآن</a>
           <a href="/ar/contact" style={{ border: "1px solid rgba(212,175,55,0.4)", color: "var(--gold)", padding: "0.9rem 2.5rem", fontFamily: "Cairo, sans-serif", fontWeight: 600, borderRadius: "2px", textDecoration: "none", fontSize: "1rem" }}>نموذج التواصل</a>
         </div>
-        <p style={{ fontFamily: "Cairo, sans-serif", color: "rgba(255,255,255,0.2)", fontSize: "0.72rem", marginTop: "2rem" }}>جميع الأسعار بالدرهم الإماراتي. تُطبَّق ضريبة القيمة المضافة. الأسعار صحيحة اعتباراً من 2026.</p>
+        <p style={{ fontFamily: "Cairo, sans-serif", color: "rgba(245,240,225,0.68)", fontSize: "0.75rem", marginTop: "2rem" }}>جميع الأسعار بالدرهم الإماراتي. تُطبَّق ضريبة القيمة المضافة. الأسعار صحيحة اعتباراً من 2026.</p>
       </section>
     </>
   );

@@ -19,7 +19,7 @@ export const metadata: Metadata = {
     description: "2小时内免费报价。活动、婚礼、DVC、Reels、TikTok、企业影片和无人机航拍，覆盖阿联酋全部7个酋长国。可通过WhatsApp联系。",
     url: "https://www.backyardstudioofficial.com/zh/contact",
     siteName: "Backyard Studio Official",
-    locale: "zh_AE",
+    locale: "zh_CN",
     type: "website",
     images: [{ url: "/og-image.jpg", width: 1200, height: 630, alt: "联系 Backyard Studio Official — 迪拜阿联酋" }],
   },
@@ -43,8 +43,18 @@ export default function ZhContactPage() {
     })),
   };
 
+  const breadcrumbSchema = {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: [
+      { "@type": "ListItem", position: 1, name: "首页", item: "https://www.backyardstudioofficial.com/zh" },
+      { "@type": "ListItem", position: 2, name: "联系我们", item: "https://www.backyardstudioofficial.com/zh/contact" },
+    ],
+  };
+
   return (
     <div style={{ fontFamily: "'Noto Sans SC', sans-serif", paddingTop: "6rem" }}>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
 
       {/* Hero */}
@@ -56,7 +66,7 @@ export default function ZhContactPage() {
 
       {/* Contact grid */}
       <section style={{ padding: "4rem 2rem", background: "#0a0a0a" }}>
-        <div style={{ maxWidth: "1100px", margin: "0 auto", display: "grid", gridTemplateColumns: "1fr 1fr", gap: "4rem" }}>
+        <div style={{ maxWidth: "1100px", margin: "0 auto", display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(280px, 1fr))", gap: "4rem" }}>
 
           {/* Form */}
           <div>

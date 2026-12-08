@@ -248,16 +248,18 @@ export default function HowToChoosePage() {
     headline: "How to Choose a Production Company in Dubai — 2026 Buyer's Guide",
     description:
       "A 10-point evaluation checklist for selecting a video production company in Dubai, covering licensing, crew, permits, quotes, rights, timelines and contract red flags.",
+    image: `${BASE}/og-image.jpg`,
     inLanguage: "en-AE",
     datePublished: "2026-08-05",
     dateModified: "2026-08-05",
     mainEntityOfPage: { "@type": "WebPage", "@id": PAGE_URL },
-    author: { "@type": "Organization", name: "Backyard Studio Official", url: BASE },
+    author: { "@type": "Organization", "@id": `${BASE}/#organization`, name: "Backyard Studio Official", url: BASE },
     publisher: {
       "@type": "Organization",
+      "@id": `${BASE}/#organization`,
       name: "Backyard Studio Official",
       url: BASE,
-      logo: { "@type": "ImageObject", url: `${BASE}/logo-black.png` },
+      logo: { "@type": "ImageObject", url: `${BASE}/logo-black.png`, width: 2475, height: 3114 },
     },
     about: [
       { "@type": "Thing", name: "Video production" },
