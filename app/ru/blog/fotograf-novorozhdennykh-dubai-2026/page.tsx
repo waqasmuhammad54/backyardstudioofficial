@@ -24,6 +24,8 @@ export default function NewbornPhotographerRuPage() {
   const articleSchema = {
     "@context": "https://schema.org",
     "@type": "Article",
+    image: "https://images.unsplash.com/photo-1555252333-9f8e92e65df9?w=1200&q=80",
+    mainEntityOfPage: { "@type": "WebPage", "@id": "https://www.backyardstudioofficial.com/ru/blog/fotograf-novorozhdennykh-dubai-2026" },
     headline: "Фотограф новорождённых в Дубае 2026 — Безопасно, Нежно, Профессионально",
     author: {
       "@type": "Person",
@@ -43,6 +45,8 @@ export default function NewbornPhotographerRuPage() {
 
   return (
     <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Главная\",\"item\":\"https://www.backyardstudioofficial.com/ru\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Блог\",\"item\":\"https://www.backyardstudioofficial.com/ru/blog\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Фотограф новорождённых Дубай 2026\",\"item\":\"https://www.backyardstudioofficial.com/ru/blog/fotograf-novorozhdennykh-dubai-2026\"}]}" }} />
+
 <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }} />
 
       <article

@@ -6,14 +6,18 @@ import Footer from "@/components/layout/Footer";
 import Navbar from "@/components/layout/Navbar";
 import CustomCursor from "@/components/shared/CustomCursor";
 import WhatsAppButton from "@/components/shared/WhatsAppButton";
-import { localBusinessSchema, organizationSchema } from "@/lib/structuredData";
 
 interface EnglishSiteShellProps {
   children: React.ReactNode;
   measurementId: string;
+  schemaSlot?: React.ReactNode;
 }
 
-export default function EnglishSiteShell({ children, measurementId }: EnglishSiteShellProps) {
+export default function EnglishSiteShell({
+  children,
+  measurementId,
+  schemaSlot,
+}: EnglishSiteShellProps) {
   const pathname = usePathname();
 
   // Admin screens are private application UI. Keep them outside public site
@@ -23,36 +27,16 @@ export default function EnglishSiteShell({ children, measurementId }: EnglishSit
 
   return (
     <>
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(organizationSchema()) }}
-      />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(localBusinessSchema()) }}
-      />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{
-          __html: JSON.stringify({
-            "@context": "https://schema.org",
-            "@type": "WebSite",
-            "@id": "https://www.backyardstudioofficial.com/#website",
-            name: "Backyard Studio Official",
-            url: "https://www.backyardstudioofficial.com",
-            description:
-              "Dubai production studio for commercial video, events, weddings, photography, social media and aerial production across all seven UAE emirates.",
-            publisher: {
-              "@id": "https://www.backyardstudioofficial.com/#organization",
-            },
-            inLanguage: ["en", "ar", "ru", "zh"],
-          }),
-        }}
-      />
-
+      {schemaSlot}
+      <a
+        href="#main-content"
+        className="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-[100] focus:px-4 focus:py-2 focus:bg-[#d4a017] focus:text-black focus:text-xs focus:font-bold focus:tracking-widest focus:uppercase"
+      >
+        Skip to main content
+      </a>
       <CustomCursor />
       <Navbar />
-      <main>{children}</main>
+      <main id="main-content">{children}</main>
       <Footer />
       <WhatsAppButton />
       {measurementId ? <DeferredAnalytics measurementId={measurementId} /> : null}

@@ -23,6 +23,8 @@ export default function FamilyPhotographyRuPage() {
   const articleSchema = {
     "@context": "https://schema.org",
     "@type": "Article",
+    image: "https://images.unsplash.com/photo-1511895426328-dc8714191011?w=1200&q=80",
+    mainEntityOfPage: { "@type": "WebPage", "@id": "https://www.backyardstudioofficial.com/ru/blog/semeinaya-fotosessiya-dubai-2026" },
     headline: "Семейная фотосессия в Дубае 2026 — Где снимать и сколько это стоит",
     author: {
       "@type": "Person",
@@ -42,6 +44,8 @@ export default function FamilyPhotographyRuPage() {
 
   return (
     <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Главная\",\"item\":\"https://www.backyardstudioofficial.com/ru\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Блог\",\"item\":\"https://www.backyardstudioofficial.com/ru/blog\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Семейная фотосессия Дубай 2026\",\"item\":\"https://www.backyardstudioofficial.com/ru/blog/semeinaya-fotosessiya-dubai-2026\"}]}" }} />
+
 <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }} />
 
       <article

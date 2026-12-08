@@ -33,6 +33,8 @@ export default function EventPhotographyArPage() {
 
   return (
     <div className="min-h-screen" dir="rtl" lang="ar" style={{ background: "var(--black)", color: "var(--cream)" }}>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"Article\",\"headline\":\"تصوير الفعاليات في دبي 2026\",\"description\":\"احجز أفضل مصور فعاليات في دبي. تغطية احترافية للمؤتمرات والحفلات والمعارض في الإمارات. باكيارد ستوديو — 2,400+ مشروع، رد في ساعتين.\",\"image\":\"https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=1200&q=80\",\"inLanguage\":\"ar\",\"url\":\"https://www.backyardstudioofficial.com/ar/blog/taswirafidiyat-dubai-2026\",\"mainEntityOfPage\":{\"@type\":\"WebPage\",\"@id\":\"https://www.backyardstudioofficial.com/ar/blog/taswirafidiyat-dubai-2026\"},\"author\":{\"@type\":\"Organization\",\"@id\":\"https://www.backyardstudioofficial.com/#organization\",\"name\":\"Backyard Studio Official\",\"url\":\"https://www.backyardstudioofficial.com\"},\"publisher\":{\"@type\":\"Organization\",\"@id\":\"https://www.backyardstudioofficial.com/#organization\",\"name\":\"Backyard Studio Official\",\"url\":\"https://www.backyardstudioofficial.com\",\"logo\":{\"@type\":\"ImageObject\",\"url\":\"https://www.backyardstudioofficial.com/logo-black.png\",\"width\":2475,\"height\":3114}}}" }} />
+
 <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
 
       {/* Hero */}

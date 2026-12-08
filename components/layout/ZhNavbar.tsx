@@ -40,8 +40,9 @@ export default function ZhNavbar() {
   }, [open]);
 
   return (
-    <>
+    <header>
       <nav
+        aria-label="主导航"
         className={`nav-top-grad fixed top-0 inset-x-0 z-50 transition-all duration-700 ${
           scrolled ? "glass-nav py-3" : "py-6"
         }`}
@@ -225,6 +226,6 @@ export default function ZhNavbar() {
           </div>
         </div>
       </div>
-    </>
+    </header>
   );
 }

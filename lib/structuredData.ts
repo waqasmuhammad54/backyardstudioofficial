@@ -100,8 +100,8 @@ export function organizationSchema() {
     logo: {
       "@type": "ImageObject",
       url: BRAND.logo,
-      width: 400,
-      height: 400,
+      width: 2475,
+      height: 3114,
     },
     image: BRAND.og,
     description:
@@ -112,29 +112,42 @@ export function organizationSchema() {
     // (this appeared as 2016/2017/2019/2023 in different places) destroy
     // citation confidence.
     foundingDate: "2019",
+    founder: [
+      {
+        "@type": "Person",
+        name: "Fahad Iqbal Butt",
+        jobTitle: "Founder & CEO",
+        url: `${BRAND.url}/about`,
+      },
+      {
+        "@type": "Person",
+        name: "Syed Mazhar Zaidi",
+        jobTitle: "Co-Founder & Creative Head",
+        url: `${BRAND.url}/about`,
+        sameAs: "https://www.imdb.com/name/nm14029494/",
+      },
+    ],
     numberOfEmployees: { "@type": "QuantitativeValue", minValue: 10, maxValue: 50 },
     knowsAbout: [
-      "Best Production Company Dubai",
-      "Top Production House Dubai UAE",
+      "Commercial Video Production",
+      "Film & TV Commercial Production",
       "Video Production Dubai",
       "Event Videography UAE",
       "Wedding Photography Dubai",
       "Wedding Videography Dubai",
-      "Pre Wedding Photoshoot Dubai",
-      "Wedding Shoot Company Dubai",
-      "Indian Wedding Photography UAE",
-      "Digital Video Commercials DVC",
+      "Pre-Wedding Photography Dubai",
+      "Indian & Arabic Wedding Production UAE",
+      "Digital Video Commercials (DVC)",
       "Corporate Films UAE",
       "Instagram Reels Production Dubai",
       "TikTok Content Creation Dubai",
-      "Social Media Content Creator Dubai",
-      "Social Media Shoots UAE",
-      "Commercial Photo Shoots Dubai",
+      "Social Media Content Production UAE",
+      "Commercial Photography Dubai",
       "Brand Films UAE",
       "Testimonial Videos Dubai",
-      "Ads Shooting Dubai",
-      "Event Production Company Dubai",
-      "Film Production Company Dubai",
+      "Advertising Production Dubai",
+      "Live Streaming & Multi-Camera Production UAE",
+      "Automotive & Real Estate Media Production",
     ],
     areaServed: [
       { "@type": "City", name: "Dubai", containedInPlace: { "@type": "Country", name: "United Arab Emirates" } },
@@ -152,7 +165,7 @@ export function organizationSchema() {
         telephone: BRAND.phone,
         email: BRAND.email,
         contactType: "customer service",
-        availableLanguage: ["English", "Arabic"],
+        availableLanguage: ["English", "Arabic", "Urdu", "Hindi", "Tagalog", "Russian", "Chinese"],
         hoursAvailable: {
           "@type": "OpeningHoursSpecification",
           dayOfWeek: ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],
@@ -195,6 +208,7 @@ export function localBusinessSchema() {
     "@context": "https://schema.org",
     "@type": ["LocalBusiness", "ProfessionalService"],
     "@id": `${BRAND.url}/#localbusiness`,
+    parentOrganization: { "@id": `${BRAND.url}/#organization` },
     name: BRAND.name,
     legalName: BRAND.legalName,
     description:
@@ -310,11 +324,12 @@ export function videoObjectSchema(opts: {
     ...(opts.embedUrl ? { embedUrl: opts.embedUrl } : {}),
     publisher: {
       "@type": "Organization",
+      "@id": `${BRAND.url}/#organization`,
       name: BRAND.name,
-      logo: { "@type": "ImageObject", url: BRAND.logo },
+      logo: { "@type": "ImageObject", url: BRAND.logo, width: 2475, height: 3114 },
     },
-    creator: { "@type": "Organization", name: BRAND.name, url: BRAND.url },
-    productionCompany: { "@type": "Organization", name: BRAND.name },
+    creator: { "@type": "Organization", "@id": `${BRAND.url}/#organization`, name: BRAND.name, url: BRAND.url },
+    productionCompany: { "@type": "Organization", "@id": `${BRAND.url}/#organization`, name: BRAND.name },
   };
 }
 
@@ -338,8 +353,9 @@ export function articleSchema(opts: {
     author: { "@type": "Person", name: opts.authorName },
     publisher: {
       "@type": "Organization",
+      "@id": `${BRAND.url}/#organization`,
       name: BRAND.name,
-      logo: { "@type": "ImageObject", url: BRAND.logo },
+      logo: { "@type": "ImageObject", url: BRAND.logo, width: 2475, height: 3114 },
     },
     mainEntityOfPage: {
       "@type": "WebPage",
@@ -367,6 +383,7 @@ export function personSchema(opts: {
     image: opts.image,
     worksFor: {
       "@type": "Organization",
+      "@id": `${BRAND.url}/#organization`,
       name: BRAND.name,
       url: BRAND.url,
     },
@@ -405,7 +422,7 @@ export function servicePageSchema(opts: {
     name: opts.name,
     description: opts.description,
     url: opts.url,
-    provider: { "@type": "Organization", name: BRAND.name, url: BRAND.url },
+    provider: { "@type": "Organization", "@id": `${BRAND.url}/#organization`, name: BRAND.name, url: BRAND.url },
     areaServed: { "@type": "Country", name: "United Arab Emirates" },
     ...(opts.price ? {
       offers: {

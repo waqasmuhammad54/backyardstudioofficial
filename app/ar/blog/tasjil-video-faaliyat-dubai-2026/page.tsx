@@ -23,6 +23,8 @@ export default function EventVideographyArPage() {
   const articleSchema = {
     "@context": "https://schema.org",
     "@type": "Article",
+    image: "https://images.unsplash.com/photo-1485846234645-a62644f84728?w=1200&q=80",
+    mainEntityOfPage: { "@type": "WebPage", "@id": "https://www.backyardstudioofficial.com/ar/blog/tasjil-video-faaliyat-dubai-2026" },
     headline: "تصوير فيديو الفعاليات في دبي 2026 — الدليل الكامل",
     author: {
       "@type": "Person",
@@ -43,6 +45,8 @@ export default function EventVideographyArPage() {
 
   return (
     <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"الرئيسية\",\"item\":\"https://www.backyardstudioofficial.com/ar\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"المدوّنة\",\"item\":\"https://www.backyardstudioofficial.com/ar/blog\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"تصوير فيديو الفعاليات في دبي 2026\",\"item\":\"https://www.backyardstudioofficial.com/ar/blog/tasjil-video-faaliyat-dubai-2026\"}]}" }} />
+
 <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }} />
 
       <article dir="rtl" lang="ar" style={{ fontFamily: "Cairo, sans-serif", maxWidth: "860px", margin: "0 auto", padding: "4rem 2rem", color: "var(--cream)", lineHeight: "1.9" }}>

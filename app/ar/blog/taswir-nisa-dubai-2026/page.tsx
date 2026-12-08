@@ -23,6 +23,8 @@ export default function WomenPhotographerArPage() {
   const articleSchema = {
     "@context": "https://schema.org",
     "@type": "Article",
+    image: "https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?w=1200&q=80",
+    mainEntityOfPage: { "@type": "WebPage", "@id": "https://www.backyardstudioofficial.com/ar/blog/taswir-nisa-dubai-2026" },
     headline: "تصوير نساء في دبي 2026 — جمالك، قصتك، بيئة تحترمك",
     author: { "@type": "Person", name: "Fahad Iqbal Butt", jobTitle: "المدير الإبداعي — باكيارد ستوديو أوفيشيال" },
     publisher: { "@type": "Organization", name: "باكيارد ستوديو أوفيشيال", url: "https://www.backyardstudioofficial.com" },
@@ -34,6 +36,8 @@ export default function WomenPhotographerArPage() {
 
   return (
     <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"الرئيسية\",\"item\":\"https://www.backyardstudioofficial.com/ar\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"المدوّنة\",\"item\":\"https://www.backyardstudioofficial.com/ar/blog\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"تصوير نساء في دبي 2026\",\"item\":\"https://www.backyardstudioofficial.com/ar/blog/taswir-nisa-dubai-2026\"}]}" }} />
+
 <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }} />
 
       <article style={{ fontFamily: "Inter, sans-serif", maxWidth: "860px", margin: "0 auto", padding: "4rem 2rem", color: "var(--cream)", lineHeight: "1.85" }}>

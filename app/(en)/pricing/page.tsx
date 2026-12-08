@@ -337,7 +337,12 @@ const PRICING_OFFER_CATALOG = {
   "@type": "OfferCatalog",
   name: "Video & Photography Production Pricing — Dubai & UAE 2026",
   url: "https://www.backyardstudioofficial.com/pricing",
-  provider: { "@type": "Organization", name: "Backyard Studio Official", url: "https://www.backyardstudioofficial.com" },
+  provider: {
+    "@type": "Organization",
+    "@id": "https://www.backyardstudioofficial.com/#organization",
+    name: "Backyard Studio Official",
+    url: "https://www.backyardstudioofficial.com",
+  },
   itemListElement: [
     { "@type": "Offer", name: "Wedding photography & videography — Essential", priceCurrency: "AED", price: "7500", areaServed: "United Arab Emirates" },
     { "@type": "Offer", name: "Wedding photography & videography — Silver", priceCurrency: "AED", price: "15500", areaServed: "United Arab Emirates" },
@@ -488,7 +493,7 @@ export default function PricingPage() {
               >
                 <p className="text-[#a0a0a0] text-xs mb-1 group-hover:text-[#e8c547] transition-colors">{s.service}</p>
                 <p className="text-white font-bold text-lg">{s.from}</p>
-                <p className="text-[#444] text-[10px] mt-1">starting from</p>
+                <p className="text-[#9a9a9a] text-[10px] mt-1">starting from</p>
               </Link>
             ))}
           </div>
@@ -554,7 +559,7 @@ export default function PricingPage() {
               <p className="text-white text-sm font-semibold mb-1 group-hover:text-[#e8c547] transition-colors">
                 UAE Video Production Cost Report 2026
               </p>
-              <p className="text-[#666] text-xs">AED rate bands by format, and where the money goes inside a budget.</p>
+              <p className="text-[#9a9a9a] text-xs">AED rate bands by format, and where the money goes inside a budget.</p>
             </Link>
             <Link
               href="/how-to-choose-a-production-company-in-dubai"
@@ -564,7 +569,7 @@ export default function PricingPage() {
               <p className="text-white text-sm font-semibold mb-1 group-hover:text-[#e8c547] transition-colors">
                 How to Choose a Production Company in Dubai
               </p>
-              <p className="text-[#666] text-xs">10-point checklist, red flags, and the questions to ask.</p>
+              <p className="text-[#9a9a9a] text-xs">10-point checklist, red flags, and the questions to ask.</p>
             </Link>
           </div>
         </div>
@@ -583,7 +588,7 @@ export default function PricingPage() {
           </a>
           <Link href="/contact" className="btn-outline">Use the Contact Form</Link>
         </div>
-        <p className="text-[#444] text-xs mt-6">All prices in AED. VAT applicable where required. Prices correct as of 2026.</p>
+        <p className="text-[#9a9a9a] text-xs mt-6">All prices in AED. VAT applicable where required. Prices correct as of 2026.</p>
       </section>
     </div>
   );

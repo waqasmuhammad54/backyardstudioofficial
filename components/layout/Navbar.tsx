@@ -33,8 +33,8 @@ export default function Navbar() {
   }, [open]);
 
   return (
-    <>
-      <nav className={`nav-top-grad fixed top-0 inset-x-0 z-50 transition-all duration-700 ${scrolled ? "glass-nav py-3" : "py-6"}`}>
+    <header>
+      <nav aria-label="Primary navigation" className={`nav-top-grad fixed top-0 inset-x-0 z-50 transition-all duration-700 ${scrolled ? "glass-nav py-3" : "py-6"}`}>
         <div className="container-xl flex items-center justify-between">
 
           {/* LOGO */}
@@ -131,6 +131,6 @@ export default function Navbar() {
           </div>
         </div>
       </div>
-    </>
+    </header>
   );
 }

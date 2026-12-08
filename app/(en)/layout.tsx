@@ -3,6 +3,7 @@ import { Bebas_Neue, DM_Serif_Display, Inter, Playfair_Display } from "next/font
 import "../globals.css";
 import EnglishSiteShell from "@/components/layout/EnglishSiteShell";
 import ContactIntentTracker from "@/components/analytics/ContactIntentTracker";
+import { localBusinessSchema, organizationSchema } from "@/lib/structuredData";
 
 const inter = Inter({
   subsets: ["latin"],
@@ -46,24 +47,20 @@ export const metadata: Metadata = {
   },
   description: "Dubai production studio for commercial video, events, weddings, photography and social content across all seven UAE emirates.",
   keywords: [
-    "best production company in Dubai",
-    "top production companies in Dubai",
     "production house Dubai",
     "video production company Dubai",
     "film production company Dubai",
     "event production company Dubai",
-    "best wedding shoot company in Dubai",
     "wedding videographer Dubai",
     "wedding photography Dubai",
-    "social media content creator Dubai",
+    "social media content creation Dubai",
     "Instagram reels production Dubai",
     "TikTok content creation Dubai",
     "corporate video production Dubai",
     "event videographer Dubai",
-    "aerial drone videography Dubai",
     "aerial videography UAE",
-    "backyard studio official",
-    "best production company UAE",
+    "Backyard Studio Official",
+    "video production UAE",
   ],
   authors:   [{ name: "Backyard Studio Official", url: "https://www.backyardstudioofficial.com" }],
   creator:   "Backyard Studio Official",
@@ -135,11 +132,44 @@ export const metadata: Metadata = {
   category: "Video Production",
 };
 
+const WEBSITE_SCHEMA = {
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "@id": "https://www.backyardstudioofficial.com/#website",
+  name: "Backyard Studio Official",
+  url: "https://www.backyardstudioofficial.com",
+  description:
+    "Dubai production studio for commercial video, events, weddings, photography, social media and aerial production across all seven UAE emirates.",
+  publisher: {
+    "@id": "https://www.backyardstudioofficial.com/#organization",
+  },
+  inLanguage: ["en", "ar", "ru", "zh-Hans"],
+};
+
 export default function EnglishLayout({ children }: { children: React.ReactNode }) {
+  const schemaSlot = (
+    <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(organizationSchema()) }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(localBusinessSchema()) }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(WEBSITE_SCHEMA) }}
+      />
+    </>
+  );
+
   return (
     <html lang="en" dir="ltr" className={siteFontVariables}>
       <body>
-        <EnglishSiteShell measurementId={GA_ID}>{children}</EnglishSiteShell>
+        <EnglishSiteShell measurementId={GA_ID} schemaSlot={schemaSlot}>
+          {children}
+        </EnglishSiteShell>
         <ContactIntentTracker />
       </body>
     </html>

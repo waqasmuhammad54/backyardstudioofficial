@@ -26,26 +26,20 @@ export const metadata: Metadata = {
   title: { absolute: "Video Production Company Dubai | Prices Published Upfront" },
   description: "Dubai production studio with prices published, not quoted privately. Social from AED 2,500, events AED 3,000, weddings AED 7,500. Same rates, all 7 emirates.",
   keywords: [
-    "best production company in Dubai",
-    "top production companies in Dubai",
     "production house Dubai",
     "video production company Dubai",
     "event production company Dubai",
-    "best wedding shoot company in Dubai",
-    "top wedding shoot company in Dubai",
     "wedding videographer Dubai",
     "wedding photography Dubai",
     "pre wedding photoshoot Dubai",
-    "social media content creator Dubai",
+    "social media content creation Dubai",
     "Instagram reels production Dubai",
     "TikTok content creation Dubai",
     "corporate video production Dubai",
     "film production company Dubai",
     "event videographer Dubai",
     "video production company Dubai UAE",
-    "ads production company Dubai",
-    "best production company UAE",
-    "top production companies UAE",
+    "commercial video production Dubai",
   ],
   // The AR/RU/ZH layouts each declare all four language variants, but the EN homepage
   // declared none — so the cluster was one-way and Google ignores one-way hreflang.
@@ -114,15 +108,15 @@ const HOME_FAQS = [
 ];
 
 const HOME_SERVICES_LIST = [
-  { name: "Event Photography & Videography Dubai", url: "https://www.backyardstudioofficial.com/services/event-videography", description: "Professional event photography and videography across Dubai and UAE from AED 2,000." },
+  { name: "Event Photography & Videography Dubai", url: "https://www.backyardstudioofficial.com/services/event-videography", description: "Professional event photography and videography across Dubai and UAE from AED 3,000." },
   { name: "Wedding Photography & Videography Dubai", url: "https://www.backyardstudioofficial.com/services/wedding-photography", description: "Wedding photography and videography packages from AED 7,500." },
-  { name: "Digital Video Commercials (DVC) Dubai", url: "https://www.backyardstudioofficial.com/services/dvcs", description: "Professional DVC production in Dubai from AED 8,000. Social media, broadcast and digital." },
+  { name: "Digital Video Commercials (DVC) Dubai", url: "https://www.backyardstudioofficial.com/services/dvcs", description: "Professional DVC production in Dubai from AED 15,000. Social media, broadcast and digital." },
   { name: "Instagram Reels & TikTok Production Dubai", url: "https://www.backyardstudioofficial.com/services/reels", description: "Algorithm-first Reels and TikTok content for UAE brands from AED 2,500." },
   { name: "Social Media Content Creation Dubai", url: "https://www.backyardstudioofficial.com/services/social-media-content", description: "Full-service social media content creation for UAE brands from AED 2,500." },
   { name: "Corporate Films Dubai", url: "https://www.backyardstudioofficial.com/services/corporate-films", description: "Brand documentaries and corporate films in Dubai from AED 15,000." },
-  { name: "Real Estate Photography & Videography Dubai", url: "https://www.backyardstudioofficial.com/services/real-estate", description: "Professional real estate photo and video for Dubai property listings from AED 1,500." },
-  { name: "Product Photography Dubai", url: "https://www.backyardstudioofficial.com/services/product-shoots", description: "Professional product photography for e-commerce and brands in Dubai from AED 1,500." },
-  { name: "Podcast Videography Dubai", url: "https://www.backyardstudioofficial.com/services/podcast", description: "Multi-camera video podcast production in Dubai from AED 1,800." },
+  { name: "Real Estate Photography & Videography Dubai", url: "https://www.backyardstudioofficial.com/services/real-estate", description: "Professional real estate photo and video for Dubai property listings from AED 2,000." },
+  { name: "Product Photography Dubai", url: "https://www.backyardstudioofficial.com/services/product-shoots", description: "Professional product photography for e-commerce and brands in Dubai from AED 1,800." },
+  { name: "Podcast Videography Dubai", url: "https://www.backyardstudioofficial.com/services/podcast", description: "Multi-camera video podcast production in Dubai from AED 4,000." },
 ];
 
 export default function HomePage() {
@@ -158,7 +152,7 @@ export default function HomePage() {
             jobTitle: "Co-Founder & Creative Head",
             description: "Syed Mazhar Zaidi is the Co-Founder and Creative Head of Backyard Studio Official. He leads cinematography, documentary storytelling, post-production, and creative craft.",
             url: "https://www.backyardstudioofficial.com/about",
-            sameAs: ["https://www.instagram.com/backyardstudioofficial/"],
+            sameAs: ["https://www.imdb.com/name/nm14029494/"],
           }))
         }}
       />
