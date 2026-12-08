@@ -78,13 +78,16 @@ export default function CaseStudyPage({ params }: Props) {
             description: cs.metaDescription,
             image: cs.image,
             datePublished: cs.dateISO,
-            author: { "@type": "Organization", name: "Backyard Studio Official" },
+            dateModified: cs.dateISO,
+            author: { "@type": "Organization", "@id": "https://www.backyardstudioofficial.com/#organization", name: "Backyard Studio Official", url: "https://www.backyardstudioofficial.com" },
             publisher: {
               "@type": "Organization",
+              "@id": "https://www.backyardstudioofficial.com/#organization",
               name: "Backyard Studio Official",
-              logo: { "@type": "ImageObject", url: "https://www.backyardstudioofficial.com/logo.png" },
+              url: "https://www.backyardstudioofficial.com",
+              logo: { "@type": "ImageObject", url: "https://www.backyardstudioofficial.com/logo-black.png", width: 2475, height: 3114 },
             },
-            mainEntityOfPage: `https://www.backyardstudioofficial.com/case-studies/${cs.slug}`,
+            mainEntityOfPage: { "@type": "WebPage", "@id": `https://www.backyardstudioofficial.com/case-studies/${cs.slug}` },
           }),
         }}
       />
