@@ -70,7 +70,7 @@ export default function PortfolioPreview() {
 
   return (
     <section id="work" className="section-pad bg-ink-2 relative overflow-hidden">
-      <div className="section-num" aria-hidden="true">04</div>
+      <div className="section-num" aria-hidden="true">03</div>
       <div className="container-xl">
 
         <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-8 mb-14">

@@ -11,7 +11,7 @@ const STEPS = [
 export default function ProcessSection() {
   return (
     <section id="process" className="section-pad bg-ink-3 relative overflow-hidden">
-      <div className="section-num" aria-hidden="true">05</div>
+      <div className="section-num" aria-hidden="true">04</div>
 
       {/* Horizontal gold rule top */}
       <div className="gold-line-full" />

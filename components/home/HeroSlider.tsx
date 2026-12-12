@@ -102,7 +102,7 @@ export default function HeroSlider() {
         <div className="w-px h-16 bg-gradient-to-t from-transparent to-gold/60" />
       </div>
 
-      <div className="relative z-10 h-full flex flex-col justify-end pb-32 md:pb-28">
+      <div className="relative z-10 h-full flex flex-col justify-end pt-28 pb-32 md:pb-28">
         <div className="container-xl">
           <div className={`flex items-center gap-4 mb-6 transition-all duration-700 ${transitioning ? "opacity-0 translate-y-4" : "opacity-100 translate-y-0"}`}>
             <div className="w-8 h-px bg-gold" />
@@ -114,9 +114,9 @@ export default function HeroSlider() {
 
           <div className={`transition-all duration-700 delay-100 ${transitioning ? "opacity-0 translate-y-6" : "opacity-100 translate-y-0"}`}>
             <h1 className="font-display leading-none" aria-label={`${s.line1} ${s.line2} ${s.line3}`}>
-              <span className="block text-[clamp(3.5rem,10vw,9rem)] text-cream">{s.line1}</span>{" "}
-              <span className="block text-[clamp(3.5rem,10vw,9rem)] gold-text">{s.line2}</span>{" "}
-              <span className="block text-[clamp(3.5rem,10vw,9rem)] text-stroke">{s.line3}</span>
+              <span className="block text-[clamp(3rem,min(10vw,13vh),9rem)] text-cream">{s.line1}</span>{" "}
+              <span className="block text-[clamp(3rem,min(10vw,13vh),9rem)] gold-text">{s.line2}</span>{" "}
+              <span className="block text-[clamp(3rem,min(10vw,13vh),9rem)] text-stroke">{s.line3}</span>
             </h1>
           </div>
 
