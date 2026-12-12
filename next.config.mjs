@@ -61,6 +61,13 @@ const nextConfig = {
       //
       // The locale copies go too: hreflang pointing at a redirect is an invalid
       // annotation, and the clusters were made reciprocal on 8 Oct.
+      // 13 Dec 2026: /services/reels-production duplicated /services/reels and the
+      // two split "reels production dubai" impressions (GSC: pos 19.6 vs 23.8).
+      // Consolidated into /services/reels, which absorbed its unique FAQs.
+      { source: "/services/reels-production",    destination: "/services/reels",    permanent: true },
+      { source: "/ar/services/reels-production", destination: "/ar/services/reels", permanent: true },
+      { source: "/ru/services/reels-production", destination: "/ru/services/reels", permanent: true },
+      { source: "/zh/services/reels-production", destination: "/zh/services/reels", permanent: true },
       { source: "/services/event-shoots",    destination: "/services/event-videography",    permanent: true },
       { source: "/ar/services/event-shoots", destination: "/ar/services/event-videography", permanent: true },
       { source: "/ru/services/event-shoots", destination: "/ru/services/event-videography", permanent: true },

@@ -796,7 +796,7 @@ export const PORTFOLIO_COLLECTIONS: PortfolioCollection[] = [
     projectIds: [7, 8, 9, 10, 11, 12],
     serviceLinks: [
       { label: "Fashion shoots", href: "/services/fashion-shoots", description: "Editorial, lookbook and campaign production." },
-      { label: "Reels production", href: "/services/reels-production", description: "Vertical edits planned for short-form platforms." },
+      { label: "Reels production", href: "/services/reels", description: "Vertical edits planned for short-form platforms." },
       { label: "Fashion industry services", href: "/industries/fashion", description: "Sector-specific production planning in Dubai." },
     ],
     planningTitle: "What to check in a fashion or beauty portfolio",

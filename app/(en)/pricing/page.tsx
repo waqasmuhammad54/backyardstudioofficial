@@ -484,7 +484,7 @@ export default function PricingPage() {
               { service: "Fashion Shoots", from: "AED 5,000", slug: "fashion-shoots" },
               { service: "Hotel Photography", from: "AED 8,000", slug: "hotel-photography" },
               { service: "Car Commercials", from: "AED 25,000", slug: "car-commercials" },
-              { service: "Reels (per shoot day)", from: "AED 2,500", slug: "reels-production" },
+              { service: "Reels (per shoot day)", from: "AED 2,500", slug: "reels" },
             ].map((s) => (
               <Link
                 key={s.service}

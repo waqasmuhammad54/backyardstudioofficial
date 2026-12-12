@@ -7,7 +7,7 @@ const SLUGS = [
   "social-media-shoots","automotive","real-estate","corporate-videography","podcast",
   "youtube-content","event-videography","food","product-shoots","fashion-shoots",
   "travel-lifestyle","tv-commercials","car-commercials","corporate-brand-films","documentary",
-  "hotel-photography","reels-production","brand-events","pre-post-production",
+  "hotel-photography","brand-events","pre-post-production",
 ];
 
 const SERVICE_IMAGES: Record<string, { hero: string; gallery: string[] }> = {

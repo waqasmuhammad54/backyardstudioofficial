@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import type { ReactNode } from "react";
 import { alternatesFor } from "@/lib/hreflang";
 import Image from "next/image";
 import Link from "next/link";
@@ -178,19 +179,19 @@ const SERVICE_PRICES: Record<string, string> = {
   "photo-shoots": "1500",
   "social-media-content": "2500",
   "social-media-shoots": "3500",
-  "testimonial-videos": "1800",
+  "testimonial-videos": "3500",
   "ads-shooting": "5000",
   "aerial-drone": "2500",
   "corporate-films": "15000",
   "corporate-videography": "1500",
-  "podcast": "1800",
-  "youtube-content": "3000",
+  "podcast": "4000",
+  "youtube-content": "3500",
   "automotive": "3000",
-  "real-estate": "1500",
-  "food": "1500",
-  "product-shoots": "1500",
-  "fashion-shoots": "2500",
-  "hotel-photography": "3000",
+  "real-estate": "2000",
+  "food": "2500",
+  "product-shoots": "1800",
+  "fashion-shoots": "5000",
+  "hotel-photography": "8000",
   "brand-events": "5000",
   "car-commercials": "25000",
   "tv-commercials": "25000",
@@ -350,15 +351,17 @@ const SERVICE_DATA: Record<string, { title: string; description: string; include
     ],
   },
   "reels": {
-    title: "Instagram Reels & Short Film Production Dubai",
+    title: "Reels Production Dubai — Instagram Reels, TikTok & Shorts",
     description: "Backyard Studio Official produces Instagram Reels and short-form video in Dubai from AED 2,500 — vertical-first content for Instagram, TikTok, YouTube Shorts and Snapchat, with published packages on our pricing page.\n\nEvery Reel is built on three pillars: a hook in under 1.5 seconds, platform-native visuals, and a natural CTA. UAE brands from F&B labels to luxury retailers use our social shoots for reach and conversion.",
-    includes: ["Pre-shoot creative brief & scripting", "Professional lighting & set dressing", "Talent direction & on-camera coaching", "Platform-native editing (vertical, fast-cut)", "Trending audio & caption strategy", "Colour grading optimised for mobile", "Reel + Stories + BTS cut-downs", "Up to 5 deliverables per shoot day"],
+    includes: ["Pre-shoot creative brief & scripting", "Professional lighting & set dressing", "Talent direction & on-camera coaching", "Platform-native editing (vertical, fast-cut)", "Trending audio & caption strategy", "Colour grading optimised for mobile", "Reel + Stories + BTS cut-downs", "3 to 8 finished Reels per shoot day", "Influencer and creator campaign direction", "Monthly Reels packages with batched shoot days"],
     faqs: [
       { q: "How many Reels can we shoot in a day?", a: "Typically 3 to 8 polished Reels per shoot day depending on locations, outfit changes, and complexity. We plan shoot days to maximise content output efficiently." },
       { q: "Do you handle the concept and scripting for Reels?", a: "Yes. Our social media team develops the concept, script, shooting list, and trending audio recommendations before every shoot. You simply show up, we handle the rest." },
       { q: "Which platforms do you produce for?", a: "We produce for Instagram Reels, TikTok, YouTube Shorts, and Snapchat Spotlight. All content is delivered in the correct specs and aspect ratios for each platform." },
       { q: "Can you do regular monthly content packages?", a: "Absolutely. Our monthly retainer packages are our most popular offering for UAE brands — we plan, shoot, and deliver a full month of Reels content in one scheduled shoot day." },
       { q: "What makes Backyard Studio's Reels different?", a: "We approach every Reel with a performance lens, not just aesthetics. Our content consistently achieves above-average organic reach because we understand what the Instagram and TikTok algorithms reward in the UAE market." },
+      { q: "Do you shoot influencer and creator campaigns?", a: "Yes. Brands book us to film influencer and creator content to brand standard, with lighting, direction and editing, while keeping the creator's own on-camera style. Usage rights and approval rounds are agreed in writing before the shoot." },
+      { q: "How fast can Reels be delivered?", a: "Standard turnaround is 24 to 48 hours after the shoot. Same-day edits can be planned for events and time-sensitive posts when the number of Reels and approval steps are agreed in advance." },
       { q: "How much do Instagram Reels cost in Dubai?", a: "Instagram Reels and short-form packages at Backyard Studio Official start from AED 2,500 per shoot day. See the published social packages on our pricing page, or request an itemised quote within 2 hours." },
     ],
   },
@@ -448,7 +451,7 @@ const SERVICE_DATA: Record<string, { title: string; description: string; include
   },
   "automotive": {
     title: "Automotive Videography & Photography Dubai — Car Shoots UAE",
-    description: "Backyard Studio Official is an automotive videography and photography studio in Dubai. Car shoots start from AED 2,500 for studio and on-road work — showroom campaigns, launch films, listing heroes and social cuts — with examples in our portfolio.\n\nWe work with brands, dealerships, private sellers, rental fleets and aftermarket businesses across all seven UAE emirates, using desert highways, coastal roads and city skylines as production backdrops.",
+    description: "Backyard Studio Official is an automotive videography and photography studio in Dubai. Car shoots start from AED 3,000 for studio and on-road work — showroom campaigns, launch films, listing heroes and social cuts — with examples in our portfolio.\n\nWe work with brands, dealerships, private sellers, rental fleets and aftermarket businesses across all seven UAE emirates, using desert highways, coastal roads and city skylines as production backdrops.",
     includes: ["Studio & on-location automotive shoots", "Exterior & interior detail photography", "Dynamic on-road video with camera car", "Drone aerial car footage", "Paint & colour-accurate editing", "360° vehicle walkarounds", "Social media ready cuts (Reels/TikTok)", "Multi-format delivery for web & print"],
     faqs: [
       { q: "Do you offer dynamic (moving) car footage?", a: "Yes. We shoot moving vehicles using camera cars, tracking rigs, handheld gimbal passes, and drones for aerial perspective. We have experience capturing everything from slow lifestyle cruises to performance driving sequences." },
@@ -456,7 +459,7 @@ const SERVICE_DATA: Record<string, { title: string; description: string; include
       { q: "Do you photograph car interiors?", a: "Yes. Interior detail photography is a core part of our automotive packages — dashboard, stitching, ambient lighting, tech displays, and seat textures all shot at the detail level that listings and brand campaigns demand." },
       { q: "Which UAE areas are best for car shoots?", a: "Popular UAE automotive shoot locations include: Al Qudra desert road, Dubai Hatta mountain road, Sheikh Zayed Road flyovers (night shots), Dubai Marina waterfront, Jebel Jais in RAK, and Corniche Abu Dhabi." },
       { q: "Do you work with dealerships and fleet operators?", a: "Yes. We offer bulk and retainer packages for dealerships, fleet operators and automotive marketplaces that need consistent, high-quality imagery across their vehicle inventory." },
-      { q: "How much does automotive photography cost in Dubai?", a: "Automotive photography and videography packages at Backyard Studio Official start from AED 2,500. Compare published packages on our pricing page, or browse recent car and product work in the portfolio." },
+      { q: "How much does automotive photography cost in Dubai?", a: "Automotive photography and videography packages at Backyard Studio Official start from AED 3,000. Compare published packages on our pricing page, or browse recent car and product work in the portfolio." },
     ],
   },
   "real-estate": {
@@ -484,10 +487,14 @@ const SERVICE_DATA: Record<string, { title: string; description: string; include
     ],
   },
   "podcast": {
-    title: "Video Podcast Production Dubai — Multi-Camera Filming UAE",
-    description: "Backyard Studio Official produces multi-camera video podcasts, interview series, and long-form conversation content for YouTube, Spotify Video, LinkedIn, and social distribution. We film at client locations or partner studios in Dubai and handle cameras, audio, lighting, editing, and short-form clips.\n\nA well-produced video podcast can build authority and create weeks of reusable content from one recording session. Our podcast production packages are designed around each programme's format, publishing schedule, visual identity, and distribution needs.",
-    includes: ["Multi-camera podcast setup (2–4 cameras)", "Professional broadcast audio (lavalier & condenser)", "Acoustic treatment & studio lighting", "Lower thirds, titles & branded graphics", "Full episode edit + social clip cuts", "Colour grade & audio mix", "Thumbnail photography", "Delivery within 48 hours"],
+    title: "Podcast Production Dubai — Video Podcast Recording & Editing UAE",
+    description: "Backyard Studio Official is a podcast production company in Dubai that plans, records and edits video podcasts for brands, founders, agencies and creators across the UAE. A professionally produced video-podcast episode starts from AED 4,000 and normally covers a multi-camera setup, broadcast audio, lighting, the full-episode edit and short social clips. The written quote changes with camera count, location, number of episodes recorded in one session, graphics and the number of clips required.\n\nWe record at your office, home or venue — bringing cameras, microphones, lighting and portable acoustic treatment — or at a partner studio in Dubai when the format needs a ready-built set. A studio is sourced and itemised in the proposal rather than hidden inside a package price.\n\nA typical production runs in six steps: a format and run-of-show call; a technical and set plan covering cameras, microphones, lighting and branding; the recording session; the edit, with colour, audio mix and a separate audio-only master for Spotify and Apple Podcasts; vertical clips for Instagram Reels, TikTok, YouTube Shorts and LinkedIn; and delivery of publishing files such as thumbnails and episode titles.\n\nCost is driven mainly by five things: how many cameras and guests the format needs, whether we film on location or in a hired studio, how many episodes are batched into one session, how much on-screen graphics and branding are required, and how many short clips are cut from each episode. Recording several episodes in one session usually lowers the cost per episode, and regular shows can move to a monthly retainer.",
+    includes: ["Format, run-of-show and set planning", "Multi-camera podcast setup (2–4 cameras)", "Professional broadcast audio (lavalier & condenser)", "Acoustic treatment & studio lighting", "Lower thirds, titles & branded graphics", "Full episode edit + audio-only master for Spotify & Apple Podcasts", "Vertical social clips for Reels, TikTok, Shorts & LinkedIn", "Thumbnail photography and delivery within 48 hours"],
     faqs: [
+      { q: "How much does podcast production cost in Dubai?", a: "Backyard Studio Official prices a professionally produced video-podcast episode from AED 4,000. That entry point covers a multi-camera recording, broadcast audio, lighting, the full-episode edit and social clips. More cameras or guests, a hired studio, heavier graphics, extra clips or faster turnaround increase the quote, while batching several episodes in one session usually reduces the cost per episode. Every quote is itemised and returned within 2 hours." },
+      { q: "What is the difference between podcast recording and podcast production?", a: "Recording is the capture: cameras, microphones and lighting on the day. Production covers the whole programme: format planning, the recording, editing, colour and audio mix, the audio-only master, short clips, thumbnails and delivery files. Backyard Studio quotes either, so a show that already has an editor can book recording only." },
+      { q: "Can you record several podcast episodes in one day?", a: "Yes. Batching is the most efficient way to run a show. Two to four episodes can usually be recorded in one session when guests are scheduled back to back and the set stays in place; the exact number depends on episode length, guest changes and any set or wardrobe changes." },
+      { q: "Do I need a licence to launch a podcast in the UAE?", a: "It depends on who publishes the podcast, whether it is a business activity and whether it carries advertising or sponsorship. Check the current UAE Media Council and licensing-authority requirements for your exact activity before monetising. Our guide on starting a podcast in the UAE explains the planning steps; it is not legal advice." },
       { q: "How many cameras do you use for podcast filming?", a: "Our standard podcast setup uses 3 cameras: a wide two-shot, and individual close-ups for each host/guest. For more complex setups with 3+ guests we add a fourth camera. Multi-angle footage gives you dynamic editing options and a professional broadcast feel." },
       { q: "Do you provide the podcast studio or come to us?", a: "Both. We can transform your office or any location into a fully-lit podcast studio — or you can use our partner studios in Dubai equipped specifically for podcast production. We handle all technical setup and breakdown." },
       { q: "Can you create social media clips from the podcast?", a: "Yes. Clip cutting is one of the most valuable parts of our podcast service. From a 60-minute episode we typically extract 8–15 short clips (60–90 seconds) formatted for Instagram Reels, TikTok, YouTube Shorts, and LinkedIn." },
@@ -568,10 +575,12 @@ const SERVICE_DATA: Record<string, { title: string; description: string; include
     ],
   },
   "car-commercials": {
-    title: "Car Commercial Production Studio Dubai & UAE",
+    title: "Car Commercial & Automotive Brand Film Production Dubai",
     description: "Backyard Studio Official plans and produces car commercials and automotive brand films in Dubai and across the UAE. Car-commercial production starts from AED 25,000 for a defined concept, shoot and edit; the written quote changes with the number of vehicles, locations, road-control or permit needs, talent, specialist rigs, visual effects, usage rights and delivery versions.\n\nHere, \"production studio\" means the end-to-end production team and workflow. It is not a claim that every brief is filmed in an owned drive-in soundstage: a controlled studio or cyclorama is sourced and itemised when the vehicle, lighting plan and campaign require one. Public-road filming, aerial work and restricted locations are considered only after the exact route, date, safety plan and approvals are checked.\n\nFor a useful proposal, send the vehicle make and model, number of vehicles, campaign objective, audience, intended media and usage period, preferred locations, target date, reference films and required master and cut-down formats. The reply should separate what is included, optional and excluded so a brand, dealership or agency can compare the scope rather than a headline price alone.",
     includes: ["Campaign objective, concept route and practical shot plan", "Vehicle count, hero features and interior-detail coverage", "Static, controlled-movement and location feasibility planning", "Crew, camera, lighting and grip matched to the approved scope", "Studio or location sourcing itemised where required", "Hero master plus agreed vertical, square and short cut-downs", "Music, talent and usage-rights requirements stated in writing", "Delivery schedule, review rounds and exclusions confirmed before booking"],
     faqs: [
+      { q: "What should you look for in a studio for an automotive brand film?", a: "Look for five things: a written treatment that ties the film to the campaign objective; a lighting plan for reflective paint and glass; a vehicle-handling and safety plan for any movement; a permit and location plan checked before the date is fixed; and a delivery list that names the master, cut-downs, aspect ratios and usage period. A studio that cannot show those in the proposal is pricing a shoot, not a production." },
+      { q: "Do you produce car launch films and reveal videos?", a: "Yes. A car launch or reveal film is usually built from a hero reveal, exterior walkaround, interior and technology details, and short vertical cut-downs for social media and dealer screens. The scope, number of vehicles, venue or location and delivery formats are fixed in the written proposal before booking." },
       { q: "What does car commercial production studio mean here?", a: "It means one production workflow for concept, pre-production, filming, post-production and delivery. If the brief needs a drive-in studio, cyclorama, track or other controlled venue, that facility is sourced and priced in the written proposal rather than implied as a standard inclusion." },
       { q: "How much does car commercial production cost in Dubai?", a: "Backyard Studio Official publishes a starting price of AED 25,000 for car-commercial production. The final quote depends on vehicle count, shoot days, locations, controlled-driving requirements, crew and rigging, talent, permits, visual effects, music and usage rights, and the number of delivery formats." },
       { q: "What should an automotive brand include in the brief?", a: "Send the vehicle model and availability, campaign objective, audience, media plan and usage period, must-show features, reference films, preferred setting, target date and required master and cut-down formats. Those details are enough to prepare a useful first scope." },
@@ -698,7 +707,7 @@ const SERVICE_SLUGS = [
     // Phase 3 — category expansions
     "fashion-shoots", "travel-lifestyle", "tv-commercials",
     "car-commercials", "corporate-brand-films", "documentary",
-    "hotel-photography", "reels-production", "brand-events",
+    "hotel-photography", "brand-events",
     "pre-post-production",
     // Phase 4 — live production. Added Aug 2026 when live multi-camera match
     // coverage became an active service. Two earlier sports-broadcast blog
@@ -788,9 +797,9 @@ const SERVICE_METADATA: Record<string, { title: string; description: string; key
     keywords: ["DVC production Dubai", "digital video commercial UAE", "video commercial production Dubai", "brand film production Dubai", "best production company Dubai", "film production company Dubai"],
   },
   "reels": {
-    title: "Instagram Reels & Short Films Dubai",
-    description: "Top Instagram Reels and short film production company in Dubai. Vertical-first, algorithm-optimised content for Instagram, TikTok and YouTube Shorts.",
-    keywords: ["Instagram reels production Dubai", "reels production company Dubai", "short film production Dubai", "social media content creator Dubai", "social media shoots Dubai", "reels videographer Dubai UAE"],
+    title: "Reels Production Dubai | Instagram & TikTok",
+    description: "Reels production in Dubai from AED 2,500 per shoot day: concept, filming and vertical edits for Instagram, TikTok and YouTube Shorts, 3 to 8 Reels a day.",
+    keywords: ["reels production Dubai", "reels video production service Dubai", "TikTok video production Dubai", "Instagram reels production Dubai", "reels production company Dubai", "short film production Dubai", "social media content creator Dubai", "social media shoots Dubai", "reels videographer Dubai UAE"],
   },
   "social-media-content": {
     title: "Social Media Content Creation Dubai",
@@ -843,9 +852,9 @@ const SERVICE_METADATA: Record<string, { title: string; description: string; key
     keywords: ["corporate videography Dubai", "corporate photography Dubai", "executive headshots Dubai", "business photography UAE", "corporate event photography Dubai", "LinkedIn video production Dubai"],
   },
   "podcast": {
-    title: "Video Podcast Production Dubai",
-    description: "Multi-camera video podcast production in Dubai at your location or a partner studio, including professional audio, episode editing and social clips.",
-    keywords: ["video podcast production Dubai", "video podcast production UAE", "podcast videography Dubai", "podcast filming UAE", "multi-camera podcast Dubai", "podcast production company UAE"],
+    title: "Podcast Production Company Dubai & UAE",
+    description: "Podcast production in Dubai from AED 4,000 per episode: multi-camera video, broadcast audio, editing and social clips, at your office or a partner studio.",
+    keywords: ["podcast production Dubai", "podcast production company Dubai", "video podcast production Dubai", "podcast recording Dubai", "podcast production services UAE", "podcast production agency Dubai", "video podcast production UAE"],
   },
   "youtube-content": {
     title: "YouTube Video Production Dubai",
@@ -883,9 +892,9 @@ const SERVICE_METADATA: Record<string, { title: string; description: string; key
     keywords: ["TV commercial production Dubai", "TVC production Dubai", "brand commercial Dubai", "commercial ad production UAE", "TV advertisement Dubai", "broadcast production company Dubai"],
   },
   "car-commercials": {
-    title: "Car Commercial Production Studio Dubai",
-    description: "Plan a UAE car commercial from AED 25,000. See scope, cost drivers, studio or location choices, approvals, deliverables and the brief Backyard needs.",
-    keywords: ["car commercial production Dubai", "cinematic car commercial", "automotive commercial production UAE", "luxury car photography Dubai", "car launch film UAE", "vehicle commercial production UAE"],
+    title: "Car Commercial Production House Dubai",
+    description: "Cinematic car commercials, launch films and automotive brand films in Dubai from AED 25,000. Concept, crew, studio or location and cut-downs, itemised.",
+    keywords: ["car commercial production house", "car commercial production studio", "car commercial production Dubai", "automotive brand film production", "car launch video production", "cinematic car commercial", "automotive commercial production UAE", "luxury car photography Dubai", "car launch film UAE", "vehicle commercial production UAE"],
   },
   "corporate-brand-films": {
     title: "Corporate Brand Films Dubai",
@@ -946,7 +955,7 @@ const LOCALISED_SERVICE_SLUGS = new Set([
   "youtube-content", "event-videography", "food", "product-shoots",
   "fashion-shoots", "travel-lifestyle", "tv-commercials",
   "car-commercials", "corporate-brand-films", "documentary",
-  "hotel-photography", "reels-production", "brand-events",
+  "hotel-photography", "brand-events",
   "pre-post-production",
 ]);
 
@@ -1100,6 +1109,30 @@ export default function ServicePage({ params }: { params: { slug: string } }) {
             {service.description.split("\n\n").map((para, i) => (
               <p key={i} className={`${i === 0 ? "text-cream/90 speakable" : "text-silver/70"} leading-relaxed text-base`}>{para}</p>
             ))}
+
+            {/* Key facts: short, self-contained statements that search engines and
+                AI answer engines can quote directly. Price comes from
+                SERVICE_PRICES, which mirrors /pricing. */}
+            <div className="mt-10 border" style={{ borderColor: "var(--border)", background: "var(--black-2)" }}>
+              <h2 className="font-display text-3xl text-cream px-6 pt-6 pb-4">KEY FACTS</h2>
+              <dl>
+                {([
+                  ["Service", service.title],
+                  ...(SERVICE_PRICES[params.slug]
+                    ? [["Starting price", <>From AED {Number(SERVICE_PRICES[params.slug]).toLocaleString("en-US")}. Final quotes are itemised by scope. <Link href="/pricing" className="link-gold">See published pricing</Link>.</>]]
+                    : []),
+                  ["Coverage", "All seven UAE emirates: Dubai, Abu Dhabi, Sharjah, Ajman, Ras Al Khaimah, Fujairah and Umm Al Quwain"],
+                  ["Quote turnaround", "Written, itemised quote within 2 hours of receiving a brief"],
+                  ["Typically included", service.includes.slice(0, 4).join("; ")],
+                  ["Provider", "Backyard Studio Official, a Dubai-based video and photography production studio"],
+                ] as [string, ReactNode][]).map(([k, v]) => (
+                  <div key={k} className="grid sm:grid-cols-3 gap-1 sm:gap-4 px-6 py-4 border-t" style={{ borderColor: "var(--border)" }}>
+                    <dt className="text-[0.65rem] tracking-widest uppercase pt-0.5" style={{ color: "var(--gold)" }}>{k}</dt>
+                    <dd className="sm:col-span-2 text-silver/80 text-sm leading-relaxed">{v}</dd>
+                  </div>
+                ))}
+              </dl>
+            </div>
 
             {/* Gallery grid */}
             {imgs.gallery.length > 0 && (

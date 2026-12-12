@@ -55,18 +55,18 @@ const SERVICES_ITEM_LIST = [
   { name: "Event Videography & Photography Dubai", url: "https://www.backyardstudioofficial.com/services/event-videography", description: "Full event coverage across all UAE emirates." },
   { name: "Wedding Photography & Videography Dubai", url: "https://www.backyardstudioofficial.com/services/wedding-photography", description: "Wedding photography and videography packages from AED 7,500." },
   { name: "DVCs Digital Video Commercials Dubai", url: "https://www.backyardstudioofficial.com/services/dvcs", description: "High-production DVCs from AED 8,000." },
-  { name: "Instagram Reels Production Dubai", url: "https://www.backyardstudioofficial.com/services/reels-production", description: "Algorithm-optimised Reels from AED 2,500." },
+  { name: "Instagram Reels Production Dubai", url: "https://www.backyardstudioofficial.com/services/reels", description: "Algorithm-optimised Reels from AED 2,500." },
   { name: "TikTok Content Creation Dubai", url: "https://www.backyardstudioofficial.com/services/social-media-content", description: "Monthly TikTok content packages for UAE brands." },
   { name: "Corporate Films Dubai", url: "https://www.backyardstudioofficial.com/services/corporate-films", description: "Brand films from AED 15,000." },
-  { name: "Real Estate Photography & Videography Dubai", url: "https://www.backyardstudioofficial.com/services/real-estate", description: "Property content from AED 1,500." },
-  { name: "Product Photography Dubai", url: "https://www.backyardstudioofficial.com/services/product-shoots", description: "E-commerce product photography from AED 1,500." },
+  { name: "Real Estate Photography & Videography Dubai", url: "https://www.backyardstudioofficial.com/services/real-estate", description: "Property content from AED 2,000." },
+  { name: "Product Photography Dubai", url: "https://www.backyardstudioofficial.com/services/product-shoots", description: "E-commerce product photography from AED 1,800." },
   { name: "Hotel Photography Dubai", url: "https://www.backyardstudioofficial.com/services/hotel-photography", description: "Full hotel photography packages for UAE properties." },
   { name: "Automotive Video Production Dubai", url: "https://www.backyardstudioofficial.com/services/automotive", description: "Car commercials and automotive content in UAE." },
   { name: "Corporate Photography & Videography Dubai", url: "https://www.backyardstudioofficial.com/services/corporate-videography", description: "Executive headshots and company photography." },
   { name: "Food Photography Dubai", url: "https://www.backyardstudioofficial.com/services/food", description: "Restaurant and F&B photography from AED 2,500." },
   { name: "Fashion Photography Dubai", url: "https://www.backyardstudioofficial.com/services/fashion-shoots", description: "Editorial and lookbook shoots in UAE." },
   { name: "Testimonial Videos Dubai", url: "https://www.backyardstudioofficial.com/services/testimonial-videos", description: "Client testimonial video production UAE." },
-  { name: "Podcast Videography Dubai", url: "https://www.backyardstudioofficial.com/services/podcast", description: "Multi-camera video podcast production from AED 1,800." },
+  { name: "Podcast Production Dubai", url: "https://www.backyardstudioofficial.com/services/podcast", description: "Multi-camera video podcast production from AED 4,000." },
 ];
 
 const SERVICES = [
@@ -107,7 +107,6 @@ const SERVICES = [
   { icon: Car,          slug: "car-commercials",         label: "Car Commercials",                        desc: "Cinematic automotive brand campaigns, luxury car shoots, and dynamic on-road commercial production." },
   { icon: Megaphone,    slug: "ads-shooting",            label: "Ads Shooting",                           desc: "Meta, TikTok, YouTube, OOH and broadcast ad production for high-performing UAE campaigns." },
   // Content & Social
-  { icon: Play,         slug: "reels-production",        label: "Reels Production",                       desc: "TikTok videos, short-form content, and influencer campaign shoots for UAE brands and creators." },
   { icon: Video,        slug: "reels",                   label: "Reels & Short Films",                    desc: "Algorithm-optimised short-form content for Instagram, TikTok and YouTube Shorts." },
   { icon: Smartphone,   slug: "social-media-content",   label: "TikTok & Instagram Content",             desc: "Monthly content packages, strategy, and production for UAE brands and creators." },
   { icon: Mic,          slug: "podcast",                 label: "Podcast Videography",                    desc: "Multi-camera studio podcast production with broadcast audio and social clip cutting." },
@@ -134,7 +133,7 @@ const CATEGORIES = [
   },
   {
     label: "Content & Social Media",
-    slugs: ["reels-production","reels","social-media-content","podcast","youtube-content"],
+    slugs: ["reels","social-media-content","podcast","youtube-content"],
   },
   {
     label: "Corporate & Brand",

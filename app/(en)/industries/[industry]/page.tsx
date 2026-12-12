@@ -142,7 +142,7 @@ const INDUSTRY_DATA: Record<string, {
       { label: "Editorial Photography", href: "/services/fashion-shoots", desc: "Magazine-quality editorial shoots for brand campaigns, press, and editorial placement." },
       { label: "Lookbook Photography", href: "/services/fashion-shoots", desc: "Seasonal and product lookbooks for e-commerce, retail, and wholesale presentations." },
       { label: "Campaign Video", href: "/services/dvcs", desc: "Fashion campaign films, brand videos, and seasonal hero content for digital and broadcast." },
-      { label: "Social Media Content", href: "/services/reels-production", desc: "Instagram Reels, TikTok, and YouTube content for fashion brand channels." },
+      { label: "Social Media Content", href: "/services/reels", desc: "Instagram Reels, TikTok, and YouTube content for fashion brand channels." },
       { label: "Kids Fashion Shoots", href: "/services/fashion-shoots", desc: "Family-friendly, compliant kids fashion photography for UAE brands and retailers." },
       { label: "Abaya & Modest Fashion", href: "/services/fashion-shoots", desc: "Culturally sensitive modest fashion photography for Gulf-market brands." },
     ],
@@ -182,7 +182,7 @@ const INDUSTRY_DATA: Record<string, {
       { label: "Menu Photography", href: "/services/food", desc: "Full menu shoots — all dishes styled, lit, and delivered print-ready and web-optimised." },
       { label: "Delivery App Content", href: "/services/food", desc: "Talabat, Deliveroo, and Noon Food optimised photography for maximum CTR on listings." },
       { label: "Restaurant Photography", href: "/services/food", desc: "Ambience, interior, exterior, and team photography for restaurant websites and marketing." },
-      { label: "Social Media Food Content", href: "/services/reels-production", desc: "Instagram Reels, TikTok recipe videos, and food content series for brand channels." },
+      { label: "Social Media Food Content", href: "/services/reels", desc: "Instagram Reels, TikTok recipe videos, and food content series for brand channels." },
       { label: "FMCG Product Photography", href: "/services/product-shoots", desc: "Packaged food product photography for retail listings, e-commerce, and brand campaigns." },
       { label: "F&B Brand Films", href: "/services/dvcs", desc: "Concept-to-screen brand films for restaurant launches and food brand campaigns." },
     ],
@@ -263,7 +263,7 @@ const INDUSTRY_DATA: Record<string, {
       { label: "Athlete Branding & Photography", href: "/services/photo-shoots", desc: "Athlete profile shoots, action photography, sponsorship content, and personal brand campaigns." },
       { label: "Highlight Reels & Match Films", href: "/services/event-video-editing", desc: "Same-day social highlights and full match/event films delivered within 24 hours." },
       { label: "Sponsor Activation Content", href: "/services/dvcs", desc: "Brand activation films, sponsor logo integration, and co-branded content for event sponsors." },
-      { label: "Social Media Sports Reels", href: "/services/reels-production", desc: "TikTok, Instagram Reels and YouTube Shorts — vertical-optimised sports content for fan engagement." },
+      { label: "Social Media Sports Reels", href: "/services/reels", desc: "TikTok, Instagram Reels and YouTube Shorts — vertical-optimised sports content for fan engagement." },
     ],
     results: [
       { stat: "48h", label: "Full event film delivery after shoot" },
@@ -322,7 +322,7 @@ const INDUSTRY_DATA: Record<string, {
       { label: "Car Commercial Production", href: "/services/car-commercials", desc: "Concept-led automotive campaign films from AED 25,000, with optional production elements itemised after the brief." },
       { label: "Automotive Photography & Video", href: "/services/automotive", desc: "Vehicle stills, interiors, walkarounds and compact video deliverables from AED 3,000." },
       { label: "DVC Production", href: "/services/dvcs", desc: "Digital-first advertising when the brief is a multi-format online campaign rather than a specialist car film." },
-      { label: "Social Media Car Content", href: "/services/reels-production", desc: "Vertical and short-form deliverables planned around an approved static or moving production method." },
+      { label: "Social Media Car Content", href: "/services/reels", desc: "Vertical and short-form deliverables planned around an approved static or moving production method." },
       { label: "Production Pricing", href: "/pricing", desc: "Compare Backyard's published starting prices before requesting an itemised automotive scope." },
     ],
     results: [
@@ -345,7 +345,7 @@ const INDUSTRY_DATA: Record<string, {
     specialisations: [
       { name: "Car Launch Planning", href: "/industries/automotive/car-launch", desc: "Plan reveal, launch-film, event and social deliverables around one approved campaign brief." },
       { name: "Dealership Content", href: "/industries/automotive/dealership", desc: "Define repeatable stock, showroom and marketing outputs for a dealership content programme." },
-      { name: "Automotive Social Reels", href: "/services/reels-production", desc: "Plan vertical automotive content with the vehicle, setting, movement and deliverables agreed in advance." },
+      { name: "Automotive Social Reels", href: "/services/reels", desc: "Plan vertical automotive content with the vehicle, setting, movement and deliverables agreed in advance." },
     ],
   },
 
@@ -366,7 +366,7 @@ const INDUSTRY_DATA: Record<string, {
       { label: "Patient Testimonial Films", href: "/services/testimonial-videos", desc: "Authentic patient journey and success stories — ethically produced with patient consent." },
       { label: "Medical Tourism Campaigns", href: "/services/dvcs", desc: "Destination healthcare content targeting international patients from GCC, India, and Europe." },
       { label: "Health Brand Films", href: "/services/corporate-brand-films", desc: "Hospital brand films, pharmaceutical campaigns, and health initiative videos." },
-      { label: "Social Media Health Content", href: "/services/reels-production", desc: "Instagram Reels, YouTube health education series, and LinkedIn doctor thought leadership." },
+      { label: "Social Media Health Content", href: "/services/reels", desc: "Instagram Reels, YouTube health education series, and LinkedIn doctor thought leadership." },
     ],
     results: [
       { stat: "50+", label: "Healthcare brands and clinics served" },
@@ -403,7 +403,7 @@ const INDUSTRY_DATA: Record<string, {
     services: [
       { label: "Product Demo Videos", href: "/services/dvcs", desc: "Screen recording, device mockup filming, and live demo videos for apps, platforms, and SaaS products." },
       { label: "Startup Brand Films", href: "/services/corporate-brand-films", desc: "Founder stories, team culture films, and company overview videos for startups and scaleups." },
-      { label: "App Launch Campaigns", href: "/services/reels-production", desc: "Social media campaign content for app launches — iOS, Android, and web platform launches." },
+      { label: "App Launch Campaigns", href: "/services/reels", desc: "Social media campaign content for app launches — iOS, Android, and web platform launches." },
       { label: "Investor Pitch Videos", href: "/services/corporate-brand-films", desc: "Professional pitch video production for VC fundraising rounds and investor presentations." },
       { label: "Tech Event Coverage", href: "/services/event-videography", desc: "GITEX, Step Conference, hackathons, and demo days — professional multi-camera coverage." },
       { label: "LinkedIn Tech Content", href: "/services/youtube-content", desc: "Thought leadership series, founder interviews, and LinkedIn video for tech executives and brands." },
@@ -451,7 +451,7 @@ const INDUSTRY_DATA: Record<string, {
       { label: "Artist Branding & Photography", href: "/services/photo-shoots", desc: "Press photography, album artwork, social media assets, and visual identity shoots." },
       { label: "Concert & Live Event Coverage", href: "/services/event-videography", desc: "Multi-camera concert coverage with same-day social highlights for artists and promoters." },
       { label: "EPK & Promo Videos", href: "/services/corporate-brand-films", desc: "Electronic press kit production, artist introduction films, and radio/TV promo content." },
-      { label: "Social Media Artist Content", href: "/services/reels-production", desc: "Instagram Reels, TikTok content, and YouTube Shorts optimised for music discovery algorithms." },
+      { label: "Social Media Artist Content", href: "/services/reels", desc: "Instagram Reels, TikTok content, and YouTube Shorts optimised for music discovery algorithms." },
       { label: "Lyric & Visualiser Videos", href: "/services/event-video-editing", desc: "Lyric videos, audio visualisers, and animated artist content for Spotify, Apple Music, and YouTube." },
     ],
     results: [
@@ -483,10 +483,10 @@ const INDUSTRY_DATA: Record<string, {
     solution: "We bring cinema-grade production quality to fitness content — treating every supplement campaign like a luxury brand film and every gym branding shoot like an editorial. The result is fitness content that stops thumbs, builds communities, and drives commercial outcomes.",
     services: [
       { label: "Gym Branding & Photography", href: "/services/photo-shoots", desc: "Full gym photography packages — equipment, facilities, atmosphere, and member lifestyle." },
-      { label: "Personal Trainer Content", href: "/services/reels-production", desc: "Personal brand content, promo videos, client testimonials, and social media packages for PTs." },
+      { label: "Personal Trainer Content", href: "/services/reels", desc: "Personal brand content, promo videos, client testimonials, and social media packages for PTs." },
       { label: "Supplement Brand Films", href: "/services/dvcs", desc: "Product photography, lifestyle campaigns, and brand films for supplement and nutrition brands." },
       { label: "Fitness Transformation Films", href: "/services/testimonial-videos", desc: "Client transformation story films that build brand credibility and drive conversions." },
-      { label: "Exercise & Tutorial Reels", href: "/services/reels-production", desc: "Instagram Reels, TikTok, and YouTube Shorts — workout demonstrations and exercise tutorials." },
+      { label: "Exercise & Tutorial Reels", href: "/services/reels", desc: "Instagram Reels, TikTok, and YouTube Shorts — workout demonstrations and exercise tutorials." },
       { label: "Fitness Event Coverage", href: "/services/event-videography", desc: "Spartan Race, CrossFit, powerlifting, and fitness expo coverage with same-day highlights." },
     ],
     results: [
@@ -520,7 +520,7 @@ const INDUSTRY_DATA: Record<string, {
       { label: "Product Photography", href: "/services/product-shoots", desc: "White background, styled, and lifestyle product photography for all e-commerce platforms." },
       { label: "Amazon UAE & Noon Content", href: "/services/product-shoots", desc: "Platform-optimised main images, A+ content, infographics, and lifestyle images for UAE marketplaces." },
       { label: "Lifestyle Product Photography", href: "/services/photo-shoots", desc: "On-model and environmental product photography for DTC brands and social media." },
-      { label: "Product Video & Reels", href: "/services/reels-production", desc: "Product reveal videos, unboxing reels, and social commerce content for Instagram and TikTok." },
+      { label: "Product Video & Reels", href: "/services/reels", desc: "Product reveal videos, unboxing reels, and social commerce content for Instagram and TikTok." },
       { label: "Meta & TikTok Ad Creative", href: "/services/ads-shooting", desc: "Paid social ad content — UGC-style, direct response, and brand creative for Meta and TikTok." },
       { label: "Seasonal Campaign Production", href: "/services/dvcs", desc: "Ramadan, Eid, National Day, Black Friday, and DSF campaign photography and video." },
     ],

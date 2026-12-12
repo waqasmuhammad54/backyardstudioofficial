@@ -320,7 +320,11 @@ export async function generateMetadata({ params }: { params: { city: string } })
     // against Google's ~60, so the emirate name — the one differentiating
     // word — was being truncated on the longest-named emirates. ", UAE" was
     // redundant next to an emirate name and went first.
-    title: `Video & Photo Production ${data.name}`,
+    // 13 Dec 2026: GSC queries for the emirate hubs are "video production
+    // company <emirate>" (Abu Dhabi: pos 42-46 on ~500 impressions/quarter),
+    // so the title now carries "Company". Dubai keeps the old wording because
+    // "Video Production Company Dubai" is the homepage's title and query.
+    title: params.city === "dubai" ? `Video & Photo Production ${data.name}` : `Video Production Company ${data.name}`,
     // Shortened 12 Oct 2026 from 210-228 chars, which Google truncated on all
     // seven. Then rewritten 13 Oct, because shortening it did not fix the real
     // problem: it was ONE template with `data.name` substituted, so all seven
@@ -384,7 +388,7 @@ export default function CityPage({ params }: { params: { city: string } }) {
             <span className="text-[#e8c547]">{data.name}</span>
           </div>
           <h1 className="font-display text-5xl md:text-6xl text-white">
-            VIDEO PRODUCTION IN {data.name.toUpperCase()}
+            {params.city === "dubai" ? "VIDEO PRODUCTION IN " : "VIDEO PRODUCTION COMPANY IN "}{data.name.toUpperCase()}
           </h1>
         </div>
       </section>

@@ -272,7 +272,6 @@ export default function HomePage() {
               <ul className="space-y-2">
                 {[
                   ["Instagram Reels Dubai", "/services/reels"],
-                  ["Reels Production Dubai", "/services/reels-production"],
                   ["Social Media Shoots Dubai", "/services/social-media-shoots"],
                   ["TikTok Content Dubai", "/services/social-media-content"],
                   ["Ads Production Dubai", "/services/ads-shooting"],

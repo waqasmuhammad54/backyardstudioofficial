@@ -106,7 +106,7 @@ const SUB_INDUSTRY_DATA: Record<string, Record<string, {
       solution: "Our cycling production team includes crew who ride competitively and understand race dynamics from the inside. We position cameras at the finish line, in the follow vehicle, at key technical sections, and at feed zones — all informed by knowledge of where the race's decisive moments are most likely to happen. Drone coverage adds the aerial perspective that shows the peloton's scale and the landscape context that makes UAE cycling content distinctive.",
       services: [
         { label: "Race Day Coverage", href: "/services/event-videography", desc: "Multi-camera race coverage with follow vehicles, finish line positions, and drone aerials." },
-        { label: "Social Highlight Reels", href: "/services/reels-production", desc: "Same-day social highlights for race Instagram and TikTok — delivered before riders leave the venue." },
+        { label: "Social Highlight Reels", href: "/services/reels", desc: "Same-day social highlights for race Instagram and TikTok — delivered before riders leave the venue." },
         { label: "Sponsor Activation Content", href: "/services/dvcs", desc: "Branded sponsor reels from race footage — logo visibility evidence and activation content." },
         { label: "Race Photography", href: "/services/photo-shoots", desc: "Action photography, finish line sequences, portrait sessions, and post-race social content." },
         { label: "Cycling Brand Films", href: "/services/corporate-brand-films", desc: "Brand content for cycling apparel, equipment, and nutrition brands — UAE-specific locations." },
@@ -155,7 +155,7 @@ const SUB_INDUSTRY_DATA: Record<string, Record<string, {
       services: [
         { label: "Finish Line Photography", href: "/services/photo-shoots", desc: "Professional finish line photography with participant tagging and same-day download access." },
         { label: "Race Video & Highlight Film", href: "/services/event-videography", desc: "Full race video coverage with highlight film for event brand channels and post-event marketing." },
-        { label: "Social Media Content", href: "/services/reels-production", desc: "Same-day highlight Reels, Instagram Stories, and TikTok content for event social channels." },
+        { label: "Social Media Content", href: "/services/reels", desc: "Same-day highlight Reels, Instagram Stories, and TikTok content for event social channels." },
         { label: "Sponsor Activation Content", href: "/services/dvcs", desc: "Branded content for event title sponsors and category sponsors — delivered within 48 hours." },
         { label: "Running Brand Campaigns", href: "/services/corporate-brand-films", desc: "Brand film and photography for running footwear, apparel, and nutrition brands — UAE locations." },
       ],
@@ -636,7 +636,7 @@ const SUB_INDUSTRY_DATA: Record<string, Record<string, {
       services: [
         { label: "Hero Launch Commercial", href: "/services/dvcs", desc: "Cinematic 60 to 90 second launch commercial for broadcast, YouTube, and digital media." },
         { label: "Launch Event Coverage", href: "/services/event-videography", desc: "Multi-camera event coverage, reveal moment photography, and same-day event highlights." },
-        { label: "Social Launch Campaign Content", href: "/services/reels-production", desc: "Teaser series, reveal reels, first-drive content, and post-launch social media assets." },
+        { label: "Social Launch Campaign Content", href: "/services/reels", desc: "Teaser series, reveal reels, first-drive content, and post-launch social media assets." },
         { label: "Press Photography Package", href: "/services/photo-shoots", desc: "High-resolution press photography for media distribution — delivered within 24 hours of reveal." },
         { label: "Dealer Demo Video", href: "/services/dvcs", desc: "A 3 to 5 minute dealer presentation video for showroom screens and sales team presentations." },
       ],
@@ -736,7 +736,7 @@ const SUB_INDUSTRY_DATA: Record<string, Record<string, {
       solution: "We develop SaaS content from a problem-first script framework — identifying the specific pain point the product solves, finding the most emotionally resonant way to show that problem on screen, and then revealing the product as the solution. Every demo video we produce starts with the problem, not the product.\n\nFor UAE market adaptation, we adapt the specific business contexts, faces, office environments, and cultural references to match the reality of doing business in Dubai — rather than showing generic Western corporate environments that feel imported.\n\nFor investor content, we work closely with founders to identify the narrative architecture that communicates the investment thesis — market size, problem acuity, solution differentiation, and team credibility — within a 90-second format that holds attention through a full viewing.",
       services: [
         { label: "Product Demo Videos", href: "/services/dvcs", desc: "60 to 90 second problem-first product demos for website, sales outreach, and investor presentations." },
-        { label: "App Launch Campaign Content", href: "/services/reels-production", desc: "App Store preview video, launch Reels, and social campaign content for iOS and Android launches." },
+        { label: "App Launch Campaign Content", href: "/services/reels", desc: "App Store preview video, launch Reels, and social campaign content for iOS and Android launches." },
         { label: "Customer Testimonial Videos", href: "/services/testimonial-videos", desc: "Authentic B2B customer success stories — filmed with UAE business clients using the product." },
         { label: "Investor Pitch Videos", href: "/services/corporate-brand-films", desc: "90-second company overview films for VC fundraising rounds and investor deck embedding." },
         { label: "SaaS Onboarding Content", href: "/services/youtube-content", desc: "Feature walkthrough videos, onboarding tutorials, and help centre video content." },
@@ -786,7 +786,7 @@ const SUB_INDUSTRY_DATA: Record<string, Record<string, {
         { label: "Booth Coverage & Daily Highlights", href: "/services/event-videography", desc: "Full booth coverage with same-day highlight videos delivered each evening of the event." },
         { label: "CEO & Spokesperson Interviews", href: "/services/corporate-videography", desc: "On-stand interview content with company leadership — produced for social, media, and internal use." },
         { label: "Product & Partnership Announcements", href: "/services/dvcs", desc: "Same-day announcement content delivered before press coverage cycle closes." },
-        { label: "Social Media Content — Live", href: "/services/reels-production", desc: "Live social content team producing Reels and Stories from the booth throughout each show day." },
+        { label: "Social Media Content — Live", href: "/services/reels", desc: "Live social content team producing Reels and Stories from the booth throughout each show day." },
         { label: "Event Recap Film", href: "/services/corporate-brand-films", desc: "3 to 5 minute GITEX recap film for year-round marketing and next-year sponsorship conversations." },
         { label: "Conference Session Coverage", href: "/services/event-videography", desc: "Speaker session video, panel coverage, and keynote documentation for conference content libraries." },
       ],
@@ -835,7 +835,7 @@ const SUB_INDUSTRY_DATA: Record<string, Record<string, {
         { label: "Founder & Team Content", href: "/services/corporate-videography", desc: "Founder interview series, team culture content, and LinkedIn thought leadership video." },
         { label: "Product Demo Video", href: "/services/dvcs", desc: "60 to 90 second problem-first product demo for website, sales outreach, and investor materials." },
         { label: "Brand Launch Film", href: "/services/corporate-brand-films", desc: "Company brand film for launch announcements, press coverage, and partner communications." },
-        { label: "App & Product Social Content", href: "/services/reels-production", desc: "Product launch Reels, TikTok content, and social campaign assets for product-led growth." },
+        { label: "App & Product Social Content", href: "/services/reels", desc: "Product launch Reels, TikTok content, and social campaign assets for product-led growth." },
         { label: "Office & Culture Photography", href: "/services/photo-shoots", desc: "Office environment photography, team portraits, and culture content for recruitment and press." },
       ],
       results: [
@@ -935,7 +935,7 @@ const SUB_INDUSTRY_DATA: Record<string, Record<string, {
         { label: "Patient Testimonial Videos", href: "/services/testimonial-videos", desc: "Authentic patient outcome stories — consent-managed, clinically accurate, and emotionally compelling." },
         { label: "Clinic Environment Photography", href: "/services/photo-shoots", desc: "Reception, operatory, and team photography that communicates quality and hygiene standards." },
         { label: "Treatment Explainer Videos", href: "/services/corporate-videography", desc: "Patient education videos explaining specific treatments — for website, waiting room, and social." },
-        { label: "Social Media Content Package", href: "/services/reels-production", desc: "Monthly social content for Instagram and TikTok — educational, reassurance-focused, and culturally appropriate." },
+        { label: "Social Media Content Package", href: "/services/reels", desc: "Monthly social content for Instagram and TikTok — educational, reassurance-focused, and culturally appropriate." },
         { label: "Before-and-After Photography", href: "/services/photo-shoots", desc: "Clinical before-and-after photography for cosmetic dentistry — consistent, accurate, and ethically managed." },
         { label: "Team & Brand Photography", href: "/services/photo-shoots", desc: "Dentist portraits, hygienist team photography, and specialist profile images for website and DHA listings." },
       ],
@@ -1085,7 +1085,7 @@ const SUB_INDUSTRY_DATA: Record<string, Record<string, {
       solution: "We develop company profile scripts from a competitive differentiation framework — identifying the specific claims the company can make that competitors cannot, the specific client outcomes that evidence capability, and the specific team expertise that builds personal trust. Every minute of a company profile video should be doing commercial work rather than filling screen time with generic corporate imagery.",
       services: [
         { label: "Full Company Profile Film", href: "/services/corporate-brand-films", desc: "3 to 5 minute corporate overview film for tender submissions, investor materials, and website." },
-        { label: "90-Second Social Cut", href: "/services/reels-production", desc: "Short-form social version cut from the company profile for LinkedIn and YouTube." },
+        { label: "90-Second Social Cut", href: "/services/reels", desc: "Short-form social version cut from the company profile for LinkedIn and YouTube." },
         { label: "Extended Presentation Version", href: "/services/corporate-brand-films", desc: "8 to 10 minute extended company overview for trade show screens and board presentations." },
         { label: "Arabic-Language Version", href: "/services/corporate-videography", desc: "Arabic narration and subtitle version for government procurement and GCC market outreach." },
         { label: "Team & Facility Photography", href: "/services/photo-shoots", desc: "Professional team portraits and office/facility photography produced alongside the video." },
@@ -1374,7 +1374,7 @@ const SUB_INDUSTRY_DATA: Record<string, Record<string, {
         { label: "Room & Suite Photography", href: "/services/photo-shoots", desc: "Professional room photography for OTAs, brand website, and marketing materials — all room categories." },
         { label: "Hotel Brand Film", href: "/services/corporate-brand-films", desc: "3 to 5 minute property film for website hero, brand channels, and trade presentations." },
         { label: "Restaurant & F&B Photography", href: "/services/photo-shoots", desc: "Menu photography, restaurant interior photography, and food social media content." },
-        { label: "Social Media Content Programme", href: "/services/reels-production", desc: "Monthly social content for hotel Instagram and TikTok — property features, offers, and seasonal content." },
+        { label: "Social Media Content Programme", href: "/services/reels", desc: "Monthly social content for hotel Instagram and TikTok — property features, offers, and seasonal content." },
         { label: "Hotel Opening Coverage", href: "/services/event-videography", desc: "Opening event coverage, pre-opening marketing content, and opening night same-day highlights." },
       ],
       results: [
@@ -1696,7 +1696,7 @@ const SUB_INDUSTRY_DATA: Record<string, Record<string, {
         { label: "Modest Lookbooks", href: "/services/fashion-shoots", desc: "Full-collection lookbooks for wholesale and retail, shot consistently across every piece." },
         { label: "E-commerce & Catalogue", href: "/services/product-shoots", desc: "On-model and flat e-commerce photography with embroidery and construction legible at thumbnail size." },
         { label: "Ramadan & Eid Campaigns", href: "/services/dvcs", desc: "Seasonal campaign photo and film, backward-planned from your launch date." },
-        { label: "Modest Fashion Reels", href: "/services/reels-production", desc: "Vertical movement-led content where the fabric does the work — the format this category performs best in." },
+        { label: "Modest Fashion Reels", href: "/services/reels", desc: "Vertical movement-led content where the fabric does the work — the format this category performs best in." },
         { label: "Female Crew Shoots", href: "/services/photo-shoots", desc: "Female photographer, assistant and stylist, with closed-set working where the brief calls for it." },
       ],
       results: [

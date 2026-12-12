@@ -41,7 +41,7 @@ const INDUSTRIES_FAQS = [
   },
   {
     question: "Can Backyard Studio produce content for real estate developers in UAE?",
-    answer: "Yes. Backyard Studio Official is a specialist real estate production company in Dubai. We handle property photography, walkthrough videos, off-plan launch films, developer brand campaigns, aerial drone coverage, and social media content for major UAE developers including Emaar, DAMAC, Aldar, and Sobha. Our real estate packages start from AED 1,500.",
+    answer: "Yes. Backyard Studio Official is a specialist real estate production company in Dubai. We handle property photography, walkthrough videos, off-plan launch films, developer brand campaigns, aerial drone coverage, and social media content for major UAE developers including Emaar, DAMAC, Aldar, and Sobha. Our real estate packages start from AED 2,000.",
   },
   {
     question: "Does Backyard Studio produce healthcare and medical content in Dubai?",

@@ -41,7 +41,7 @@ export const COVERAGE_SERVICES: CoverageService[] = [
   { name: "Social Media Content Creation", href: "/services/social-media-content", description: "Planned content days and monthly asset systems for Instagram, TikTok, LinkedIn and YouTube.", group: "Social content" },
   { name: "Social Media Photo & Video Shoots", href: "/services/social-media-shoots", description: "Combined photography and video sessions that create platform-ready assets in one production day.", group: "Social content" },
   { name: "Instagram Reels & Short Films", href: "/services/reels", description: "Vertical short-form films planned for strong openings, clear messages and platform-safe delivery.", group: "Social content" },
-  { name: "Reels Production", href: "/services/reels-production", description: "Repeatable Reels, TikTok and Shorts production for brands, creators and campaign teams.", group: "Social content" },
+  { name: "Reels Production", href: "/services/reels", description: "Repeatable Reels, TikTok and Shorts production for brands, creators and campaign teams.", group: "Social content" },
   { name: "Travel & Lifestyle Campaigns", href: "/services/travel-lifestyle", description: "Destination, tourism, wellness and experience-led content for hospitality and lifestyle brands.", group: "Social content" },
 
   { name: "Product Photography & Video", href: "/services/product-shoots", description: "E-commerce images, campaign stills, demonstrations, detail films and product reveal videos.", group: "Commercial photography" },

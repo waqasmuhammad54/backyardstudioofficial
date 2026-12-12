@@ -22,7 +22,7 @@ const SERVICES = [
   "event-videography", "food", "product-shoots",
   "fashion-shoots", "travel-lifestyle", "tv-commercials",
   "car-commercials", "corporate-brand-films", "documentary",
-  "hotel-photography", "reels-production", "brand-events",
+  "hotel-photography", "brand-events",
   "pre-post-production",
   // Live production — added Aug 2026 with the live match coverage service.
   "live-streaming",
