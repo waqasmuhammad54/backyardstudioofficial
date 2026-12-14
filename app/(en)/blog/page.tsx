@@ -75,7 +75,7 @@ export default function BlogPage() {
 
       <section className="section-pad bg-[#0a0a0a]">
         <div className="container-xl">
-          <Link
+          <Link prefetch={false}
             href={`/blog/${featured.slug}`}
             className="group grid md:grid-cols-2 gap-8 mb-14 pb-14 border-b border-[#2a2a2a]"
           >
@@ -126,7 +126,7 @@ export default function BlogPage() {
 
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
             {rest.map((post) => (
-              <Link key={post.slug} href={`/blog/${post.slug}`}
+              <Link prefetch={false} key={post.slug} href={`/blog/${post.slug}`}
                 className="group block border border-[#2a2a2a] rounded-sm overflow-hidden bg-[#1a1a1a] card-glow">
                 <div className="aspect-video relative overflow-hidden">
                   <Image src={post.image} alt={post.title} fill

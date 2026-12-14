@@ -70,6 +70,10 @@ const UAE_CITIES = [
   { slug: "umm-al-quwain",   label: "Umm Al Quwain" },
 ];
 
+// All published posts come from the committed inventory; publishing creates a new build.
+// Reject arbitrary slugs without generating an on-demand page.
+export const dynamicParams = false;
+
 export function generateStaticParams() {
   return getAllBlogPosts().map((post) => ({ slug: post.slug }));
 }
@@ -411,7 +415,7 @@ export default function BlogPostPage({ params }: { params: { slug: string } }) {
                   <p className="text-[#e8c547] text-xs tracking-[0.3em] uppercase font-semibold mb-4">RELATED ARTICLES</p>
                   <div className="space-y-4">
                     {related.map((rp) => (
-                      <Link key={rp.slug} href={`/blog/${rp.slug}`} className="group block">
+                      <Link prefetch={false} key={rp.slug} href={`/blog/${rp.slug}`} className="group block">
                         <div className="aspect-video relative rounded-sm overflow-hidden mb-2">
                           <Image src={rp.image} alt={rp.title} fill
                             className="object-cover group-hover:scale-105 transition-transform duration-500"

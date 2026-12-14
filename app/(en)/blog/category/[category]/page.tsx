@@ -11,6 +11,9 @@ interface Props {
   params: { category: string };
 }
 
+// Categories are a closed, build-time inventory. Unknown slugs must not invoke compute.
+export const dynamicParams = false;
+
 export function generateStaticParams() {
   return CATEGORY_SLUGS.map((category) => ({ category }));
 }
@@ -127,7 +130,7 @@ export default function CategoryPage({ params }: Props) {
           ) : (
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
               {posts.map((post) => (
-                <Link
+                <Link prefetch={false}
                   key={post.slug}
                   href={`/blog/${post.slug}`}
                   className="group block bg-[#111] border border-[#1e1e1e] rounded-sm overflow-hidden hover:border-[#e8c547]/30 transition-colors"

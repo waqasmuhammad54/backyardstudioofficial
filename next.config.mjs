@@ -282,6 +282,19 @@ const nextConfig = {
       { source: "/blog/best-social-media-content-creators-dubai-2026", destination: "/blog/social-media-content-creator-dubai-2026", permanent: true },
       { source: "/blog/commercial-production-dubai-2026", destination: "/blog/tv-commercial-dubai-2026", permanent: true },
       { source: "/blog/drone-photography-dubai-2026", destination: "/blog/aerial-videography-dubai-2026", permanent: true },
+      // Edge redirects mirror fallbackFor() for the five consolidated emirates.
+      // Exact historic redirects above retain precedence. Keep the wedding
+      // exception before each wildcard and never swallow a live service page.
+      { source: "/locations/sharjah/wedding-photography", destination: "/services/wedding-photography-sharjah", permanent: true },
+      { source: "/locations/sharjah/:service", destination: "/locations/sharjah", permanent: true },
+      { source: "/locations/ajman/wedding-photography", destination: "/services/wedding-photography-ajman", permanent: true },
+      { source: "/locations/ajman/:service", destination: "/locations/ajman", permanent: true },
+      { source: "/locations/ras-al-khaimah/wedding-photography", destination: "/services/wedding-photography-ras-al-khaimah", permanent: true },
+      { source: "/locations/ras-al-khaimah/:service", destination: "/locations/ras-al-khaimah", permanent: true },
+      { source: "/locations/fujairah/wedding-photography", destination: "/services/wedding-photography-fujairah", permanent: true },
+      { source: "/locations/fujairah/:service", destination: "/locations/fujairah", permanent: true },
+      { source: "/locations/umm-al-quwain/wedding-photography", destination: "/services/wedding-photography-umm-al-quwain", permanent: true },
+      { source: "/locations/umm-al-quwain/:service", destination: "/locations/umm-al-quwain", permanent: true },
     ];
   },
 };
