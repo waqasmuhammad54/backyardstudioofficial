@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import AnswerSummary from "@/components/shared/AnswerSummary";
 import Image from "next/image";
 import Link from "next/link";
 import { ArrowLeft, Check, ArrowUpRight, MapPin } from "lucide-react";
@@ -92,6 +93,13 @@ export default function WeddingPhotographySharjahPage() {
           <p className="eyebrow mb-3">Female Crews Available · No Travel Fees · 48-Hour Delivery</p>
           <h1 className="font-display text-[clamp(2.2rem,6vw,5rem)] leading-none text-cream">WEDDING PHOTOGRAPHER SHARJAH</h1>
         </div>
+      </div>
+
+      <div className="container-xl pt-10">
+        <AnswerSummary
+          answer="Backyard Studio Official provides wedding photography and videography throughout Sharjah, with published combined packages starting at AED 7,500."
+          takeaways={["Female crews can be requested for privacy-sensitive bridal halls and celebrations.", "Coverage is scoped to the venue, ceremony schedule and approval rules.", "Crew, hours and final deliverables are confirmed before booking."]}
+        />
       </div>
 
       <section className="section-pad" style={{ background: "var(--black)" }}>

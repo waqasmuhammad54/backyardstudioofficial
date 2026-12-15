@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
+import AnswerSummary, { firstParagraph } from "@/components/shared/AnswerSummary";
 
 const SLUGS = [
   "event-video-editing","dvcs","reels","photo-shoots",
@@ -157,6 +158,15 @@ export default function ZhServicePage({ params }: { params: { slug: string } }) 
           <p style={{ fontFamily: "'Noto Sans SC', sans-serif", color: "rgba(212,175,55,0.8)", fontSize: "0.75rem", letterSpacing: "0.15em", marginBottom: "0.75rem", textTransform: "uppercase" }}>Backyard Studio Official</p>
           <h1 style={{ fontFamily: "'Noto Sans SC', sans-serif", fontSize: "clamp(2rem, 7vw, 5rem)", fontWeight: 900, color: "var(--cream)", lineHeight: 1.1 }}>{service.title}</h1>
         </div>
+      </div>
+
+      <div style={{ maxWidth: "1200px", margin: "0 auto", padding: "2.5rem 2rem 0" }}>
+        <AnswerSummary
+          answer={firstParagraph(service.description)}
+          takeaways={service.includes.slice(0, 4)}
+          label="简要回答"
+          heading="要点"
+        />
       </div>
 
       {/* Content */}

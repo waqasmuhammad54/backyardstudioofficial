@@ -10,6 +10,7 @@ import {
   getResourceGuide,
 } from "@/lib/growthResources";
 import { breadcrumbSchema, itemListSchema } from "@/lib/structuredData";
+import AnswerSummary from "@/components/shared/AnswerSummary";
 
 export function generateStaticParams() {
   return RESOURCE_GUIDES.map((guide) => ({ slug: guide.slug }));
@@ -110,10 +111,12 @@ export default function ResourceGuidePage({ params }: { params: { slug: string }
             <span className="inline-flex items-center gap-2"><Clock size={13} /> {guide.readingTime}</span>
             <span>By Backyard Studio Production Team</span>
           </div>
-          <div className="speakable p-7 md:p-9 border max-w-4xl" style={{ borderColor: "rgba(232,197,71,0.4)", background: "var(--black-2)" }}>
-            <p className="text-[0.65rem] tracking-[0.3em] uppercase font-semibold mb-3" style={{ color: "var(--gold)" }}>The short answer</p>
-            <p className="text-lg leading-relaxed" style={{ color: "var(--cream)" }}>{guide.summary}</p>
-          </div>
+          <AnswerSummary
+            answer={guide.summary}
+            takeaways={guide.sections.slice(0, 4).map((section) => section.title)}
+            heading="What this guide covers"
+            className="max-w-4xl"
+          />
           <p className="max-w-4xl mt-5 text-xs leading-relaxed" style={{ color: "var(--muted)" }}>{guide.scopeNote}</p>
 
           {guide.download && (

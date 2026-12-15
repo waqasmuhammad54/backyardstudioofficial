@@ -4,6 +4,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ArrowLeft, Calendar, MapPin, Tag } from "lucide-react";
 import { ALL_PROJECTS, getProjectBySlug, buildPortfolioProjectSchema } from "@/lib/portfolio-data";
+import AnswerSummary from "@/components/shared/AnswerSummary";
 
 const CATEGORY_GUIDANCE: Record<string, { heading: string; body: string[] }> = {
   Corporate: {
@@ -154,9 +155,15 @@ export default function ProjectPage({ params }: { params: { slug: string } }) {
         <div className="container-xl grid lg:grid-cols-3 gap-12">
           <div className="lg:col-span-2">
             <h1 className="font-display text-4xl md:text-5xl text-white mb-6">{project.title}</h1>
-            <p className="text-[#a0a0a0] leading-relaxed mb-4">
-              {project.description}
-            </p>
+            <AnswerSummary
+              answer={project.description}
+              takeaways={[
+                `Service: ${project.category}`,
+                `Location: ${project.location}, UAE`,
+                `Production year: ${project.year}`,
+              ]}
+              className="mb-4"
+            />
             {guidance && (
               <div className="mt-10 border-t border-[#2a2a2a] pt-8">
                 <h2 className="font-display text-2xl text-white mb-4">{guidance.heading}</h2>

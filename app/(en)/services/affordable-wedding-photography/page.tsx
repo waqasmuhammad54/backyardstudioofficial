@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import AnswerSummary from "@/components/shared/AnswerSummary";
 import Image from "next/image";
 import Link from "next/link";
 import { ArrowLeft, Check, ArrowUpRight } from "lucide-react";
@@ -99,6 +100,13 @@ export default function AffordableWeddingPhotographyPage() {
           <p className="eyebrow mb-3">AED 7,500 · Photo + Video · Current 2026 Scope</p>
           <h1 className="font-display text-[clamp(2.2rem,6vw,5rem)] leading-none text-cream">AFFORDABLE WEDDING PHOTOGRAPHY DUBAI</h1>
         </div>
+      </div>
+
+      <div className="container-xl pt-10">
+        <AnswerSummary
+          answer="Backyard Studio Official’s Essential wedding package combines one photographer and one videographer for three hours at AED 7,500."
+          takeaways={["Designed for intimate ceremonies, court weddings and nikahs.", "Photo and full-event video coverage are included in the published scope.", "The final booking confirms timings, venue access and exact deliverables."]}
+        />
       </div>
 
       <section className="section-pad" style={{ background: "var(--black)" }}>

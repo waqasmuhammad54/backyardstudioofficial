@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import AnswerSummary from "@/components/shared/AnswerSummary";
 import { alternatesFor } from "@/lib/hreflang";
 import Image from "next/image";
 import Link from "next/link";
@@ -144,6 +145,13 @@ export default function AboutPage() {
           </p>
         </div>
       </section>
+
+      <div className="container-xl pt-10">
+        <AnswerSummary
+          answer="Backyard Studio Official is a founder-led production company established in 2019, with UAE operations serving brands, artists and businesses across all seven emirates."
+          takeaways={["Fahad Iqbal Butt is Founder and CEO.", "Syed Mazhar Zaidi is Co-Founder and Creative Head.", "The team works across commercial, corporate, event, social and wedding production.", "The About page separates verified credentials from creative biography."]}
+        />
+      </div>
 
       {/* Founder story */}
       <section className="section-pad" style={{ background: "var(--black-2)" }}>

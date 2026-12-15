@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import AnswerSummary from "@/components/shared/AnswerSummary";
 import Image from "next/image";
 import Link from "next/link";
 import { ArrowLeft, Check, ArrowUpRight, MapPin } from "lucide-react";
@@ -134,6 +135,13 @@ export default function PreWeddingShootPage() {
           <p className="eyebrow mb-3">From AED 1,500 · Desert, Burj Khalifa &amp; Beach · 48-Hour Delivery</p>
           <h1 className="font-display text-[clamp(2.2rem,6.5vw,5.5rem)] leading-none text-cream">PRE-WEDDING PHOTOSHOOT DUBAI</h1>
         </div>
+      </div>
+
+      <div className="container-xl pt-10">
+        <AnswerSummary
+          answer="Pre-wedding photoshoots in Dubai start at AED 1,500, with a published AED 3,000 option covering multiple locations, photographs and a cinematic film."
+          takeaways={["Sessions are planned around light, access and travel time between locations.", "Desert, city and beach settings can be combined when the schedule allows.", "The exact gallery, film and delivery scope is confirmed before booking."]}
+        />
       </div>
 
       <section className="section-pad" style={{ background: "var(--black)" }}>

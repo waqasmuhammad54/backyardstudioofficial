@@ -3,6 +3,7 @@ import EmirateContext from "@/components/shared/EmirateContext";
 import Link from "next/link";
 import { notFound, permanentRedirect } from "next/navigation";
 import { stripBrandSuffix, withBrand } from "@/lib/seoTitle";
+import AnswerSummary from "@/components/shared/AnswerSummary";
 
 // ─── Data ────────────────────────────────────────────────────────────────────
 
@@ -1619,6 +1620,15 @@ export default function CityServicePage({
           <p className="text-[#a0a0a0] text-lg max-w-2xl">{data.subtitle}</p>
         </div>
       </section>
+
+      <div className="container-xl pt-10">
+        <AnswerSummary
+          answer={data.subtitle}
+          takeaways={data.highlights.slice(0, 4).map((highlight) => (
+            <span key={highlight.heading}><strong className="text-white">{highlight.heading}:</strong> {highlight.body}</span>
+          ))}
+        />
+      </div>
 
       {/* Body */}
       <section className="section-pad bg-[#0a0a0a]">

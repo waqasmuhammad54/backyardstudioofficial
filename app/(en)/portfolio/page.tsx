@@ -6,6 +6,7 @@ import Link from "next/link";
 import { Play, ArrowUpRight } from "lucide-react";
 import { PROJECTS_DELIVERED_DISPLAY } from "@/lib/brandStats";
 import VideoProofSection from "@/components/shared/VideoProofSection";
+import AnswerSummary from "@/components/shared/AnswerSummary";
 
 const CATS = ["All", "Events", "Creative", "Products", "Wedding", "Corporate"];
 
@@ -62,6 +63,13 @@ export default function PortfolioPage() {
             </Link>
           ))}
         </div>
+      </div>
+
+      <div className="container-xl pt-10">
+        <AnswerSummary
+          answer="The Backyard Studio portfolio presents published production work across corporate, event, product, creative and wedding briefs in the UAE."
+          takeaways={["Filter projects by production category.", "Open a project for its service, location, year and planning context.", "Industry collections group relevant work for easier comparison.", "Use the linked service and pricing pages to plan a similar brief."]}
+        />
       </div>
 
       {/* Sticky filter bar */}

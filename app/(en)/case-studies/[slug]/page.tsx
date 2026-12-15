@@ -4,6 +4,7 @@ import { notFound } from "next/navigation";
 import Image from "next/image";
 import Link from "next/link";
 import { CASE_STUDIES, getCaseStudy } from "@/lib/caseStudies";
+import AnswerSummary from "@/components/shared/AnswerSummary";
 
 interface Props {
   params: { slug: string };
@@ -119,6 +120,13 @@ export default function CaseStudyPage({ params }: Props) {
             {cs.headline}
           </h1>
         </div>
+      </div>
+
+      <div style={{ maxWidth: "900px", margin: "0 auto", padding: "2.5rem 2rem 0" }}>
+        <AnswerSummary
+          answer={`This case study documents ${cs.projectType.toLowerCase()} work delivered for ${cs.client} in the ${cs.industry.toLowerCase()} sector.`}
+          takeaways={cs.services.slice(0, 4).map((service) => `Service delivered: ${service}`)}
+        />
       </div>
 
       {/* Stats strip */}

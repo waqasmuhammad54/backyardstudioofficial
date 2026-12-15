@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import AnswerSummary from "@/components/shared/AnswerSummary";
 import Image from "next/image";
 import Link from "next/link";
 import { ArrowLeft, ArrowUpRight, MapPin } from "lucide-react";
@@ -94,6 +95,13 @@ export default function WeddingPhotographyUAQPage() {
           <p className="eyebrow mb-3">Intimate Beaches · Lagoon Shoots · No Travel Fees</p>
           <h1 className="font-display text-[clamp(2rem,5.5vw,4.5rem)] leading-none text-cream">WEDDING PHOTOGRAPHER UMM AL QUWAIN</h1>
         </div>
+      </div>
+
+      <div className="container-xl pt-10">
+        <AnswerSummary
+          answer="Backyard Studio Official provides wedding photography and videography across Umm Al Quwain, with published combined packages starting at AED 7,500."
+          takeaways={["Intimate beach and lagoon briefs are planned around access, weather and available light.", "Crew size and delivery scope are itemised in the written quote.", "Drone coverage is used only where the required permissions are confirmed."]}
+        />
       </div>
 
       <section className="section-pad" style={{ background: "var(--black)" }}>

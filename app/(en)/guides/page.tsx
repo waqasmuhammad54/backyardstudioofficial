@@ -3,6 +3,7 @@ import Link from "next/link";
 import { ArrowUpRight, BookOpen, Calculator, CheckSquare, FileText } from "lucide-react";
 import { BASE_URL, RESOURCE_GUIDES, RESOURCE_REVIEW_DATE } from "@/lib/growthResources";
 import { breadcrumbSchema, itemListSchema } from "@/lib/structuredData";
+import AnswerSummary from "@/components/shared/AnswerSummary";
 
 const PAGE_URL = `${BASE_URL}/guides`;
 const DESCRIPTION = "Practical Dubai production guides for filming permits, drone approvals, production briefs and corporate video ROI, reviewed against primary sources.";
@@ -61,9 +62,12 @@ export default function GuidesPage() {
         <h1 className="font-display leading-[0.95] mb-7" style={{ fontSize: "clamp(3rem,8vw,6.4rem)", color: "var(--cream)" }}>
           PRODUCTION GUIDES<br /><span className="gold-text">FOR DUBAI TEAMS</span>
         </h1>
-        <p className="speakable max-w-3xl text-lg leading-relaxed" style={{ color: "var(--silver)" }}>
-          Use these free resources to plan a compliant shoot, brief suppliers accurately and connect video spend to a measurable business result. Regulatory pages cite the responsible authorities; the brief and calculator are practical tools you can use with any production company.
-        </p>
+        <AnswerSummary
+          answer="Use these free resources to plan a compliant shoot, brief suppliers accurately and connect video spend to a measurable business result."
+          takeaways={["Dubai filming-permit planning guide.", "Dubai drone-filming checklist.", "Downloadable production-brief template.", "Corporate-video ROI planning guide and calculator."]}
+          heading="Available planning resources"
+          className="max-w-4xl"
+        />
       </section>
 
       <section className="border-y" style={{ borderColor: "var(--border)", background: "var(--black-2)" }}>

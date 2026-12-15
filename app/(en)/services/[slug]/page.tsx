@@ -1,5 +1,4 @@
 import type { Metadata } from "next";
-import type { ReactNode } from "react";
 import { alternatesFor } from "@/lib/hreflang";
 import Image from "next/image";
 import Link from "next/link";
@@ -7,6 +6,7 @@ import { notFound } from "next/navigation";
 import { ArrowLeft, Check, ArrowUpRight } from "lucide-react";
 import VimeoEmbed from "@/components/shared/VimeoEmbed";
 import VideoProofSection from "@/components/shared/VideoProofSection";
+import AnswerSummary, { firstParagraph } from "@/components/shared/AnswerSummary";
 import type { VIDEOS } from "@/lib/videos";
 import { breadcrumbSchema, faqSchema, servicePageSchema } from "@/lib/structuredData";
 import { stripBrandSuffix, withBrand } from "@/lib/seoTitle";
@@ -1100,6 +1100,19 @@ export default function ServicePage({ params }: { params: { slug: string } }) {
         </div>
       </div>
 
+      <div className="container-xl pt-10">
+        <AnswerSummary
+          answer={firstParagraph(service.description)}
+          takeaways={[
+            ...(SERVICE_PRICES[params.slug]
+              ? [<span key="price">Starts from AED {Number(SERVICE_PRICES[params.slug]).toLocaleString("en-US")}; the final quote is itemised by scope. <Link href="/pricing" className="link-gold">See published pricing</Link>.</span>]
+              : []),
+            ...service.includes.slice(0, 2),
+            "Available across all seven UAE emirates, subject to location access and any required permissions.",
+          ]}
+        />
+      </div>
+
       {/* Main content */}
       <section className="section-pad" style={{ background: "var(--black)" }}>
         <div className="container-xl grid lg:grid-cols-3 gap-16">
@@ -1109,30 +1122,6 @@ export default function ServicePage({ params }: { params: { slug: string } }) {
             {service.description.split("\n\n").map((para, i) => (
               <p key={i} className={`${i === 0 ? "text-cream/90 speakable" : "text-silver/70"} leading-relaxed text-base`}>{para}</p>
             ))}
-
-            {/* Key facts: short, self-contained statements that search engines and
-                AI answer engines can quote directly. Price comes from
-                SERVICE_PRICES, which mirrors /pricing. */}
-            <div className="mt-10 border" style={{ borderColor: "var(--border)", background: "var(--black-2)" }}>
-              <h2 className="font-display text-3xl text-cream px-6 pt-6 pb-4">KEY FACTS</h2>
-              <dl>
-                {([
-                  ["Service", service.title],
-                  ...(SERVICE_PRICES[params.slug]
-                    ? [["Starting price", <>From AED {Number(SERVICE_PRICES[params.slug]).toLocaleString("en-US")}. Final quotes are itemised by scope. <Link href="/pricing" className="link-gold">See published pricing</Link>.</>]]
-                    : []),
-                  ["Coverage", "All seven UAE emirates: Dubai, Abu Dhabi, Sharjah, Ajman, Ras Al Khaimah, Fujairah and Umm Al Quwain"],
-                  ["Quote turnaround", "Written, itemised quote within 2 hours of receiving a brief"],
-                  ["Typically included", service.includes.slice(0, 4).join("; ")],
-                  ["Provider", "Backyard Studio Official, a Dubai-based video and photography production studio"],
-                ] as [string, ReactNode][]).map(([k, v]) => (
-                  <div key={k} className="grid sm:grid-cols-3 gap-1 sm:gap-4 px-6 py-4 border-t" style={{ borderColor: "var(--border)" }}>
-                    <dt className="text-[0.65rem] tracking-widest uppercase pt-0.5" style={{ color: "var(--gold)" }}>{k}</dt>
-                    <dd className="sm:col-span-2 text-silver/80 text-sm leading-relaxed">{v}</dd>
-                  </div>
-                ))}
-              </dl>
-            </div>
 
             {/* Gallery grid */}
             {imgs.gallery.length > 0 && (

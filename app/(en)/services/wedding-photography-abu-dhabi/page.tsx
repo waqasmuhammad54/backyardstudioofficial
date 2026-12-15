@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import AnswerSummary from "@/components/shared/AnswerSummary";
 import Image from "next/image";
 import Link from "next/link";
 import { ArrowLeft, Check, ArrowUpRight, MapPin } from "lucide-react";
@@ -129,6 +130,13 @@ export default function WeddingPhotographyAbuDhabiPage() {
           <p className="eyebrow mb-3">No Travel Fees · Emirates Palace to Yas Island · 48-Hour Delivery</p>
           <h1 className="font-display text-[clamp(2.2rem,6vw,5rem)] leading-none text-cream">WEDDING PHOTOGRAPHER ABU DHABI</h1>
         </div>
+      </div>
+
+      <div className="container-xl pt-10">
+        <AnswerSummary
+          answer="Backyard Studio Official covers wedding photography and videography throughout Abu Dhabi, with published combined packages starting at AED 7,500."
+          takeaways={["Coverage is planned for the confirmed venue, schedule and ceremony format.", "Photography-only and multi-crew photo-and-video scopes are available.", "Any property access and aerial-filming requirements are checked before the date is locked."]}
+        />
       </div>
 
       <section className="section-pad" style={{ background: "var(--black)" }}>

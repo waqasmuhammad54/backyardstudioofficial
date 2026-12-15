@@ -21,7 +21,10 @@ const automotiveIndustryEnd = industry.indexOf('  "healthcare": {', automotiveIn
 const automotiveIndustry = industry.slice(automotiveIndustryStart, automotiveIndustryEnd);
 
 expect("automotive photography schema price must match /pricing at AED 3,000", service.includes('"automotive": "3000"'));
-expect("car-commercial owner must answer the production-studio intent", carService.includes('title: "Car Commercial Production Studio Dubai & UAE"'));
+expect(
+  "car-commercial owner must answer the automotive brand-film production intent",
+  carService.includes('title: "Car Commercial & Automotive Brand Film Production Dubai"'),
+);
 expect("car-commercial owner must retain the published AED 25,000 start", carService.includes("starts from AED 25,000"));
 expect("car-commercial owner must explain that optional production elements are itemised", carService.toLowerCase().includes("not automatically"));
 expect("car-commercial owner must not claim owned drive-in studio facilities", carService.includes("not a claim that every brief is filmed in an owned drive-in soundstage"));

@@ -6,6 +6,7 @@ import { notFound } from "next/navigation";
 import { breadcrumbSchema, faqSchema } from "@/lib/structuredData";
 import VideoProofSection from "@/components/shared/VideoProofSection";
 import type { VIDEOS } from "@/lib/videos";
+import AnswerSummary from "@/components/shared/AnswerSummary";
 
 /* ─── Industry Data ─────────────────────────────────────────────────── */
 
@@ -693,6 +694,15 @@ export default function IndustryPage({ params }: { params: { industry: string } 
           </div>
         </div>
       </section>
+
+      <div className="container-xl pt-10">
+        <AnswerSummary
+          answer={data.intro}
+          takeaways={data.services.slice(0, 4).map((service) => (
+            <span key={service.label}><strong style={{ color: "var(--cream)" }}>{service.label}:</strong> {service.desc}</span>
+          ))}
+        />
+      </div>
 
       {/* ── INTRO + CHALLENGE / SOLUTION ── */}
       <section className="section-pad" style={{ background: "var(--black)" }}>

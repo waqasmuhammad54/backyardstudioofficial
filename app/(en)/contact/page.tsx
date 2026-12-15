@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { alternatesFor } from "@/lib/hreflang";
 import ContactSection from "@/components/home/ContactSection";
 import { faqSchema, breadcrumbSchema } from "@/lib/structuredData";
+import AnswerSummary from "@/components/shared/AnswerSummary";
 
 export const metadata: Metadata = {
   title: { absolute: "Contact Backyard Studio | Free Quote Dubai" },
@@ -59,6 +60,13 @@ export default function ContactPage() {
         <p className="text-[#a0a0a0] mt-4 max-w-md mx-auto text-sm">
           Send us your brief and we&apos;ll respond within 2 hours. Let&apos;s make something cinematic.
         </p>
+      </div>
+
+      <div className="container-xl pt-10">
+        <AnswerSummary
+          answer="Send Backyard Studio your production brief by form, email or WhatsApp for an itemised response covering crew, locations, timing and deliverables."
+          takeaways={["Include the objective, target audience and intended platforms.", "Share dates, locations, references and required formats.", "Mention any permit, privacy or access constraints already known.", "Production is available across all seven UAE emirates."]}
+        />
       </div>
 
       <ContactSection />

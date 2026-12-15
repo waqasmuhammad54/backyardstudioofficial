@@ -1,10 +1,10 @@
 import { MetadataRoute } from "next";
 import { CATEGORY_SLUGS } from "@/lib/blogPosts";
 import { getAllBlogPosts } from "@/lib/blogInventory";
-import { INDUSTRY_SUB_PAGES, INDUSTRY_SUB_PAGE_LAST_MODIFIED } from "@/lib/industrySubPages";
+import { INDUSTRY_SUB_PAGES } from "@/lib/industrySubPages";
 import { CASE_STUDIES } from "@/lib/caseStudies";
 import { ALL_PROJECTS } from "@/lib/portfolio-data";
-import { PORTFOLIO_COLLECTIONS, RESOURCE_GUIDES, RESOURCE_REVIEW_DATE } from "@/lib/growthResources";
+import { PORTFOLIO_COLLECTIONS, RESOURCE_GUIDES } from "@/lib/growthResources";
 import { INTERNATIONAL_BLOG_POSTS } from "@/lib/internationalBlogPosts";
 
 const BASE = "https://www.backyardstudioofficial.com";
@@ -43,30 +43,40 @@ const INDUSTRIES = [
   "fitness-wellness", "ecommerce-retail", "education",
 ];
 
+const LOCALIZED_SERVICE_SLUGS = [
+  "event-video-editing", "dvcs", "reels", "photo-shoots",
+  "social-media-content", "testimonial-videos", "ads-shooting", "aerial-drone", "corporate-films",
+  "social-media-shoots", "automotive", "real-estate", "corporate-videography", "podcast",
+  "youtube-content", "event-videography", "food", "product-shoots", "fashion-shoots",
+  "travel-lifestyle", "tv-commercials", "car-commercials", "corporate-brand-films", "documentary",
+  "hotel-photography", "brand-events", "pre-post-production",
+];
+
 export default function sitemap(): MetadataRoute.Sitemap {
   // Keep lastmod meaningful: change this only after a material content or
   // structured-data release, never simply because the application rebuilt.
   const now = new Date("2026-10-09T00:00:00+04:00");
+  const summaryReleaseDate = new Date("2026-12-16T00:00:00+04:00");
 
   const core: MetadataRoute.Sitemap = [
-    { url: BASE,                       lastModified: now, changeFrequency: "weekly",  priority: 1.0 },
-    { url: BASE + "/services",         lastModified: now, changeFrequency: "monthly", priority: 0.9 },
-    { url: BASE + "/portfolio",        lastModified: now, changeFrequency: "weekly",  priority: 0.9 },
-    { url: BASE + "/pricing",          lastModified: now, changeFrequency: "monthly", priority: 0.9 },
-    { url: BASE + "/industries",       lastModified: now, changeFrequency: "monthly", priority: 0.85 },
-    { url: BASE + "/about",            lastModified: now, changeFrequency: "monthly", priority: 0.8 },
-    { url: BASE + "/contact",          lastModified: now, changeFrequency: "monthly", priority: 0.8 },
-    { url: BASE + "/testimonials",     lastModified: now, changeFrequency: "monthly", priority: 0.7 },
-    { url: BASE + "/blog",             lastModified: now, changeFrequency: "weekly",  priority: 0.8 },
-    { url: BASE + "/locations",        lastModified: now, changeFrequency: "monthly", priority: 0.8 },
-    { url: BASE + "/wedding-packages", lastModified: now, changeFrequency: "monthly", priority: 0.9 },
-    { url: BASE + "/weddings",         lastModified: now, changeFrequency: "weekly",  priority: 0.9 },
-    { url: BASE + "/case-studies",     lastModified: now, changeFrequency: "monthly", priority: 0.85 },
+    { url: BASE,                       lastModified: summaryReleaseDate, changeFrequency: "weekly",  priority: 1.0 },
+    { url: BASE + "/services",         lastModified: summaryReleaseDate, changeFrequency: "monthly", priority: 0.9 },
+    { url: BASE + "/portfolio",        lastModified: summaryReleaseDate, changeFrequency: "weekly",  priority: 0.9 },
+    { url: BASE + "/pricing",          lastModified: summaryReleaseDate, changeFrequency: "monthly", priority: 0.9 },
+    { url: BASE + "/industries",       lastModified: summaryReleaseDate, changeFrequency: "monthly", priority: 0.85 },
+    { url: BASE + "/about",            lastModified: summaryReleaseDate, changeFrequency: "monthly", priority: 0.8 },
+    { url: BASE + "/contact",          lastModified: summaryReleaseDate, changeFrequency: "monthly", priority: 0.8 },
+    { url: BASE + "/testimonials",     lastModified: summaryReleaseDate, changeFrequency: "monthly", priority: 0.7 },
+    { url: BASE + "/blog",             lastModified: summaryReleaseDate, changeFrequency: "weekly",  priority: 0.8 },
+    { url: BASE + "/locations",        lastModified: summaryReleaseDate, changeFrequency: "monthly", priority: 0.8 },
+    { url: BASE + "/wedding-packages", lastModified: summaryReleaseDate, changeFrequency: "monthly", priority: 0.9 },
+    { url: BASE + "/weddings",         lastModified: summaryReleaseDate, changeFrequency: "weekly",  priority: 0.9 },
+    { url: BASE + "/case-studies",     lastModified: summaryReleaseDate, changeFrequency: "monthly", priority: 0.85 },
     { url: BASE + "/sitemap",          lastModified: now, changeFrequency: "monthly", priority: 0.5 },
     // Commercial-investigation intent — the buyer's-guide layer between
     // informational blog content and the transactional service/pricing pages.
-    { url: BASE + "/how-to-choose-a-production-company-in-dubai", lastModified: now, changeFrequency: "monthly", priority: 0.9 },
-    { url: BASE + "/uae-video-production-cost-report-2026",       lastModified: now, changeFrequency: "monthly", priority: 0.9 },
+    { url: BASE + "/how-to-choose-a-production-company-in-dubai", lastModified: summaryReleaseDate, changeFrequency: "monthly", priority: 0.9 },
+    { url: BASE + "/uae-video-production-cost-report-2026",       lastModified: summaryReleaseDate, changeFrequency: "monthly", priority: 0.9 },
   ];
 
   // Sprint 12: Dubai location sub-pages (2026-06-22)
@@ -134,23 +144,21 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   const services: MetadataRoute.Sitemap = SERVICES.map((slug) => ({
     url: BASE + "/services/" + slug,
-    lastModified: now,
+    lastModified: summaryReleaseDate,
     changeFrequency: "monthly" as const,
     priority: 0.85,
   }));
 
   const locations: MetadataRoute.Sitemap = CITIES.map((city) => ({
     url: BASE + "/locations/" + city,
-    lastModified: city === "al-ain" ? new Date("2026-11-27T00:00:00+04:00") : now,
+    lastModified: summaryReleaseDate,
     changeFrequency: "monthly" as const,
     priority: 0.9,
   }));
 
   const industries: MetadataRoute.Sitemap = INDUSTRIES.map((industry) => ({
     url: BASE + "/industries/" + industry,
-    lastModified: ["hospitality", "food-beverage", "corporate", "sports"].includes(industry)
-      ? new Date("2026-11-16T00:00:00+04:00")
-      : now,
+    lastModified: summaryReleaseDate,
     changeFrequency: "monthly" as const,
     priority: 0.85,
   }));
@@ -162,9 +170,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   ).flatMap(([industry, slugs]) =>
     slugs.map((slug) => ({
       url: BASE + "/industries/" + industry + "/" + slug,
-      lastModified: INDUSTRY_SUB_PAGE_LAST_MODIFIED[`${industry}/${slug}`]
-        ? new Date(`${INDUSTRY_SUB_PAGE_LAST_MODIFIED[`${industry}/${slug}`]}T00:00:00+04:00`)
-        : now,
+      lastModified: summaryReleaseDate,
       changeFrequency: "monthly" as const,
       priority: 0.8,
     }))
@@ -177,14 +183,14 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   const blogPosts: MetadataRoute.Sitemap = allBlogPosts.map((post) => ({
     url: BASE + "/blog/" + post.slug,
-    lastModified: new Date(post.dateISO),
+    lastModified: summaryReleaseDate,
     changeFrequency: "monthly" as const,
     priority: 0.75,
   }));
 
   const blogCategories: MetadataRoute.Sitemap = CATEGORY_SLUGS.map((slug) => ({
     url: BASE + "/blog/category/" + slug,
-    lastModified: now,
+    lastModified: summaryReleaseDate,
     changeFrequency: "weekly" as const,
     priority: 0.8,
   }));
@@ -197,10 +203,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
   }));
 
   const caseStudies: MetadataRoute.Sitemap = [
-    { url: BASE + "/case-studies", lastModified: now, changeFrequency: "monthly" as const, priority: 0.85 },
+    { url: BASE + "/case-studies", lastModified: summaryReleaseDate, changeFrequency: "monthly" as const, priority: 0.85 },
     ...CASE_STUDIES.map((cs) => ({
       url: BASE + "/case-studies/" + cs.slug,
-      lastModified: new Date(cs.dateISO),
+      lastModified: summaryReleaseDate,
       changeFrequency: "monthly" as const,
       priority: 0.8,
     })),
@@ -208,7 +214,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   const portfolioProjects: MetadataRoute.Sitemap = ALL_PROJECTS.map((project) => ({
     url: BASE + "/portfolio/" + project.slug,
-    lastModified: now,
+    lastModified: summaryReleaseDate,
     changeFrequency: "monthly" as const,
     priority: 0.75,
   }));
@@ -216,7 +222,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   // Materially new planning resources and evidence-led portfolio collections.
   // Keep their release date separate from `now` so adding these URLs does not
   // falsely refresh the other 485 established pages.
-  const growthDate = new Date(`${RESOURCE_REVIEW_DATE}T00:00:00+04:00`);
+  const growthDate = summaryReleaseDate;
   const growthResources: MetadataRoute.Sitemap = [
     { url: BASE + "/guides", lastModified: growthDate, changeFrequency: "monthly", priority: 0.9 },
     ...RESOURCE_GUIDES.map((guide) => ({
@@ -388,8 +394,25 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const uaqSubPages: MetadataRoute.Sitemap = [
   ];
 
+  const localizedServices: MetadataRoute.Sitemap = ["ar", "ru", "zh"].flatMap((locale) =>
+    LOCALIZED_SERVICE_SLUGS.map((slug) => ({
+      url: `${BASE}/${locale}/services/${slug}`,
+      lastModified: summaryReleaseDate,
+      changeFrequency: "monthly" as const,
+      priority: 0.75,
+    })),
+  );
 
-  const entries = [...core, ...dubaiSubPages, ...abuDhabiSubPages, ...ajmanSubPages, ...rakSubPages, ...fujairSubPages, ...uaqSubPages, ...services, ...locations, ...industries, ...industrySubPages, ...portfolioProjects, ...growthResources, ...blogPosts, ...blogCategories, ...caseStudies, ...internationalBlogPosts, ...arCore, ...ruCore, ...zhCore];
+  const locationDetailPages = [
+    ...dubaiSubPages,
+    ...abuDhabiSubPages,
+    ...ajmanSubPages,
+    ...rakSubPages,
+    ...fujairSubPages,
+    ...uaqSubPages,
+  ].map((entry) => ({ ...entry, lastModified: summaryReleaseDate }));
+
+  const entries = [...core, ...locationDetailPages, ...services, ...locations, ...industries, ...industrySubPages, ...portfolioProjects, ...growthResources, ...blogPosts, ...blogCategories, ...caseStudies, ...internationalBlogPosts, ...localizedServices, ...arCore, ...ruCore, ...zhCore];
 
   return Array.from(
     new Map(

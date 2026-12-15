@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import AnswerSummary from "@/components/shared/AnswerSummary";
 import { alternatesFor } from "@/lib/hreflang";
 import Link from "next/link";
 import Image from "next/image";
@@ -78,6 +79,12 @@ export default function LocationsPage() {
         <p className="text-[#a0a0a0] mt-4 max-w-md mx-auto text-sm">
           We shoot across all 7 UAE emirates, including a dedicated Al Ain production hub.
         </p>
+      </div>
+      <div className="container-xl pt-10">
+        <AnswerSummary
+          answer="Backyard Studio Official plans video and photography shoots across all seven UAE emirates and Al Ain."
+          takeaways={["Dubai and Abu Dhabi have dedicated service-and-area planning pages.", "Each emirate page explains local locations and production considerations.", "Venue access and permit requirements are checked for the specific brief.", "The same core production services can be scoped nationwide."]}
+        />
       </div>
       <section className="section-pad bg-[#0a0a0a]">
         <div className="container-xl grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-5">

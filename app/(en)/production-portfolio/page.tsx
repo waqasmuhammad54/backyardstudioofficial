@@ -5,6 +5,7 @@ import { ArrowUpRight } from "lucide-react";
 import { ALL_PROJECTS } from "@/lib/portfolio-data";
 import { BASE_URL, PORTFOLIO_COLLECTIONS, RESOURCE_REVIEW_DATE } from "@/lib/growthResources";
 import { breadcrumbSchema, itemListSchema } from "@/lib/structuredData";
+import AnswerSummary from "@/components/shared/AnswerSummary";
 
 const PAGE_URL = `${BASE_URL}/production-portfolio`;
 const DESCRIPTION = "Curated Dubai production portfolios for corporate events, fashion, beauty, products, e-commerce and weddings, built only from published Backyard work.";
@@ -60,9 +61,12 @@ export default function ProductionPortfolioPage() {
         <h1 className="font-display leading-[0.95] mb-7" style={{ fontSize: "clamp(3rem,8vw,6.4rem)", color: "var(--cream)" }}>
           PRODUCTION PORTFOLIO<br /><span className="gold-text">BY INDUSTRY</span>
         </h1>
-        <p className="speakable max-w-3xl text-lg leading-relaxed" style={{ color: "var(--silver)" }}>
-          Browse work in the context of the job you are planning. Every collection below uses projects already published in Backyard Studio&apos;s main portfolio, then adds practical notes on what to inspect, what to brief and which deliverables to request.
-        </p>
+        <AnswerSummary
+          answer="Browse Backyard Studio work by industry, with practical notes on what to inspect, what to brief and which deliverables to request."
+          takeaways={PORTFOLIO_COLLECTIONS.map((collection) => collection.title)}
+          heading="Available collections"
+          className="max-w-4xl"
+        />
       </section>
 
       <section className="border-y" style={{ borderColor: "var(--border)", background: "var(--black-2)" }}>

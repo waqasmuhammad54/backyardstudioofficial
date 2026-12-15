@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import AnswerSummary from "@/components/shared/AnswerSummary";
 import Image from "next/image";
 import Link from "next/link";
 import { ArrowLeft, ArrowUpRight, MapPin } from "lucide-react";
@@ -92,6 +93,13 @@ export default function WeddingPhotographyAjmanPage() {
           <p className="eyebrow mb-3">Beach Resorts · Al Zorah Mangroves · No Travel Fees</p>
           <h1 className="font-display text-[clamp(2.2rem,6vw,5rem)] leading-none text-cream">WEDDING PHOTOGRAPHER AJMAN</h1>
         </div>
+      </div>
+
+      <div className="container-xl pt-10">
+        <AnswerSummary
+          answer="Backyard Studio Official provides wedding photography and videography across Ajman, with published combined packages starting at AED 7,500."
+          takeaways={["Beach, resort and private-venue briefs are scoped to the actual schedule and access rules.", "Female crew availability can be requested for privacy-sensitive celebrations.", "Deliverables and crew size are confirmed in the written quote."]}
+        />
       </div>
 
       <section className="section-pad" style={{ background: "var(--black)" }}>

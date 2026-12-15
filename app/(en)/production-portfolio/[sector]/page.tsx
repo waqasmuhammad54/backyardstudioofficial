@@ -11,6 +11,7 @@ import {
   getPortfolioCollection,
 } from "@/lib/growthResources";
 import { breadcrumbSchema, itemListSchema } from "@/lib/structuredData";
+import AnswerSummary from "@/components/shared/AnswerSummary";
 
 export function generateStaticParams() {
   return PORTFOLIO_COLLECTIONS.map((collection) => ({ sector: collection.slug }));
@@ -92,7 +93,12 @@ export default function ProductionPortfolioCollectionPage({ params }: { params: 
         <h1 className="font-display leading-[0.95] mb-7" style={{ fontSize: "clamp(3rem,8vw,5.8rem)", color: "var(--cream)" }}>
           {collection.title.toUpperCase()}
         </h1>
-        <p className="speakable max-w-4xl text-lg leading-relaxed" style={{ color: "var(--silver)" }}>{collection.summary}</p>
+        <AnswerSummary
+          answer={collection.summary}
+          takeaways={projects.slice(0, 4).map((project) => `${project.title} — ${project.category}, ${project.location}`)}
+          heading="Work in this collection"
+          className="max-w-4xl"
+        />
         <p className="max-w-4xl text-xs leading-relaxed mt-5" style={{ color: "var(--muted)" }}>{collection.honestNote}</p>
       </section>
 

@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import AnswerSummary from "@/components/shared/AnswerSummary";
 import Image from "next/image";
 import Link from "next/link";
 import { ArrowLeft, Check, ArrowUpRight } from "lucide-react";
@@ -164,6 +165,13 @@ export default function WeddingPhotographyPage() {
           <p className="eyebrow mb-3">Packages from AED 7,500 · All 7 Emirates · 48-Hour Delivery</p>
           <h1 className="font-display text-[clamp(2.5rem,7vw,6rem)] leading-none text-cream">WEDDING PHOTOGRAPHY DUBAI</h1>
         </div>
+      </div>
+
+      <div className="container-xl pt-10">
+        <AnswerSummary
+          answer="Backyard Studio Official provides coordinated wedding photography and videography across all seven UAE emirates, with combined packages starting at AED 7,500."
+          takeaways={["Crew, coverage hours and edited deliverables are listed before booking.", "The production plan is matched to the ceremony format, venue and privacy requirements.", "Venue access and any aerial permissions are confirmed for the chosen location."]}
+        />
       </div>
 
       <section className="section-pad" style={{ background: "var(--black)" }}>

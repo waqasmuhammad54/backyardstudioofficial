@@ -3,6 +3,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { Check, ArrowUpRight } from "lucide-react";
 import { breadcrumbSchema, faqSchema, itemListSchema } from "@/lib/structuredData";
+import AnswerSummary from "@/components/shared/AnswerSummary";
 
 const PAGE_URL = "https://www.backyardstudioofficial.com/wedding-packages";
 
@@ -191,6 +192,13 @@ export default function WeddingPackagesPage() {
           <p className="eyebrow mb-3">2026 Prices · Photo + Video in Every Package · No Travel Fees in UAE</p>
           <h1 className="font-display text-[clamp(2.2rem,6vw,5rem)] leading-none text-cream">WEDDING PHOTOSHOOT DUBAI — PACKAGES &amp; PRICES</h1>
         </div>
+      </div>
+
+      <div className="container-xl pt-10">
+        <AnswerSummary
+          answer="Current Dubai wedding photography and videography packages start at AED 7,500 and list the crew, coverage, edits and delivery terms included in each tier."
+          takeaways={["Compare packages by crew and coverage hours, not price alone.", "Photography and video deliverables vary by tier.", "Albums, aerial work and same-day edits appear only where listed.", "The final itemised proposal confirms the venue, date and exact scope."]}
+        />
       </div>
 
       <section className="section-pad" style={{ background: "var(--black)" }}>
