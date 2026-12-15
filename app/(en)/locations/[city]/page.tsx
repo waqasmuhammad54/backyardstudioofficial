@@ -7,6 +7,7 @@ import { MapPin, Camera, ArrowRight } from "lucide-react";
 import { breadcrumbSchema } from "@/lib/structuredData";
 import { EMIRATE_FACTS } from "@/lib/emirateFacts";
 import { COVERAGE_SERVICES, COVERAGE_SERVICE_GROUPS } from "@/lib/serviceCoverage";
+import AnswerSummary from "@/components/shared/AnswerSummary";
 
 const CITY_DATA: Record<string, {
   name: string;
@@ -392,6 +393,17 @@ export default function CityPage({ params }: { params: { city: string } }) {
           </h1>
         </div>
       </section>
+
+      <div className="container-xl pt-10">
+        <AnswerSummary
+          answer={`Backyard Studio plans video and photography production across ${data.name}, with each brief scoped to its locations, access, crew, deliverables and approval route.`}
+          takeaways={[
+            `Coverage includes ${data.areas.slice(0, 4).join(", ")}${data.areas.length > 4 ? " and surrounding areas" : ""}.`,
+            "Location access and commercial-filming permissions are confirmed before the production date is locked.",
+            "Aerial filming is quoted only after the relevant property and aviation requirements are checked.",
+          ]}
+        />
+      </div>
 
       <section className="section-pad bg-[#0a0a0a]">
         <div className="container-xl grid lg:grid-cols-3 gap-12">

@@ -3,6 +3,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { ArrowUpRight, Camera, Film, Star, MapPin, BookOpen, Globe } from "lucide-react";
 import { breadcrumbSchema, faqSchema, itemListSchema } from "@/lib/structuredData";
+import AnswerSummary from "@/components/shared/AnswerSummary";
 
 const PAGE_URL = "https://www.backyardstudioofficial.com/weddings";
 
@@ -128,6 +129,13 @@ export default function WeddingsHubPage() {
           <p className="eyebrow mb-3">Photography · Films · Packages · Guides — All 7 Emirates</p>
           <h1 className="font-display text-[clamp(2.5rem,7vw,6rem)] leading-none text-cream">WEDDINGS</h1>
         </div>
+      </div>
+
+      <div className="container-xl pt-10">
+        <AnswerSummary
+          answer="Backyard Studio provides wedding photography, videography, pre-wedding shoots and current packages across all seven UAE emirates."
+          takeaways={["Combined wedding photo-and-video packages start at AED 7,500.", "Choose the service page that matches the ceremony or shoot format.", "Crew, coverage hours, edits and delivery are confirmed before booking.", "Venue access, privacy requirements and aerial permissions are planned for the actual event."]}
+        />
       </div>
 
       <section className="section-pad" style={{ background: "var(--black)" }}>

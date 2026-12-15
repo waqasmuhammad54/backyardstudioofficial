@@ -3,6 +3,7 @@ import { alternatesFor } from "@/lib/hreflang";
 import Link from "next/link";
 import { Check, ArrowRight, Phone } from "lucide-react";
 import { faqSchema, breadcrumbSchema } from "@/lib/structuredData";
+import AnswerSummary from "@/components/shared/AnswerSummary";
 
 export const metadata: Metadata = {
   // CTR rebuild (Aug 2026). GSC: this page held position 10.9 on 1,435
@@ -398,6 +399,13 @@ export default function PricingPage() {
           <a href="https://wa.me/971585882685" target="_blank" rel="noreferrer" className="btn-gold">WhatsApp for Custom Quote</a>
           <Link href="/contact" className="btn-outline">Request a Quote</Link>
         </div>
+      </div>
+
+      <div className="container-xl pt-10">
+        <AnswerSummary
+          answer="Backyard Studio’s published UAE production prices start at AED 2,500 for social and Reels, AED 3,000 for events, AED 7,500 for combined wedding photo and video, and AED 15,000 for DVCs."
+          takeaways={["Prices are in AED and exclude applicable VAT.", "Each package lists the crew, coverage and deliverables included.", "Optional production elements are itemised when a brief requires them.", "The final scope is confirmed in a written quote before booking."]}
+        />
       </div>
 
       {/* Quick Nav */}

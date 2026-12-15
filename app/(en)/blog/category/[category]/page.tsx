@@ -4,6 +4,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { CATEGORY_SLUGS, CATEGORY_META, type CategorySlug, postDate, postExcerpt } from "@/lib/blogPosts";
 import { getAllPostsByCategory } from "@/lib/blogInventory";
+import AnswerSummary from "@/components/shared/AnswerSummary";
 
 const BASE = "https://www.backyardstudioofficial.com";
 
@@ -117,6 +118,14 @@ export default function CategoryPage({ params }: Props) {
             {meta.intro}
           </p>
         </div>
+      </div>
+
+      <div className="container-xl pt-10">
+        <AnswerSummary
+          answer={meta.intro}
+          takeaways={posts.slice(0, 4).map((post) => post.title)}
+          heading="Recent guides in this topic"
+        />
       </div>
 
       {/* Grid */}

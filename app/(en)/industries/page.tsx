@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import AnswerSummary from "@/components/shared/AnswerSummary";
 import Image from "next/image";
 import Link from "next/link";
 import { ArrowUpRight } from "lucide-react";
@@ -418,6 +419,13 @@ export default function IndustriesPage() {
           <p className="text-sm mt-4" style={{ color: "var(--muted)" }}>13 industries · 2,400+ projects · All 7 UAE emirates</p>
         </div>
       </section>
+
+      <div className="container-xl pt-10">
+        <AnswerSummary
+          answer="Backyard Studio Official adapts production planning, formats and deliverables to the commercial needs of each industry rather than applying one generic shoot plan."
+          takeaways={["Browse 13 industry hubs for sector-specific production guidance.", "Specialist pages connect common briefs to relevant services and formats.", "First-hand work is shown only where a matching published project is available.", "Every brief is quoted against its actual crew, locations and deliverables."]}
+        />
+      </div>
 
       {/* INDUSTRIES GRID */}
       <section className="section-pad border-t" style={{ background: "var(--black)", borderColor: "var(--border)" }}>

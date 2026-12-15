@@ -13,6 +13,7 @@ import ContactSection from "@/components/home/ContactSection";
 import ResourcesPreview from "@/components/home/ResourcesPreview";
 import Link from "next/link";
 import { faqSchema, itemListSchema, personSchema } from "@/lib/structuredData";
+import AnswerSummary from "@/components/shared/AnswerSummary";
 
 export const metadata: Metadata = {
   // SERP reverse-engineering, Aug 2026. Every organic winner for "video production
@@ -161,18 +162,15 @@ export default function HomePage() {
       {/* P3 — answer-first for "video production company in Dubai" (SSR HTML) */}
       <section className="py-14 border-b" style={{ background: "var(--black-2)", borderColor: "var(--border)" }} aria-label="Video production company in Dubai">
         <div className="container-xl max-w-4xl">
-          <p className="eyebrow mb-4">Video Production Company in Dubai</p>
-          <p className="text-cream text-lg md:text-xl leading-relaxed font-light speakable">
-            Backyard Studio Official is a video production company in Dubai producing commercial video, events, weddings, Reels, and photography across all seven UAE emirates — with published prices from AED 2,500 and quotes in about 2 hours.
-          </p>
-          <div className="mt-6 flex flex-wrap gap-x-5 gap-y-2 text-sm">
-            <Link href="/pricing" className="link-gold">Pricing →</Link>
-            <Link href="/uae-video-production-cost-report-2026#rate-bands" className="text-silver/70 hover:text-gold transition-colors">AED cost report →</Link>
-            <Link href="/services/reels" className="text-silver/70 hover:text-gold transition-colors">Reels →</Link>
-            <Link href="/services/wedding-photography" className="text-silver/70 hover:text-gold transition-colors">Weddings →</Link>
-            <Link href="/services/automotive" className="text-silver/70 hover:text-gold transition-colors">Automotive →</Link>
-            <Link href="/portfolio" className="text-silver/70 hover:text-gold transition-colors">Portfolio →</Link>
-          </div>
+          <AnswerSummary
+            answer="Backyard Studio Official is a Dubai production company creating commercial video, event coverage, wedding films, Reels and photography across all seven UAE emirates."
+            takeaways={[
+              <span key="pricing">Published packages start from AED 2,500. <Link href="/pricing" className="link-gold">Compare pricing</Link>.</span>,
+              <span key="services">Choose a <Link href="/services" className="link-gold">service</Link> for its scope and inclusions.</span>,
+              <span key="work">Review published <Link href="/portfolio" className="link-gold">portfolio work</Link> before briefing a similar production.</span>,
+              <span key="locations">Production is available across <Link href="/locations" className="link-gold">all seven UAE emirates</Link>.</span>,
+            ]}
+          />
         </div>
       </section>
 

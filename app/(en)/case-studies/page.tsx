@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import AnswerSummary from "@/components/shared/AnswerSummary";
 import Link from "next/link";
 import Image from "next/image";
 import { CASE_STUDIES } from "@/lib/caseStudies";
@@ -81,6 +82,13 @@ export default function CaseStudiesIndexPage() {
           Production work is only worth as much as what it delivers for the client. Here is what our work has actually done — property sales generated, followers grown, impressions earned, and brands repositioned.
         </p>
       </section>
+
+      <div style={{ maxWidth: "900px", margin: "0 auto", padding: "2.5rem 2rem 0" }}>
+        <AnswerSummary
+          answer="Backyard Studio case studies document selected client briefs, the production services delivered and the published project outcome."
+          takeaways={["Each case study identifies the client, sector and production type.", "Services delivered are listed before the project narrative.", "Related case studies and service pathways support comparison.", "Project claims should be read in the context stated on the individual page."]}
+        />
+      </div>
 
       {/* Stats bar */}
       <section style={{ background: "#0d0d0d", borderTop: "1px solid rgba(212,175,55,0.12)", borderBottom: "1px solid rgba(212,175,55,0.12)", padding: "2rem" }}>

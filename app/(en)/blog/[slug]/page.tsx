@@ -11,6 +11,7 @@ import {
   getRelatedBlogPosts,
 } from "@/lib/blogInventory";
 import { faqSchema, articleSchema, breadcrumbSchema } from "@/lib/structuredData";
+import AnswerSummary, { extractSectionHeadings } from "@/components/shared/AnswerSummary";
 
 const BASE = "https://www.backyardstudioofficial.com";
 
@@ -248,6 +249,14 @@ export default function BlogPostPage({ params }: { params: { slug: string } }) {
           </div>
         </div>
 
+        <div className="container-xl pt-10" style={{ maxWidth: "72rem" }}>
+          <AnswerSummary
+            answer={postExcerpt(post)}
+            takeaways={extractSectionHeadings(post.content)}
+            heading="What this guide covers"
+          />
+        </div>
+
         <div className="container-xl py-10" style={{ maxWidth: "72rem" }}>
           <Link href="/blog" className="inline-flex items-center gap-2 text-[#a0a0a0] hover:text-[#e8c547] transition-colors text-sm mb-8">
             <ArrowLeft size={16} /> Back to Blog
@@ -265,11 +274,6 @@ export default function BlogPostPage({ params }: { params: { slug: string } }) {
 
           <div className="flex flex-col lg:flex-row gap-12">
             <div className="flex-1 min-w-0">
-              <p className="text-[#c0c0c0] text-lg leading-relaxed mb-8 pl-5 italic"
-                style={{ borderLeft: "2px solid #e8c547" }}>
-                {postExcerpt(post)}
-              </p>
-
               <div className="prose-article" dangerouslySetInnerHTML={{ __html: post.content }} />
 
               <nav

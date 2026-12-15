@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import AnswerSummary from "@/components/shared/AnswerSummary";
 import { alternatesFor } from "@/lib/hreflang";
 import Image from "next/image";
 import Link from "next/link";
@@ -71,6 +72,13 @@ export default function BlogPage() {
           Expert insights on video production costs, UAE filming locations, wedding photography, social media strategy
           and brand storytelling from Dubai&apos;s leading production studio.
         </p>
+      </div>
+
+      <div className="container-xl pt-10">
+        <AnswerSummary
+          answer="The Backyard Studio journal publishes practical guidance on UAE production costs, filming locations, photography, video and content planning."
+          takeaways={["Use category pages to narrow the journal by production topic.", "Buyer guides link to relevant service, pricing and planning pages.", "Regulatory guidance distinguishes official sources from studio recommendations.", "Articles are written for UAE clients planning real production briefs."]}
+        />
       </div>
 
       <section className="section-pad bg-[#0a0a0a]">

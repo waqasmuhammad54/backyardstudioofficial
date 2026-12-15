@@ -3,6 +3,7 @@ import { alternatesFor } from "@/lib/hreflang";
 import Link from "next/link";
 import { Star, Quote } from "lucide-react";
 import { breadcrumbSchema } from "@/lib/structuredData";
+import AnswerSummary from "@/components/shared/AnswerSummary";
 
 export const metadata: Metadata = {
   title: { absolute: "Client Reviews | Backyard Studio Dubai" },
@@ -51,6 +52,13 @@ export default function TestimonialsPage() {
           {Array.from({ length: 5 }).map((_, i) => <Star key={i} size={20} fill="#e8c547" color="#e8c547" />)}
           <span className="text-[#a0a0a0] ml-2 text-sm">5.0 — 100+ reviews</span>
         </div>
+      </div>
+
+      <div className="container-xl pt-10">
+        <AnswerSummary
+          answer="This page collects published client feedback about Backyard Studio’s event, commercial, social-media, photography and video-production work."
+          takeaways={["Read the named review in its stated project context.", "Compare feedback with the relevant portfolio and service scope.", "Do not treat a testimonial as a guarantee of the same result for another brief.", "Use the contact page to request an itemised proposal for your project."]}
+        />
       </div>
 
       <section className="section-pad bg-[#0a0a0a]">

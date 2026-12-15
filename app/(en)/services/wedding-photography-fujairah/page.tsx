@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import AnswerSummary from "@/components/shared/AnswerSummary";
 import Image from "next/image";
 import Link from "next/link";
 import { ArrowLeft, ArrowUpRight, MapPin } from "lucide-react";
@@ -92,6 +93,13 @@ export default function WeddingPhotographyFujairahPage() {
           <p className="eyebrow mb-3">East Coast Beaches · Mountain Backdrops · No Travel Fees</p>
           <h1 className="font-display text-[clamp(2.2rem,6vw,5rem)] leading-none text-cream">WEDDING PHOTOGRAPHER FUJAIRAH</h1>
         </div>
+      </div>
+
+      <div className="container-xl pt-10">
+        <AnswerSummary
+          answer="Backyard Studio Official provides wedding photography and videography across Fujairah, with published combined packages starting at AED 7,500."
+          takeaways={["East-coast beach and mountain settings require location-specific timing and access planning.", "Crew size, coverage hours and deliverables are itemised before booking.", "Drone coverage is included only where the required permissions are confirmed."]}
+        />
       </div>
 
       <section className="section-pad" style={{ background: "var(--black)" }}>

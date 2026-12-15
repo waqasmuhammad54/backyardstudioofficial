@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import AnswerSummary from "@/components/shared/AnswerSummary";
 import Image from "next/image";
 import Link from "next/link";
 import { ArrowLeft, Check, ArrowUpRight, MapPin } from "lucide-react";
@@ -131,6 +132,13 @@ export default function FlyingDressPhotoshootPage() {
           <p className="eyebrow mb-3">Dress Included · From AED 1,499 · Desert, Beach &amp; Skyline</p>
           <h1 className="font-display text-[clamp(2.2rem,6.5vw,5.5rem)] leading-none text-cream">FLYING DRESS PHOTOSHOOT DUBAI</h1>
         </div>
+      </div>
+
+      <div className="container-xl pt-10">
+        <AnswerSummary
+          answer="Flying-dress photoshoot packages in Dubai start at AED 1,499 with the dress, posing direction and an edited gallery included."
+          takeaways={["Desert, beach and skyline settings are available.", "The published starter scope includes 50+ edited photographs.", "Drone coverage is available only where location and aviation permissions allow it."]}
+        />
       </div>
 
       <section className="section-pad" style={{ background: "var(--black)" }}>

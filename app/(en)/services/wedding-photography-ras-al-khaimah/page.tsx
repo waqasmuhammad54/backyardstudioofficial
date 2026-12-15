@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import AnswerSummary from "@/components/shared/AnswerSummary";
 import Image from "next/image";
 import Link from "next/link";
 import { ArrowLeft, ArrowUpRight, MapPin } from "lucide-react";
@@ -95,6 +96,13 @@ export default function WeddingPhotographyRAKPage() {
           <p className="eyebrow mb-3">Beach · Desert · Jebel Jais — No Travel Fees · 48-Hour Delivery</p>
           <h1 className="font-display text-[clamp(2rem,5.5vw,4.5rem)] leading-none text-cream">WEDDING PHOTOGRAPHER RAS AL KHAIMAH</h1>
         </div>
+      </div>
+
+      <div className="container-xl pt-10">
+        <AnswerSummary
+          answer="Backyard Studio Official provides wedding photography and videography across Ras Al Khaimah, with published combined packages starting at AED 7,500."
+          takeaways={["Beach, desert and mountain schedules are planned around travel time and available light.", "Venue access, crew and deliverables are confirmed in writing.", "Aerial coverage is subject to property and aviation permission for the shoot location."]}
+        />
       </div>
 
       <section className="section-pad" style={{ background: "var(--black)" }}>

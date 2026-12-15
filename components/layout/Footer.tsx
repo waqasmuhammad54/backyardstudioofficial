@@ -247,6 +247,15 @@ export default function Footer() {
                 info@backyardstudioofficial.com
               </a>
               <p className="text-xs" style={{ color: "var(--muted)" }}>Dubai, United Arab Emirates</p>
+              <a
+                href="https://maps.google.com/?cid=5027158334939770142"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="block text-xs transition-colors hover:text-[var(--gold)]"
+                style={{ color: "var(--muted)" }}
+              >
+                View Google Business Profile ↗
+              </a>
             </div>
 
             <h3 className="font-display text-sm tracking-[0.25em] mb-5" style={{ color: "var(--cream)" }}>UAE COVERAGE</h3>

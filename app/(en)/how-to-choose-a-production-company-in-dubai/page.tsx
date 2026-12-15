@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { Check, X, ArrowUpRight, AlertTriangle } from "lucide-react";
 import { breadcrumbSchema, faqSchema, itemListSchema } from "@/lib/structuredData";
+import AnswerSummary from "@/components/shared/AnswerSummary";
 
 const BASE = "https://www.backyardstudioofficial.com";
 const PAGE_URL = `${BASE}/how-to-choose-a-production-company-in-dubai`;
@@ -290,22 +291,11 @@ export default function HowToChoosePage() {
           <span className="block text-cream">IN DUBAI</span>
         </h1>
 
-        {/* Answer-first block — written to be lifted whole by AI Overviews,
-            ChatGPT, Perplexity and Gemini. Kept under 60 words on purpose. */}
-        <div
-          className="speakable p-7 mb-8"
-          style={{ background: "#111111", border: "1px solid rgba(232,197,71,0.35)" }}
-        >
-          <p className="text-[#e8c547] text-[0.65rem] tracking-[0.35em] uppercase font-semibold mb-3">
-            The short answer
-          </p>
-          <p className="text-cream text-lg leading-relaxed">
-            Choose a production company in Dubai by verifying four things before you compare price: a valid UAE
-            trade licence and TRN, the named crew who will actually be on your shoot, one complete recent
-            deliverable in your exact format, and proven knowledge of the filming permits your locations require.
-            Only then compare itemised quotes.
-          </p>
-        </div>
+        <AnswerSummary
+          answer="Choose a production company in Dubai by verifying its licence, named crew, relevant complete work and permit knowledge before comparing itemised prices."
+          takeaways={["Verify the UAE trade licence and contracting entity.", "Confirm who will actually crew and lead the shoot.", "Review one complete recent deliverable in the format you need.", "Compare itemised inclusions, exclusions, usage rights and approval stages."]}
+          className="mb-8"
+        />
 
         <p className="text-silver/80 leading-relaxed mb-4 font-light">
           Dubai has hundreds of suppliers calling themselves production companies. A meaningful number are one

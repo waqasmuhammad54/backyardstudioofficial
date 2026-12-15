@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowUpRight, Quote } from "lucide-react";
 import { breadcrumbSchema, faqSchema } from "@/lib/structuredData";
+import AnswerSummary from "@/components/shared/AnswerSummary";
 
 const BASE = "https://www.backyardstudioofficial.com";
 const PAGE_URL = `${BASE}/uae-video-production-cost-report-2026`;
@@ -236,20 +237,12 @@ export default function CostReportPage() {
           <span className="block gold-text">DUBAI AED 2026</span>
         </h1>
 
-        <div
-          className="speakable p-7 mb-8"
-          style={{ background: "#111111", border: "1px solid rgba(232,197,71,0.35)" }}
-        >
-          <p className="text-[#e8c547] text-[0.65rem] tracking-[0.35em] uppercase font-semibold mb-3">
-            Headline finding
-          </p>
-          <p className="text-cream text-lg leading-relaxed">
-            Video production in the UAE in 2026 spans AED 2,500 for a social content day to AED 150,000+ for a
-            full-scale commercial. Crew is the largest cost line on almost every production at 30–40% of budget,
-            followed by post-production at 20–30%. Permits, venue insurance and language versioning are the three
-            costs most often missing from a quote.
-          </p>
-        </div>
+        <AnswerSummary
+          answer="Published Backyard Studio price bands in 2026 run from AED 2,500 for a social-content day to AED 150,000+ for a full-scale commercial."
+          takeaways={["Crew is commonly the largest production cost line.", "Post-production scope changes with edit versions, graphics and review rounds.", "Permits, venue insurance and language versions must be checked in the quote.", "Use the rate bands as a scope benchmark, not a universal market price guarantee."]}
+          label="Headline finding"
+          className="mb-8"
+        />
 
         <p className="text-silver/80 leading-relaxed font-light">
           Buyers in this market consistently struggle to benchmark a production quote, because almost nobody

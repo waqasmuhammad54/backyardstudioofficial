@@ -224,6 +224,15 @@ export default function ZhFooter() {
                 info@backyardstudioofficial.com
               </a>
               <p className="text-xs" style={{ color: "var(--muted)" }}>阿联酋，迪拜</p>
+              <a
+                href="https://maps.google.com/?cid=5027158334939770142"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="block text-xs transition-colors hover:text-[var(--gold)]"
+                style={{ color: "var(--muted)" }}
+              >
+                查看 Google 商家资料 ↗
+              </a>
             </div>
 
             {/* Response guarantee box */}

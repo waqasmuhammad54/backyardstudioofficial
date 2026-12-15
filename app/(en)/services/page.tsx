@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import AnswerSummary from "@/components/shared/AnswerSummary";
 import { alternatesFor } from "@/lib/hreflang";
 import Link from "next/link";
 import { Camera, Film, Video, Smartphone, Megaphone, MessageSquare, Image, Plane, Building2, Clapperboard, Car, Home, Mic, Youtube, Utensils, Package, Users, Shirt, MapPin, Tv, BookOpen, Hotel, Play, Star, Settings } from "lucide-react";
@@ -176,6 +177,13 @@ export default function ServicesPage() {
         <p className="text-[#a0a0a0] mt-4 max-w-xl mx-auto text-sm leading-relaxed">
           Dubai's most comprehensive production studio. Video, photography, commercials, social media, events, and specialist services — all delivered to broadcast standard across all 7 UAE emirates.
         </p>
+      </div>
+
+      <div className="container-xl pt-10">
+        <AnswerSummary
+          answer="Backyard Studio Official provides video, photography, commercial, social-media, event and specialist production services across all seven UAE emirates."
+          takeaways={["Choose a service page for its scope, inclusions and planning requirements.", "Published starting prices are available for common production briefs.", "The final proposal confirms crew, locations, deliverables and approval stages.", "Location access and permits are assessed for the actual shoot brief."]}
+        />
       </div>
 
       <section className="section-pad bg-[#0a0a0a]">
