@@ -90,6 +90,20 @@ export default function CaseStudiesIndexPage() {
         />
       </div>
 
+      <section aria-labelledby="recent-work" style={{ background: "#111", padding: "3rem 2rem" }}>
+        <div style={{ maxWidth: "900px", margin: "0 auto", color: "var(--cream)", lineHeight: 1.8 }}>
+          <h2 id="recent-work" style={{ color: "var(--gold)", fontSize: "1.7rem", marginBottom: "1rem" }}>Recent production work</h2>
+          <p>Selected project scopes reported by our studio team, as of 22 December 2026. Client-approved assets and measured results are published separately when available.</p>
+          <ul style={{ paddingInlineStart: "1.3rem", display: "grid", gap: "0.8rem" }}>
+            <li><strong>Equestrian business — ongoing:</strong> Listing content and social media production and management.</li>
+            <li><strong><a href="https://dkingcombat.com/" rel="nofollow noopener noreferrer" style={{ color: "var(--gold)", textDecoration: "underline" }}>DKing Combat</a> — delivered work:</strong> Video shoots, production and media management. DKing Combat is a related business within our portfolio.</li>
+            <li><strong>Food and beverage business — delivered work:</strong> Reels, video production and social media support.</li>
+            <li><strong>Holiday homes and cleaning services — delivered work:</strong> Separate media assignments for these two businesses.</li>
+            <li><strong>Fitness trainers — delivered work:</strong> Personal-brand content and production.</li>
+          </ul>
+        </div>
+      </section>
+
       {/* Stats bar */}
       <section style={{ background: "#0d0d0d", borderTop: "1px solid rgba(212,175,55,0.12)", borderBottom: "1px solid rgba(212,175,55,0.12)", padding: "2rem" }}>
         <div style={{ maxWidth: "900px", margin: "0 auto", display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(160px, 1fr))", gap: "1.5rem", textAlign: "center" }}>
