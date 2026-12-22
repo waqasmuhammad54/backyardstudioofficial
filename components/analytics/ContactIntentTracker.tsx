@@ -14,7 +14,7 @@ declare global {
  * Global listener for WhatsApp / phone / email link taps.
  *
  * Does two things per tap:
- *   1. Fires the GA4 events (unchanged behaviour).
+ *   1. Measures a contact click and a deduplicated contact intent; neither proves a lead was received.
  *   2. Beacons the tap to /api/lead/intent so it lands in the CRM.
  *
  * Step 2 exists because roughly 22 people a week contact the studio through
@@ -94,15 +94,10 @@ export default function ContactIntentTracker() {
         page_path: pagePath,
       });
 
-      // `generate_lead` was previously fired only by the helpers in
-      // lib/trackLead.ts, which are wired to some buttons but not to every
-      // tel:/mailto:/wa.me link on the site. That is why GA4 showed 22
-      // contact_click but no matching generate_lead. Firing it here — behind
-      // the same dedupe as the CRM write — makes the Key Event count reflect
-      // every channel tap, not just the instrumented buttons.
+      // Contact intent is not a received enquiry. Keep the CRM cooldown.
       if (recentlySent(method)) return;
 
-      window.gtag?.("event", "generate_lead", {
+      window.gtag?.("event", "contact_intent", {
         lead_source: method,
         lead_channel: method,
         page_path: pagePath,
