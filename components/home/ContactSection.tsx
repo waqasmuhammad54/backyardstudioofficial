@@ -1,7 +1,6 @@
 "use client";
-import { useState } from "react";
+import { useRef, useState } from "react";
 import { Phone, Mail, MapPin, Send, CheckCircle, ArrowUpRight } from "lucide-react";
-import { trackWhatsAppLead, trackPhoneLead, trackEmailLead } from "@/lib/trackLead";
 
 const SERVICES_LIST = [
   "Event Shoots", "Event Video Editing", "DVCs", "Reels & Short Films",
@@ -68,6 +67,12 @@ const inputBase =
 
 export default function ContactSection() {
   const [submitted, setSubmitted] = useState(false);
+  const started = useRef(false);
+  const markStarted = () => {
+    if (started.current || !window.gtag) return;
+    started.current = true;
+    window.gtag("event", "lead_form_started", { form_name: "website_contact_form", page_path: window.location.pathname });
+  };
   const [loading, setLoading] = useState(false);
   const [submitError, setSubmitError] = useState("");
   const [recoveryLinks, setRecoveryLinks] = useState<{ mailto: string; whatsapp: string } | null>(null);
@@ -97,7 +102,13 @@ export default function ContactSection() {
       });
 
       if (!response.ok) throw new Error("Lead submission failed");
+      const receipt = await response.json();
+      if (receipt?.success !== true) throw new Error("Lead receipt missing");
 
+      window.gtag?.("event", "lead_form_received", {
+        form_name: "website_contact_form",
+        page_path: window.location.pathname,
+      });
       window.gtag?.("event", "generate_lead", {
         lead_source: "website_contact_form",
         service: form.service || "not_selected",
@@ -183,13 +194,6 @@ export default function ContactSection() {
                     {href ? (
                       <a
                         href={href}
-                        onClick={
-                          href.startsWith("tel:")
-                            ? trackPhoneLead
-                            : href.startsWith("mailto:")
-                            ? trackEmailLead
-                            : undefined
-                        }
                         className="font-semibold text-base transition-colors duration-300 hover:text-current"
                         style={{ color: "var(--cream)" }}
                       >
@@ -225,7 +229,6 @@ export default function ContactSection() {
             <a
               href="https://wa.me/971585882685?text=Hi%20Backyard%20Studio%2C%20I%27m%20interested%20in%20your%20services"
               target="_blank" rel="noreferrer"
-              onClick={trackWhatsAppLead}
               className="group mt-12 inline-flex items-center gap-3 btn-gold px-8 py-4 font-display tracking-[0.15em] text-sm"
               style={{ background: "var(--gold)", color: "var(--black)" }}
             >
@@ -255,7 +258,7 @@ export default function ContactSection() {
                 </p>
               </div>
             ) : (
-              <form onSubmit={handleSubmit} className="space-y-0">
+              <form onChange={markStarted} onSubmit={handleSubmit} className="space-y-0">
                 {/* Name + Email row */}
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-x-8">
                   <div className="border-b" style={{ borderColor: "var(--border)" }}>
@@ -351,7 +354,6 @@ export default function ContactSection() {
                             href={recoveryLinks.whatsapp}
                             target="_blank"
                             rel="noreferrer"
-                            onClick={trackWhatsAppLead}
                             className="flex-1 text-center py-3 px-4 text-xs font-semibold tracking-[0.15em] uppercase"
                             style={{ background: "#25d366", color: "#fff" }}
                           >
@@ -359,7 +361,6 @@ export default function ContactSection() {
                           </a>
                           <a
                             href={recoveryLinks.mailto}
-                            onClick={trackEmailLead}
                             className="flex-1 text-center py-3 px-4 text-xs font-semibold tracking-[0.15em] uppercase"
                             style={{ background: "transparent", border: "1px solid var(--gold)", color: "var(--gold)" }}
                           >

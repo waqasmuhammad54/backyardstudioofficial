@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useRef, useState } from "react";
 
 type Locale = "ar" | "ru" | "zh";
 
@@ -38,6 +38,12 @@ const FIELD_STYLE = {
 
 export default function LocalizedContactForm({ locale }: { locale: Locale }) {
   const copy = COPY[locale];
+  const started = useRef(false);
+  const markStarted = () => {
+    if (started.current || !window.gtag) return;
+    started.current = true;
+    window.gtag("event", "lead_form_started", { form_name: `website_contact_form_${locale}`, page_path: window.location.pathname });
+  };
   const [form, setForm] = useState({ name: "", email: "", phone: "", service: "", message: "" });
   const [state, setState] = useState<"idle" | "sending" | "success" | "error">("idle");
 
@@ -57,7 +63,13 @@ export default function LocalizedContactForm({ locale }: { locale: Locale }) {
         body: JSON.stringify({ ...form, budget: "", source: `website_${locale}` }),
       });
       if (!response.ok) throw new Error("Lead submission failed");
+      const receipt = await response.json();
+      if (receipt?.success !== true) throw new Error("Lead receipt missing");
 
+      window.gtag?.("event", "lead_form_received", {
+        form_name: `website_contact_form_${locale}`,
+        page_path: window.location.pathname,
+      });
       window.gtag?.("event", "generate_lead", {
         lead_source: `website_contact_form_${locale}`,
         service: form.service || "not_selected",
@@ -78,7 +90,7 @@ export default function LocalizedContactForm({ locale }: { locale: Locale }) {
   }
 
   return (
-    <form onSubmit={submit} style={{ display: "flex", flexDirection: "column", gap: "1rem" }}>
+    <form onChange={markStarted} onSubmit={submit} style={{ display: "flex", flexDirection: "column", gap: "1rem" }}>
       {(["name", "email", "phone"] as const).map((field) => (
         <div key={field}>
           <label htmlFor={`${locale}-${field}`} style={{ display: "block", fontFamily: copy.font, color: "rgba(245,240,225,0.6)", fontSize: "0.78rem", marginBottom: "0.4rem" }}>{copy.fields[field]}</label>
