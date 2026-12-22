@@ -90,6 +90,28 @@ export default function CaseStudiesIndexPage() {
         />
       </div>
 
+      <section aria-labelledby="recent-work" style={{ background: "#111", padding: "3rem 2rem" }}>
+        <div style={{ maxWidth: "900px", margin: "0 auto", color: "var(--cream)", lineHeight: 1.8 }}>
+          <h2 id="recent-work" style={{ color: "var(--gold)", fontSize: "1.7rem", marginBottom: "1rem" }}>Recent production work</h2>
+          <p>Selected client assignments, as reported by our studio team on 22 December 2026. Across this work, our production services include social media management, advertising campaigns, video shoots, television commercials, Instagram Reels and YouTube videos. We publish individual deliverables, client-approved assets and measured results when evidence and permissions are available.</p>
+          <ul style={{ paddingInlineStart: "1.3rem", display: "grid", gap: "0.8rem" }}>
+            <li><strong>Elite Equestrian — ongoing:</strong> Digital system work, listing content and social media production and management. <a href="https://www.instagram.com/eliteequestrianhorse/" rel="nofollow noopener noreferrer" style={{ color: "var(--gold)", textDecoration: "underline" }}>Instagram</a>.</li>
+            <li><strong><a href="https://dkingcombat.com/" rel="nofollow noopener noreferrer" style={{ color: "var(--gold)", textDecoration: "underline" }}>DKing Combat</a> — delivered work:</strong> Video shoots, production and media management. DKing Combat is a related business within our portfolio.</li>
+            <li><strong>Hamza &amp; Madina Halal Food UAE — delivered work:</strong> Website development, photography and video shoots, social media content, advertising creative, TV and YouTube commercials. <a href="https://hamzamadina.ae/" rel="nofollow noopener noreferrer" style={{ color: "var(--gold)", textDecoration: "underline" }}>Website</a> · <a href="https://www.instagram.com/hamzaandmadinahalalfooduae/" rel="nofollow noopener noreferrer" style={{ color: "var(--gold)", textDecoration: "underline" }}>Instagram</a>.</li>
+            <li><strong><a href="https://mydubaikitchen.ae/" rel="nofollow noopener noreferrer" style={{ color: "var(--gold)", textDecoration: "underline" }}>My Dubai Kitchen</a> — delivered work:</strong> Website and creative production, social media, reels and campaign content for the related food business.</li>
+            <li><strong>Demi Elevator — delivered work:</strong> Creative and media work for the elevator business. <a href="https://demielevator.com/" rel="nofollow noopener noreferrer" style={{ color: "var(--gold)", textDecoration: "underline" }}>Website</a>.</li>
+            <li><strong>Grow More Holiday Homes — delivered work:</strong> Social media and video production for a holiday-home operator. <a href="https://www.growmoreholidayhomes.com/" rel="nofollow noopener noreferrer" style={{ color: "var(--gold)", textDecoration: "underline" }}>Website</a> · <a href="https://www.instagram.com/growmoreholidayhomes.ae/" rel="nofollow noopener noreferrer" style={{ color: "var(--gold)", textDecoration: "underline" }}>Instagram</a>.</li>
+            <li><strong>FIX BNB Cleaning Services — delivered work:</strong> Social media and promotional video production for a cleaning-services business. <a href="https://www.instagram.com/fixbnbcleaningservices.ae/" rel="nofollow noopener noreferrer" style={{ color: "var(--gold)", textDecoration: "underline" }}>Instagram</a>.</li>
+            <li><strong>Amora Holiday Homes — delivered work:</strong> Social media content, video shoots and campaign production for a holiday-home business. <a href="https://amoraholidayhomes.ae/" rel="nofollow noopener noreferrer" style={{ color: "var(--gold)", textDecoration: "underline" }}>Website</a> · <a href="https://www.instagram.com/amoraholidayhomes/" rel="nofollow noopener noreferrer" style={{ color: "var(--gold)", textDecoration: "underline" }}>Instagram</a>.</li>
+            <li><strong><a href="https://judhuralbait.com/" rel="nofollow noopener noreferrer" style={{ color: "var(--gold)", textDecoration: "underline" }}>Judhur Albait Real Estate L.L.C.</a> — ongoing work:</strong> Digital, media and creative production, including property content, social media and video work supporting its real estate and property-renovation business.</li>
+            <li><strong>Waqas Muhammad Real Estate Brokers property page — delivered work:</strong> Social media and property video content for the real estate page.</li>
+            <li><strong>Alpha Physique Coaching — delivered work:</strong> Fitness coaching brand content, social media and video production. <a href="https://www.instagram.com/alphaphysiquecoaching/" rel="nofollow noopener noreferrer" style={{ color: "var(--gold)", textDecoration: "underline" }}>Instagram</a>.</li>
+            <li><strong>Other fitness trainers — delivered work:</strong> Personal-brand content and production.</li>
+          </ul>
+          <p>Facility project: our warehouse upgrade included a lift installed by <a href="https://elevaya.ae/en/projects/" rel="nofollow noopener noreferrer" style={{ color: "var(--gold)", textDecoration: "underline" }}>Elevaya</a>, a related business. This is a separate installation record, not a production campaign result.</p>
+        </div>
+      </section>
+
       {/* Stats bar */}
       <section style={{ background: "#0d0d0d", borderTop: "1px solid rgba(212,175,55,0.12)", borderBottom: "1px solid rgba(212,175,55,0.12)", padding: "2rem" }}>
         <div style={{ maxWidth: "900px", margin: "0 auto", display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(160px, 1fr))", gap: "1.5rem", textAlign: "center" }}>
