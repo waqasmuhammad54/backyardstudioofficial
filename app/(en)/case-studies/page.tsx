@@ -98,9 +98,12 @@ export default function CaseStudiesIndexPage() {
             <li><strong>Elite Equestrian — ongoing:</strong> Listing content and social media production and management.</li>
             <li><strong><a href="https://dkingcombat.com/" rel="nofollow noopener noreferrer" style={{ color: "var(--gold)", textDecoration: "underline" }}>DKing Combat</a> — delivered work:</strong> Video shoots, production and media management. DKing Combat is a related business within our portfolio.</li>
             <li><strong>Food and beverage business — delivered work:</strong> Reels, video production and social media support.</li>
-            <li><strong>Grow More Holiday Homes L.L.C. and FIX BNB Cleaning Services L.L.C. — delivered work:</strong> Separate social media and video-production assignments for the holiday homes and cleaning businesses.</li>
+            <li><strong>Grow More Holiday Homes — delivered work:</strong> Social media and video production for a holiday-home operator. <a href="https://www.growmoreholidayhomes.com/" rel="nofollow noopener noreferrer" style={{ color: "var(--gold)", textDecoration: "underline" }}>Website</a> · <a href="https://www.instagram.com/growmoreholidayhomes.ae/" rel="nofollow noopener noreferrer" style={{ color: "var(--gold)", textDecoration: "underline" }}>Instagram</a>.</li>
+            <li><strong>FIX BNB Cleaning Services — delivered work:</strong> Social media and promotional video production for a cleaning-services business. <a href="https://www.instagram.com/fixbnbcleaningservices.ae/" rel="nofollow noopener noreferrer" style={{ color: "var(--gold)", textDecoration: "underline" }}>Instagram</a>.</li>
+            <li><strong>Amora Holiday Homes — delivered work:</strong> Social media content, video shoots and campaign production for a holiday-home business. <a href="https://amoraholidayhomes.ae/" rel="nofollow noopener noreferrer" style={{ color: "var(--gold)", textDecoration: "underline" }}>Website</a> · <a href="https://www.instagram.com/amoraholidayhomes/" rel="nofollow noopener noreferrer" style={{ color: "var(--gold)", textDecoration: "underline" }}>Instagram</a>.</li>
             <li><strong>Waqas Muhammad Real Estate Brokers property page — delivered work:</strong> Social media and property video content for the real estate page.</li>
-            <li><strong>Fitness trainers — delivered work:</strong> Personal-brand content and production.</li>
+            <li><strong>Alpha Physique Coaching — delivered work:</strong> Fitness coaching brand content, social media and video production. <a href="https://www.instagram.com/alphaphysiquecoaching/" rel="nofollow noopener noreferrer" style={{ color: "var(--gold)", textDecoration: "underline" }}>Instagram</a>.</li>
+            <li><strong>Other fitness trainers — delivered work:</strong> Personal-brand content and production.</li>
           </ul>
         </div>
       </section>
