@@ -99,7 +99,7 @@ export default function ZhLocationsPage() {
           <div style={{ color: "rgba(245,240,225,0.72)", lineHeight: 2, fontSize: "0.95rem", display: "flex", flexDirection: "column" as const, gap: "1.4rem" }}>
             <p>
               <strong style={{ color: "var(--gold)" }}>迪拜</strong>——
-              审批流程最规范。商业拍摄由迪拜影视委员会（DFTC）统一受理，自2014年起为唯一主管机构，申请须通过在阿联酋持牌的制作公司提交。优点是档期可控。实际拍摄中最大的变量不是距离而是交通：同一段路早上25分钟，傍晚要一小时以上，所以当天的拍摄点按地理位置排序，而不是按分镜顺序。
+              审批流程最规范。商业拍摄由迪拜电影与游戏委员会（DFGC，前身为迪拜影视委员会）统一受理，依据2024年第67号法令为唯一主管机构，申请须通过在阿联酋持牌的制作公司提交。优点是档期可控。实际拍摄中最大的变量不是距离而是交通：同一段路早上25分钟，傍晚要一小时以上，所以当天的拍摄点按地理位置排序，而不是按分镜顺序。
             </p>
             <p>
               <strong style={{ color: "var(--gold)" }}>阿布扎比</strong>——
