@@ -77,7 +77,7 @@ const CRITERIA = [
     n: "04",
     title: "Do they understand UAE filming permits?",
     short:
-      "Filming in Dubai's public and semi-public spaces requires permits from the relevant authority — Dubai Film and TV Commission for most locations, plus separate approvals for malls, Downtown, DIFC, beaches, and hotel grounds.",
+      "Filming in Dubai's public and semi-public spaces requires permits from the relevant authority — Dubai Films and Games Commission for most locations, plus separate approvals for malls, Downtown, DIFC, beaches, and hotel grounds.",
     body: [
       "Permit knowledge is the clearest signal of whether a supplier actually works in this market. A company that films here weekly will tell you, unprompted, which of your locations need lead time, which need an NOC from the property owner, and which will not be approved at all.",
       "Aerial footage adds another layer: drone operations in the UAE require aviation authorisation and, in Dubai, additional clearance. Anyone offering casual aerials with no mention of approvals is exposing you to a fine and a confiscated shoot.",
@@ -214,7 +214,7 @@ const FAQS = [
   },
   {
     q: "Do I need a filming permit in Dubai?",
-    a: "Yes for most commercial filming in public and semi-public spaces in Dubai. Permits are issued via the Dubai Film and TV Commission, with additional approvals required for malls, Downtown, DIFC, beaches and hotel grounds, and separate aviation authorisation for drone operations. A production company that works in Dubai regularly will handle applications and tell you the lead time per location upfront.",
+    a: "Yes for most commercial filming in public and semi-public spaces in Dubai. Permits are issued via the Dubai Films and Games Commission, with additional approvals required for malls, Downtown, DIFC, beaches and hotel grounds, and separate aviation authorisation for drone operations. A production company that works in Dubai regularly will handle applications and tell you the lead time per location upfront.",
   },
   {
     q: "What are the biggest red flags when hiring a production company in Dubai?",

@@ -86,9 +86,9 @@ export type EmirateFacts = {
 export const EMIRATE_FACTS: Record<string, EmirateFacts> = {
   dubai: {
     label: "Dubai",
-    permitAuthority: "the Dubai Film and TV Commission (DFTC)",
+    permitAuthority: "the Dubai Films and Games Commission (DFGC)",
     permitNote:
-      "Dubai is the most structured emirate to shoot in. Since a 2014 decree the Dubai Film and TV Commission has been the single authority for filming permits here, applications are made through a UAE-licensed production company rather than by the client directly, and where a script is required it is approved before the permit is issued and cannot then be changed. That sounds restrictive and in practice it is the opposite — the process is predictable, which is why Dubai schedules hold.",
+      "Dubai is the most structured emirate to shoot in. The Dubai Films and Games Commission (DFGC), which succeeded the Dubai Film and TV Commission under Decree No. 67 of 2024, is the single authority for filming permits here, applications are made through a UAE-licensed production company rather than by the client directly, and where a script is required it is approved before the permit is issued and cannot then be changed. That sounds restrictive and in practice it is the opposite — the process is predictable, which is why Dubai schedules hold.",
     knownFor:
       "the densest concentration of recognisable backdrops in the region, and the shortest distance between completely different looks — skyline, desert, marina and old-town are all inside an hour of each other",
     terrain:

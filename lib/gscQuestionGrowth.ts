@@ -166,7 +166,7 @@ export const GSC_QUESTION_POST_OVERRIDES: Record<string, Partial<BlogPost>> = {
       {
         question: "Are Dubai filming permits included in a corporate-video quote?",
         answer:
-          "Only if the proposal explicitly says so. DFTC and location-owner requirements depend on the activity and venue, while private-location charges are set by the owner. Ask the producer to list permit coordination, authority fees and location charges separately and verify current rules before filming.",
+          "Only if the proposal explicitly says so. DFGC and location-owner requirements depend on the activity and venue, while private-location charges are set by the owner. Ask the producer to list permit coordination, authority fees and location charges separately and verify current rules before filming.",
       },
     ],
     relatedSlugs: [
@@ -197,7 +197,7 @@ export const GSC_QUESTION_POST_OVERRIDES: Record<string, Partial<BlogPost>> = {
 <h3>2. Crew, equipment and shoot days</h3>
 <p>A controlled executive interview may use a compact crew. Multiple locations, departments, complex lighting, sound, art direction or simultaneous coverage require more specialists and equipment. Overtime and night access should be stated, not assumed.</p>
 <h3>3. Locations, access and permits</h3>
-<p>Office access is different from filming in a hotel, government venue or controlled public area. The quote should say who secures the location owner's approval, who handles any DFTC process and which fees are excluded. Read the <a href="/guides/dubai-filming-permit">Dubai filming permit guide</a> before locking the production date.</p>
+<p>Office access is different from filming in a hotel, government venue or controlled public area. The quote should say who secures the location owner's approval, who handles any DFGC process and which fees are excluded. Read the <a href="/guides/dubai-filming-permit">Dubai filming permit guide</a> before locking the production date.</p>
 <h3>4. Talent, languages and usage</h3>
 <p>Employees, professional actors, presenters and voice artists create different casting and release requirements. Arabic and English versions may require more than subtitles: a separate script, voice-over, graphics, edit timing or performance can change the scope. Paid-media and territory usage should be agreed in writing.</p>
 <h3>5. Post-production and deliverables</h3>
