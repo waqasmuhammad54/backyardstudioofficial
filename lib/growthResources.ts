@@ -55,37 +55,37 @@ export const RESOURCE_GUIDES: ResourceGuide[] = [
     shortTitle: "Dubai filming permits",
     metaTitle: "Can You Film in Dubai? 2026 Permit Guide",
     metaDescription:
-      "Can you film in Dubai? Check when DFTC approval applies, how to get a filming permit, fees, exemptions, location consent, timelines and drone checkpoints.",
+      "Can you film in Dubai? Check when DFGC approval applies, how to get a filming permit, fees, exemptions, location consent, timelines and drone checkpoints.",
     keywords: [
       "Dubai filming permit",
       "film permit Dubai",
       "commercial photography permit Dubai",
-      "DFTC filming permit",
+      "DFGC filming permit",
       "Dubai video shoot permit",
       "filming in Dubai requirements",
     ],
     summary:
-      "For commercial filming in Dubai, start with the Dubai Film and TV Commission (DFTC), then confirm consent and any separate requirements with the location owner. DFTC says weddings, events, educational filming, press conferences and personal-use filming are scenarios that do not require its filming permit; that does not automatically remove venue, privacy, access, road, security or drone approvals. International productions must use a local production company for the filming request.",
+      "For commercial filming in Dubai, start with the Dubai Films and Games Commission (DFGC, formerly the Dubai Film and TV Commission), then confirm consent and any separate requirements with the location owner. DFGC says weddings, events, educational filming, press conferences and personal-use filming are scenarios that do not require its filming permit; that does not automatically remove venue, privacy, access, road, security or drone approvals. International productions must use a local production company for the filming request.",
     scopeNote:
-      "This is a production-planning guide, not legal advice. Rules, fees and location conditions can change. Verify the live requirement with DFTC and the location owner before locking crew, travel or media dates.",
+      "This is a production-planning guide, not legal advice. Rules, fees and location conditions can change. Verify the live requirement with DFGC and the location owner before locking crew, travel or media dates.",
     readingTime: "9 minute read",
     sections: [
       {
         id: "permit-or-exemption",
         title: "Do you need a filming permit in Dubai?",
         answer:
-          "A DFTC filming permit is the normal starting point for commercial production, broadcasting and photography in Dubai. The DFTC FAQ lists weddings, events, educational purposes, press conferences and personal-use filming as scenarios that do not require its permit. Treat an exemption as narrow: the property owner, venue, community, road authority or security team may still require written approval, access passes or insurance.",
+          "A DFGC filming permit is the normal starting point for commercial production, broadcasting and photography in Dubai. The DFGC FAQ lists weddings, events, educational purposes, press conferences and personal-use filming as scenarios that do not require its permit. Treat an exemption as narrow: the property owner, venue, community, road authority or security team may still require written approval, access passes or insurance.",
         paragraphs: [
           "The deciding factors are not simply whether the camera is small or whether the crew calls the shoot 'content'. Define the client, purpose, locations, equipment footprint, public impact and distribution. A brand film on a hotel terrace is different from a guest filming a personal clip, even if both use a mirrorless camera.",
           "When the brief includes a drone, road control, a public-space build, actors, large lighting, generators or sensitive infrastructure, plan additional approvals from the beginning. Do not wait until the filming permit is issued to discover that another authority or the property owner has not approved the operation.",
         ],
         table: {
-          headers: ["Scenario", "DFTC starting point", "Other checks that may remain"],
+          headers: ["Scenario", "DFGC starting point", "Other checks that may remain"],
           rows: [
             ["Commercial brand, advertising or corporate shoot", "Confirm filming-permit route", "Location owner, access, insurance, privacy and any specialist authority"],
             ["Film, TV series or documentary", "Script approval before filming application", "Locations, visas, equipment, road or aerial requirements"],
-            ["Wedding, event, education or press conference", "DFTC FAQ lists as permit-exempt", "Venue rules, consent, access and specialist operations"],
-            ["Personal-use filming", "DFTC FAQ lists as permit-exempt", "Respect privacy, restricted sites and property rules"],
+            ["Wedding, event, education or press conference", "DFGC FAQ lists as permit-exempt", "Venue rules, consent, access and specialist operations"],
+            ["Personal-use filming", "DFGC FAQ lists as permit-exempt", "Respect privacy, restricted sites and property rules"],
             ["Any drone capture", "Can be included with ground filming", "Separate aviation, security and mission approvals still apply"],
           ],
         },
@@ -94,14 +94,14 @@ export const RESOURCE_GUIDES: ResourceGuide[] = [
         id: "application-order",
         title: "What is the correct application order?",
         answer:
-          "The safest order is scope first, approvals second, production booking third. Build one accurate location and activity schedule, secure script approval when required, obtain location-owner consent, submit the DFTC request, and run drone or specialist approvals in parallel only when their prerequisites are ready.",
+          "The safest order is scope first, approvals second, production booking third. Build one accurate location and activity schedule, secure script approval when required, obtain location-owner consent, submit the DFGC request, and run drone or specialist approvals in parallel only when their prerequisites are ready.",
         bullets: [
           "Freeze the production purpose, distribution channels and responsible client entity.",
           "List every location, access window, filming date, crew member, vehicle and significant equipment item.",
-          "Confirm whether the DFTC exemption list applies to the exact activity—not merely the event name.",
+          "Confirm whether the DFGC exemption list applies to the exact activity—not merely the event name.",
           "For films, TV series and documentaries, submit the complete script in the required language and include the planned scene/location itinerary.",
           "Secure the location owner's NOC or booking terms and record any restricted angles, public areas or operating hours.",
-          "Submit the filming request through the current DFTC portal using the eligible local production entity.",
+          "Submit the filming request through the current DFGC portal using the eligible local production entity.",
           "Add aerial, road, security, building-management or other authority approvals as separate workstreams.",
           "Carry the issued permit and all supporting NOCs on the shoot; film only within the approved place, date, time and activity.",
         ],
@@ -110,19 +110,19 @@ export const RESOURCE_GUIDES: ResourceGuide[] = [
         id: "script-approval",
         title: "When is script approval required?",
         answer:
-          "DFTC states that movie, television-series and documentary productions require script clearance before the filming-permit application. The complete script is required even when only one sequence will be filmed in Dubai. Arabic productions submit Arabic; other languages are submitted in English.",
+          "DFGC states that movie, television-series and documentary productions require script clearance before the filming-permit application. The complete script is required even when only one sequence will be filmed in Dubai. Arabic productions submit Arabic; other languages are submitted in English.",
         paragraphs: [
           "A corporate interview, product film or social campaign may use a treatment, storyboard or question list rather than a feature script. Still prepare the creative in a reviewable form. It helps the location owner and production team understand what will be filmed and exposes approval problems before the crew arrives.",
-          "DFTC's published timelines are materially longer for scripted formats than for a routine filming permit. Build script review into pre-production and avoid promising a shoot date before the relevant approval is complete.",
+          "DFGC's published timelines are materially longer for scripted formats than for a routine filming permit. Build script review into pre-production and avoid promising a shoot date before the relevant approval is complete.",
         ],
       },
       {
         id: "timelines-fees",
         title: "How long does a Dubai filming permit take and what does it cost?",
         answer:
-          "DFTC's FAQ states a one-working-day filming-permit approval target, subject to location-owner approval, and a two-working-day registration timeline. It lists longer review windows for TV series, feature films and documentaries. These are service timelines, not a guarantee that a complex multi-location production will be ready in one day.",
+          "DFGC's FAQ states a one-working-day filming-permit approval target, subject to location-owner approval, and a two-working-day registration timeline. It lists longer review windows for TV series, feature films and documentaries. These are service timelines, not a guarantee that a complex multi-location production will be ready in one day.",
         paragraphs: [
-          "DFTC points applicants to its government-location fee schedule; private-location charges are decided by the owner. There is therefore no honest single 'Dubai film permit price'. Budget separately for authority fees, location hire, deposits, parking, security, building supervision, road control, insurance and any drone operation.",
+          "DFGC points applicants to its government-location fee schedule; private-location charges are decided by the owner. There is therefore no honest single 'Dubai film permit price'. Budget separately for authority fees, location hire, deposits, parking, security, building supervision, road control, insurance and any drone operation.",
           "For a simple corporate shoot, keep at least one contingency day between approval and filming. For controlled public space, multiple owners, a drone or scripted entertainment, plan in weeks and confirm dependencies with each authority.",
         ],
       },
@@ -163,55 +163,55 @@ export const RESOURCE_GUIDES: ResourceGuide[] = [
       {
         question: "Can you film in Dubai?",
         answer:
-          "Yes, but the approval path depends on the purpose, location and activity. DFTC is the normal starting point for commercial production, broadcasting and photography. Its FAQ lists weddings, events, educational filming, press conferences and personal-use filming as scenarios that do not require its filming permit, while location-owner, privacy, access, road, security or drone approvals may still apply.",
+          "Yes, but the approval path depends on the purpose, location and activity. DFGC is the normal starting point for commercial production, broadcasting and photography. Its FAQ lists weddings, events, educational filming, press conferences and personal-use filming as scenarios that do not require its filming permit, while location-owner, privacy, access, road, security or drone approvals may still apply.",
       },
       {
         question: "How do you get a filming permit in Dubai?",
         answer:
-          "Define the production and every location, obtain script clearance when the format requires it, secure the location owner's approval, then submit the filming request through the current DFTC portal using an eligible local production entity. Run any drone, road, security or specialist approvals as separate workstreams and carry all issued permissions on set.",
+          "Define the production and every location, obtain script clearance when the format requires it, secure the location owner's approval, then submit the filming request through the current DFGC portal using an eligible local production entity. Run any drone, road, security or specialist approvals as separate workstreams and carry all issued permissions on set.",
       },
       {
         question: "How much is a film permit in Dubai?",
         answer:
-          "There is no reliable single all-in film-permit price. DFTC links applicants to its government-location fee schedule, while private-location fees are set by each owner. A production budget may also need location hire, deposits, parking, security, building supervision, insurance, road control and drone approvals. Verify the live schedule for the exact locations and dates before quoting.",
+          "There is no reliable single all-in film-permit price. DFGC links applicants to its government-location fee schedule, while private-location fees are set by each owner. A production budget may also need location hire, deposits, parking, security, building supervision, insurance, road control and drone approvals. Verify the live schedule for the exact locations and dates before quoting.",
       },
       {
         question: "Can an international company apply for a Dubai filming permit directly?",
         answer:
-          "DFTC says international companies must go through a local production company to film in Dubai. Individuals and international companies may submit script approval directly, but the filming request itself requires a local production house.",
+          "DFGC says international companies must go through a local production company to film in Dubai. Individuals and international companies may submit script approval directly, but the filming request itself requires a local production house.",
       },
       {
-        question: "Does a private location remove the need for DFTC approval?",
+        question: "Does a private location remove the need for DFGC approval?",
         answer:
-          "No automatic exemption follows from a location being privately owned. DFTC describes itself as the permitting authority for filming operations in Dubai, while the private owner separately controls access, dates and location fees. Confirm both layers for the exact shoot.",
+          "No automatic exemption follows from a location being privately owned. DFGC describes itself as the permitting authority for filming operations in Dubai, while the private owner separately controls access, dates and location fees. Confirm both layers for the exact shoot.",
       },
       {
         question: "Can ground filming and drone filming be requested together?",
         answer:
-          "DFTC's FAQ says aerial and ground filming can be included in one permit application. The drone operation still needs the applicable aviation, security and mission approvals; a ground permit is not a flight authorisation.",
+          "DFGC's FAQ says aerial and ground filming can be included in one permit application. The drone operation still needs the applicable aviation, security and mission approvals; a ground permit is not a flight authorisation.",
       },
       {
         question: "Do small social-media shoots need permits?",
         answer:
-          "Equipment size is not the reliable test. Check whether the activity is commercial, where it occurs, whether it affects the public, and whether the DFTC exemption list applies. The venue or property owner may still require written consent even when DFTC does not require a permit.",
+          "Equipment size is not the reliable test. Check whether the activity is commercial, where it occurs, whether it affects the public, and whether the DFGC exemption list applies. The venue or property owner may still require written consent even when DFGC does not require a permit.",
       },
     ],
     sources: [
       {
         label: "DFTC Frequently Asked Questions",
-        publisher: "Dubai Film and TV Commission",
+        publisher: "Dubai Films and Games Commission",
         url: "https://www.filmdubai.gov.ae/s/faq",
         note: "Permit exemptions, eligible activities, registration and approval timelines, local-company rule, aerial/ground application and fee ownership.",
       },
       {
         label: "Applying for Script Approval",
-        publisher: "Dubai Film and TV Commission",
+        publisher: "Dubai Films and Games Commission",
         url: "https://www.filmdubai.gov.ae/s/site/how-to-film-in-dubai/applying-for-script-approval",
         note: "Script formats, languages, local production requirement and published approval process.",
       },
       {
         label: "Filming Permit Terms and Conditions",
-        publisher: "Dubai Film and TV Commission",
+        publisher: "Dubai Films and Games Commission",
         url: "https://www.filmdubai.gov.ae/s/terms-and-condition",
         note: "Permit scope, authority and permit-holder responsibilities.",
       },
@@ -244,7 +244,7 @@ export const RESOURCE_GUIDES: ResourceGuide[] = [
     summary:
       "Commercial drone filming in Dubai is not covered by buying or registering an aircraft alone. The production must use an appropriately authorised operator and pilot, register the aircraft, obtain the required Dubai and federal mission approvals, secure capture/security clearance where applicable, and hold the location owner's consent. The issued approval must match the exact coordinates, altitude, date, time and activity.",
     scopeNote:
-      "Use this checklist for planning, then verify the live mission with DCAA, GCAA, DFTC and the location owner. Airspace status and security requirements can change; only an issued approval authorises the operation.",
+      "Use this checklist for planning, then verify the live mission with DCAA, GCAA, DFGC and the location owner. Airspace status and security requirements can change; only an issued approval authorises the operation.",
     readingTime: "10 minute read",
     sections: [
       {
@@ -283,7 +283,7 @@ export const RESOURCE_GUIDES: ResourceGuide[] = [
           "Obtain DCAA registration and the DCAA flight/mission NOC applicable to Dubai operations.",
           "Obtain the applicable GCAA operator and operational approvals through the current e-services route.",
           "Complete security clearance for camera or other capture equipment where required.",
-          "Secure DFTC ground/aerial filming approval when the production falls within its permitting scope.",
+          "Secure DFGC ground/aerial filming approval when the production falls within its permitting scope.",
           "Obtain the property owner's NOC and any building, community, venue or master-developer approval.",
           "Check controlled airspace, heliports, airports, temporary restrictions and sensitive locations for additional clearance.",
         ],
@@ -344,7 +344,7 @@ export const RESOURCE_GUIDES: ResourceGuide[] = [
       {
         question: "Can a ground filming permit authorise the drone flight?",
         answer:
-          "No. DFTC can process aerial and ground filming together, but aviation authorities still authorise the aircraft operation. Keep the filming permission and flight authorisation in the same production file, but do not treat them as interchangeable.",
+          "No. DFGC can process aerial and ground filming together, but aviation authorities still authorise the aircraft operation. Keep the filming permission and flight authorisation in the same production file, but do not treat them as interchangeable.",
       },
       {
         question: "What happens if the approved drone location changes on the day?",
@@ -373,7 +373,7 @@ export const RESOURCE_GUIDES: ResourceGuide[] = [
       },
       {
         label: "DFTC Frequently Asked Questions",
-        publisher: "Dubai Film and TV Commission",
+        publisher: "Dubai Films and Games Commission",
         url: "https://www.filmdubai.gov.ae/s/faq",
         note: "Aerial and ground filming applications through the film-permit workflow.",
       },
@@ -541,13 +541,13 @@ export const RESOURCE_GUIDES: ResourceGuide[] = [
     sources: [
       {
         label: "DFTC Frequently Asked Questions",
-        publisher: "Dubai Film and TV Commission",
+        publisher: "Dubai Films and Games Commission",
         url: "https://www.filmdubai.gov.ae/s/faq",
         note: "Used for the permit and local-production planning prompts in the template.",
       },
       {
         label: "Applying for Script Approval",
-        publisher: "Dubai Film and TV Commission",
+        publisher: "Dubai Films and Games Commission",
         url: "https://www.filmdubai.gov.ae/s/site/how-to-film-in-dubai/applying-for-script-approval",
         note: "Used to distinguish script review from the wider production brief.",
       },
