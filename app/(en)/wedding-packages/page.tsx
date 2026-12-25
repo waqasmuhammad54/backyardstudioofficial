@@ -10,7 +10,7 @@ const PAGE_URL = "https://www.backyardstudioofficial.com/wedding-packages";
 export const metadata: Metadata = {
   title: "Wedding Packages Dubai | Prices 2026",
   description:
-    "Compare current Dubai wedding photography and videography packages from AED 7,500, including crew, coverage, edits, albums and delivery details.",
+    "Compare current Dubai wedding packages: photo-only coverage from AED 3,500 and photo + video from AED 7,500, including crew, coverage, edits, albums and delivery details.",
   keywords: [
     "wedding photoshoot in Dubai packages",
     "wedding photoshoot in Dubai price",
@@ -135,6 +135,10 @@ const ADDONS = [
 
 const FAQS = [
   {
+    q: "Do you offer photo-only wedding coverage in Dubai?",
+    a: "Yes. Photo-only coverage is AED 3,500 for civil ceremonies, court weddings and intimate celebrations: one professional photographer, three hours of coverage, 30–40 edited photos, an online drive link and RAW data delivered the same day. Add a videographer by choosing the AED 7,500 Essential package.",
+  },
+  {
     q: "How much does a wedding photoshoot in Dubai cost?",
     a: "Backyard Studio Official's current wedding photography and videography packages are AED 7,500 for Essential, AED 15,500 for Silver, AED 22,500 for Gold, and AED 65,000 for Platinum. The final written proposal confirms the crew, coverage, deliverables, VAT and any selected add-ons before booking.",
   },
@@ -189,7 +193,7 @@ export default function WeddingPackagesPage() {
         <Image src="/images/wedding/wedding-08.webp" alt="Wedding photoshoot packages in Dubai — Backyard Studio Official" fill className="object-cover img-cinematic" sizes="100vw" priority />
         <div className="absolute inset-0" style={{ background: "linear-gradient(to bottom, rgba(5,5,5,0.3) 0%, rgba(5,5,5,0.8) 100%)" }} />
         <div className="relative container-xl h-full flex flex-col justify-end pb-12">
-          <p className="eyebrow mb-3">2026 Prices · Photo + Video in Every Package · No Travel Fees in UAE</p>
+          <p className="eyebrow mb-3">2026 Prices · Photo-Only From AED 3,500 · Photo + Video From AED 7,500 · No Travel Fees in UAE</p>
           <h1 className="font-display text-[clamp(2.2rem,6vw,5rem)] leading-none text-cream">WEDDING PHOTOSHOOT DUBAI — PACKAGES &amp; PRICES</h1>
         </div>
       </div>
@@ -210,6 +214,16 @@ export default function WeddingPackagesPage() {
             <p className="text-silver/70 leading-relaxed text-base">
               Package pricing was updated on 10 July 2026. Send your date, venue, ceremony schedule and guest count for a tailored quote; any venue permissions, travel requirements or optional add-ons will be confirmed in writing before booking.
             </p>
+          </div>
+
+          {/* Photo-only option */}
+          <div className="p-8 border mb-6 flex flex-col md:flex-row md:items-center md:justify-between gap-6" id="photo-only" style={{ borderColor: "var(--border)", background: "var(--black-2)" }}>
+            <div>
+              <p className="text-[0.65rem] tracking-widest uppercase mb-2" style={{ color: "var(--gold)" }}>Photo-Only Coverage</p>
+              <h2 className="font-display text-2xl text-cream mb-2">AED 3,500 — Civil Ceremonies &amp; Intimate Weddings</h2>
+              <p className="text-silver/70 text-sm leading-relaxed">1 professional photographer · 3 hours of coverage · 30–40 edited photos · Online drive link · RAW data delivered same day · 10–15 working days delivery. No videographer: choose Essential below to add video.</p>
+            </div>
+            <Link href="/contact" className="btn-gold whitespace-nowrap self-start md:self-center">Book Photo-Only</Link>
           </div>
 
           {/* Package cards */}

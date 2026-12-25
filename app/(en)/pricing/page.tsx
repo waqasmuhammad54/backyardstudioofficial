@@ -309,7 +309,7 @@ const PRICE_FAQS = [
   {
     question: "How much does a wedding photographer cost in Dubai?",
     answer:
-      "Wedding photography and videography in Dubai ranges from AED 7,500 for Backyard Studio Official's Essential package (1 photographer, 1 videographer, 3hrs coverage, edited photos + full event video) to AED 65,000 for the Platinum premium production (3 photographers, 3 videographers, 2 albums, documentary film, 3–5 reels). Our most popular Gold package is AED 22,500 and includes 2 photographers, 2 videographers, 1 album, event highlights, 3 reels, couple shoot, and same-day RAW data delivery. For how wedding budgets sit against other UAE production formats, see the UAE Video Production Cost Report 2026.",
+      "Photo-only wedding coverage starts at AED 3,500 (1 photographer, 3 hours). Wedding photography and videography in Dubai ranges from AED 7,500 for Backyard Studio Official's Essential package (1 photographer, 1 videographer, 3hrs coverage, edited photos + full event video) to AED 65,000 for the Platinum premium production (3 photographers, 3 videographers, 2 albums, documentary film, 3–5 reels). Our most popular Gold package is AED 22,500 and includes 2 photographers, 2 videographers, 1 album, event highlights, 3 reels, couple shoot, and same-day RAW data delivery. For how wedding budgets sit against other UAE production formats, see the UAE Video Production Cost Report 2026.",
   },
   {
     question: "How much does video production cost in Dubai UAE?",
@@ -346,6 +346,7 @@ const PRICING_OFFER_CATALOG = {
   },
   itemListElement: [
     { "@type": "Offer", name: "Wedding photography & videography — Essential", priceCurrency: "AED", price: "7500", areaServed: "United Arab Emirates" },
+    { "@type": "Offer", name: "Wedding photography - Photo-only (3 hours)", priceCurrency: "AED", price: "3500", areaServed: "United Arab Emirates" },
     { "@type": "Offer", name: "Wedding photography & videography — Silver", priceCurrency: "AED", price: "15500", areaServed: "United Arab Emirates" },
     { "@type": "Offer", name: "Wedding photography & videography — Gold", priceCurrency: "AED", price: "22500", areaServed: "United Arab Emirates" },
     { "@type": "Offer", name: "Wedding photography & videography — Platinum", priceCurrency: "AED", price: "65000", areaServed: "United Arab Emirates" },

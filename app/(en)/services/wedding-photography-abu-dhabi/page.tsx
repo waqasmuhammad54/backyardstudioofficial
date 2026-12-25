@@ -8,8 +8,8 @@ import { breadcrumbSchema, faqSchema, servicePageSchema } from "@/lib/structured
 const PAGE_URL = "https://www.backyardstudioofficial.com/services/wedding-photography-abu-dhabi";
 
 export const metadata: Metadata = {
-  title: "Wedding Photographer Abu Dhabi | AED 7,500",
-  description: "Wedding photographer in Abu Dhabi — photography & videography packages from AED 7,500 with no travel fees.",
+  title: "Wedding Photographer Abu Dhabi | AED 3,500",
+  description: "Wedding photographer in Abu Dhabi — photo-only coverage from AED 3,500, photo + video packages from AED 3,500 with no travel fees.",
   keywords: [
     "wedding photographer Abu Dhabi",
     "wedding photography Abu Dhabi",
@@ -22,7 +22,7 @@ export const metadata: Metadata = {
   ],
   alternates: { canonical: PAGE_URL },
   openGraph: {
-    title: "Wedding Photographer Abu Dhabi | From AED 7,500 — Backyard Studio Official",
+    title: "Wedding Photographer Abu Dhabi | From AED 3,500 — Backyard Studio Official",
     description:
       "Photo + video wedding packages in Abu Dhabi with no travel fees — Emirates Palace, Saadiyat, Yas Island. licensed aerial partners, 48-hour delivery.",
     url: PAGE_URL,
@@ -33,7 +33,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Wedding Photographer Abu Dhabi | From AED 7,500",
+    title: "Wedding Photographer Abu Dhabi | From AED 3,500",
     description: "Photo + video packages, no travel fees, licensed aerial partners, 48-hour delivery.",
     images: ["/images/wedding/wedding-09.webp"],
   },
@@ -42,7 +42,7 @@ export const metadata: Metadata = {
 const FAQS = [
   {
     q: "How much does a wedding photographer cost in Abu Dhabi?",
-    a: "Wedding photography in Abu Dhabi costs AED 7,500–65,000+ depending on coverage. Backyard Studio Official's packages are identical in Abu Dhabi and Dubai — Essential photography from AED 7,500, half-day photo + video from AED 15,500, full-day Gold from AED 22,500 with drone aerials and same-day teaser — and we never charge travel fees anywhere in the UAE.",
+    a: "Wedding photography in Abu Dhabi costs AED 3,500–65,000+ depending on coverage. Backyard Studio Official's packages are identical in Abu Dhabi and Dubai — photo-only coverage from AED 3,500, Essential photo + video from AED 7,500, half-day photo + video from AED 15,500, full-day Gold from AED 22,500 with drone aerials and same-day teaser — and we never charge travel fees anywhere in the UAE.",
   },
   {
     q: "Do you charge extra to cover a wedding in Abu Dhabi?",
@@ -107,9 +107,9 @@ export default function WeddingPhotographyAbuDhabiPage() {
   ]);
   const service = servicePageSchema({
     name: "Wedding Photography Abu Dhabi",
-    description: "Wedding photography and videography in Abu Dhabi — Emirates Palace, Saadiyat, Yas Island and bridal halls, with no travel fees. From AED 7,500.",
+    description: "Wedding photography and videography in Abu Dhabi — Emirates Palace, Saadiyat, Yas Island and bridal halls, with no travel fees. From AED 3,500.",
     url: PAGE_URL,
-    price: "1799",
+    price: "3500",
   });
   const faqs = faqSchema(FAQS.map((f) => ({ question: f.q, answer: f.a })));
 
@@ -143,7 +143,7 @@ export default function WeddingPhotographyAbuDhabiPage() {
         <div className="container-xl grid lg:grid-cols-3 gap-16">
           <div className="lg:col-span-2 space-y-6">
             <p className="text-silver/70 leading-relaxed text-base speakable">
-              Backyard Studio Official is a wedding photographer Abu Dhabi couples book at Dubai prices — packages from AED 7,500 for professional photography and AED 22,500 for a full wedding day with two photographers, two videographers, drone aerials, and a same-day teaser, with zero travel fees anywhere in the UAE. We shoot in Abu Dhabi multiple times a week: Emirates Palace ballrooms, Saadiyat beach ceremonies, Yas Island receptions, and private bridal halls across the capital.
+              Backyard Studio Official is a wedding photographer Abu Dhabi couples book at Dubai prices — photography from AED 3,500 and AED 22,500 for a full wedding day with two photographers, two videographers, drone aerials, and a same-day teaser, with zero travel fees anywhere in the UAE. We shoot in Abu Dhabi multiple times a week: Emirates Palace ballrooms, Saadiyat beach ceremonies, Yas Island receptions, and private bridal halls across the capital.
             </p>
             <p className="text-silver/70 leading-relaxed text-base">
               Every Abu Dhabi wedding gets the same production standards founders Fahad Iqbal Butt and Syed Mazhar Zaidi set for our 2,400+ UAE productions — paired shooters with backup cinema gear, venue scouting before the day, drone permissions arranged in advance, and your complete gallery delivered within 48 hours. For Emirati weddings, all-female crews with privacy-first workflows are available for bridal halls and ladies&apos; receptions.
@@ -153,7 +153,7 @@ export default function WeddingPhotographyAbuDhabiPage() {
             <div className="mt-12">
               <h2 className="font-display text-4xl text-cream mb-3">ABU DHABI WEDDING PACKAGES &amp; PRICES</h2>
               <p className="text-silver/60 text-sm mb-8 speakable">
-                Wedding packages in Abu Dhabi from AED 7,500 — identical pricing to Dubai, no travel fees. Full tiers on our <Link href="/wedding-packages" className="underline hover:text-gold">wedding packages page</Link>.
+                Wedding coverage in Abu Dhabi from AED 3,500 (photo-only) — identical pricing to Dubai, no travel fees. Full tiers on our <Link href="/wedding-packages" className="underline hover:text-gold">wedding packages page</Link>.
               </p>
               <div className="grid md:grid-cols-3 gap-4">
                 {PACKAGES.map((pkg) => (
