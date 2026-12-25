@@ -16,7 +16,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     title: "Продакшн-студия в Дубае | Backyard Studio Official",
-    description: "Корпоративное видео, свадьбы от 7 500 AED, мероприятия от 3 000 AED, контент для соцсетей и аэросъёмка. Более 2 400 проектов по ОАЭ.",
+    description: "Корпоративное видео, свадьбы от 7 500 AED, мероприятия от 2 500 AED, контент для соцсетей и аэросъёмка. Более 2 400 проектов по ОАЭ.",
     url: "https://www.backyardstudioofficial.com/ru",
     siteName: "Backyard Studio Official",
     locale: "ru_RU",

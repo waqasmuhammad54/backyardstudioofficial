@@ -483,7 +483,7 @@ const SERVICE_DATA: Record<string, { title: string; description: string; include
       { q: "Do you offer corporate event photography and video?", a: "Yes. Corporate event coverage is one of our most requested services — from board meetings and AGMs to town halls, award ceremonies, and team-building events. We cover both photo and video in a single booking." },
       { q: "Can you produce LinkedIn video content for executives?", a: "Absolutely. We produce polished executive interview videos, thought leadership pieces, and brand story content optimised for LinkedIn — with on-camera coaching so your executives look confident and natural on screen." },
       { q: "Do you work with free zone companies and government entities?", a: "Yes. We have extensive experience with UAE free zone businesses, ADGM entities, and government-adjacent organisations — including compliance with official photography guidelines and security protocols at sensitive locations." },
-      { q: "How much does corporate photography cost in Dubai?", a: "Corporate headshot sessions in Dubai start from AED 1,500 for a single executive to AED 8,000 for a full-team studio day. Full corporate event coverage starts from AED 3,500. We provide transparent quotes within 2 hours of your brief." },
+      { q: "How much does corporate photography cost in Dubai?", a: "Corporate headshot sessions in Dubai start from AED 500 for a single executive to AED 8,000 for a full-team studio day. Full corporate event coverage starts from AED 3,500. We provide transparent quotes within 2 hours of your brief." },
     ],
   },
   "podcast": {

@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 
 export const metadata: Metadata = {
   title: "Услуги видеосъёмки в Дубае | от 2 500 AED",
-  description: "Видеопроизводство в Дубае и ОАЭ: контент для соцсетей от 2 500 AED, мероприятия от 3 000 AED, свадьбы от 7 500 AED, корпоративное видео и DVC от 15 000 AED.",
+  description: "Видеопроизводство в Дубае и ОАЭ: контент для соцсетей от 2 500 AED, мероприятия от 2 500 AED, свадьбы от 7 500 AED, корпоративное видео и DVC от 15 000 AED.",
   alternates: {
     canonical: "https://www.backyardstudioofficial.com/ru/services",
     languages: {
@@ -15,7 +15,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     title: "Услуги видеосъёмки в Дубае — Backyard Studio Official",
-    description: "Корпоративное видео, свадьбы от 7 500 AED, мероприятия от 3 000 AED, аэросъёмка и контент для соцсетей от 2 500 AED.",
+    description: "Корпоративное видео, свадьбы от 7 500 AED, мероприятия от 2 500 AED, аэросъёмка и контент для соцсетей от 2 500 AED.",
     url: "https://www.backyardstudioofficial.com/ru/services",
     siteName: "Backyard Studio Official",
     locale: "ru_RU",

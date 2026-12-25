@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 
 export const metadata: Metadata = {
   title: "迪拜制作价格2026 | 套餐与报价",
-  description: "迪拜制作价格2026：婚礼摄影从7,500迪拉姆起，DVC广告从15,000迪拉姆起，活动拍摄从3,000迪拉姆起，社交媒体内容从2,500迪拉姆起。2小时内免费报价。",
+  description: "迪拜制作价格2026：婚礼摄影从7,500迪拉姆起，DVC广告从15,000迪拉姆起，活动拍摄从2,500迪拉姆起，社交媒体内容从2,500迪拉姆起。2小时内免费报价。",
   keywords: ["迪拜婚礼摄影价格", "阿联酋视频制作费用", "迪拜活动拍摄价格", "迪拜社交媒体内容价格", "迪拜制作套餐2026"],
   alternates: {
     canonical: "https://www.backyardstudioofficial.com/zh/pricing",
@@ -16,7 +16,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     title: "迪拜制作价格2026 | Backyard Studio Official",
-    description: "透明定价：婚礼从7,500 AED起，DVC从15,000 AED起，活动从3,000 AED起。2小时内免费报价。",
+    description: "透明定价：婚礼从7,500 AED起，DVC从15,000 AED起，活动从2,500 AED起。2小时内免费报价。",
     url: "https://www.backyardstudioofficial.com/zh/pricing",
     siteName: "Backyard Studio Official",
     locale: "zh_AE",
@@ -62,7 +62,7 @@ const PACKAGES_ZH = [
     anchor: "events",
     intro: "覆盖阿联酋全部酋长国的专业活动摄影与摄像服务。当日交付社交媒体素材。",
     plans: [
-      { name: "基础版", price: "3,000 AED", label: "半天活动", desc: "单机位拍摄最长4小时，含精剪精华片段。", includes: ["1名摄影师或摄像师", "4小时拍摄", "150+张精修照片 或", "3分钟精华视频", "48小时内交付"], featured: false },
+      { name: "基础版", price: "2,500 AED", label: "半天活动", desc: "单机位拍摄最长4小时，含精剪精华片段。", includes: ["1名摄影师或摄像师", "4小时拍摄", "150+张精修照片 或", "3分钟精华视频", "48小时内交付"], featured: false },
       { name: "专业版", price: "7,500 AED", label: "全天活动", desc: "多机位图文视频全覆盖——完整的活动记录套餐。", includes: ["1名摄影师+1名摄像师", "8小时拍摄", "300+张精修照片", "5分钟精华片段", "当日社交媒体短视频", "Reels/TikTok剪辑版", "48小时完整交付"], featured: true },
       { name: "制作版", price: "20,000+ AED", label: "大型活动", desc: "适用于会议、颁奖典礼、产品发布会及大型活动的多组制作。", includes: ["全套多机位摄制组", "可提供多日拍摄", "直播制作", "新闻摄影套餐", "当日社交媒体素材", "完整精剪影片+照片", "广播级交付规格"], featured: false },
     ],
@@ -71,7 +71,7 @@ const PACKAGES_ZH = [
 
 const FAQS_ZH = [
   { q: "迪拜婚礼摄影师收费多少？", a: "迪拜婚礼摄影摄像价格从Backyard Studio Official基础套餐的7,500 AED（1名摄影师、1名摄像师、3小时拍摄、精修照片+完整活动视频）到铂金高端套餐的65,000 AED（3名摄影师、3名摄像师、2本相册、纪录片影片、3–5条Reels）不等。我们最受欢迎的金版套餐售价22,500 AED，包含2名摄影师、2名摄像师、1本相册、精华片段、3条Reels、情侣写真及当日RAW素材交付。" },
-  { q: "在迪拜和阿联酋拍摄视频要多少钱？", a: "迪拜视频制作费用因类型差异较大：社交媒体Reels每拍摄日从2,500 AED起；活动拍摄从3,000 AED起；企业宣传片从15,000 AED起；DVC广告制作从数字版15,000 AED到高端电视广告150,000+ AED。任何规模项目均可在2小时内获得免费报价。" },
+  { q: "在迪拜和阿联酋拍摄视频要多少钱？", a: "迪拜视频制作费用因类型差异较大：社交媒体Reels每拍摄日从2,500 AED起；活动拍摄从2,500 AED起；企业宣传片从15,000 AED起；DVC广告制作从数字版15,000 AED到高端电视广告150,000+ AED。任何规模项目均可在2小时内获得免费报价。" },
   { q: "阿联酋DVC广告制作费用是多少？", a: "阿联酋数字视频广告（DVC）费用从精简数字商业广告的15,000 AED到全制作电视级品牌影片的150,000+ AED不等。主要成本因素包括：拍摄天数、演员阵容规模、场地复杂程度、后期制作需求（特效、动画）以及所需语言版本数量。" },
   { q: "迪拜社交媒体内容创作费用是多少？", a: "迪拜社交媒体拍摄从半天的2,500 AED起，可产出3–4条Reels及20–30张照片。全天内容日5,500 AED，可交付Instagram、TikTok和YouTube Shorts一个月的完整内容。月度套餐从每月8,000 AED起，包含2个拍摄日和100+可交付内容。" },
   { q: "你们是否为套餐以外的项目提供定制报价？", a: "是的——我们大多数项目都根据您的具体需求进行定制报价。上述套餐仅供参考。请通过WhatsApp或联系表格发送您的项目简报，我们将在2小时内提供详细的定制报价。" },
@@ -154,17 +154,17 @@ export default function ZhPricingPage() {
           <p style={{ fontFamily: "'Noto Sans SC', sans-serif", color: "rgba(245,240,225,0.5)", fontSize: "0.9rem", marginBottom: "2.5rem" }}>所有项目均可在2小时内获得定制报价。</p>
           <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fill, minmax(200px, 1fr))", gap: "1rem" }}>
             {[
-              { service: "美食摄影", from: "2,500 AED" },
-              { service: "产品拍摄", from: "1,800 AED" },
-              { service: "企业形象照", from: "1,500 AED" },
-              { service: "房地产摄影", from: "2,000 AED" },
+              { service: "美食摄影", from: "1,500 AED" },
+              { service: "产品拍摄", from: "150 AED/张" },
+              { service: "企业形象照", from: "500 AED" },
+              { service: "房地产摄影", from: "800 AED" },
               { service: "客户证言视频", from: "3,500 AED" },
               { service: "播客制作", from: "4,000 AED" },
               { service: "YouTube内容制作", from: "3,500 AED" },
-              { service: "汽车摄影", from: "3,000 AED" },
-              { service: "时尚大片", from: "5,000 AED" },
+              { service: "汽车摄影", from: "1,500 AED" },
+              { service: "时尚大片", from: "1,950 AED" },
               { service: "酒店摄影", from: "8,000 AED" },
-              { service: "汽车广告", from: "25,000 AED" },
+              { service: "汽车广告", from: "8,000 AED" },
               { service: "短视频Reels（每拍摄日）", from: "2,500 AED" },
             ].map((s, i) => (
               <div key={i} style={{ padding: "1.25rem", background: "#1a1a1a", border: "1px solid rgba(255,255,255,0.07)", borderRadius: "2px" }}>

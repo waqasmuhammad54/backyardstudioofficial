@@ -60,7 +60,7 @@ const SERVICES_ITEM_LIST = [
   { name: "TikTok Content Creation Dubai", url: "https://www.backyardstudioofficial.com/services/social-media-content", description: "Monthly TikTok content packages for UAE brands." },
   { name: "Corporate Films Dubai", url: "https://www.backyardstudioofficial.com/services/corporate-films", description: "Brand films from AED 15,000." },
   { name: "Real Estate Photography & Videography Dubai", url: "https://www.backyardstudioofficial.com/services/real-estate", description: "Property content from AED 2,000." },
-  { name: "Product Photography Dubai", url: "https://www.backyardstudioofficial.com/services/product-shoots", description: "E-commerce product photography from AED 1,800." },
+  { name: "Product Photography Dubai", url: "https://www.backyardstudioofficial.com/services/product-shoots", description: "E-commerce product photography from AED 150 per image." },
   { name: "Hotel Photography Dubai", url: "https://www.backyardstudioofficial.com/services/hotel-photography", description: "Full hotel photography packages for UAE properties." },
   { name: "Automotive Video Production Dubai", url: "https://www.backyardstudioofficial.com/services/automotive", description: "Car commercials and automotive content in UAE." },
   { name: "Corporate Photography & Videography Dubai", url: "https://www.backyardstudioofficial.com/services/corporate-videography", description: "Executive headshots and company photography." },
