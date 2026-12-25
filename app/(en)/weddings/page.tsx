@@ -10,7 +10,7 @@ const PAGE_URL = "https://www.backyardstudioofficial.com/weddings";
 export const metadata: Metadata = {
   title: { absolute: "Wedding Photography Dubai | Packages & Films" },
   description:
-    "Wedding photography and cinematic films from AED 7,500. Pre-wedding shoots, flying dress, packages across all 7 UAE emirates.",
+    "Wedding photography from AED 3,500; cinematic films and photo + video packages from AED 7,500. Pre-wedding shoots, flying dress, packages across all 7 UAE emirates.",
   keywords: [
     "wedding photography Dubai",
     "wedding videographer Dubai",
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
   alternates: { canonical: PAGE_URL },
   openGraph: {
     title: "Weddings — Dubai & UAE Wedding Photography & Films | Backyard Studio Official",
-    description: "Wedding photography, cinematic films, pre-wedding shoots & packages across all 7 UAE emirates. From AED 7,500.",
+    description: "Wedding photography, cinematic films, pre-wedding shoots & packages across all 7 UAE emirates. From AED 3,500.",
     url: PAGE_URL,
     siteName: "Backyard Studio Official",
     locale: "en_AE",
@@ -33,17 +33,17 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: "Weddings — Dubai & UAE | Backyard Studio Official",
-    description: "Photography, films, pre-wedding & packages across all 7 emirates. From AED 7,500.",
+    description: "Photography, films, pre-wedding & packages across all 7 emirates. From AED 3,500.",
     images: ["/images/wedding/wedding-01.webp"],
   },
 };
 
 const SERVICES = [
-  { icon: Camera, href: "/services/wedding-photography", title: "Wedding Photography Dubai", desc: "Packages from AED 7,500 — every tier from affordable photography to multi-day productions." },
+  { icon: Camera, href: "/services/wedding-photography", title: "Wedding Photography Dubai", desc: "Photo-only from AED 3,500, photo + video packages from AED 7,500 — every tier from affordable photography to multi-day productions." },
   { icon: Film, href: "/services/wedding-videography", title: "Wedding Videography", desc: "Coordinated wedding films with package-specific crew, edits and delivery terms." },
   { icon: Star, href: "/services/pre-wedding-shoot", title: "Pre-Wedding Shoots", desc: "Desert, Burj Khalifa & beach couple sessions from AED 1,500, planned around golden hour." },
   { icon: Star, href: "/services/flying-dress-photoshoot", title: "Flying Dress Photoshoot", desc: "Dubai's iconic flying dress experience from AED 1,499 — dress included." },
-  { icon: Camera, href: "/services/affordable-wedding-photography", title: "Affordable Wedding Photography", desc: "The Essential package: AED 7,500, studio standards, no hidden fees." },
+  { icon: Camera, href: "/services/affordable-wedding-photography", title: "Affordable Wedding Photography", desc: "Photo-only coverage from AED 3,500, or the AED 7,500 Essential photo + video package. Studio standards, no hidden fees." },
   { icon: MapPin, href: "/services/wedding-photography-abu-dhabi", title: "Wedding Photographer Abu Dhabi", desc: "Emirates Palace to Yas Island at Dubai prices — zero travel fees." },
   { icon: BookOpen, href: "/wedding-packages", title: "Wedding Packages & Prices 2026", desc: "Every package compared, with USD & INR conversions and add-on pricing." },
 ];

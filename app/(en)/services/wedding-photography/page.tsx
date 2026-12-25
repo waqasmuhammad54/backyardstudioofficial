@@ -40,7 +40,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Wedding Photography Dubai | From AED 7,500 — Backyard Studio Official",
+    title: "Wedding Photography Dubai | From AED 3,500 — Backyard Studio Official",
     description: "Current photo and video wedding packages from AED 7,500 across the UAE.",
     images: ["/images/wedding/wedding-01.webp"],
   },
@@ -49,11 +49,11 @@ export const metadata: Metadata = {
 const FAQS = [
   {
     q: "How much does wedding photography cost in Dubai?",
-    a: "Backyard Studio Official's current wedding photography and videography packages are AED 7,500, AED 15,500, AED 22,500 and AED 65,000. Each tier lists the crew, coverage, edits, albums and delivery terms; the final scope is confirmed in writing.",
+    a: "Photo-only wedding coverage starts at AED 3,500. Backyard Studio Official's current wedding photography and videography packages are AED 7,500, AED 15,500, AED 22,500 and AED 65,000. Each tier lists the crew, coverage, edits, albums and delivery terms; the final scope is confirmed in writing.",
   },
   {
     q: "Do you offer a cheap or affordable wedding photoshoot in Dubai?",
-    a: "The Essential package is the lowest current tier at AED 7,500. It includes one photographer, one videographer, three hours of coverage, 30–40 edited photos, a full event video, same-day RAW data and final delivery in 10–15 working days.",
+    a: "The lowest current option is photo-only coverage at AED 3,500 (one photographer, three hours). The Essential package at AED 7,500 is the lowest photo + video tier. It includes one photographer, one videographer, three hours of coverage, 30–40 edited photos, a full event video, same-day RAW data and final delivery in 10–15 working days.",
   },
   {
     q: "What is included in a wedding photoshoot package in Dubai?",
@@ -162,7 +162,7 @@ export default function WeddingPhotographyPage() {
           <Link href="/services" className="inline-flex items-center gap-2 text-silver/60 hover:text-gold transition-colors text-xs mb-4">
             <ArrowLeft size={14} /> All Services
           </Link>
-          <p className="eyebrow mb-3">Packages from AED 7,500 · All 7 Emirates · 48-Hour Delivery</p>
+          <p className="eyebrow mb-3">Photo-Only From AED 3,500 · Photo + Video From AED 7,500 · All 7 Emirates · 48-Hour Delivery</p>
           <h1 className="font-display text-[clamp(2.5rem,7vw,6rem)] leading-none text-cream">WEDDING PHOTOGRAPHY DUBAI</h1>
         </div>
       </div>
@@ -188,7 +188,7 @@ export default function WeddingPhotographyPage() {
             <div className="mt-12">
               <h2 className="font-display text-4xl text-cream mb-3">WEDDING PHOTOSHOOT PACKAGES &amp; PRICES</h2>
               <p className="text-silver/60 text-sm mb-8">
-                Wedding photography packages in Dubai from AED 7,500 (affordable photography) to AED 65,000 (multi-day productions). Silver and above include photo + video. No travel fees anywhere in the UAE.
+                Wedding photography in Dubai from AED 3,500 (photo-only coverage), with photo + video packages from AED 7,500 to AED 65,000 (multi-day productions). Silver and above include photo + video. No travel fees anywhere in the UAE.
               </p>
               <div className="grid sm:grid-cols-2 xl:grid-cols-4 gap-4">
                 {PACKAGES.map((pkg) => (
