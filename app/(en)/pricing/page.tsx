@@ -13,7 +13,7 @@ export const metadata: Metadata = {
   // truncating mid-sentence in the SERP.
   title: { absolute: "Video Production Pricing Dubai 2026 — AED 2,500–150,000" },
   description:
-    "Every package priced in public. Social from AED 2,500, events AED 3,000, weddings AED 7,500, DVCs AED 15,000. Same price in all 7 emirates.",
+    "Every package priced in public. Social from AED 2,500, events AED 2,500, weddings AED 7,500, DVCs AED 15,000. Same price in all 7 emirates.",
   keywords: [
     "video production cost Dubai",
     "photography pricing Dubai UAE",
@@ -250,11 +250,11 @@ const PACKAGES = [
   {
     category: "Event Coverage",
     anchor: "events",
-    intro: "Professional event photography and videography across all UAE emirates. Same-day social media delivery included. Event coverage bands from AED 3,000–20,000+ sit in the UAE Video Production Cost Report 2026.",
+    intro: "Professional event photography and videography across all UAE emirates. Same-day social media delivery included. Event coverage bands from AED 2,500–20,000+ sit in the UAE Video Production Cost Report 2026.",
     plans: [
       {
         name: "Essential",
-        price: "AED 3,000",
+        price: "AED 2,500",
         label: "Half-Day Event",
         desc: "Up to 4 hours of single-camera coverage with edited highlight reel.",
         includes: [
@@ -314,7 +314,7 @@ const PRICE_FAQS = [
   {
     question: "How much does video production cost in Dubai UAE?",
     answer:
-      "Video production costs in Dubai range widely by type: social media Reels from AED 2,500 per shoot day; event coverage from AED 3,000; corporate films from AED 15,000; DVC production from AED 15,000 for digital-only to AED 150,000+ for high-end TV commercials. Full rate bands, budget splits and UAE cost drivers are published in the UAE Video Production Cost Report 2026. We provide free quotes within 2 hours for any project size.",
+      "Video production costs in Dubai range widely by type: social media Reels from AED 2,500 per shoot day; event coverage from AED 2,500; corporate films from AED 5,000; DVC production from AED 15,000 for digital-only to AED 150,000+ for high-end TV commercials. Full rate bands, budget splits and UAE cost drivers are published in the UAE Video Production Cost Report 2026. We provide free quotes within 2 hours for any project size.",
   },
   {
     question: "How much does a DVC cost in the UAE?",
@@ -352,7 +352,7 @@ const PRICING_OFFER_CATALOG = {
     { "@type": "Offer", name: "Social media content — Starter (half day)", priceCurrency: "AED", price: "2500", areaServed: "United Arab Emirates" },
     { "@type": "Offer", name: "Social media content — Growth (full day)", priceCurrency: "AED", price: "5500", areaServed: "United Arab Emirates" },
     { "@type": "Offer", name: "Social media content — Monthly retainer", priceCurrency: "AED", price: "8000", areaServed: "United Arab Emirates" },
-    { "@type": "Offer", name: "Event coverage — Essential (half day)", priceCurrency: "AED", price: "3000", areaServed: "United Arab Emirates" },
+    { "@type": "Offer", name: "Event coverage — Essential (half day)", priceCurrency: "AED", price: "2500", areaServed: "United Arab Emirates" },
     { "@type": "Offer", name: "Event coverage — Professional (full day)", priceCurrency: "AED", price: "7500", areaServed: "United Arab Emirates" },
     { "@type": "Offer", name: "Event coverage — Large-scale production", priceCurrency: "AED", price: "20000", areaServed: "United Arab Emirates" },
     { "@type": "Offer", name: "DVC / TV commercial — Digital", priceCurrency: "AED", price: "15000", areaServed: "United Arab Emirates" },
@@ -373,7 +373,7 @@ export default function PricingPage() {
         <p className="text-[#e8c547] text-xs tracking-[0.4em] uppercase font-semibold mb-3">TRANSPARENT PRICING</p>
         <h1 className="font-display text-5xl md:text-7xl text-white">VIDEO PRODUCTION PRICING DUBAI</h1>
         <p className="text-[#e8e8e8] mt-5 max-w-2xl mx-auto text-base leading-relaxed speakable">
-          Video production pricing in Dubai at Backyard Studio Official starts from AED 2,500 for social/Reels, AED 3,000 for events, AED 7,500 for wedding photo+video, and AED 15,000 for DVCs — same published rates across all seven UAE emirates.
+          Video production pricing in Dubai at Backyard Studio Official starts from AED 2,500 for social/Reels, AED 2,500 for events, AED 7,500 for wedding photo+video, and AED 15,000 for DVCs — same published rates across all seven UAE emirates.
         </p>
         <p className="text-[#a0a0a0] mt-3 max-w-xl mx-auto text-sm leading-relaxed">
           Compare starting packages below. Prices are in AED and exclude applicable VAT; final scope is confirmed in an itemised quote.
@@ -403,7 +403,7 @@ export default function PricingPage() {
 
       <div className="container-xl pt-10">
         <AnswerSummary
-          answer="Backyard Studio’s published UAE production prices start at AED 2,500 for social and Reels, AED 3,000 for events, AED 7,500 for combined wedding photo and video, and AED 15,000 for DVCs."
+          answer="Backyard Studio’s published UAE production prices start at AED 2,500 for social and Reels, AED 2,500 for events, AED 7,500 for combined wedding photo and video, and AED 15,000 for DVCs."
           takeaways={["Prices are in AED and exclude applicable VAT.", "Each package lists the crew, coverage and deliverables included.", "Optional production elements are itemised when a brief requires them.", "The final scope is confirmed in a written quote before booking."]}
         />
       </div>
@@ -481,17 +481,17 @@ export default function PricingPage() {
           <p className="text-[#a0a0a0] text-sm mb-10">Custom quotes provided for all projects within 2 hours.</p>
           <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
             {[
-              { service: "Food Photography", from: "AED 2,500", slug: "food" },
-              { service: "Product Shoots", from: "AED 1,800", slug: "product-shoots" },
-              { service: "Corporate Headshots", from: "AED 1,500", slug: "corporate-videography" },
-              { service: "Real Estate Photography", from: "AED 2,000", slug: "real-estate" },
+              { service: "Food Photography", from: "AED 1,500", slug: "food" },
+              { service: "Product Shoots", from: "AED 150/image", slug: "product-shoots" },
+              { service: "Corporate Headshots", from: "AED 500", slug: "corporate-videography" },
+              { service: "Real Estate Photography", from: "AED 800", slug: "real-estate" },
               { service: "Testimonial Videos", from: "AED 3,500", slug: "testimonial-videos" },
               { service: "Podcast Production", from: "AED 4,000", slug: "podcast" },
               { service: "YouTube Production", from: "AED 3,500", slug: "youtube-content" },
-              { service: "Automotive Photography", from: "AED 3,000", slug: "automotive" },
-              { service: "Fashion Shoots", from: "AED 5,000", slug: "fashion-shoots" },
+              { service: "Automotive Photography", from: "AED 1,500", slug: "automotive" },
+              { service: "Fashion Shoots", from: "AED 1,950", slug: "fashion-shoots" },
               { service: "Hotel Photography", from: "AED 8,000", slug: "hotel-photography" },
-              { service: "Car Commercials", from: "AED 25,000", slug: "car-commercials" },
+              { service: "Car Commercials", from: "AED 8,000", slug: "car-commercials" },
               { service: "Reels (per shoot day)", from: "AED 2,500", slug: "reels" },
             ].map((s) => (
               <Link

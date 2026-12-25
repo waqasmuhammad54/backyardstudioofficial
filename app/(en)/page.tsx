@@ -109,14 +109,14 @@ const HOME_FAQS = [
 ];
 
 const HOME_SERVICES_LIST = [
-  { name: "Event Photography & Videography Dubai", url: "https://www.backyardstudioofficial.com/services/event-videography", description: "Professional event photography and videography across Dubai and UAE from AED 3,000." },
+  { name: "Event Photography & Videography Dubai", url: "https://www.backyardstudioofficial.com/services/event-videography", description: "Professional event photography and videography across Dubai and UAE from AED 2,500." },
   { name: "Wedding Photography & Videography Dubai", url: "https://www.backyardstudioofficial.com/services/wedding-photography", description: "Wedding photography and videography packages from AED 7,500." },
   { name: "Digital Video Commercials (DVC) Dubai", url: "https://www.backyardstudioofficial.com/services/dvcs", description: "Professional DVC production in Dubai from AED 15,000. Social media, broadcast and digital." },
   { name: "Instagram Reels & TikTok Production Dubai", url: "https://www.backyardstudioofficial.com/services/reels", description: "Algorithm-first Reels and TikTok content for UAE brands from AED 2,500." },
   { name: "Social Media Content Creation Dubai", url: "https://www.backyardstudioofficial.com/services/social-media-content", description: "Full-service social media content creation for UAE brands from AED 2,500." },
-  { name: "Corporate Films Dubai", url: "https://www.backyardstudioofficial.com/services/corporate-films", description: "Brand documentaries and corporate films in Dubai from AED 15,000." },
-  { name: "Real Estate Photography & Videography Dubai", url: "https://www.backyardstudioofficial.com/services/real-estate", description: "Professional real estate photo and video for Dubai property listings from AED 2,000." },
-  { name: "Product Photography Dubai", url: "https://www.backyardstudioofficial.com/services/product-shoots", description: "Professional product photography for e-commerce and brands in Dubai from AED 1,800." },
+  { name: "Corporate Films Dubai", url: "https://www.backyardstudioofficial.com/services/corporate-films", description: "Brand documentaries and corporate films in Dubai from AED 5,000." },
+  { name: "Real Estate Photography & Videography Dubai", url: "https://www.backyardstudioofficial.com/services/real-estate", description: "Professional real estate photo and video for Dubai property listings from AED 800." },
+  { name: "Product Photography Dubai", url: "https://www.backyardstudioofficial.com/services/product-shoots", description: "Professional product photography for e-commerce and brands in Dubai from AED 150 per image." },
   { name: "Podcast Videography Dubai", url: "https://www.backyardstudioofficial.com/services/podcast", description: "Multi-camera video podcast production in Dubai from AED 4,000." },
 ];
 
