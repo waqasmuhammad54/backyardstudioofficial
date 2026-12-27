@@ -672,7 +672,8 @@ nav.nav-top-grad::before {
   .hero::after {
     background:
       linear-gradient(to bottom, rgba(5,5,5,0.6) 0%, rgba(5,5,5,0) 20%),
-      linear-gradient(to top, #050505 0%, rgba(5,5,5,0.78) 34%, rgba(5,5,5,0.42) 62%, rgba(5,5,5,0) 88%);
+      linear-gradient(to top, #050505 0%, rgba(5,5,5,0.78) 34%, rgba(5,5,5,0.5) 62%, rgba(5,5,5,0.22) 100%),
+      linear-gradient(to right, rgba(5,5,5,0.45) 0%, rgba(5,5,5,0) 70%);
   }
 }
 @media (min-width: 900px) {
