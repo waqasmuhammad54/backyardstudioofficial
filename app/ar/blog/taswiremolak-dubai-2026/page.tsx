@@ -107,7 +107,7 @@ export default function TaswirEmolakDubai2026() {
         <p style={{ fontFamily: "Cairo, sans-serif", color: "rgba(245,240,225,0.65)", maxWidth: "650px", margin: "0 auto 2rem", fontSize: "1.05rem", lineHeight: 1.7 }}>
           من الشقق إلى الفلل الفاخرة ومشاريع المطورين — أسعار واقعية وما يشمله كل نوع تصوير في سوق العقارات الإماراتي لعام 2026.
         </p>
-        <div style={{ display: "flex", justifyContent: "center", gap: "2rem", fontFamily: "Cairo, sans-serif", color: "rgba(245,240,225,0.45)", fontSize: "0.8rem" }}>
+        <div style={{ display: "flex", justifyContent: "center", gap: "2rem", fontFamily: "Cairo, sans-serif", color: "rgba(245,240,225,0.62)", fontSize: "0.8rem" }}>
           <span>⏱ 7 دقائق للقراءة</span>
           <span>✍ سيد مظهر زيدي</span>
         </div>
@@ -144,7 +144,7 @@ export default function TaswirEmolakDubai2026() {
               <div key={i} style={{ display: "flex", justifyContent: "space-between", alignItems: "flex-start", padding: "1rem 0", borderBottom: i < 4 ? "1px solid rgba(212,175,55,0.08)" : "none", gap: "1rem" }}>
                 <div style={{ flex: 1 }}>
                   <div style={{ fontFamily: "Cairo, sans-serif", color: "var(--cream)", fontWeight: 700, fontSize: "0.95rem" }}>{row.type}</div>
-                  <div style={{ fontFamily: "Cairo, sans-serif", color: "rgba(245,240,225,0.5)", fontSize: "0.8rem", marginTop: "0.25rem" }}>{row.desc}</div>
+                  <div style={{ fontFamily: "Cairo, sans-serif", color: "rgba(245,240,225,0.68)", fontSize: "0.8rem", marginTop: "0.25rem" }}>{row.desc}</div>
                 </div>
                 <div style={{ fontFamily: "Cairo, sans-serif", color: "var(--gold)", fontWeight: 800, fontSize: "0.95rem", whiteSpace: "nowrap" }}>{row.price}</div>
               </div>

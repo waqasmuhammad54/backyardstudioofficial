@@ -1,88 +1,48 @@
 import type { Metadata } from "next";
-import { alternatesFor } from "@/lib/hreflang";
 import Link from "next/link";
-import { Star, Quote } from "lucide-react";
+import { alternatesFor } from "@/lib/hreflang";
 import { breadcrumbSchema } from "@/lib/structuredData";
-import AnswerSummary from "@/components/shared/AnswerSummary";
+import GoogleReviews from "@/components/shared/GoogleReviews";
+import WorkGrid from "@/components/shared/WorkGrid";
+import { WORK } from "@/lib/work";
+
+const TITLE = "Backyard Studio Reviews | 5.0 on Google, Dubai";
+const DESCRIPTION = "Backyard Studio Official holds 5.0 on Google from 8 client reviews. Read what clients say, check the live profile yourself, and watch the films we publish.";
 
 export const metadata: Metadata = {
-  title: { absolute: "Client Reviews | Backyard Studio Dubai" },
-  description: "100+ five-star reviews from UAE brands. Event shoots, DVCs, Reels, social media and production services across all 7 emirates.",
+  title: { absolute: TITLE },
+  description: DESCRIPTION,
   alternates: alternatesFor("/testimonials"),
   openGraph: {
-    title: "Client Reviews & Testimonials | Backyard Studio Official Dubai",
-    description: "100+ five-star reviews from UAE brands. Dubai's most trusted production studio for events, DVCs, social media and photography.",
+    title: TITLE,
+    description: DESCRIPTION,
     url: "https://www.backyardstudioofficial.com/testimonials",
     siteName: "Backyard Studio Official",
     locale: "en_AE",
     type: "website",
-    images: [{ url: "/og-image.jpg", width: 1200, height: 630, alt: "Client Reviews — Backyard Studio Official Dubai" }],
+    images: [{ url: "/og-image.jpg", width: 1200, height: 630, alt: "Backyard Studio Official, Dubai" }],
   },
-  twitter: {
-    card: "summary_large_image",
-    title: "Client Reviews | Backyard Studio Official Dubai",
-    description: "100+ five-star reviews from UAE brands. Dubai's most trusted production studio.",
-    images: ["/og-image.jpg"],
-  },
+  twitter: { card: "summary_large_image", title: TITLE, description: DESCRIPTION, images: ["/og-image.jpg"] },
 };
-
-const TESTIMONIALS = [
-  { name: "Sarah Al Mansouri",  service: "Event Shoots",           rating: 5, quote: "Backyard Studio delivered our event coverage with a level of professionalism and creativity that exceeded every expectation. The final film moved our entire leadership team to tears. Pure cinematic magic." },
-  { name: "James McKinley",     service: "Testimonial Videos",     rating: 5, quote: "Our testimonial video series increased our website conversion rate by 47% within the first month. The team understood our brand voice perfectly and made our clients look and sound incredible." },
-  { name: "Noor Khalifa",       service: "Social Media Content",   rating: 5, quote: "The Instagram Reels campaign Backyard Studio produced for our Ramadan launch garnered 2.3 million views organically. They genuinely understand what works for the UAE audience." },
-  { name: "Ahmed Rashid",       service: "DVCs",                   rating: 5, quote: "Our DVC production was flawless — from location scouting in Fujairah to the final colour grade. Backyard Studio are in a different league. Worth every dirham." },
-  { name: "Fatima Al Zarouni",  service: "Event Shoots",           rating: 5, quote: "We've worked with Backyard Studio on multiple events. Their consistency, professionalism and creative output is unmatched in the UAE market." },
-  { name: "Raj Patel",          service: "Corporate Films",        rating: 5, quote: "The corporate brand film Backyard Studio produced has been used in boardroom presentations, investor decks, and on our global website. It's our best piece of content ever." },
-  { name: "Lena Kovacs",        service: "Social Media Content",   rating: 5, quote: "Our TikTok account grew significantly within 3 months of partnering with Backyard Studio. Their content creation process is exceptional." },
-  { name: "Hassan Al Maktoum",  service: "DVCs",                   rating: 5, quote: "World-class production quality at competitive UAE pricing. They delivered our brand launch film on time, on budget, and above brief. Highly recommended." },
-  { name: "Mei Ling",           service: "Social Media Content",   rating: 5, quote: "Backyard Studio understand short-form content better than any production company we've worked with across the MENA region. True experts." },
-];
 
 export default function TestimonialsPage() {
   return (
     <div className="pt-24">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema([
         { name: "Home", url: "https://www.backyardstudioofficial.com" },
-        { name: "Testimonials", url: "https://www.backyardstudioofficial.com/testimonials" },
+        { name: "Reviews", url: "https://www.backyardstudioofficial.com/testimonials" },
       ])) }} />
-      <div className="bg-[#111111] py-16 text-center border-b border-[#2a2a2a]">
-        <p className="text-[#e8c547] text-xs tracking-[0.4em] uppercase font-semibold mb-3">CLIENT REVIEWS</p>
-        <h1 className="font-display text-6xl md:text-7xl text-white">TESTIMONIALS</h1>
-        <div className="flex justify-center items-center gap-2 mt-4">
-          {Array.from({ length: 5 }).map((_, i) => <Star key={i} size={20} fill="#e8c547" color="#e8c547" />)}
-          <span className="text-[#a0a0a0] ml-2 text-sm">5.0 — 100+ reviews</span>
-        </div>
-      </div>
-
-      <div className="container-xl pt-10">
-        <AnswerSummary
-          answer="This page collects published client feedback about Backyard Studio’s event, commercial, social-media, photography and video-production work."
-          takeaways={["Read the named review in its stated project context.", "Compare feedback with the relevant portfolio and service scope.", "Do not treat a testimonial as a guarantee of the same result for another brief.", "Use the contact page to request an itemised proposal for your project."]}
-        />
-      </div>
-
-      <section className="section-pad bg-[#0a0a0a]">
-        <div className="container-xl grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-          {TESTIMONIALS.map((t) => (
-            <div key={t.name} className="p-6 bg-[#1a1a1a] border border-[#2a2a2a] rounded-sm card-glow flex flex-col">
-              <Quote size={24} className="text-[#e8c547]/30 mb-4" />
-              <div className="flex gap-1 mb-4">
-                {Array.from({ length: t.rating }).map((_, i) => <Star key={i} size={14} fill="#e8c547" color="#e8c547" />)}
-              </div>
-              <blockquote className="text-[#d0d0d0] text-sm leading-relaxed flex-1 italic mb-5">
-                &ldquo;{t.quote}&rdquo;
-              </blockquote>
-              <div className="border-t border-[#2a2a2a] pt-4">
-                <p className="text-white font-semibold text-sm">{t.name}</p>
-                <span className="mt-2 inline-block text-[10px] text-[#e8c547] border border-[#e8c547]/30 px-2 py-0.5 rounded-sm uppercase tracking-wide">{t.service}</span>
-              </div>
-            </div>
-          ))}
-        </div>
-
-        <div className="text-center mt-16">
-          <p className="text-[#a0a0a0] mb-6">Ready to join 500+ happy UAE clients?</p>
-          <Link href="/contact" className="btn-gold">Start a Project →</Link>
+      <h1 className="sr-only">Backyard Studio Official client reviews</h1>
+      <GoogleReviews />
+      <section className="section-pad" style={{ background: "var(--black-2)" }}>
+        <div className="container-xl">
+          <h2 className="h-section">Judge the work too</h2>
+          <p className="lead mt-6 mb-10">Reviews tell you how a team behaves. The films show what you get.</p>
+          <WorkGrid items={WORK.slice(0, 3)} />
+          <div className="mt-10 flex flex-wrap gap-4">
+            <Link href="/contact" className="btn-gold"><span>Get a quote</span></Link>
+            <Link href="/portfolio" className="btn-outline"><span>See all films</span></Link>
+          </div>
         </div>
       </section>
     </div>

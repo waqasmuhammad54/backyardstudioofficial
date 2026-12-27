@@ -132,7 +132,7 @@ export default function CategoryPage({ params }: Props) {
       <section className="py-16" style={{ background: "#0a0a0a" }}>
         <div className="container-xl">
           {posts.length === 0 ? (
-            <p className="text-[#666] text-center py-16">No articles in this category yet.</p>
+            <p className="text-[#9a9a9a] text-center py-16">No articles in this category yet.</p>
           ) : (
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
               {posts.map((post) => (
@@ -158,10 +158,10 @@ export default function CategoryPage({ params }: Props) {
                     <h2 className="text-white font-semibold text-sm leading-snug mb-2 group-hover:text-[#e8c547] transition-colors line-clamp-2">
                       {post.title}
                     </h2>
-                    <p className="text-[#666] text-xs leading-relaxed line-clamp-2 mb-3">
+                    <p className="text-[#9a9a9a] text-xs leading-relaxed line-clamp-2 mb-3">
                       {postExcerpt(post)}
                     </p>
-                    <div className="flex items-center gap-3 text-[10px] text-[#555]">
+                    <div className="flex items-center gap-3 text-[10px] text-[#9a9a9a]">
                       <span>{postDate(post)}</span>
                       <span>{post.readTime} read</span>
                     </div>
@@ -176,7 +176,7 @@ export default function CategoryPage({ params }: Props) {
       {/* All categories nav */}
       <section className="py-10 border-t border-[#1e1e1e]" style={{ background: "#111" }}>
         <div className="container-xl">
-          <p className="text-[#555] text-xs tracking-[0.2em] uppercase mb-4">Browse by category</p>
+          <p className="text-[#9a9a9a] text-xs tracking-[0.2em] uppercase mb-4">Browse by category</p>
           <div className="flex flex-wrap gap-3">
             {allCategories.filter((c) => c.slug !== slug).map((cat) => (
               <Link

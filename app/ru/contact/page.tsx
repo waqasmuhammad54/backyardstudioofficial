@@ -61,7 +61,7 @@ export default function RuContactPage() {
       <div style={{ background: "#111", padding: "4rem 2rem", textAlign: "center", borderBottom: "1px solid #2a2a2a" }}>
         <p style={{ color: "rgba(212,175,55,0.8)", fontSize: "0.7rem", letterSpacing: "0.3em", marginBottom: "0.75rem", textTransform: "uppercase" }}>Свяжитесь с нами</p>
         <h1 style={{ fontFamily: "Inter, sans-serif", fontSize: "clamp(2.5rem,8vw,5rem)", fontWeight: 900, color: "var(--cream)", marginBottom: "1rem", textTransform: "uppercase" }}>Начать проект</h1>
-        <p style={{ color: "rgba(245,240,225,0.5)", maxWidth: "480px", margin: "0 auto", lineHeight: 1.8, fontSize: "0.9rem" }}>Отправьте нам бриф — ответим в течение 2 часов. Давайте создадим что-то кинематографическое.</p>
+        <p style={{ color: "rgba(245,240,225,0.68)", maxWidth: "480px", margin: "0 auto", lineHeight: 1.8, fontSize: "0.9rem" }}>Отправьте нам бриф — ответим в течение 2 часов. Давайте создадим что-то кинематографическое.</p>
       </div>
 
       {/* Contact grid */}
@@ -99,13 +99,13 @@ export default function RuContactPage() {
             <div style={{ padding: "1.5rem", border: "1px solid var(--gold)", background: "#111", borderRadius: "4px" }}>
               <p style={{ fontFamily: "Inter, sans-serif", color: "rgba(212,175,55,0.7)", fontSize: "0.7rem", letterSpacing: "0.15em", textTransform: "uppercase" as const, marginBottom: "0.5rem" }}>Время ответа</p>
               <p style={{ fontFamily: "Inter, sans-serif", fontSize: "2rem", fontWeight: 900, color: "var(--cream)", marginBottom: "0.25rem" }}>2 ЧАСА</p>
-              <p style={{ fontFamily: "Inter, sans-serif", color: "rgba(245,240,225,0.45)", fontSize: "0.8rem", margin: 0 }}>Гарантируем ответ на все запросы 7 дней в неделю</p>
+              <p style={{ fontFamily: "Inter, sans-serif", color: "rgba(245,240,225,0.62)", fontSize: "0.8rem", margin: 0 }}>Гарантируем ответ на все запросы 7 дней в неделю</p>
             </div>
             <div style={{ padding: "1.5rem", border: "1px solid rgba(255,255,255,0.08)", background: "#111", borderRadius: "4px" }}>
               <p style={{ fontFamily: "Inter, sans-serif", color: "rgba(212,175,55,0.7)", fontSize: "0.7rem", letterSpacing: "0.15em", textTransform: "uppercase" as const, marginBottom: "0.75rem" }}>Работаем во всех эмиратах</p>
               <div style={{ display: "flex", flexWrap: "wrap" as const, gap: "0.5rem" }}>
                 {["Дубай","Абу-Даби","Шарджа","Аджман","РАК","Фуджейра","УАК"].map((e) => (
-                  <span key={e} style={{ fontFamily: "Inter, sans-serif", fontSize: "0.75rem", color: "rgba(245,240,225,0.55)", padding: "0.25rem 0.65rem", border: "1px solid rgba(255,255,255,0.1)", borderRadius: "2px" }}>{e}</span>
+                  <span key={e} style={{ fontFamily: "Inter, sans-serif", fontSize: "0.75rem", color: "rgba(245,240,225,0.68)", padding: "0.25rem 0.65rem", border: "1px solid rgba(255,255,255,0.1)", borderRadius: "2px" }}>{e}</span>
                 ))}
               </div>
             </div>
@@ -124,7 +124,7 @@ export default function RuContactPage() {
             {CONTACT_FAQS.map((faq) => (
               <div key={faq.q} style={{ borderBottom: "1px solid #2a2a2a", paddingBottom: "1.25rem" }}>
                 <h3 style={{ fontFamily: "Inter, sans-serif", color: "var(--cream)", fontWeight: 700, fontSize: "0.9rem", marginBottom: "0.5rem" }}>{faq.q}</h3>
-                <p style={{ fontFamily: "Inter, sans-serif", color: "rgba(245,240,225,0.55)", fontSize: "0.85rem", lineHeight: 1.8, margin: 0 }}>{faq.a}</p>
+                <p style={{ fontFamily: "Inter, sans-serif", color: "rgba(245,240,225,0.68)", fontSize: "0.85rem", lineHeight: 1.8, margin: 0 }}>{faq.a}</p>
               </div>
             ))}
           </div>

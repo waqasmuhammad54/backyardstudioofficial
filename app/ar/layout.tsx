@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import "../globals.css";
 import CustomCursor from "@/components/shared/CustomCursor";
 import WhatsAppButton from "@/components/shared/WhatsAppButton";
+import MobileActionBar from "@/components/shared/MobileActionBar";
 import DeferredAnalytics from "@/components/analytics/DeferredAnalytics";
 import { CLIENTS } from "@/lib/clients";
 // Single source of truth. This file used to hold two hand-copied sameAs arrays
@@ -135,13 +136,8 @@ export default function ArabicLayout({ children }: { children: React.ReactNode }
   return (
     <html lang="ar" dir="rtl">
       <head>
-        {/* Cairo font */}
-        <link rel="preconnect" href="https://fonts.googleapis.com" />
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
-        <link
-          href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700;900&display=swap"
-          rel="stylesheet"
-        />
+        <link rel="preload" href="/fonts/cairo-arabic-v1.woff2" as="font" type="font/woff2" crossOrigin="anonymous" />
+        <link rel="preload" href="/fonts/cairo-latin-v1.woff2" as="font" type="font/woff2" crossOrigin="anonymous" />
       </head>
       <body>
       {/* LocalBusiness schema — Arabic locale entity signals */}
@@ -181,6 +177,7 @@ export default function ArabicLayout({ children }: { children: React.ReactNode }
       </div>
 
       <WhatsAppButton />
+      <MobileActionBar locale="ar" />
 
       {GA_ID ? <DeferredAnalytics measurementId={GA_ID} /> : null}
       <ContactIntentTracker />

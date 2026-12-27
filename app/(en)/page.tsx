@@ -1,16 +1,13 @@
+import { aerialCopy } from "@/lib/aviationStatus";
 import type { Metadata } from "next";
-import HeroSlider from "@/components/home/HeroSlider";
-import AboutSection from "@/components/home/AboutSection";
-import ServicesGrid from "@/components/home/ServicesGrid";
-import ShowreelSection from "@/components/home/ShowreelSection";
-import PortfolioPreview from "@/components/home/PortfolioPreview";
-import ProcessSection from "@/components/home/ProcessSection";
-import UAECoverage from "@/components/home/UAECoverage";
-import TestimonialsSection from "@/components/home/TestimonialsSection";
-import BlogPreview from "@/components/home/BlogPreview";
-import GalleryStrip from "@/components/home/GalleryStrip";
+import Hero from "@/components/home/Hero";
+import RateCard from "@/components/home/RateCard";
+import SelectedWork from "@/components/home/SelectedWork";
+import HowItWorks from "@/components/home/HowItWorks";
 import ContactSection from "@/components/home/ContactSection";
-import ResourcesPreview from "@/components/home/ResourcesPreview";
+import GoogleReviews from "@/components/shared/GoogleReviews";
+import FaqList from "@/components/shared/FaqList";
+import { RESOURCE_GUIDES } from "@/lib/growthResources";
 import Link from "next/link";
 import { faqSchema, itemListSchema, personSchema } from "@/lib/structuredData";
 import AnswerSummary from "@/components/shared/AnswerSummary";
@@ -25,7 +22,7 @@ export const metadata: Metadata = {
   // studios quote privately, and a paid competitor is already bidding on "Clear Pricing,
   // No Hidden Costs", which proves the angle converts here. We actually publish ours.
   title: { absolute: "Video Production Company Dubai | Prices Published Upfront" },
-  description: "Dubai production studio with prices published, not quoted privately. Social from AED 2,500, events AED 3,000, weddings AED 7,500. Same rates, all 7 emirates.",
+  description: "Dubai production studio with prices published, not quoted privately. Social and events from AED 2,500, weddings from AED 3,500. Same rates in all 7 emirates.",
   keywords: [
     "production house Dubai",
     "video production company Dubai",
@@ -59,60 +56,48 @@ export const metadata: Metadata = {
 
 const HOME_FAQS = [
   {
-    question: "Why do UAE brands choose Backyard Studio for production?",
-    answer: "Backyard Studio Official has delivered more than 2,400 projects and provides commercial video, events, weddings, photography, social media content, and commercial photography across all seven UAE emirates. The studio was founded in 2019 and launched UAE operations in 2023.",
+    question: "How much does video production cost in Dubai?",
+    answer: "At Backyard Studio Official a half-day social or event shoot starts from AED 2,500, a corporate film from AED 5,000, a digital commercial from AED 15,000 and a broadcast TV commercial from AED 45,000, all excluding VAT. Crew size, shoot days, locations, talent and editing decide the final figure, and the quote lists each one.",
   },
   {
-    question: "How should I choose a Dubai production house for weddings and events?",
-    answer: "Compare relevant portfolio work, crew continuity, delivery schedules, licensing, written scope and coverage. Backyard Studio provides wedding, event and social media production across all seven UAE emirates, with deliverables and turnaround agreed in the project proposal.",
+    question: "How quickly can you start?",
+    answer: "Most shoots can be crewed within 48 to 72 hours of a confirmed brief. Shorter notice is possible when a crew is free. Filming permits are often the slowest part, so check the location first.",
   },
   {
-    question: "What wedding photography and videography does Backyard Studio provide?",
-    answer: "Backyard Studio covers nikah ceremonies, engagements, pre-wedding sessions and receptions with photography, cinematic videography, highlight edits. Packages and delivery timing are confirmed in writing before booking.",
+    question: "Do you film outside Dubai?",
+    answer: "Yes. Backyard Studio Official covers all seven emirates: Dubai, Abu Dhabi, Sharjah, Ajman, Ras Al Khaimah, Fujairah and Umm Al Quwain, at the same published prices.",
   },
   {
-    question: "How much does video production cost in the UAE?",
-    answer: "Video production costs in the UAE range from AED 2,500 for social media reels to AED 500,000+ for high-end DVCs or brand films. Wedding photography and videography packages currently start from AED 7,500. Backyard Studio Official confirms final scope in an itemised quote.",
+    question: "What do wedding packages include?",
+    answer: "Photo-only coverage starts from AED 3,500 for one photographer and three hours. Photo and film together starts from AED 7,500, and larger packages add crew, albums and longer coverage. We photograph nikah ceremonies, engagements, pre-wedding sessions and receptions.",
   },
   {
-    question: "Does Backyard Studio do social media content and Instagram Reels in Dubai?",
-    answer: "Yes. Backyard Studio produces Instagram Reels, TikTok videos, YouTube Shorts and multi-platform content packages for brands, creators and businesses across the UAE.",
+    question: "Do you make Instagram Reels and TikTok videos?",
+    answer: "Yes. A half-day shoot produces 3 to 4 finished Reels and 20 to 30 edited photos from AED 2,500. Monthly packages and same-day event Reels are also available.",
   },
   {
-    question: "Which production company in Dubai covers all UAE emirates?",
-    answer: "Backyard Studio Official covers all 7 UAE emirates: Dubai, Abu Dhabi, Sharjah, Ajman, Ras Al Khaimah, Fujairah, and Umm Al Quwain — plus key free zones including DIFC, Dubai Media City, Yas Island, and Saadiyat Island. We mobilise same-day for urgent shoots.",
+    question: "Can you film with a drone?",
+    answer: aerialCopy("en"),
   },
   {
-    question: "Does Backyard Studio offer drone or aerial filming in the UAE?",
-    answer: "Aerial coverage is available as part of our productions — for real estate, resorts, events, launches and campaigns — with the required permits arranged in advance, rather than as a standalone drone booking. Aerial work is fully permitted, with all airspace approvals across the 7 UAE emirates, alongside events, weddings, corporate films, DVCs, social media content and commercial photography.",
+    question: "Do you have a studio for green screen and interviews?",
+    answer: "Yes. Studio hire starts from AED 1,500 and includes lighting and a choice of backdrops. It suits ads, testimonials, product work and talking-head interviews.",
   },
   {
-    question: "How quickly does Backyard Studio respond to briefs?",
-    answer: "Our production team responds to all project briefs within 2 hours, 7 days a week. WhatsApp, email, or our contact form all reach the same dedicated team. Most projects can be mobilised within 48–72 hours of a confirmed brief.",
+    question: "Which languages do you work in?",
+    answer: "English, Arabic, Urdu, Hindi, Tagalog and Russian. This website is also available in Arabic, Russian and Chinese.",
   },
   {
-    question: "Who founded Backyard Studio Official in Dubai?",
-    answer: "Backyard Studio Official was founded in 2019 by Fahad Iqbal Butt, Founder and CEO. Syed Mazhar Zaidi is Co-Founder and Creative Head. The studio launched UAE operations in 2023 and is officially registered as 'Backyardstudio official For Commercial Photographs Production'.",
-  },
-  {
-    question: "What languages does Backyard Studio serve clients in?",
-    answer: "Backyard Studio Official serves clients in English, Arabic, Urdu, Hindi, Tagalog, and Russian — reflecting Dubai's diverse international community. Our website is also available in Arabic (/ar), Chinese (/zh), and Russian (/ru) for international brands and visitors.",
-  },
-  {
-    question: "Does Backyard Studio handle large corporate events and government productions in Abu Dhabi?",
-    answer: "Yes. Backyard Studio Official regularly handles large-scale corporate events, government productions, brand activations, and summits in Abu Dhabi — including venues such as Yas Island, Saadiyat Island, ADNEC, and Etihad Towers. We deploy full multi-camera production teams within 48 hours across all UAE.",
-  },
-  {
-    question: "Does Backyard Studio offer green screen and in-studio shoots in Dubai?",
-    answer: "Yes. Backyard Studio Official offers green screen studio shoots, controlled lighting setups, and full in-studio productions in Dubai. Studio hire starts from AED 1,500 and includes professional lighting rigs, multiple backdrops, and full post-production editing. Ideal for ads, TVCs, testimonials, and talking-head interviews.",
+    question: "Who runs Backyard Studio Official?",
+    answer: "Fahad Iqbal Butt is Founder and CEO, and Syed Mazhar Zaidi is Co-Founder and Creative Head. The studio was founded in 2019 and has worked in the UAE since 2023. It is registered as Backyardstudio official For Commercial Photographs Production.",
   },
 ];
 
 const HOME_SERVICES_LIST = [
   { name: "Event Photography & Videography Dubai", url: "https://www.backyardstudioofficial.com/services/event-videography", description: "Professional event photography and videography across Dubai and UAE from AED 2,500." },
-  { name: "Wedding Photography & Videography Dubai", url: "https://www.backyardstudioofficial.com/services/wedding-photography", description: "Wedding photography and videography packages from AED 7,500." },
+  { name: "Wedding Photography & Videography Dubai", url: "https://www.backyardstudioofficial.com/services/wedding-photography", description: "Wedding photography from AED 3,500, photo and film from AED 7,500." },
   { name: "Digital Video Commercials (DVC) Dubai", url: "https://www.backyardstudioofficial.com/services/dvcs", description: "Professional DVC production in Dubai from AED 15,000. Social media, broadcast and digital." },
-  { name: "Instagram Reels & TikTok Production Dubai", url: "https://www.backyardstudioofficial.com/services/reels", description: "Algorithm-first Reels and TikTok content for UAE brands from AED 2,500." },
+  { name: "Instagram Reels & TikTok Production Dubai", url: "https://www.backyardstudioofficial.com/services/reels", description: "Reels and TikTok content for UAE brands from AED 2,500." },
   { name: "Social Media Content Creation Dubai", url: "https://www.backyardstudioofficial.com/services/social-media-content", description: "Full-service social media content creation for UAE brands from AED 2,500." },
   { name: "Corporate Films Dubai", url: "https://www.backyardstudioofficial.com/services/corporate-films", description: "Brand documentaries and corporate films in Dubai from AED 5,000." },
   { name: "Real Estate Photography & Videography Dubai", url: "https://www.backyardstudioofficial.com/services/real-estate", description: "Professional real estate photo and video for Dubai property listings from AED 800." },
@@ -157,51 +142,61 @@ export default function HomePage() {
           }))
         }}
       />
-      <HeroSlider />
+      <Hero />
+      <RateCard />
+      <SelectedWork />
+      <HowItWorks />
+      <GoogleReviews />
 
-      {/* P3 — answer-first for "video production company in Dubai" (SSR HTML) */}
-      <section className="py-14 border-b" style={{ background: "var(--black-2)", borderColor: "var(--border)" }} aria-label="Video production company in Dubai">
-        <div className="container-xl max-w-4xl">
+      {/* The studio in brief. AnswerSummary is a fixed, server-rendered block. */}
+      <section className="section-pad" style={{ background: "var(--black-2)" }} aria-label="About Backyard Studio">
+        <div className="container-xl grid gap-10 lg:grid-cols-[1fr_1.6fr]">
+          <div>
+            <h2 className="h-section">The studio</h2>
+            <p className="lead mt-6">
+              Fahad Iqbal Butt and Syed Mazhar Zaidi started Backyard Studio in 2019. The team has worked from Al Barsha, Dubai, since 2023.
+            </p>
+            <Link href="/about" className="btn-outline mt-8"><span>Meet the team</span></Link>
+          </div>
           <AnswerSummary
             answer="Backyard Studio Official is a Dubai production company creating commercial video, event coverage, wedding films, Reels and photography across all seven UAE emirates."
             takeaways={[
-              <span key="pricing">Published packages start from AED 2,500. <Link href="/pricing" className="link-gold">Compare pricing</Link>.</span>,
-              <span key="services">Choose a <Link href="/services" className="link-gold">service</Link> for its scope and inclusions.</span>,
-              <span key="work">Review published <Link href="/portfolio" className="link-gold">portfolio work</Link> before briefing a similar production.</span>,
-              <span key="locations">Production is available across <Link href="/locations" className="link-gold">all seven UAE emirates</Link>.</span>,
+              <span key="pricing">Published packages start from AED 2,500. <Link href="/pricing" className="link-gold">Compare pricing</Link></span>,
+              <span key="services">Each <Link href="/services" className="link-gold">service</Link> page lists its scope, price and turnaround.</span>,
+              <span key="work">All <Link href="/portfolio" className="link-gold">portfolio films</Link> can be played on this site.</span>,
+              <span key="locations">Crews travel to <Link href="/locations" className="link-gold">every emirate</Link>.</span>,
             ]}
           />
         </div>
       </section>
 
-      <AboutSection />
-      <ServicesGrid />
-      <ShowreelSection />
-      <PortfolioPreview />
-      <GalleryStrip />
-      <ProcessSection />
-      <UAECoverage />
-      <TestimonialsSection />
-      <ResourcesPreview />
-      <BlogPreview />
+      {/* Visible FAQs must match the FAQPage JSON-LD above */}
+      <section className="section-pad" style={{ background: "var(--black)" }} id="faqs">
+        <div className="container-xl grid gap-10 lg:grid-cols-[1fr_1.6fr]">
+          <h2 className="h-section">Before you book</h2>
+          <FaqList items={HOME_FAQS} />
+        </div>
+      </section>
 
-      {/* P3 — visible FAQs must match FAQPage JSON-LD above */}
-      <section className="section-pad border-t" style={{ background: "var(--black)", borderColor: "var(--border)" }} id="faqs">
-        <div className="container-xl max-w-4xl">
-          <p className="eyebrow mb-4">FAQs</p>
-          <h2 className="font-display text-[clamp(2rem,5vw,3.5rem)] leading-none text-cream mb-10">
-            VIDEO PRODUCTION<br /><span className="gold-text">IN DUBAI — FAQ</span>
-          </h2>
-          <div className="space-y-3">
-            {HOME_FAQS.map((faq) => (
-              <div key={faq.question} className="p-6 border" style={{ borderColor: "var(--border)", background: "var(--black-2)" }}>
-                <p className="text-cream font-semibold text-sm mb-2">{faq.question}</p>
-                <p className="text-silver/70 text-sm leading-relaxed">{faq.answer}</p>
-              </div>
+      <section className="section-pad" style={{ background: "var(--black-2)" }} aria-labelledby="planning-guides">
+        <div className="container-xl">
+          <h2 id="planning-guides" className="h-section mb-8">Plan it properly</h2>
+          <ul className="grid gap-x-10 md:grid-cols-2" role="list">
+            {[
+              ...RESOURCE_GUIDES.map((guide) => ({ href: `/guides/${guide.slug}`, label: guide.shortTitle })),
+              { href: "/uae-video-production-cost-report-2026", label: "UAE video production cost report 2026" },
+              { href: "/how-to-choose-a-production-company-in-dubai", label: "How to choose a production company in Dubai" },
+              { href: "/blog/video-podcast-production-dubai-2026", label: "How to start a video podcast in the UAE" },
+              { href: "/blog/filming-locations-dubai-2026", label: "Filming locations in Dubai" },
+            ].map((item) => (
+              <li key={item.href} className="border-t" style={{ borderColor: "var(--border)" }}>
+                <Link href={item.href} className="block py-4 text-lg text-cream transition-colors hover:text-[var(--gold-light)]">{item.label}</Link>
+              </li>
             ))}
-          </div>
-          <p className="mt-8 text-sm text-silver/70">
-            See published packages on our <Link href="/pricing" className="link-gold">pricing page</Link>.
+          </ul>
+          <p className="mt-6 flex flex-wrap gap-x-8 gap-y-3 text-base">
+            <Link href="/guides" className="underline underline-offset-4" style={{ color: "var(--gold-light)" }}>All guides</Link>
+            <Link href="/blog" className="underline underline-offset-4" style={{ color: "var(--gold-light)" }}>All articles</Link>
           </p>
         </div>
       </section>
@@ -213,15 +208,13 @@ export default function HomePage() {
       ══════════════════════════════════════════════════════════════ */}
       <section className="py-16 border-t" style={{ background: "var(--black)", borderColor: "var(--border)" }}>
         <div className="container-xl">
-          <p className="text-center text-[10px] tracking-widest uppercase mb-10 opacity-70" style={{ color: "var(--silver)" }}>
-            Production Services Dubai &amp; UAE
-          </p>
+          <h2 className="text-lg font-semibold mb-8" style={{ color: "var(--cream)" }}>Production services in Dubai and the UAE</h2>
           <div className="grid grid-cols-2 md:grid-cols-4 gap-x-8 gap-y-6">
 
             {/* Video Production */}
             <div>
-              <p className="text-[9px] tracking-widest uppercase mb-3 opacity-70" style={{ color: "var(--silver)" }}>Video Production</p>
-              <ul className="space-y-2">
+              <p className="text-sm font-semibold mb-3" style={{ color: "var(--cream)" }}>Video Production</p>
+              <ul className="space-y-1">
                 {[
                   ["Event Videography Dubai", "/services/event-videography"],
                   ["DVCs & TV Commercials", "/services/dvcs"],
@@ -230,9 +223,10 @@ export default function HomePage() {
                   ["Corporate Brand Films", "/services/corporate-brand-films"],
                   ["Documentary Films", "/services/documentary"],
                   ["Event Video Editing", "/services/event-video-editing"],
+                  ["Video Editing Dubai", "/services/pre-post-production"],
                 ].map(([label, href]) => (
                   <li key={href}>
-                    <Link href={href} className="text-xs opacity-70 hover:opacity-100 transition-opacity" style={{ color: "var(--silver)" }}>
+                    <Link href={href} className="inline-block py-1 text-sm hover:underline" style={{ color: "var(--silver)" }}>
                       {label}
                     </Link>
                   </li>
@@ -242,21 +236,21 @@ export default function HomePage() {
 
             {/* Photography */}
             <div>
-              <p className="text-[9px] tracking-widest uppercase mb-3 opacity-70" style={{ color: "var(--silver)" }}>Photography</p>
-              <ul className="space-y-2">
+              <p className="text-sm font-semibold mb-3" style={{ color: "var(--cream)" }}>Photography</p>
+              <ul className="space-y-1">
                 {[
                   ["Wedding Photography Dubai", "/services/wedding-photography"],
-                  ["Event Photography Dubai", "/services/event-videography"],
+                  ["Event Photography Dubai", "/locations/dubai/event-photography"],
                   ["Product Photography Dubai", "/services/product-shoots"],
                   ["Fashion Photography Dubai", "/services/fashion-shoots"],
-                  ["Corporate Photography Dubai", "/services/corporate-videography"],
+                  ["Corporate Headshots Dubai", "/locations/dubai/headshot-photography"],
                   ["Food Photography Dubai", "/services/food"],
                   ["Automotive Photography Dubai", "/services/automotive"],
                   ["Hotel Photography Dubai", "/services/hotel-photography"],
                   ["Real Estate Photography Dubai", "/services/real-estate"],
                 ].map(([label, href]) => (
                   <li key={href}>
-                    <Link href={href} className="text-xs opacity-70 hover:opacity-100 transition-opacity" style={{ color: "var(--silver)" }}>
+                    <Link href={href} className="inline-block py-1 text-sm hover:underline" style={{ color: "var(--silver)" }}>
                       {label}
                     </Link>
                   </li>
@@ -266,10 +260,11 @@ export default function HomePage() {
 
             {/* Social & Digital */}
             <div>
-              <p className="text-[9px] tracking-widest uppercase mb-3 opacity-70" style={{ color: "var(--silver)" }}>Social &amp; Digital</p>
-              <ul className="space-y-2">
+              <p className="text-sm font-semibold mb-3" style={{ color: "var(--cream)" }}>Social &amp; Digital</p>
+              <ul className="space-y-1">
                 {[
                   ["Instagram Reels Dubai", "/services/reels"],
+                  ["Same-Day Reels Dubai", "/services/same-day-reels"],
                   ["Social Media Shoots Dubai", "/services/social-media-shoots"],
                   ["TikTok Content Dubai", "/services/social-media-content"],
                   ["Ads Production Dubai", "/services/ads-shooting"],
@@ -278,7 +273,7 @@ export default function HomePage() {
                   ["Testimonial Videos Dubai", "/services/testimonial-videos"],
                 ].map(([label, href]) => (
                   <li key={href}>
-                    <Link href={href} className="text-xs opacity-70 hover:opacity-100 transition-opacity" style={{ color: "var(--silver)" }}>
+                    <Link href={href} className="inline-block py-1 text-sm hover:underline" style={{ color: "var(--silver)" }}>
                       {label}
                     </Link>
                   </li>
@@ -288,8 +283,8 @@ export default function HomePage() {
 
             {/* Locations & Industries */}
             <div>
-              <p className="text-[9px] tracking-widest uppercase mb-3 opacity-70" style={{ color: "var(--silver)" }}>Locations &amp; Industries</p>
-              <ul className="space-y-2">
+              <p className="text-sm font-semibold mb-3" style={{ color: "var(--cream)" }}>Locations &amp; Industries</p>
+              <ul className="space-y-1">
                 {[
                   ["Production Company Dubai", "/locations/dubai"],
                   ["Video Production Abu Dhabi", "/locations/abu-dhabi"],
@@ -300,11 +295,12 @@ export default function HomePage() {
                   ["Healthcare Content UAE", "/industries/healthcare"],
                   ["Tech Video Production UAE", "/industries/tech"],
                   ["Education Video UAE", "/industries/education"],
+                  ["Holiday Home Photography", "/industries/hospitality/holiday-home-content"],
                   ["All UAE Locations", "/locations"],
                   ["Video Production Pricing", "/pricing"],
                 ].map(([label, href]) => (
                   <li key={href}>
-                    <Link href={href} className="text-xs opacity-70 hover:opacity-100 transition-opacity" style={{ color: "var(--silver)" }}>
+                    <Link href={href} className="inline-block py-1 text-sm hover:underline" style={{ color: "var(--silver)" }}>
                       {label}
                     </Link>
                   </li>

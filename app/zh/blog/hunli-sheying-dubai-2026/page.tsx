@@ -16,7 +16,7 @@ export default function ZhBlogHunliPage() {
         <h1 style={{ fontFamily: "'Noto Sans SC', sans-serif", fontSize: "clamp(1.75rem, 4vw, 2.5rem)", fontWeight: 900, color: "var(--cream)", marginBottom: "1rem", maxWidth: "700px", margin: "0 auto 1rem" }}>
           2026年迪拜婚礼摄影完全指南：价格、地点与注意事项
         </h1>
-        <p style={{ fontFamily: "'Noto Sans SC', sans-serif", color: "rgba(245,240,225,0.4)", fontSize: "0.85rem" }}>
+        <p style={{ fontFamily: "'Noto Sans SC', sans-serif", color: "rgba(245,240,225,0.62)", fontSize: "0.85rem" }}>
           2026年5月 · 8分钟阅读 · Backyard Studio Official
         </p>
       </section>

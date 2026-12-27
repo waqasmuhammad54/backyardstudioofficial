@@ -111,7 +111,7 @@ export default function GuidesPage() {
           <p className="leading-relaxed mb-6" style={{ color: "var(--silver)" }}>
             Browse curated corporate, events, fashion, beauty, product and wedding examples built only from projects already published on Backyard Studio.
           </p>
-          <Link href="/production-portfolio" className="btn-outline inline-flex items-center gap-2">
+          <Link href="/portfolio" className="btn-outline inline-flex items-center gap-2">
             <span>Industry portfolio collections</span><ArrowUpRight size={14} />
           </Link>
         </div>

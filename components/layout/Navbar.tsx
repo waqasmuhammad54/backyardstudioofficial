@@ -3,7 +3,6 @@ import { useState, useEffect } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import { Menu, X, ArrowUpRight } from "lucide-react";
-import { trackWhatsAppLead } from "@/lib/trackLead";
 
 const NAV = [
   { label: "Services",   href: "/services"   },
@@ -51,17 +50,17 @@ export default function Navbar() {
                 style={{ mixBlendMode: "screen" }}
               />
             </div>
-            <div className="hidden sm:block leading-none">
+            <div className="hidden sm:block lg:hidden xl:block leading-none">
               <span className="block font-display text-xl tracking-[0.3em] gold-glow">BACKYARD</span>
               <span className="block font-display text-[0.6rem] tracking-[0.45em] text-silver mt-0.5">STUDIO OFFICIAL</span>
             </div>
           </Link>
 
           {/* DESKTOP NAV */}
-          <ul className="hidden lg:flex items-center gap-7">
+          <ul className="hidden lg:flex items-center gap-4 xl:gap-6">
             {NAV.map((n) => (
               <li key={n.label}>
-                <Link href={n.href} className="link-gold text-[0.6rem] text-silver hover:text-gold-light transition-colors duration-300 tracking-[0.2em] uppercase">
+                <Link href={n.href} className="text-[0.8125rem] font-medium text-cream hover:text-gold-light transition-colors duration-300">
                   {n.label}
                 </Link>
               </li>
@@ -71,8 +70,7 @@ export default function Navbar() {
           {/* CTA */}
           <div className="hidden lg:flex items-center gap-6">
             <a href="https://wa.me/971585882685" target="_blank" rel="noreferrer"
-               onClick={trackWhatsAppLead}
-               className="text-[0.6rem] tracking-[0.2em] text-silver hover:text-gold-light transition-colors duration-300 uppercase font-medium">
+               className="hidden xl:inline text-[0.8125rem] text-cream hover:text-gold-light transition-colors duration-300">
               WhatsApp
             </a>
             <Link href="/contact" className="btn-gold">

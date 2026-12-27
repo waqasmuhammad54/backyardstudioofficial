@@ -185,7 +185,7 @@ export default function ArAboutPage() {
                 <div style={{ padding: "1.25rem" }}>
                   <h3 style={{ fontFamily: "Cairo, sans-serif", color: "var(--cream)", fontWeight: 700, fontSize: "0.95rem", marginBottom: "0.25rem" }}>{member.name}</h3>
                   <p style={{ fontFamily: "Cairo, sans-serif", color: "var(--gold)", fontSize: "0.7rem", letterSpacing: "0.1em", marginBottom: "0.75rem" }}>{member.role}</p>
-                  <p style={{ fontFamily: "Cairo, sans-serif", color: "rgba(245,240,225,0.55)", fontSize: "0.8rem", lineHeight: 1.7, margin: 0 }}>{member.bio}</p>
+                  <p style={{ fontFamily: "Cairo, sans-serif", color: "rgba(245,240,225,0.68)", fontSize: "0.8rem", lineHeight: 1.7, margin: 0 }}>{member.bio}</p>
                   {member.link && (
                     <a href={member.link.href} target="_blank" rel="noreferrer" style={{ display: "inline-block", color: "var(--gold)", fontSize: "0.72rem", marginTop: "0.75rem", textDecoration: "none" }}>{member.link.label} ←</a>
                   )}
@@ -207,7 +207,7 @@ export default function ArAboutPage() {
           ].map((s) => (
             <div key={s.label}>
               <div style={{ fontFamily: "Cairo, sans-serif", fontSize: "2.5rem", fontWeight: 900, color: "var(--gold)", lineHeight: 1 }}>{s.num}</div>
-              <div style={{ fontFamily: "Cairo, sans-serif", color: "rgba(245,240,225,0.55)", fontSize: "0.85rem", marginTop: "0.5rem" }}>{s.label}</div>
+              <div style={{ fontFamily: "Cairo, sans-serif", color: "rgba(245,240,225,0.68)", fontSize: "0.85rem", marginTop: "0.5rem" }}>{s.label}</div>
             </div>
           ))}
         </div>

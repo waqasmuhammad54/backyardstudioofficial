@@ -116,7 +116,7 @@ export default function VideSharekaDubai2026() {
         <p style={{ fontFamily: "Cairo, sans-serif", color: "rgba(245,240,225,0.65)", maxWidth: "650px", margin: "0 auto 2rem", fontSize: "1.05rem", lineHeight: 1.7 }}>
           من 8,000 درهم: فيديو مؤسسي احترافي، فيديو تدريبي، شهادات العملاء. أسعار واقعية وعملية من فريق باكيارد ستوديو — أكثر من 2,400 مشروع في جميع أنحاء الإمارات.
         </p>
-        <div style={{ display: "flex", justifyContent: "center", gap: "2rem", fontFamily: "Cairo, sans-serif", color: "rgba(245,240,225,0.45)", fontSize: "0.8rem" }}>
+        <div style={{ display: "flex", justifyContent: "center", gap: "2rem", fontFamily: "Cairo, sans-serif", color: "rgba(245,240,225,0.62)", fontSize: "0.8rem" }}>
           <span>⏱ 8 دقائق للقراءة</span>
           <span>✍ سيد مظهر زيدي</span>
         </div>
@@ -156,7 +156,7 @@ export default function VideSharekaDubai2026() {
               <div key={i} style={{ display: "flex", justifyContent: "space-between", alignItems: "flex-start", padding: "1rem 0", borderBottom: i < 4 ? "1px solid rgba(212,175,55,0.08)" : "none", gap: "1rem" }}>
                 <div style={{ flex: 1 }}>
                   <div style={{ fontFamily: "Cairo, sans-serif", color: "var(--cream)", fontWeight: 700, fontSize: "0.95rem" }}>{row.type}</div>
-                  <div style={{ fontFamily: "Cairo, sans-serif", color: "rgba(245,240,225,0.5)", fontSize: "0.8rem", marginTop: "0.25rem" }}>{row.desc}</div>
+                  <div style={{ fontFamily: "Cairo, sans-serif", color: "rgba(245,240,225,0.68)", fontSize: "0.8rem", marginTop: "0.25rem" }}>{row.desc}</div>
                 </div>
                 <div style={{ fontFamily: "Cairo, sans-serif", color: "var(--gold)", fontWeight: 800, fontSize: "0.95rem", whiteSpace: "nowrap" }}>{row.price}</div>
               </div>

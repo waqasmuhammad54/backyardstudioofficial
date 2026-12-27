@@ -391,7 +391,7 @@ export default function HowToChoosePage() {
           </table>
         </div>
 
-        <p className="text-silver/60 text-xs font-light mt-5">
+        <p className="text-silver/75 text-xs font-light mt-5">
           For what Backyard Studio Official charges specifically, see our{" "}
           <Link href="/pricing" className="link-gold">published pricing</Link> — every tier is listed with what is
           included, so you can line it up against any other quote you are holding.
@@ -495,7 +495,7 @@ export default function HowToChoosePage() {
               { label: "Wedding photography Dubai", href: "/services/wedding-photography" },
               { label: "Social media content", href: "/services/social-media-content" },
               { label: "Production in Dubai", href: "/locations/dubai" },
-              { label: "Case studies", href: "/case-studies" },
+              { label: "Our films", href: "/portfolio" },
               { label: "Industries we produce for", href: "/industries" },
               { label: "What video production costs in Dubai", href: "/blog/how-much-does-video-production-cost-dubai-2026" },
             ].map((l) => (
@@ -524,7 +524,7 @@ export default function HowToChoosePage() {
           </div>
         </div>
 
-        <p className="text-silver/50 text-xs font-light mt-6 leading-relaxed">
+        <p className="text-silver/75 text-xs font-light mt-6 leading-relaxed">
           Published by Backyard Studio Official, a licensed UAE video and photo production company founded in 2019,
           operating across all seven emirates since 2023. We are one of the suppliers this guide is telling you to
           interrogate — apply the same ten questions to us. Last reviewed 5 August 2026.

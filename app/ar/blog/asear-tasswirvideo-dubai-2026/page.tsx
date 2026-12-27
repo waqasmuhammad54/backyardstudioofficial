@@ -38,10 +38,10 @@ export default function VideoPricingArPage() {
         }}
       >
         {/* Breadcrumb */}
-        <nav style={{ fontSize: "0.8rem", color: "rgba(245,240,225,0.45)", marginBottom: "2rem" }}>
-          <a href="/ar" style={{ color: "rgba(245,240,225,0.45)", textDecoration: "none" }}>الرئيسية</a>
+        <nav style={{ fontSize: "0.8rem", color: "rgba(245,240,225,0.62)", marginBottom: "2rem" }}>
+          <a href="/ar" style={{ color: "rgba(245,240,225,0.62)", textDecoration: "none" }}>الرئيسية</a>
           {" / "}
-          <a href="/ar/blog" style={{ color: "rgba(245,240,225,0.45)", textDecoration: "none" }}>المدوّنة</a>
+          <a href="/ar/blog" style={{ color: "rgba(245,240,225,0.62)", textDecoration: "none" }}>المدوّنة</a>
           {" / "}
           <span>أسعار تصوير الفيديو في دبي 2026</span>
         </nav>
@@ -56,7 +56,7 @@ export default function VideoPricingArPage() {
           <span style={{ color: "var(--gold)" }}>دليل شامل للميزانية والتوقعات</span>
         </h1>
 
-        <div style={{ display: "flex", gap: "1.5rem", fontSize: "0.85rem", color: "rgba(245,240,225,0.5)", marginBottom: "3rem" }}>
+        <div style={{ display: "flex", gap: "1.5rem", fontSize: "0.85rem", color: "rgba(245,240,225,0.68)", marginBottom: "3rem" }}>
           <span>بقلم: سيد مظهر زيدي</span>
           <span>15 مايو 2026</span>
           <span>8 دقائق للقراءة</span>

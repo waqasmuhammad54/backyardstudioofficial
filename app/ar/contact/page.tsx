@@ -61,7 +61,7 @@ export default function ArContactPage() {
       <div style={{ background: "#111", padding: "4rem 2rem", textAlign: "center", borderBottom: "1px solid #2a2a2a" }}>
         <p style={{ color: "rgba(212,175,55,0.8)", fontSize: "0.7rem", letterSpacing: "0.3em", marginBottom: "0.75rem", textTransform: "uppercase" }}>تواصل معنا</p>
         <h1 style={{ fontFamily: "Cairo, sans-serif", fontSize: "clamp(2.5rem,8vw,5rem)", fontWeight: 900, color: "var(--cream)", marginBottom: "1rem" }}>احجز مشروعك</h1>
-        <p style={{ color: "rgba(245,240,225,0.5)", maxWidth: "480px", margin: "0 auto", lineHeight: 1.8, fontSize: "0.9rem" }}>أرسل لنا موجزك وسنرد خلال ساعتين. دعنا نصنع شيئاً سينمائياً معاً.</p>
+        <p style={{ color: "rgba(245,240,225,0.68)", maxWidth: "480px", margin: "0 auto", lineHeight: 1.8, fontSize: "0.9rem" }}>أرسل لنا موجزك وسنرد خلال ساعتين. دعنا نصنع شيئاً سينمائياً معاً.</p>
       </div>
 
       {/* Contact grid */}
@@ -100,14 +100,14 @@ export default function ArContactPage() {
             <div style={{ padding: "1.5rem", border: "1px solid var(--gold)", background: "#111", borderRadius: "4px" }}>
               <p style={{ fontFamily: "Cairo, sans-serif", color: "rgba(212,175,55,0.7)", fontSize: "0.7rem", letterSpacing: "0.15em", textTransform: "uppercase", marginBottom: "0.5rem" }}>وقت الاستجابة</p>
               <p style={{ fontFamily: "Cairo, sans-serif", fontSize: "2rem", fontWeight: 900, color: "var(--cream)", marginBottom: "0.25rem" }}>ساعتان</p>
-              <p style={{ fontFamily: "Cairo, sans-serif", color: "rgba(245,240,225,0.45)", fontSize: "0.8rem", margin: 0 }}>نضمن الرد على جميع الاستفسارات 7 أيام في الأسبوع</p>
+              <p style={{ fontFamily: "Cairo, sans-serif", color: "rgba(245,240,225,0.62)", fontSize: "0.8rem", margin: 0 }}>نضمن الرد على جميع الاستفسارات 7 أيام في الأسبوع</p>
             </div>
 
             <div style={{ padding: "1.5rem", border: "1px solid rgba(255,255,255,0.08)", background: "#111", borderRadius: "4px" }}>
               <p style={{ fontFamily: "Cairo, sans-serif", color: "rgba(212,175,55,0.7)", fontSize: "0.7rem", letterSpacing: "0.15em", textTransform: "uppercase", marginBottom: "0.75rem" }}>نغطي جميع الإمارات</p>
               <div style={{ display: "flex", flexWrap: "wrap", gap: "0.5rem" }}>
                 {["دبي", "أبوظبي", "الشارقة", "عجمان", "رأس الخيمة", "الفجيرة", "أم القيوين"].map((e) => (
-                  <span key={e} style={{ fontFamily: "Cairo, sans-serif", fontSize: "0.75rem", color: "rgba(245,240,225,0.55)", padding: "0.25rem 0.65rem", border: "1px solid rgba(255,255,255,0.1)", borderRadius: "2px" }}>{e}</span>
+                  <span key={e} style={{ fontFamily: "Cairo, sans-serif", fontSize: "0.75rem", color: "rgba(245,240,225,0.68)", padding: "0.25rem 0.65rem", border: "1px solid rgba(255,255,255,0.1)", borderRadius: "2px" }}>{e}</span>
                 ))}
               </div>
             </div>
@@ -127,7 +127,7 @@ export default function ArContactPage() {
             {CONTACT_FAQS.map((faq) => (
               <div key={faq.q} style={{ borderBottom: "1px solid #2a2a2a", paddingBottom: "1.25rem" }}>
                 <h3 style={{ fontFamily: "Cairo, sans-serif", color: "var(--cream)", fontWeight: 700, fontSize: "0.9rem", marginBottom: "0.5rem" }}>{faq.q}</h3>
-                <p style={{ fontFamily: "Cairo, sans-serif", color: "rgba(245,240,225,0.55)", fontSize: "0.85rem", lineHeight: 1.8, margin: 0 }}>{faq.a}</p>
+                <p style={{ fontFamily: "Cairo, sans-serif", color: "rgba(245,240,225,0.68)", fontSize: "0.85rem", lineHeight: 1.8, margin: 0 }}>{faq.a}</p>
               </div>
             ))}
           </div>

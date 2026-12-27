@@ -59,10 +59,10 @@ export default function WeddingPhotographerRuPage() {
         }}
       >
         {/* Breadcrumb */}
-        <nav style={{ fontSize: "0.8rem", color: "rgba(245,240,225,0.45)", marginBottom: "2rem" }}>
-          <a href="/ru" style={{ color: "rgba(245,240,225,0.45)", textDecoration: "none" }}>Главная</a>
+        <nav style={{ fontSize: "0.8rem", color: "rgba(245,240,225,0.62)", marginBottom: "2rem" }}>
+          <a href="/ru" style={{ color: "rgba(245,240,225,0.62)", textDecoration: "none" }}>Главная</a>
           {" / "}
-          <a href="/ru/blog" style={{ color: "rgba(245,240,225,0.45)", textDecoration: "none" }}>Блог</a>
+          <a href="/ru/blog" style={{ color: "rgba(245,240,225,0.62)", textDecoration: "none" }}>Блог</a>
           {" / "}
           <span>Свадебный фотограф в Дубае 2026</span>
         </nav>
@@ -77,7 +77,7 @@ export default function WeddingPhotographerRuPage() {
           <span style={{ color: "var(--gold)" }}>Как выбрать и сколько это стоит</span>
         </h1>
 
-        <div style={{ display: "flex", gap: "1.5rem", fontSize: "0.85rem", color: "rgba(245,240,225,0.5)", marginBottom: "3rem", flexWrap: "wrap" }}>
+        <div style={{ display: "flex", gap: "1.5rem", fontSize: "0.85rem", color: "rgba(245,240,225,0.68)", marginBottom: "3rem", flexWrap: "wrap" }}>
           <span>Автор: Фахад Икбал Батт</span>
           <span>1 мая 2026</span>
           <span>10 минут чтения</span>
@@ -171,7 +171,7 @@ export default function WeddingPhotographerRuPage() {
             </div>
           ))}
         </div>
-        <p style={{ fontSize: "0.875rem", color: "rgba(245,240,225,0.55)", marginBottom: "2.5rem" }}>
+        <p style={{ fontSize: "0.875rem", color: "rgba(245,240,225,0.68)", marginBottom: "2.5rem" }}>
           * Цены ориентировочные. Точный расчёт — по запросу в WhatsApp, ответим в течение двух часов.
         </p>
 

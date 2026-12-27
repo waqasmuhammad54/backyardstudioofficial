@@ -28,13 +28,13 @@ export const metadata: Metadata = {
     siteName: "Backyard Studio Official",
     locale: "en_AE",
     type: "website",
-    images: [{ url: "/images/wedding/wedding-01.webp", width: 1200, height: 630, alt: "Dubai & UAE Weddings — Backyard Studio Official" }],
+    images: [{ url: "/images/wedding/wedding-06.webp", width: 1200, height: 630, alt: "Dubai & UAE Weddings — Backyard Studio Official" }],
   },
   twitter: {
     card: "summary_large_image",
     title: "Weddings — Dubai & UAE | Backyard Studio Official",
     description: "Photography, films, pre-wedding & packages across all 7 emirates. From AED 3,500.",
-    images: ["/images/wedding/wedding-01.webp"],
+    images: ["/images/wedding/wedding-06.webp"],
   },
 };
 
@@ -153,14 +153,14 @@ export default function WeddingsHubPage() {
               <Link key={s.href} href={s.href} className="p-6 border group transition-colors hover:border-gold" style={{ borderColor: "var(--border)", background: "var(--black-2)" }}>
                 <s.icon size={20} style={{ color: "var(--gold)" }} className="mb-3" />
                 <p className="text-cream font-semibold text-sm mb-2 group-hover:text-gold transition-colors">{s.title} →</p>
-                <p className="text-silver/60 text-xs leading-relaxed">{s.desc}</p>
+                <p className="text-silver/75 text-xs leading-relaxed">{s.desc}</p>
               </Link>
             ))}
           </div>
 
           {/* Emirates */}
           <h2 className="font-display text-4xl text-cream mb-3">WEDDING PHOTOGRAPHER IN EVERY EMIRATE</h2>
-          <p className="text-silver/60 text-sm mb-8">
+          <p className="text-silver/75 text-sm mb-8">
             Explore dedicated coverage pages for each emirate; final travel, venue and permission requirements are confirmed in your written proposal:
           </p>
           <div className="flex flex-wrap gap-3 mb-6">
@@ -200,7 +200,7 @@ export default function WeddingsHubPage() {
             <Globe size={20} style={{ color: "var(--gold)" }} />
             <h2 className="font-display text-4xl text-cream">GUIDES IN العربية · РУССКИЙ · 中文</h2>
           </div>
-          <p className="text-silver/60 text-sm mb-8">
+          <p className="text-silver/75 text-sm mb-8">
             Native-language wedding guides for Arabic, Russian, and Chinese-speaking couples marrying in the UAE:
           </p>
           <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-3 mb-16">
@@ -219,7 +219,7 @@ export default function WeddingsHubPage() {
               {FAQS.map((faq) => (
                 <div key={faq.q} className="p-6 border" style={{ borderColor: "var(--border)", background: "var(--black-2)" }}>
                   <p className="text-cream font-semibold text-sm mb-2">{faq.q}</p>
-                  <p className="text-silver/60 text-sm leading-relaxed">{faq.a}</p>
+                  <p className="text-silver/75 text-sm leading-relaxed">{faq.a}</p>
                 </div>
               ))}
             </div>
@@ -228,7 +228,7 @@ export default function WeddingsHubPage() {
           {/* CTA */}
           <div className="p-10 border text-center" style={{ borderColor: "var(--gold)", background: "var(--black-2)" }}>
             <h2 className="font-display text-4xl text-cream mb-3">CHECK YOUR WEDDING DATE</h2>
-            <p className="text-silver/60 text-sm mb-6 max-w-xl mx-auto">Send your date, venue, and guest count — we reply within 2 hours with availability and a tailored quote.</p>
+            <p className="text-silver/75 text-sm mb-6 max-w-xl mx-auto">Send your date, venue, and guest count — we reply within 2 hours with availability and a tailored quote.</p>
             <div className="flex flex-wrap gap-4 justify-center">
               <Link href="/contact" className="btn-gold flex items-center gap-2">
                 Request a Quote <ArrowUpRight size={14} />

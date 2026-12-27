@@ -36,10 +36,10 @@ export default function VideoCostRuPage() {
         }}
       >
         {/* Breadcrumb */}
-        <nav style={{ fontSize: "0.8rem", color: "rgba(245,240,225,0.45)", marginBottom: "2rem" }}>
-          <a href="/ru" style={{ color: "rgba(245,240,225,0.45)", textDecoration: "none" }}>Главная</a>
+        <nav style={{ fontSize: "0.8rem", color: "rgba(245,240,225,0.62)", marginBottom: "2rem" }}>
+          <a href="/ru" style={{ color: "rgba(245,240,225,0.62)", textDecoration: "none" }}>Главная</a>
           {" / "}
-          <a href="/ru/blog" style={{ color: "rgba(245,240,225,0.45)", textDecoration: "none" }}>Блог</a>
+          <a href="/ru/blog" style={{ color: "rgba(245,240,225,0.62)", textDecoration: "none" }}>Блог</a>
           {" / "}
           <span>Стоимость видеосъёмки в Дубае 2026</span>
         </nav>
@@ -54,7 +54,7 @@ export default function VideoCostRuPage() {
           <span style={{ color: "var(--gold)" }}>Реальные цены без воды</span>
         </h1>
 
-        <div style={{ display: "flex", gap: "1.5rem", fontSize: "0.85rem", color: "rgba(245,240,225,0.5)", marginBottom: "3rem", flexWrap: "wrap" }}>
+        <div style={{ display: "flex", gap: "1.5rem", fontSize: "0.85rem", color: "rgba(245,240,225,0.68)", marginBottom: "3rem", flexWrap: "wrap" }}>
           <span>Автор: Сайед Мазхар Зайди</span>
           <span>15 мая 2026</span>
           <span>9 минут чтения</span>

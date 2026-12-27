@@ -104,7 +104,7 @@ export default function KorporativnoeVideoDubai2026() {
         <p style={{ fontFamily: "Inter, sans-serif", color: "rgba(245,240,225,0.65)", maxWidth: "600px", margin: "0 auto 2rem", fontSize: "1rem", lineHeight: 1.75 }}>
           От 8 000 AED: корпоративные имиджевые фильмы, видео о продуктах, отзывы клиентов, обучающие ролики. Реальные цены и производственный процесс от команды Backyard Studio — 2 400+ проектов по всем ОАЭ.
         </p>
-        <div style={{ display: "flex", justifyContent: "center", gap: "2rem", fontFamily: "Inter, sans-serif", color: "rgba(245,240,225,0.45)", fontSize: "0.8rem" }}>
+        <div style={{ display: "flex", justifyContent: "center", gap: "2rem", fontFamily: "Inter, sans-serif", color: "rgba(245,240,225,0.62)", fontSize: "0.8rem" }}>
           <span>⏱ 8 мин. чтения</span>
           <span>✍ Syed Mazhar Zaidi</span>
         </div>
@@ -141,7 +141,7 @@ export default function KorporativnoeVideoDubai2026() {
               <div key={i} style={{ display: "flex", justifyContent: "space-between", alignItems: "flex-start", padding: "1rem 0", borderBottom: i < 4 ? "1px solid rgba(212,175,55,0.08)" : "none", gap: "1rem" }}>
                 <div style={{ flex: 1 }}>
                   <div style={{ fontFamily: "Inter, sans-serif", color: "var(--cream)", fontWeight: 600, fontSize: "0.95rem" }}>{row.type}</div>
-                  <div style={{ fontFamily: "Inter, sans-serif", color: "rgba(245,240,225,0.5)", fontSize: "0.8rem", marginTop: "0.25rem" }}>{row.desc}</div>
+                  <div style={{ fontFamily: "Inter, sans-serif", color: "rgba(245,240,225,0.68)", fontSize: "0.8rem", marginTop: "0.25rem" }}>{row.desc}</div>
                 </div>
                 <div style={{ fontFamily: "Inter, sans-serif", color: "var(--gold)", fontWeight: 700, fontSize: "0.95rem", whiteSpace: "nowrap" }}>{row.price}</div>
               </div>

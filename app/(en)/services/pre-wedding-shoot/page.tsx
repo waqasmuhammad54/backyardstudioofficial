@@ -129,7 +129,7 @@ export default function PreWeddingShootPage() {
         <Image src="/images/wedding/wedding-05.webp" alt="Pre-wedding photoshoot in Dubai — couple at sunset by Backyard Studio Official" fill className="object-cover img-cinematic" sizes="100vw" priority />
         <div className="absolute inset-0" style={{ background: "linear-gradient(to bottom, rgba(5,5,5,0.3) 0%, rgba(5,5,5,0.75) 100%)" }} />
         <div className="relative container-xl h-full flex flex-col justify-end pb-12">
-          <Link href="/services" className="inline-flex items-center gap-2 text-silver/60 hover:text-gold transition-colors text-xs mb-4">
+          <Link href="/services" className="inline-flex items-center gap-2 text-silver/75 hover:text-gold transition-colors text-xs mb-4">
             <ArrowLeft size={14} /> All Services
           </Link>
           <p className="eyebrow mb-3">From AED 1,500 · Desert, Burj Khalifa &amp; Beach · 48-Hour Delivery</p>
@@ -157,7 +157,7 @@ export default function PreWeddingShootPage() {
             {/* Packages */}
             <div className="mt-12">
               <h2 className="font-display text-4xl text-cream mb-3">PRE-WEDDING PHOTOSHOOT PACKAGES &amp; PRICES</h2>
-              <p className="text-silver/60 text-sm mb-8 speakable">
+              <p className="text-silver/75 text-sm mb-8 speakable">
                 Pre-wedding photoshoot packages in Dubai from AED 1,500 to AED 5,500. Every package includes editing, online gallery, and 48-hour delivery.
               </p>
               <div className="grid md:grid-cols-3 gap-4">
@@ -185,7 +185,7 @@ export default function PreWeddingShootPage() {
             {/* Locations */}
             <div className="mt-12" id="locations">
               <h2 className="font-display text-4xl text-cream mb-3">WHERE ARE THE BEST PRE-WEDDING SHOOT LOCATIONS IN DUBAI?</h2>
-              <p className="text-silver/60 text-sm mb-8 speakable">
+              <p className="text-silver/75 text-sm mb-8 speakable">
                 The best pre-wedding shoot locations in Dubai are the desert at golden hour, Downtown's Burj Khalifa viewpoints, Madinat Jumeirah, the beaches at sunset, Al Fahidi heritage district, and Palm Jumeirah. Here is how we shoot each:
               </p>
               <div className="grid sm:grid-cols-2 gap-4">
@@ -195,7 +195,7 @@ export default function PreWeddingShootPage() {
                       <MapPin size={16} className="shrink-0 mt-0.5" style={{ color: "var(--gold)" }} />
                       <div>
                         <p className="text-cream font-semibold text-sm mb-1">{loc.name}</p>
-                        <p className="text-silver/60 text-xs leading-relaxed">{loc.desc}</p>
+                        <p className="text-silver/75 text-xs leading-relaxed">{loc.desc}</p>
                       </div>
                     </div>
                   </div>
@@ -222,7 +222,7 @@ export default function PreWeddingShootPage() {
                 {FAQS.map((faq) => (
                   <div key={faq.q} className="p-6 border" style={{ borderColor: "var(--border)", background: "var(--black-2)" }}>
                     <p className="text-cream font-semibold text-sm mb-2">{faq.q}</p>
-                    <p className="text-silver/60 text-sm leading-relaxed">{faq.a}</p>
+                    <p className="text-silver/75 text-sm leading-relaxed">{faq.a}</p>
                   </div>
                 ))}
               </div>
@@ -233,7 +233,7 @@ export default function PreWeddingShootPage() {
           <div className="space-y-5 lg:pt-2">
             <div className="p-8 border" style={{ borderColor: "var(--gold)", background: "var(--black-2)" }}>
               <h3 className="font-display text-3xl text-cream mb-2">PLAN YOUR SHOOT</h3>
-              <p className="text-silver/60 text-sm mb-6 leading-relaxed">Tell us your dates and dream locations — we reply within 2 hours with a plan and quote.</p>
+              <p className="text-silver/75 text-sm mb-6 leading-relaxed">Tell us your dates and dream locations — we reply within 2 hours with a plan and quote.</p>
               <Link href="/contact" className="btn-gold w-full justify-center flex items-center gap-2 mb-3">
                 Request a Quote <ArrowUpRight size={14} />
               </Link>

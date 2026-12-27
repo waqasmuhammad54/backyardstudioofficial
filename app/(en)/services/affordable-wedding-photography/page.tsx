@@ -94,7 +94,7 @@ export default function AffordableWeddingPhotographyPage() {
         <Image src="/images/wedding/wedding-11.webp" alt="Affordable wedding photoshoot in Dubai — Backyard Studio Official" fill className="object-cover img-cinematic" sizes="100vw" priority />
         <div className="absolute inset-0" style={{ background: "linear-gradient(to bottom, rgba(5,5,5,0.3) 0%, rgba(5,5,5,0.78) 100%)" }} />
         <div className="relative container-xl h-full flex flex-col justify-end pb-12">
-          <Link href="/services" className="inline-flex items-center gap-2 text-silver/60 hover:text-gold transition-colors text-xs mb-4">
+          <Link href="/services" className="inline-flex items-center gap-2 text-silver/75 hover:text-gold transition-colors text-xs mb-4">
             <ArrowLeft size={14} /> All Services
           </Link>
           <p className="eyebrow mb-3">AED 7,500 · Photo + Video · Current 2026 Scope</p>
@@ -159,7 +159,7 @@ export default function AffordableWeddingPhotographyPage() {
                 {FAQS.map((faq) => (
                   <div key={faq.q} className="p-6 border" style={{ borderColor: "var(--border)", background: "var(--black-2)" }}>
                     <p className="text-cream font-semibold text-sm mb-2">{faq.q}</p>
-                    <p className="text-silver/60 text-sm leading-relaxed">{faq.a}</p>
+                    <p className="text-silver/75 text-sm leading-relaxed">{faq.a}</p>
                   </div>
                 ))}
               </div>
@@ -170,7 +170,7 @@ export default function AffordableWeddingPhotographyPage() {
           <div className="space-y-5 lg:pt-2">
             <div className="p-8 border" style={{ borderColor: "var(--gold)", background: "var(--black-2)" }}>
               <h3 className="font-display text-3xl text-cream mb-2">CHECK YOUR DATE</h3>
-              <p className="text-silver/60 text-sm mb-6 leading-relaxed">Send your date and ceremony type — we reply within 2 hours with availability.</p>
+              <p className="text-silver/75 text-sm mb-6 leading-relaxed">Send your date and ceremony type — we reply within 2 hours with availability.</p>
               <Link href="/contact" className="btn-gold w-full justify-center flex items-center gap-2 mb-3">
                 Request a Quote <ArrowUpRight size={14} />
               </Link>

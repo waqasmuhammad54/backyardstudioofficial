@@ -11,9 +11,9 @@ export const metadata: Metadata = {
   // position. Price-intent searchers scan for numbers, so the range now leads
   // the title, and the description is trimmed under 155 chars so it stops
   // truncating mid-sentence in the SERP.
-  title: { absolute: "Video Production Pricing Dubai 2026 — AED 2,500–150,000" },
+  title: { absolute: "Video Production Prices Dubai 2026 | From AED 2,500" },
   description:
-    "Every package priced in public. Social from AED 2,500, events AED 2,500, weddings AED 7,500, DVCs AED 15,000. Same price in all 7 emirates.",
+    "See every package price: Reels and events from AED 2,500, corporate films AED 5,000, weddings AED 3,500, commercials AED 15,000. Same in all 7 emirates.",
   keywords: [
     "video production cost Dubai",
     "photography pricing Dubai UAE",
@@ -362,6 +362,14 @@ const PRICING_OFFER_CATALOG = {
   ],
 };
 
+/** Preselects the service on the contact form. */
+const CONTACT_HASH: Record<string, string> = {
+  "Social Media Content": "reels",
+  "Event Coverage": "event-videography",
+  "Wedding Photography & Videography": "wedding-photography",
+  "DVCs & TV Commercials": "dvcs",
+};
+
 export default function PricingPage() {
   return (
     <div className="pt-24">
@@ -462,7 +470,7 @@ export default function PricingPage() {
                       ))}
                     </ul>
                     <Link
-                      href={`/contact?service=${encodeURIComponent(pkg.category)}`}
+                      href={`/contact#${CONTACT_HASH[pkg.category] ?? "contact"}`}
                       className={`w-full flex items-center justify-center gap-2 py-2.5 text-xs font-bold tracking-widest uppercase transition-all ${plan.featured ? "bg-[#e8c547] text-black hover:bg-[#d4b23a]" : "border border-[#2a2a2a] text-[#a0a0a0] hover:border-[#e8c547] hover:text-[#e8c547]"}`}
                     >
                       {plan.cta} <ArrowRight size={12} />

@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import "../globals.css";
 import CustomCursor from "@/components/shared/CustomCursor";
 import WhatsAppButton from "@/components/shared/WhatsAppButton";
+import MobileActionBar from "@/components/shared/MobileActionBar";
 import DeferredAnalytics from "@/components/analytics/DeferredAnalytics";
 import { CLIENTS } from "@/lib/clients";
 // Single source of truth — see the note on BRAND_SAME_AS in lib/structuredData.ts.
@@ -140,13 +141,8 @@ export default function RussianLayout({ children }: { children: React.ReactNode 
   return (
     <html lang="ru" dir="ltr">
       <head>
-        {/* Inter supports Cyrillic */}
-        <link rel="preconnect" href="https://fonts.googleapis.com" />
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
-        <link
-          href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
-          rel="stylesheet"
-        />
+        <link rel="preload" href="/fonts/inter-cyrillic-v1.woff2" as="font" type="font/woff2" crossOrigin="anonymous" />
+        <link rel="preload" href="/fonts/inter-latin-v1.woff2" as="font" type="font/woff2" crossOrigin="anonymous" />
       </head>
       <body>
       {/* LocalBusiness schema */}
@@ -177,6 +173,7 @@ export default function RussianLayout({ children }: { children: React.ReactNode 
       </div>
 
       <WhatsAppButton />
+      <MobileActionBar locale="ru" />
 
       {GA_ID ? <DeferredAnalytics measurementId={GA_ID} /> : null}
       <ContactIntentTracker />

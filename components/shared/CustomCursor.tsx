@@ -10,6 +10,7 @@ export default function CustomCursor() {
       "(hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference)",
     );
     if (!finePointer.matches) return;
+    document.documentElement.classList.add("has-custom-cursor");
 
     let mouseX = 0, mouseY = 0;
     let ringX  = 0, ringY  = 0;
@@ -54,6 +55,7 @@ export default function CustomCursor() {
 
     raf = requestAnimationFrame(animate);
     return () => {
+      document.documentElement.classList.remove("has-custom-cursor");
       document.removeEventListener("pointermove", onMove);
       document.removeEventListener("pointerover", onOver);
       document.removeEventListener("pointerout", onOut);

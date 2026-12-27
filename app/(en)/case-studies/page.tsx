@@ -101,7 +101,7 @@ export default function CaseStudiesIndexPage() {
           ].map((s) => (
             <div key={s.label}>
               <div style={{ fontFamily: "Inter, sans-serif", fontSize: "1.75rem", fontWeight: 800, color: "var(--gold)", lineHeight: 1 }}>{s.metric}</div>
-              <div style={{ fontFamily: "Inter, sans-serif", color: "rgba(245,240,225,0.5)", fontSize: "0.8rem", marginTop: "0.4rem", lineHeight: 1.4 }}>{s.label}</div>
+              <div style={{ fontFamily: "Inter, sans-serif", color: "rgba(245,240,225,0.68)", fontSize: "0.8rem", marginTop: "0.4rem", lineHeight: 1.4 }}>{s.label}</div>
             </div>
           ))}
         </div>
@@ -132,7 +132,7 @@ export default function CaseStudiesIndexPage() {
                 </div>
               </div>
               <div style={{ padding: "1.5rem" }}>
-                <p style={{ fontFamily: "Inter, sans-serif", color: "rgba(245,240,225,0.45)", fontSize: "0.75rem", letterSpacing: "0.08em", textTransform: "uppercase", marginBottom: "0.5rem" }}>
+                <p style={{ fontFamily: "Inter, sans-serif", color: "rgba(245,240,225,0.62)", fontSize: "0.75rem", letterSpacing: "0.08em", textTransform: "uppercase", marginBottom: "0.5rem" }}>
                   {cs.client} — {cs.projectType}
                 </p>
                 <h2 style={{ fontFamily: "Inter, sans-serif", color: "var(--cream)", fontSize: "1.1rem", fontWeight: 700, lineHeight: 1.4, marginBottom: "1rem" }}>
@@ -142,7 +142,7 @@ export default function CaseStudiesIndexPage() {
                   {cs.stats.slice(0, 2).map((st) => (
                     <div key={st.label} style={{ background: "rgba(212,175,55,0.06)", border: "1px solid rgba(212,175,55,0.2)", borderRadius: "2px", padding: "0.3rem 0.6rem", textAlign: "center" }}>
                       <div style={{ fontFamily: "Inter, sans-serif", color: "var(--gold)", fontSize: "0.9rem", fontWeight: 800 }}>{st.metric}</div>
-                      <div style={{ fontFamily: "Inter, sans-serif", color: "rgba(245,240,225,0.5)", fontSize: "0.65rem" }}>{st.label}</div>
+                      <div style={{ fontFamily: "Inter, sans-serif", color: "rgba(245,240,225,0.68)", fontSize: "0.65rem" }}>{st.label}</div>
                     </div>
                   ))}
                 </div>

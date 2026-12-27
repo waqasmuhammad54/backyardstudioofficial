@@ -1,4 +1,6 @@
 import type { Metadata } from "next";
+import Image from "next/image";
+import { LocalizedRateCard, LocalizedReviews, LocalizedWork } from "@/components/home/LocalizedBlocks";
 
 export const metadata: Metadata = {
   title: { absolute: "Видеопродакшн и фотосъёмка в Дубае | Backyard Studio" },
@@ -65,27 +67,6 @@ const UAE_CITIES_RU = [
   { city: "Умм-эль-Кайвайн", en: "Umm Al Quwain", icon: "⚓", note: "В течение 48 часов" },
 ];
 
-const TESTIMONIALS_RU = [
-  {
-    name: "Анна и Андрей Соколовы",
-    role: "Свадебная пара — Дубай, Palm Jumeirah",
-    text: "Наша русская свадьба в Дубае вышла сказочной благодаря команде Backyard Studio. Они поняли нас с первого разговора, знали все наши традиции и сняли всё на высочайшем уровне. Хайлайт получили уже через 36 часов — просто невероятно!",
-    stars: 5,
-  },
-  {
-    name: "Максим Ковальченко",
-    role: "Генеральный директор, TechBridge DMCC",
-    text: "Backyard Studio создали идеальный корпоративный фильм для нашего инвестиционного раунда. Профессионализм на каждом этапе: от разработки концепции до финального монтажа. Результат превзошёл ожидания совета директоров.",
-    stars: 5,
-  },
-  {
-    name: "Алина Фёдорова",
-    role: "Основатель бьюти-бренда Lumé",
-    text: "Контент для соцсетей от Backyard Studio поднял вовлечённость нашего Instagram на 340% за первый месяц. Они действительно понимают алгоритмы и умеют создавать материал, который работает. Теперь снимаем только с ними.",
-    stars: 5,
-  },
-];
-
 const BLOG_POSTS_RU = [
   {
     slug: "korporativnoe-video-dubai-2026",
@@ -109,7 +90,7 @@ const BLOG_POSTS_RU = [
 
 const FAQS_RU = [
   { q: "Какая студия видеопроизводства работает по всем эмиратам ОАЭ в 2026 году?", a: "Backyard Studio Official — продакшн-студия в Дубае, реализовавшая более 2 400 проектов по всем 7 эмиратам ОАЭ. Мы снимаем корпоративное видео, мероприятия, свадьбы, контент для соцсетей и выполняем лицензированную аэросъёмку в рамках проектов." },
-  { q: "Сколько стоит профессиональная видеосъёмка в Дубае?", a: "Опубликованные стартовые цены в Дубае: от 2 500 AED для контента в соцсети, от 3 000 AED для мероприятий, от 7 500 AED для свадебной фото- и видеосъёмки, от 15 000 AED для корпоративного фильма и DVC. Бесплатный расчёт — за 2 часа." },
+  { q: "Сколько стоит профессиональная видеосъёмка в Дубае?", a: "Опубликованные стартовые цены в Дубае: от 2 500 AED для контента в соцсети, от 2 500 AED для мероприятий, от 7 500 AED для свадебной фото- и видеосъёмки, от 15 000 AED для корпоративного фильма и DVC. Бесплатный расчёт — за 2 часа." },
   { q: "Работаете ли вы по всем эмиратам ОАЭ?", a: "Да. Мы работаем во всех 7 эмиратах ОАЭ: Дубай, Абу-Даби, Шарджа, Аджман, Рас-эль-Хайма, Фуджейра и Умм-эль-Кайвайн. Мобилизация в течение 48 часов для срочных проектов." },
   { q: "Есть ли у вас лицензия на съёмку дронами в ОАЭ?", a: "Да. Аэросъёмка доступна в рамках производства и выполняется по нашей лицензии гражданской авиации с предварительным оформлением разрешений для локаций по всем эмиратам ОАЭ." },
   { q: "Снимаете ли вы свадьбы русскоязычных пар в Дубае?", a: "Да. Мы регулярно снимаем свадьбы русскоязычных пар в Дубае — как местных жителей, так и гостей, специально приехавших на церемонию. Популярные локации: Palm Jumeirah, Burj Al Arab, пляжные отели JBR, яхты и пустынные кемпы. Свадебные пакеты начинаются от 7 500 AED." },
@@ -135,7 +116,8 @@ export default function RussianHomePage() {
 
       {/* HERO */}
       <section style={{ minHeight: "90vh", display: "flex", alignItems: "center", justifyContent: "center", textAlign: "center", background: "linear-gradient(135deg, #0a0a0a 0%, #1a1a1a 50%, #0a0a0a 100%)", padding: "4rem 2rem", position: "relative", overflow: "hidden" }}>
-        <div style={{ position: "absolute", inset: 0, background: "radial-gradient(ellipse at center, rgba(212,175,55,0.08) 0%, transparent 70%)" }} />
+        <Image src="/images/work/echoes-b-roll.webp" alt="Кадр из нашего фильма: человек у реки на закате" fill priority sizes="100vw" quality={70} style={{ objectFit: "cover" }} />
+        <div style={{ position: "absolute", inset: 0, background: "linear-gradient(to top, #0a0a0a 0%, rgba(5,5,5,0.62) 60%, rgba(5,5,5,0.5) 100%)" }} />
         <div style={{ position: "relative", maxWidth: "900px" }}>
           <div style={{ display: "inline-block", background: "rgba(212,175,55,0.1)", border: "1px solid rgba(212,175,55,0.3)", borderRadius: "2px", padding: "0.35rem 1rem", marginBottom: "1.5rem" }}>
             <span style={{ color: "var(--gold)", fontSize: "0.8rem", letterSpacing: "0.1em", fontWeight: 500 }}>ДУБАЙ, ОАЭ — С 2019 ГОДА</span>
@@ -169,7 +151,7 @@ export default function RussianHomePage() {
 
       {/* ABOUT */}
       <section style={{ padding: "5rem 2rem", background: "#0a0a0a" }}>
-        <div style={{ maxWidth: "960px", margin: "0 auto", display: "grid", gridTemplateColumns: "1fr 1fr", gap: "4rem", alignItems: "center" }}>
+        <div style={{ maxWidth: "960px", margin: "0 auto", display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(min(100%, 320px), 1fr))", gap: "3rem", alignItems: "center" }}>
           <div>
             <p style={{ fontFamily: "Inter, sans-serif", color: "rgba(212,175,55,0.7)", fontSize: "0.8rem", letterSpacing: "0.12em", marginBottom: "1rem" }}>О НАС</p>
             <h2 style={{ fontFamily: "Inter, sans-serif", fontSize: "clamp(1.5rem, 3.5vw, 2.25rem)", fontWeight: 700, color: "var(--cream)", marginBottom: "1.25rem" }}>Студия с характером</h2>
@@ -181,48 +163,11 @@ export default function RussianHomePage() {
             </p>
             <a href="/ru/about" style={{ color: "var(--gold)", textDecoration: "none", fontFamily: "Inter, sans-serif", fontWeight: 600, borderBottom: "1px solid var(--gold)", paddingBottom: "2px" }}>Читать о студии →</a>
           </div>
-          <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: "1rem" }}>
-            {[
-              { label: "Свадебных съёмок", val: "500+" },
-              { label: "Корпоративных фильмов", val: "300+" },
-              { label: "Мероприятий", val: "400+" },
-              { label: "Рекламных роликов", val: "200+" },
-            ].map((item) => (
-              <div key={item.label} style={{ background: "rgba(212,175,55,0.05)", border: "1px solid rgba(212,175,55,0.15)", borderRadius: "4px", padding: "1.25rem", textAlign: "center" }}>
-                <div style={{ fontFamily: "Inter, sans-serif", fontSize: "1.75rem", fontWeight: 800, color: "var(--gold)" }}>{item.val}</div>
-                <div style={{ fontFamily: "Inter, sans-serif", color: "rgba(245,240,225,0.6)", fontSize: "0.8rem", marginTop: "0.25rem" }}>{item.label}</div>
-              </div>
-            ))}
-          </div>
         </div>
       </section>
 
-      {/* SHOWREEL */}
-      <section style={{ padding: "4rem 2rem", background: "#111" }}>
-        <div style={{ maxWidth: "1100px", margin: "0 auto" }}>
-          <div style={{ textAlign: "center", marginBottom: "2.5rem" }}>
-            <p style={{ fontFamily: "Inter, sans-serif", color: "rgba(212,175,55,0.7)", fontSize: "0.8rem", letterSpacing: "0.12em", marginBottom: "0.75rem" }}>НАШИ РАБОТЫ</p>
-            <h2 style={{ fontFamily: "Inter, sans-serif", fontSize: "clamp(1.5rem, 3vw, 2.25rem)", fontWeight: 700, color: "var(--cream)", margin: 0 }}>Смотрите наши видео</h2>
-          </div>
-          <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(300px, 1fr))", gap: "1.25rem" }}>
-            {[
-              { id: "1194038771", label: "Съёмка пар и love story" },
-              { id: "1194038751", label: "Свадебная видеосъёмка" },
-              { id: "1194038719", label: "Фэшн-съёмка" },
-            ].map((v) => (
-              <div key={v.id} style={{ borderRadius: "4px", overflow: "hidden", background: "#0a0a0a", border: "1px solid rgba(212,175,55,0.12)" }}>
-                <div style={{ position: "relative", paddingBottom: "56.25%", height: 0 }}>
-                  <iframe src={"https://player.vimeo.com/video/" + v.id + "?badge=0&autopause=0&player_id=0&app_id=58479&dnt=1"} style={{ position: "absolute", top: 0, left: 0, width: "100%", height: "100%", border: 0 }} allow="autoplay; fullscreen; picture-in-picture" title={v.label} loading="lazy" />
-                </div>
-                <p style={{ fontFamily: "Inter, sans-serif", color: "rgba(245,240,225,0.65)", fontSize: "0.85rem", padding: "0.75rem 1rem", margin: 0, textAlign: "center" }}>{v.label}</p>
-              </div>
-            ))}
-          </div>
-          <div style={{ textAlign: "center", marginTop: "2rem" }}>
-            <a href="/ru/portfolio" style={{ color: "var(--gold)", textDecoration: "none", fontFamily: "Inter, sans-serif", fontWeight: 600, borderBottom: "1px solid var(--gold)", paddingBottom: "2px" }}>Смотреть все работы →</a>
-          </div>
-        </div>
-      </section>
+      <LocalizedRateCard locale="ru" />
+      <LocalizedWork locale="ru" />
 
       {/* SERVICES */}
       <section style={{ padding: "5rem 2rem", background: "#0a0a0a" }}>
@@ -243,53 +188,6 @@ export default function RussianHomePage() {
           <div style={{ textAlign: "center", marginTop: "2.5rem" }}>
             <a href="/ru/services" style={{ color: "var(--gold)", textDecoration: "none", fontFamily: "Inter, sans-serif", fontWeight: 600, borderBottom: "1px solid var(--gold)", paddingBottom: "2px" }}>Все услуги →</a>
           </div>
-        </div>
-      </section>
-
-      {/* PORTFOLIO PREVIEW */}
-      <section style={{ padding: "4rem 2rem", background: "#111" }}>
-        <div style={{ maxWidth: "1100px", margin: "0 auto" }}>
-          <div style={{ textAlign: "center", marginBottom: "2.5rem" }}>
-            <p style={{ fontFamily: "Inter, sans-serif", color: "rgba(212,175,55,0.7)", fontSize: "0.8rem", letterSpacing: "0.12em", marginBottom: "0.75rem" }}>ПОРТФОЛИО</p>
-            <h2 style={{ fontFamily: "Inter, sans-serif", fontSize: "clamp(1.5rem, 3vw, 2.25rem)", fontWeight: 700, color: "var(--cream)", margin: 0 }}>Из наших работ</h2>
-          </div>
-          <div style={{ display: "grid", gridTemplateColumns: "repeat(3, 1fr)", gap: "0.75rem" }}>
-            {[
-              { src: "/images/events/event-01.webp", alt: "Съёмка мероприятий в Дубае" },
-              { src: "/images/creative/creative-04.webp", alt: "Фэшн-съёмка в Дубае" },
-              { src: "/images/products/product-03.webp", alt: "Предметная съёмка" },
-              { src: "/images/wedding/wedding-01.webp", alt: "Свадебная съёмка в Дубае" },
-              { src: "/images/events/event-04.webp", alt: "Корпоративные мероприятия" },
-              { src: "/images/creative/creative-13.webp", alt: "Креативный контент" },
-            ].map((img) => (
-              <a key={img.src} href="/ru/portfolio" style={{ display: "block", borderRadius: "4px", overflow: "hidden", aspectRatio: "4/3", position: "relative", border: "1px solid rgba(212,175,55,0.08)" }}>
-                <img src={img.src} alt={img.alt} style={{ width: "100%", height: "100%", objectFit: "cover", display: "block" }} loading="lazy" />
-              </a>
-            ))}
-          </div>
-          <div style={{ textAlign: "center", marginTop: "2rem" }}>
-            <a href="/ru/portfolio" style={{ display: "inline-block", background: "var(--gold)", color: "#000", padding: "0.85rem 2rem", fontFamily: "Inter, sans-serif", fontWeight: 700, borderRadius: "2px", textDecoration: "none" }}>Смотреть все работы</a>
-          </div>
-        </div>
-      </section>
-
-      {/* GALLERY STRIP */}
-      <section style={{ background: "#0a0a0a", paddingBottom: "0.5rem" }}>
-        <div style={{ display: "grid", gridTemplateColumns: "repeat(8, 1fr)", gap: "3px" }}>
-          {[
-            { src: "/images/events/event-01.webp", alt: "Мероприятия Дубай" },
-            { src: "/images/creative/creative-04.webp", alt: "Фэшн и творчество" },
-            { src: "/images/wedding/wedding-01.webp", alt: "Свадьбы в Дубае" },
-            { src: "/images/products/product-03.webp", alt: "Предметная съёмка" },
-            { src: "/images/events/event-03.webp", alt: "Корпоративные события" },
-            { src: "/images/creative/creative-13.webp", alt: "Креативное производство" },
-            { src: "/images/wedding/wedding-16.webp", alt: "Свадебная фотография" },
-            { src: "/images/creative/creative-05.webp", alt: "Фэшн-фотография" },
-          ].map((img) => (
-            <div key={img.src} style={{ aspectRatio: "1", overflow: "hidden" }}>
-              <img src={img.src} alt={img.alt} style={{ width: "100%", height: "100%", objectFit: "cover", display: "block" }} loading="lazy" />
-            </div>
-          ))}
         </div>
       </section>
 
@@ -318,14 +216,14 @@ export default function RussianHomePage() {
           <div style={{ textAlign: "center", marginBottom: "3rem" }}>
             <p style={{ fontFamily: "Inter, sans-serif", color: "rgba(212,175,55,0.7)", fontSize: "0.8rem", letterSpacing: "0.12em", marginBottom: "0.75rem" }}>✦ ГЕОГРАФИЯ РАБОТЫ</p>
             <h2 style={{ fontFamily: "Inter, sans-serif", fontSize: "clamp(1.75rem, 4vw, 2.5rem)", fontWeight: 700, color: "var(--cream)" }}>Работаем по всем ОАЭ</h2>
-            <p style={{ fontFamily: "Inter, sans-serif", color: "rgba(245,240,225,0.55)", marginTop: "0.75rem" }}>Мобильная команда готова выехать в любой эмират в течение 48 часов</p>
+            <p style={{ fontFamily: "Inter, sans-serif", color: "rgba(245,240,225,0.68)", marginTop: "0.75rem" }}>Мобильная команда готова выехать в любой эмират в течение 48 часов</p>
           </div>
           <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(200px, 1fr))", gap: "1rem" }}>
             {UAE_CITIES_RU.map((c) => (
               <div key={c.city} style={{ background: "rgba(255,255,255,0.03)", border: "1px solid rgba(212,175,55,0.12)", borderRadius: "4px", padding: "1.5rem", textAlign: "center" }}>
                 <div style={{ fontSize: "2rem", marginBottom: "0.5rem" }}>{c.icon}</div>
                 <div style={{ fontFamily: "Inter, sans-serif", color: "var(--cream)", fontWeight: 700, fontSize: "1rem" }}>{c.city}</div>
-                <div style={{ fontFamily: "Inter, sans-serif", color: "rgba(245,240,225,0.4)", fontSize: "0.75rem", marginTop: "0.25rem" }}>{c.en}</div>
+                <div style={{ fontFamily: "Inter, sans-serif", color: "rgba(245,240,225,0.62)", fontSize: "0.75rem", marginTop: "0.25rem" }}>{c.en}</div>
                 <div style={{ fontFamily: "Inter, sans-serif", color: "var(--gold)", fontSize: "0.72rem", marginTop: "0.5rem", background: "rgba(212,175,55,0.08)", padding: "0.2rem 0.6rem", borderRadius: "2px", display: "inline-block" }}>{c.note}</div>
               </div>
             ))}
@@ -333,31 +231,7 @@ export default function RussianHomePage() {
         </div>
       </section>
 
-      {/* TESTIMONIALS */}
-      <section style={{ padding: "5rem 2rem", background: "#111" }}>
-        <div style={{ maxWidth: "1100px", margin: "0 auto" }}>
-          <div style={{ textAlign: "center", marginBottom: "3rem" }}>
-            <p style={{ fontFamily: "Inter, sans-serif", color: "rgba(212,175,55,0.7)", fontSize: "0.8rem", letterSpacing: "0.12em", marginBottom: "0.75rem" }}>✦ ОТЗЫВЫ КЛИЕНТОВ</p>
-            <h2 style={{ fontFamily: "Inter, sans-serif", fontSize: "clamp(1.75rem, 4vw, 2.5rem)", fontWeight: 700, color: "var(--cream)" }}>Что говорят наши клиенты</h2>
-          </div>
-          <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(280px, 1fr))", gap: "1.5rem" }}>
-            {TESTIMONIALS_RU.map((t) => (
-              <div key={t.name} style={{ background: "rgba(255,255,255,0.03)", border: "1px solid rgba(212,175,55,0.12)", borderRadius: "4px", padding: "2rem" }}>
-                <div style={{ marginBottom: "1rem" }}>
-                  {"★".repeat(t.stars).split("").map((s, i) => (
-                    <span key={i} style={{ color: "var(--gold)", fontSize: "1rem" }}>{s}</span>
-                  ))}
-                </div>
-                <p style={{ fontFamily: "Inter, sans-serif", color: "rgba(245,240,225,0.8)", fontSize: "0.93rem", lineHeight: 1.75, marginBottom: "1.25rem", fontStyle: "italic" }}>&ldquo;{t.text}&rdquo;</p>
-                <div>
-                  <div style={{ fontFamily: "Inter, sans-serif", color: "var(--cream)", fontWeight: 700, fontSize: "0.9rem" }}>{t.name}</div>
-                  <div style={{ fontFamily: "Inter, sans-serif", color: "rgba(245,240,225,0.45)", fontSize: "0.8rem", marginTop: "0.2rem" }}>{t.role}</div>
-                </div>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
+      <LocalizedReviews locale="ru" />
 
       {/* BLOG PREVIEW */}
       <section style={{ padding: "5rem 2rem", background: "#0a0a0a" }}>
@@ -371,7 +245,7 @@ export default function RussianHomePage() {
               <a key={post.slug} href={"/ru/blog/" + post.slug} style={{ textDecoration: "none", display: "block", background: "rgba(255,255,255,0.03)", border: "1px solid rgba(212,175,55,0.12)", borderRadius: "4px", padding: "1.75rem" }}>
                 <div style={{ fontFamily: "Inter, sans-serif", color: "var(--gold)", fontSize: "0.75rem", fontWeight: 600, marginBottom: "0.75rem", background: "rgba(212,175,55,0.08)", padding: "0.2rem 0.6rem", borderRadius: "2px", display: "inline-block" }}>{post.tag}</div>
                 <h3 style={{ fontFamily: "Inter, sans-serif", color: "var(--cream)", fontWeight: 700, fontSize: "0.95rem", lineHeight: 1.55, marginBottom: "0.75rem" }}>{post.title}</h3>
-                <div style={{ fontFamily: "Inter, sans-serif", color: "rgba(245,240,225,0.4)", fontSize: "0.78rem" }}>{post.date}</div>
+                <div style={{ fontFamily: "Inter, sans-serif", color: "rgba(245,240,225,0.62)", fontSize: "0.78rem" }}>{post.date}</div>
               </a>
             ))}
           </div>

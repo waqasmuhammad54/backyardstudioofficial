@@ -133,10 +133,10 @@ export default function WeddingPackagesPricingArPage() {
         }}
       >
         {/* Breadcrumb */}
-        <nav style={{ fontSize: "0.8rem", color: "rgba(245,240,225,0.45)", marginBottom: "2rem" }}>
-          <a href="/ar" style={{ color: "rgba(245,240,225,0.45)", textDecoration: "none" }}>الرئيسية</a>
+        <nav style={{ fontSize: "0.8rem", color: "rgba(245,240,225,0.62)", marginBottom: "2rem" }}>
+          <a href="/ar" style={{ color: "rgba(245,240,225,0.62)", textDecoration: "none" }}>الرئيسية</a>
           {" / "}
-          <a href="/ar/blog" style={{ color: "rgba(245,240,225,0.45)", textDecoration: "none" }}>المدوّنة</a>
+          <a href="/ar/blog" style={{ color: "rgba(245,240,225,0.62)", textDecoration: "none" }}>المدوّنة</a>
           {" / "}
           <span>باقات تصوير الأعراس في دبي 2026</span>
         </nav>
@@ -151,7 +151,7 @@ export default function WeddingPackagesPricingArPage() {
           <span style={{ color: gold }}>الأسعار الحقيقية وما تشمله كل باقة</span>
         </h1>
 
-        <div style={{ display: "flex", gap: "1.5rem", flexWrap: "wrap", fontSize: "0.85rem", color: "rgba(245,240,225,0.5)", marginBottom: "2.5rem" }}>
+        <div style={{ display: "flex", gap: "1.5rem", flexWrap: "wrap", fontSize: "0.85rem", color: "rgba(245,240,225,0.68)", marginBottom: "2.5rem" }}>
           <span>بقلم: فريق باكيارد ستوديو</span>
           <span>30 يوليو 2026</span>
           <span>8 دقائق للقراءة</span>

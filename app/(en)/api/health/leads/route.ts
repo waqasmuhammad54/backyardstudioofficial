@@ -1,6 +1,7 @@
 export const dynamic = "force-dynamic";
 
 import { NextResponse } from "next/server";
+import { supabase } from "@/lib/supabase";
 
 /**
  * Lead-capture health check.
@@ -55,8 +56,31 @@ async function checkResendDomain() {
   }
 }
 
+/**
+ * Ask the database for one row count. Until 28 Dec 2026 this endpoint only
+ * checked that the environment variables existed, so it reported "fully
+ * operational" for at least eight weeks while the Supabase host no longer
+ * resolved and not one enquiry was being saved.
+ */
+async function checkDatabase(): Promise<{ reachable: boolean; detail: string }> {
+  if (!process.env.SUPABASE_URL || !process.env.SUPABASE_SERVICE_ROLE_KEY) {
+    return { reachable: false, detail: "Supabase environment variables are not set" };
+  }
+  try {
+    const { error } = await supabase
+      .from("leads")
+      .select("id", { count: "exact", head: true })
+      .abortSignal(AbortSignal.timeout(6000));
+    return error
+      ? { reachable: false, detail: "The leads table did not answer. The Supabase project may be paused or deleted." }
+      : { reachable: true, detail: "The leads table answered." };
+  } catch {
+    return { reachable: false, detail: "Could not reach Supabase. The project may be paused or deleted." };
+  }
+}
+
 export async function GET() {
-  const resend = await checkResendDomain();
+  const [resend, database] = await Promise.all([checkResendDomain(), checkDatabase()]);
   const checks = {
     resendApiKey: Boolean(process.env.RESEND_API_KEY),
     supabaseUrl: Boolean(process.env.SUPABASE_URL),
@@ -65,7 +89,7 @@ export async function GET() {
 
   // /api/contact persists to Supabase AND emails via Resend. It only hard-fails (503,
   // which is what surfaces as lead_submit_error) when neither path works.
-  const canPersist = checks.supabaseUrl && checks.supabaseServiceRoleKey;
+  const canPersist = database.reachable;
   // Notification requires a key that authenticates AND a verified sending domain.
   const canNotify = resend.keyValid && resend.domainVerified;
   const leadCaptureWorking = canPersist || canNotify;
@@ -81,6 +105,7 @@ export async function GET() {
       canNotify,
       checks,
       resend,
+      database,
       missing,
       message: leadCaptureWorking
         ? canPersist && canNotify

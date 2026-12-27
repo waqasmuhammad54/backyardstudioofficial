@@ -36,13 +36,13 @@ export const metadata: Metadata = {
     siteName: "Backyard Studio Official",
     locale: "en_AE",
     type: "website",
-    images: [{ url: "/images/wedding/wedding-01.webp", width: 1200, height: 630, alt: "Wedding Photography Dubai — Backyard Studio Official" }],
+    images: [{ url: "/images/wedding/wedding-06.webp", width: 1200, height: 630, alt: "Wedding Photography Dubai — Backyard Studio Official" }],
   },
   twitter: {
     card: "summary_large_image",
     title: "Wedding Photography Dubai | From AED 3,500 — Backyard Studio Official",
     description: "Current photo and video wedding packages from AED 7,500 across the UAE.",
-    images: ["/images/wedding/wedding-01.webp"],
+    images: ["/images/wedding/wedding-06.webp"],
   },
 };
 
@@ -156,10 +156,10 @@ export default function WeddingPhotographyPage() {
 
       {/* Hero */}
       <div className="relative h-[60vh] min-h-[420px] overflow-hidden">
-        <Image src="/images/wedding/wedding-01.webp" alt="Wedding photography in Dubai by Backyard Studio Official" fill className="object-cover img-cinematic" sizes="100vw" priority />
+        <Image src="/images/wedding/wedding-06.webp" alt="Wedding photography in Dubai by Backyard Studio Official" fill className="object-cover img-cinematic" sizes="100vw" priority />
         <div className="absolute inset-0" style={{ background: "linear-gradient(to bottom, rgba(5,5,5,0.3) 0%, rgba(5,5,5,0.75) 100%)" }} />
         <div className="relative container-xl h-full flex flex-col justify-end pb-12">
-          <Link href="/services" className="inline-flex items-center gap-2 text-silver/60 hover:text-gold transition-colors text-xs mb-4">
+          <Link href="/services" className="inline-flex items-center gap-2 text-silver/75 hover:text-gold transition-colors text-xs mb-4">
             <ArrowLeft size={14} /> All Services
           </Link>
           <p className="eyebrow mb-3">Photo-Only From AED 3,500 · Photo + Video From AED 7,500 · All 7 Emirates · 48-Hour Delivery</p>
@@ -187,7 +187,7 @@ export default function WeddingPhotographyPage() {
             {/* Packages */}
             <div className="mt-12">
               <h2 className="font-display text-4xl text-cream mb-3">WEDDING PHOTOSHOOT PACKAGES &amp; PRICES</h2>
-              <p className="text-silver/60 text-sm mb-8">
+              <p className="text-silver/75 text-sm mb-8">
                 Wedding photography in Dubai from AED 3,500 (photo-only coverage), with photo + video packages from AED 7,500 to AED 65,000 (multi-day productions). Silver and above include photo + video. No travel fees anywhere in the UAE.
               </p>
               <div className="grid sm:grid-cols-2 xl:grid-cols-4 gap-4">
@@ -234,7 +234,7 @@ export default function WeddingPhotographyPage() {
             <div className="mt-12">
               <p className="eyebrow mb-6">Watch Our Wedding Work</p>
               <div className="overflow-hidden border" style={{ borderColor: "var(--border)" }}>
-                <VimeoEmbed vimeoId="1194038751" poster="/images/wedding/wedding-01.webp" title="Wedding Shoots" aspectRatio="16/9" />
+                <VimeoEmbed vimeoId="1194038751" poster="/images/wedding/wedding-06.webp" title="Wedding Shoots" aspectRatio="16/9" />
               </div>
               <p className="text-xs mt-3" style={{ color: "var(--muted)" }}>Wedding films produced by Backyard Studio Official, UAE</p>
             </div>
@@ -261,7 +261,7 @@ export default function WeddingPhotographyPage() {
                 {FAQS.map((faq) => (
                   <div key={faq.q} className="p-6 border" style={{ borderColor: "var(--border)", background: "var(--black-2)" }}>
                     <p className="text-cream font-semibold text-sm mb-2">{faq.q}</p>
-                    <p className="text-silver/60 text-sm leading-relaxed">{faq.a}</p>
+                    <p className="text-silver/75 text-sm leading-relaxed">{faq.a}</p>
                   </div>
                 ))}
               </div>
@@ -272,7 +272,7 @@ export default function WeddingPhotographyPage() {
           <div className="space-y-5 lg:pt-2">
             <div className="p-8 border" style={{ borderColor: "var(--gold)", background: "var(--black-2)" }}>
               <h3 className="font-display text-3xl text-cream mb-2">CHECK YOUR DATE</h3>
-              <p className="text-silver/60 text-sm mb-6 leading-relaxed">Send us your wedding date and venue. We reply within 2 hours with availability and a tailored quote.</p>
+              <p className="text-silver/75 text-sm mb-6 leading-relaxed">Send us your wedding date and venue. We reply within 2 hours with availability and a tailored quote.</p>
               <Link href="/contact" className="btn-gold w-full justify-center flex items-center gap-2 mb-3">
                 Request a Quote <ArrowUpRight size={14} />
               </Link>
@@ -284,7 +284,7 @@ export default function WeddingPhotographyPage() {
               <p className="text-[0.65rem] tracking-widest uppercase mb-4" style={{ color: "var(--muted)" }}>Weddings covered across</p>
               <div className="flex flex-wrap gap-2">
                 {["Dubai", "Abu Dhabi", "Sharjah", "Ajman", "RAK", "Fujairah", "UAQ"].map((c) => (
-                  <span key={c} className="text-xs px-3 py-1 border text-silver/60" style={{ borderColor: "var(--border)" }}>{c}</span>
+                  <span key={c} className="text-xs px-3 py-1 border text-silver/75" style={{ borderColor: "var(--border)" }}>{c}</span>
                 ))}
               </div>
             </div>

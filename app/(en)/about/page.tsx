@@ -76,7 +76,7 @@ const TEAM = [
     name: "Rajaa",
     role: "Business Development Manager",
     photo: "/images/team/rajaa.webp",
-    bio: "Drives new business opportunities and strategic relationships, helping brands across all 7 UAE emirates access world-class production services.",
+    bio: "Drives new business opportunities and strategic relationships, helping brands across all 7 UAE emirates find the right production crew.",
     links: [],
   },
 ];
@@ -139,9 +139,8 @@ export default function AboutPage() {
           </h1>
           <p className="text-silver/70 text-lg leading-relaxed max-w-lg">
             Founded in 2019 by filmmaker and fashion photographer Fahad Iqbal Butt,
-            Backyard Studio Official has grown from a creative studio in Lahore to one of
-            Dubai's most trusted production houses — serving brands, artists, and businesses
-            across all 7 UAE emirates.
+            Backyard Studio Official started as a creative studio in Lahore and has worked from Dubai since 2023,
+            filming for brands, artists and businesses across all 7 UAE emirates.
           </p>
         </div>
       </section>

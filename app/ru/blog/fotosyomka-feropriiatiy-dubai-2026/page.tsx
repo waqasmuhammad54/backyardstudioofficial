@@ -41,8 +41,8 @@ export default function EventsPhotoRuPage() {
 <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }} />
 
       <article style={{ fontFamily: "'Inter', sans-serif", maxWidth: "860px", margin: "0 auto", padding: "4rem 2rem", color: "var(--cream)", lineHeight: "1.85" }}>
-        <nav style={{ fontSize: "0.8rem", color: "rgba(245,240,225,0.45)", marginBottom: "2rem" }}>
-          <a href="/ru" style={{ color: "rgba(245,240,225,0.45)", textDecoration: "none" }}>Главная</a> / <a href="/ru/blog" style={{ color: "rgba(245,240,225,0.45)", textDecoration: "none" }}>Блог</a> / <span>Фотосъёмка мероприятий</span>
+        <nav style={{ fontSize: "0.8rem", color: "rgba(245,240,225,0.62)", marginBottom: "2rem" }}>
+          <a href="/ru" style={{ color: "rgba(245,240,225,0.62)", textDecoration: "none" }}>Главная</a> / <a href="/ru/blog" style={{ color: "rgba(245,240,225,0.62)", textDecoration: "none" }}>Блог</a> / <span>Фотосъёмка мероприятий</span>
         </nav>
 
         <span style={{ display: "inline-block", background: "rgba(212,175,55,0.15)", color: "var(--gold)", padding: "0.3rem 0.9rem", borderRadius: "2px", fontSize: "0.75rem", fontWeight: 600, letterSpacing: "0.08em", marginBottom: "1.5rem" }}>
@@ -54,7 +54,7 @@ export default function EventsPhotoRuPage() {
           <br /><span style={{ color: "var(--gold)" }}>Корпоративы, конференции, запуски продуктов</span>
         </h1>
 
-        <div style={{ display: "flex", gap: "1.5rem", fontSize: "0.85rem", color: "rgba(245,240,225,0.5)", marginBottom: "3rem", flexWrap: "wrap" }}>
+        <div style={{ display: "flex", gap: "1.5rem", fontSize: "0.85rem", color: "rgba(245,240,225,0.68)", marginBottom: "3rem", flexWrap: "wrap" }}>
           <span>Fahad Iqbal Butt</span><span>Июнь 2026</span><span>7 мин. чтения</span>
         </div>
 
@@ -82,7 +82,7 @@ export default function EventsPhotoRuPage() {
             <div key={label} style={{ padding: "1.25rem", background: "rgba(212,175,55,0.05)", border: "1px solid rgba(212,175,55,0.1)", borderRadius: "4px", textAlign: "center" }}>
               <div style={{ fontSize: "1.75rem", marginBottom: "0.5rem" }}>{icon}</div>
               <div style={{ fontWeight: 700, color: "var(--cream)", fontSize: "0.9rem", marginBottom: "0.25rem" }}>{label}</div>
-              <div style={{ color: "rgba(245,240,225,0.5)", fontSize: "0.8rem" }}>{sub}</div>
+              <div style={{ color: "rgba(245,240,225,0.68)", fontSize: "0.8rem" }}>{sub}</div>
             </div>
           ))}
         </div>

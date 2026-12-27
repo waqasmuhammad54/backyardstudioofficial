@@ -14,7 +14,7 @@ export default function TermsPage() {
       <div className="container-xl" style={{ maxWidth: "52rem" }}>
         <p className="text-[#e8c547] text-xs tracking-[0.3em] uppercase font-semibold mb-4">Legal</p>
         <h1 className="font-display text-4xl md:text-5xl text-white mb-6">Terms &amp; Conditions</h1>
-        <p className="text-[#666] text-sm mb-12">Last updated: January 2025</p>
+        <p className="text-[#9a9a9a] text-sm mb-12">Last updated: January 2025</p>
 
         <div className="space-y-10 text-[#a0a0a0] leading-relaxed">
           <section>

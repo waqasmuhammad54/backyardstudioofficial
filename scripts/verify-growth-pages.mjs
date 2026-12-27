@@ -6,11 +6,6 @@ const pages = [
   { path: "/guides/drone-filming-checklist-dubai", kind: "guide", minWords: 1100, schemas: ["Article", "BreadcrumbList", "ItemList"] },
   { path: "/guides/video-production-brief-template", kind: "guide", minWords: 1100, schemas: ["Article", "BreadcrumbList", "ItemList"] },
   { path: "/guides/corporate-video-roi", kind: "guide", minWords: 1100, schemas: ["Article", "BreadcrumbList", "ItemList"] },
-  { path: "/production-portfolio", kind: "hub", minWords: 250, schemas: ["CollectionPage", "BreadcrumbList", "ItemList"] },
-  { path: "/production-portfolio/corporate-events", kind: "portfolio", minWords: 450, schemas: ["CollectionPage", "BreadcrumbList", "ItemList"] },
-  { path: "/production-portfolio/fashion-beauty", kind: "portfolio", minWords: 450, schemas: ["CollectionPage", "BreadcrumbList", "ItemList"] },
-  { path: "/production-portfolio/product-ecommerce", kind: "portfolio", minWords: 400, schemas: ["CollectionPage", "BreadcrumbList", "ItemList"] },
-  { path: "/production-portfolio/weddings-celebrations", kind: "portfolio", minWords: 450, schemas: ["CollectionPage", "BreadcrumbList", "ItemList"] },
 ];
 
 const failures = [];

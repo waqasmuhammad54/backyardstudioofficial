@@ -116,8 +116,8 @@ export default function ZhBlogPage() {
           {BLOG_POSTS_ZH.map((post) => (
             <article key={post.slug} style={{ background: "#111", border: "1px solid rgba(212,175,55,0.15)", borderRadius: "4px", padding: "2rem" }}>
               <div style={{ display: "flex", gap: "1rem", marginBottom: "0.75rem" }}>
-                <span style={{ color: "rgba(245,240,225,0.4)", fontSize: "0.8rem", fontFamily: "'Noto Sans SC', sans-serif" }}>{post.date}</span>
-                <span style={{ color: "rgba(245,240,225,0.4)", fontSize: "0.8rem", fontFamily: "'Noto Sans SC', sans-serif" }}>· {post.readTime}阅读</span>
+                <span style={{ color: "rgba(245,240,225,0.62)", fontSize: "0.8rem", fontFamily: "'Noto Sans SC', sans-serif" }}>{post.date}</span>
+                <span style={{ color: "rgba(245,240,225,0.62)", fontSize: "0.8rem", fontFamily: "'Noto Sans SC', sans-serif" }}>· {post.readTime}阅读</span>
               </div>
               <h2 style={{ fontFamily: "'Noto Sans SC', sans-serif", color: "var(--cream)", fontWeight: 700, fontSize: "1.25rem", marginBottom: "0.75rem", lineHeight: 1.5 }}>
                 {post.title}

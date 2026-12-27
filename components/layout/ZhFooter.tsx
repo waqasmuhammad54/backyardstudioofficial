@@ -243,7 +243,7 @@ export default function ZhFooter() {
               </p>
               <p className="font-display text-xl" style={{ color: "var(--cream)" }}>2小时</p>
               <p className="text-[10px] mt-1" style={{ color: "var(--muted)" }}>
-                所有项目咨询均有保证回复
+                我们对每个咨询的回复目标
               </p>
             </div>
           </div>

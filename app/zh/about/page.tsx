@@ -197,7 +197,7 @@ export default function ZhAboutPage() {
                 <div style={{ padding: "1.25rem" }}>
                   <h3 style={{ fontFamily: "'Noto Sans SC', sans-serif", color: "var(--cream)", fontWeight: 700, fontSize: "0.9rem", marginBottom: "0.25rem" }}>{member.name}</h3>
                   <p style={{ fontFamily: "'Noto Sans SC', sans-serif", color: "var(--gold)", fontSize: "0.65rem", letterSpacing: "0.1em", marginBottom: "0.75rem" }}>{member.role}</p>
-                  <p style={{ fontFamily: "'Noto Sans SC', sans-serif", color: "rgba(245,240,225,0.55)", fontSize: "0.78rem", lineHeight: 1.8, margin: 0 }}>{member.bio}</p>
+                  <p style={{ fontFamily: "'Noto Sans SC', sans-serif", color: "rgba(245,240,225,0.68)", fontSize: "0.78rem", lineHeight: 1.8, margin: 0 }}>{member.bio}</p>
                   {member.link && (
                     <a href={member.link.href} target="_blank" rel="noreferrer" style={{ display: "inline-block", color: "var(--gold)", fontSize: "0.72rem", marginTop: "0.75rem", textDecoration: "none" }}>{member.link.label} →</a>
                   )}
@@ -219,7 +219,7 @@ export default function ZhAboutPage() {
           ].map((s) => (
             <div key={s.label}>
               <div style={{ fontFamily: "'Noto Sans SC', sans-serif", fontSize: "2.5rem", fontWeight: 900, color: "var(--gold)", lineHeight: 1 }}>{s.num}</div>
-              <div style={{ fontFamily: "'Noto Sans SC', sans-serif", color: "rgba(245,240,225,0.55)", fontSize: "0.85rem", marginTop: "0.5rem" }}>{s.label}</div>
+              <div style={{ fontFamily: "'Noto Sans SC', sans-serif", color: "rgba(245,240,225,0.68)", fontSize: "0.85rem", marginTop: "0.5rem" }}>{s.label}</div>
             </div>
           ))}
         </div>

@@ -100,7 +100,7 @@ export default function LocationsPage() {
               </div>
               <div className="p-4">
                 <h2 className="text-white font-bold mb-1 group-hover:text-[#e8c547] transition-colors">{e.name}</h2>
-                <p className="text-[#666] text-xs leading-relaxed">{e.desc}</p>
+                <p className="text-[#9a9a9a] text-xs leading-relaxed">{e.desc}</p>
               </div>
             </Link>
           ))}

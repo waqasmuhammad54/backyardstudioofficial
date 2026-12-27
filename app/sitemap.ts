@@ -2,9 +2,7 @@ import { MetadataRoute } from "next";
 import { CATEGORY_SLUGS } from "@/lib/blogPosts";
 import { getAllBlogPosts } from "@/lib/blogInventory";
 import { INDUSTRY_SUB_PAGES } from "@/lib/industrySubPages";
-import { CASE_STUDIES } from "@/lib/caseStudies";
-import { ALL_PROJECTS } from "@/lib/portfolio-data";
-import { PORTFOLIO_COLLECTIONS, RESOURCE_GUIDES } from "@/lib/growthResources";
+import { RESOURCE_GUIDES } from "@/lib/growthResources";
 import { INTERNATIONAL_BLOG_POSTS } from "@/lib/internationalBlogPosts";
 
 const BASE = "https://www.backyardstudioofficial.com";
@@ -14,7 +12,7 @@ const SERVICES = [
   "affordable-wedding-photography", "flying-dress-photoshoot", "wedding-photography-abu-dhabi",
   "wedding-photography-sharjah", "wedding-photography-ajman", "wedding-photography-ras-al-khaimah",
   "wedding-photography-fujairah", "wedding-photography-umm-al-quwain",
-  "event-video-editing", "dvcs", "reels",
+  "event-video-editing", "dvcs", "reels", "same-day-reels",
   "photo-shoots", "social-media-content", "testimonial-videos",
   "ads-shooting", "corporate-films",
   "social-media-shoots", "automotive", "real-estate",
@@ -45,7 +43,7 @@ const INDUSTRIES = [
 
 const LOCALIZED_SERVICE_SLUGS = [
   "event-video-editing", "dvcs", "reels", "photo-shoots",
-  "social-media-content", "testimonial-videos", "ads-shooting", "aerial-drone", "corporate-films",
+  "social-media-content", "testimonial-videos", "ads-shooting", "corporate-films",
   "social-media-shoots", "automotive", "real-estate", "corporate-videography", "podcast",
   "youtube-content", "event-videography", "food", "product-shoots", "fashion-shoots",
   "travel-lifestyle", "tv-commercials", "car-commercials", "corporate-brand-films", "documentary",
@@ -57,21 +55,23 @@ export default function sitemap(): MetadataRoute.Sitemap {
   // structured-data release, never simply because the application rebuilt.
   const now = new Date("2026-10-09T00:00:00+04:00");
   const summaryReleaseDate = new Date("2026-12-16T00:00:00+04:00");
+  // 28 Dec 2026: new homepage, portfolio, reviews and same-day Reels page; prices
+  // corrected and page text revised on the service pages.
+  const upgradeDate = new Date("2026-12-28T00:00:00+04:00");
 
   const core: MetadataRoute.Sitemap = [
-    { url: BASE,                       lastModified: summaryReleaseDate, changeFrequency: "weekly",  priority: 1.0 },
-    { url: BASE + "/services",         lastModified: summaryReleaseDate, changeFrequency: "monthly", priority: 0.9 },
-    { url: BASE + "/portfolio",        lastModified: summaryReleaseDate, changeFrequency: "weekly",  priority: 0.9 },
+    { url: BASE,                       lastModified: upgradeDate, changeFrequency: "weekly",  priority: 1.0 },
+    { url: BASE + "/services",         lastModified: upgradeDate, changeFrequency: "monthly", priority: 0.9 },
+    { url: BASE + "/portfolio",        lastModified: upgradeDate, changeFrequency: "weekly",  priority: 0.9 },
     { url: BASE + "/pricing",          lastModified: summaryReleaseDate, changeFrequency: "monthly", priority: 0.9 },
     { url: BASE + "/industries",       lastModified: summaryReleaseDate, changeFrequency: "monthly", priority: 0.85 },
     { url: BASE + "/about",            lastModified: summaryReleaseDate, changeFrequency: "monthly", priority: 0.8 },
-    { url: BASE + "/contact",          lastModified: summaryReleaseDate, changeFrequency: "monthly", priority: 0.8 },
-    { url: BASE + "/testimonials",     lastModified: summaryReleaseDate, changeFrequency: "monthly", priority: 0.7 },
+    { url: BASE + "/contact",          lastModified: upgradeDate, changeFrequency: "monthly", priority: 0.8 },
+    { url: BASE + "/testimonials",     lastModified: upgradeDate, changeFrequency: "monthly", priority: 0.7 },
     { url: BASE + "/blog",             lastModified: summaryReleaseDate, changeFrequency: "weekly",  priority: 0.8 },
     { url: BASE + "/locations",        lastModified: summaryReleaseDate, changeFrequency: "monthly", priority: 0.8 },
     { url: BASE + "/wedding-packages", lastModified: summaryReleaseDate, changeFrequency: "monthly", priority: 0.9 },
     { url: BASE + "/weddings",         lastModified: summaryReleaseDate, changeFrequency: "weekly",  priority: 0.9 },
-    { url: BASE + "/case-studies",     lastModified: summaryReleaseDate, changeFrequency: "monthly", priority: 0.85 },
     { url: BASE + "/sitemap",          lastModified: now, changeFrequency: "monthly", priority: 0.5 },
     // Commercial-investigation intent — the buyer's-guide layer between
     // informational blog content and the transactional service/pricing pages.
@@ -144,7 +144,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   const services: MetadataRoute.Sitemap = SERVICES.map((slug) => ({
     url: BASE + "/services/" + slug,
-    lastModified: summaryReleaseDate,
+    lastModified: upgradeDate,
     changeFrequency: "monthly" as const,
     priority: 0.85,
   }));
@@ -202,23 +202,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.75,
   }));
 
-  const caseStudies: MetadataRoute.Sitemap = [
-    { url: BASE + "/case-studies", lastModified: summaryReleaseDate, changeFrequency: "monthly" as const, priority: 0.85 },
-    ...CASE_STUDIES.map((cs) => ({
-      url: BASE + "/case-studies/" + cs.slug,
-      lastModified: summaryReleaseDate,
-      changeFrequency: "monthly" as const,
-      priority: 0.8,
-    })),
-  ];
-
-  const portfolioProjects: MetadataRoute.Sitemap = ALL_PROJECTS.map((project) => ({
-    url: BASE + "/portfolio/" + project.slug,
-    lastModified: summaryReleaseDate,
-    changeFrequency: "monthly" as const,
-    priority: 0.75,
-  }));
-
   // Materially new planning resources and evidence-led portfolio collections.
   // Keep their release date separate from `now` so adding these URLs does not
   // falsely refresh the other 485 established pages.
@@ -230,13 +213,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
       lastModified: growthDate,
       changeFrequency: "monthly" as const,
       priority: 0.88,
-    })),
-    { url: BASE + "/production-portfolio", lastModified: growthDate, changeFrequency: "monthly", priority: 0.9 },
-    ...PORTFOLIO_COLLECTIONS.map((collection) => ({
-      url: `${BASE}/production-portfolio/${collection.slug}`,
-      lastModified: growthDate,
-      changeFrequency: "monthly" as const,
-      priority: 0.85,
     })),
   ];
 
@@ -412,7 +388,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...uaqSubPages,
   ].map((entry) => ({ ...entry, lastModified: summaryReleaseDate }));
 
-  const entries = [...core, ...locationDetailPages, ...services, ...locations, ...industries, ...industrySubPages, ...portfolioProjects, ...growthResources, ...blogPosts, ...blogCategories, ...caseStudies, ...internationalBlogPosts, ...localizedServices, ...arCore, ...ruCore, ...zhCore];
+  const entries = [...core, ...locationDetailPages, ...services, ...locations, ...industries, ...industrySubPages, ...growthResources, ...blogPosts, ...blogCategories, ...internationalBlogPosts, ...localizedServices, ...arCore, ...ruCore, ...zhCore];
 
   return Array.from(
     new Map(

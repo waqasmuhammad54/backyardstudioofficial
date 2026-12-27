@@ -1,4 +1,6 @@
 import type { Metadata } from "next";
+import Image from "next/image";
+import { LocalizedRateCard, LocalizedReviews, LocalizedWork } from "@/components/home/LocalizedBlocks";
 
 export const metadata: Metadata = {
   title: { absolute: "迪拜视频制作与商业摄影公司 | Backyard Studio" },
@@ -43,8 +45,8 @@ const SERVICES_ZH = [
 const STATS_ZH = [
   { num: "2,400+", label: "完成项目" },
   { num: "7", label: "覆盖全部酋长国" },
- { num: "", label: "无人机商业执照" },
-  { num: "5★", label: "客户满意度" },
+  { num: "2019", label: "成立年份" },
+  { num: "2小时", label: "回复时间" },
 ];
 
 const PROCESS_ZH = [
@@ -63,27 +65,6 @@ const UAE_CITIES_ZH = [
   { city: "哈伊马角", en: "Ras Al Khaimah", icon: "⛰️", note: "48小时内可达" },
   { city: "富查伊拉", en: "Fujairah", icon: "🌊", note: "48小时内可达" },
   { city: "乌姆盖万", en: "Umm Al Quwain", icon: "⚓", note: "48小时内可达" },
-];
-
-const TESTIMONIALS_ZH = [
-  {
-    name: "张伟 & 李梅",
-    role: "婚礼客户 — 迪拜棕榈岛",
-    text: "我们在迪拜的婚礼由Backyard Studio全程记录，拍摄效果超乎想象。团队可以用中文沟通，完全理解我们的需求。48小时内就收到了精华剪辑，朋友们都称赞不已！",
-    stars: 5,
-  },
-  {
-    name: "陈总",
-    role: "总经理，华联国际贸易 DMCC",
-    text: "我们委托他们制作公司宣传片用于融资路演，最终成品专业且大气，完全符合我们的品牌定位。整个过程沟通顺畅，准时交付，非常值得推荐给在迪拜的中资企业。",
-    stars: 5,
-  },
-  {
-    name: "刘芳",
-    role: "小红书博主 / 生活方式内容创作者",
-    text: "和Backyard Studio合作制作了一套迪拜旅拍内容，风格和质感都超出预期。他们非常了解中文社交媒体的用户审美，拍出来的东西非常适合小红书和抖音。强烈推荐！",
-    stars: 5,
-  },
 ];
 
 const BLOG_POSTS_ZH = [
@@ -159,7 +140,8 @@ export default function ZhHomePage() {
 
       {/* HERO */}
       <section style={{ minHeight: "90vh", display: "flex", alignItems: "center", justifyContent: "center", textAlign: "center", background: "linear-gradient(135deg, #0a0a0a 0%, #1a1a1a 50%, #0a0a0a 100%)", padding: "4rem 2rem", position: "relative", overflow: "hidden" }}>
-        <div style={{ position: "absolute", inset: 0, background: "radial-gradient(ellipse at center, rgba(212,175,55,0.08) 0%, transparent 70%)" }} />
+        <Image src="/images/work/echoes-b-roll.webp" alt="我们影片中的画面：日落时分河边的人" fill priority sizes="100vw" quality={70} style={{ objectFit: "cover" }} />
+        <div style={{ position: "absolute", inset: 0, background: "linear-gradient(to top, #0a0a0a 0%, rgba(5,5,5,0.62) 60%, rgba(5,5,5,0.5) 100%)" }} />
         <div style={{ position: "relative", maxWidth: "900px" }}>
           <div style={{ display: "inline-block", background: "rgba(212,175,55,0.1)", border: "1px solid rgba(212,175,55,0.3)", borderRadius: "2px", padding: "0.35rem 1rem", marginBottom: "1.5rem" }}>
             <span style={{ fontFamily: "'Noto Sans SC', sans-serif", color: "var(--gold)", fontSize: "0.8rem", letterSpacing: "0.1em", fontWeight: 500 }}>迪拜，阿联酋 — 成立于2019年</span>
@@ -190,36 +172,15 @@ export default function ZhHomePage() {
         </div>
       </section>
 
-      {/* SHOWREEL */}
-      <section style={{ padding: "4rem 2rem", background: "#0a0a0a" }}>
-        <div style={{ maxWidth: "1100px", margin: "0 auto" }}>
-          <div style={{ textAlign: "center", marginBottom: "2.5rem" }}>
-            <p style={{ fontFamily: "'Noto Sans SC', sans-serif", color: "rgba(212,175,55,0.7)", fontSize: "0.85rem", letterSpacing: "0.1em", marginBottom: "0.75rem" }}>✦ 精选视频作品</p>
-            <h2 style={{ fontFamily: "'Noto Sans SC', sans-serif", fontSize: "clamp(1.5rem, 4vw, 2rem)", fontWeight: 800, color: "var(--cream)", margin: 0 }}>观看我们的作品</h2>
-          </div>
-          <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(300px, 1fr))", gap: "1.25rem" }}>
-            {[
-              { id: "1194038771", label: "婚前写真与情侣拍摄" },
-              { id: "1194038751", label: "婚礼摄影摄像" },
-              { id: "1194038719", label: "时装与创意拍摄" },
-            ].map((v) => (
-              <div key={v.id} style={{ borderRadius: "4px", overflow: "hidden", background: "#111", border: "1px solid rgba(212,175,55,0.12)" }}>
-                <div style={{ position: "relative", paddingBottom: "56.25%", height: 0 }}>
-                  <iframe src={"https://player.vimeo.com/video/" + v.id + "?badge=0&autopause=0&player_id=0&app_id=58479&dnt=1"} style={{ position: "absolute", top: 0, left: 0, width: "100%", height: "100%", border: 0 }} allow="autoplay; fullscreen; picture-in-picture" title={v.label} loading="lazy" />
-                </div>
-                <p style={{ fontFamily: "'Noto Sans SC', sans-serif", color: "rgba(245,240,225,0.65)", fontSize: "0.85rem", padding: "0.75rem 1rem", margin: 0, textAlign: "center" }}>{v.label}</p>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
+      <LocalizedRateCard locale="zh" />
+      <LocalizedWork locale="zh" />
 
       {/* SERVICES */}
       <section style={{ padding: "5rem 2rem", background: "#111" }}>
         <div style={{ maxWidth: "1100px", margin: "0 auto" }}>
           <div style={{ textAlign: "center", marginBottom: "3rem" }}>
             <h2 style={{ fontFamily: "'Noto Sans SC', sans-serif", color: "var(--cream)", fontSize: "clamp(1.5rem, 4vw, 2.25rem)", fontWeight: 800, marginBottom: "0.75rem" }}>我们的服务</h2>
-            <p style={{ fontFamily: "'Noto Sans SC', sans-serif", color: "rgba(245,240,225,0.5)" }}>专业影视制作，覆盖迪拜及阿联酋全境</p>
+            <p style={{ fontFamily: "'Noto Sans SC', sans-serif", color: "rgba(245,240,225,0.68)" }}>专业影视制作，覆盖迪拜及阿联酋全境</p>
           </div>
           <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(280px, 1fr))", gap: "1.5rem" }}>
             {SERVICES_ZH.map((s) => (
@@ -236,79 +197,19 @@ export default function ZhHomePage() {
         </div>
       </section>
 
-      {/* PORTFOLIO PREVIEW */}
-      <section style={{ padding: "4rem 2rem", background: "#0a0a0a" }}>
-        <div style={{ maxWidth: "1100px", margin: "0 auto" }}>
-          <div style={{ textAlign: "center", marginBottom: "2.5rem" }}>
-            <p style={{ fontFamily: "'Noto Sans SC', sans-serif", color: "rgba(212,175,55,0.7)", fontSize: "0.85rem", letterSpacing: "0.1em", marginBottom: "0.75rem" }}>✦ 精选作品</p>
-            <h2 style={{ fontFamily: "'Noto Sans SC', sans-serif", fontSize: "clamp(1.5rem, 4vw, 2rem)", fontWeight: 800, color: "var(--cream)", margin: 0 }}>作品集精选</h2>
-          </div>
-          <div style={{ display: "grid", gridTemplateColumns: "repeat(3, 1fr)", gap: "0.75rem", marginBottom: "1.5rem" }}>
-            {[
-              { src: "/images/events/event-01.webp", alt: "迪拜活动摄影" },
-              { src: "/images/creative/creative-04.webp", alt: "迪拜时装拍摄" },
-              { src: "/images/products/product-03.webp", alt: "迪拜产品摄影" },
-              { src: "/images/wedding/wedding-01.webp", alt: "迪拜婚礼摄影" },
-              { src: "/images/events/event-04.webp", alt: "迪拜企业活动" },
-              { src: "/images/creative/creative-13.webp", alt: "迪拜创意内容制作" },
-            ].map((img) => (
-              <a key={img.src} href="/zh/portfolio" style={{ display: "block", borderRadius: "4px", overflow: "hidden", aspectRatio: "4/3", border: "1px solid rgba(212,175,55,0.08)" }}>
-                <img src={img.src} alt={img.alt} style={{ width: "100%", height: "100%", objectFit: "cover", display: "block" }} loading="lazy" />
-              </a>
-            ))}
-          </div>
-          <div style={{ textAlign: "center" }}>
-            <a href="/zh/portfolio" style={{ display: "inline-block", border: "1px solid var(--gold)", color: "var(--gold)", padding: "0.8rem 2rem", fontFamily: "'Noto Sans SC', sans-serif", fontWeight: 700, borderRadius: "2px", textDecoration: "none" }}>查看全部作品 →</a>
-          </div>
-        </div>
-      </section>
-
-      {/* GALLERY STRIP */}
-      <section style={{ background: "#0a0a0a" }}>
-        <div style={{ display: "grid", gridTemplateColumns: "repeat(8, 1fr)", gap: "3px" }}>
-          {[
-            { src: "/images/events/event-01.webp", alt: "迪拜活动" },
-            { src: "/images/creative/creative-04.webp", alt: "时装创意" },
-            { src: "/images/wedding/wedding-01.webp", alt: "迪拜婚礼" },
-            { src: "/images/products/product-03.webp", alt: "产品摄影" },
-            { src: "/images/events/event-03.webp", alt: "企业活动" },
-            { src: "/images/creative/creative-13.webp", alt: "创意制作" },
-            { src: "/images/wedding/wedding-16.webp", alt: "婚礼摄影" },
-            { src: "/images/creative/creative-05.webp", alt: "时尚摄影" },
-          ].map((img) => (
-            <div key={img.src} style={{ aspectRatio: "1", overflow: "hidden" }}>
-              <img src={img.src} alt={img.alt} style={{ width: "100%", height: "100%", objectFit: "cover", display: "block" }} loading="lazy" />
-            </div>
-          ))}
-        </div>
-      </section>
-
       {/* ABOUT */}
       <section style={{ padding: "5rem 2rem", background: "#111" }}>
-        <div style={{ maxWidth: "960px", margin: "0 auto", display: "grid", gridTemplateColumns: "1fr 1fr", gap: "4rem", alignItems: "center" }}>
+        <div style={{ maxWidth: "960px", margin: "0 auto", display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(min(100%, 320px), 1fr))", gap: "3rem", alignItems: "center" }}>
           <div>
             <p style={{ fontFamily: "'Noto Sans SC', sans-serif", color: "rgba(212,175,55,0.7)", fontSize: "0.85rem", letterSpacing: "0.1em", marginBottom: "1rem" }}>✦ 关于我们</p>
-            <h2 style={{ fontFamily: "'Noto Sans SC', sans-serif", fontSize: "clamp(1.5rem, 3.5vw, 2.25rem)", fontWeight: 800, color: "var(--cream)", marginBottom: "1.25rem" }}>迪拜领先的创意制作公司</h2>
+            <h2 style={{ fontFamily: "'Noto Sans SC', sans-serif", fontSize: "clamp(1.5rem, 3.5vw, 2.25rem)", fontWeight: 800, color: "var(--cream)", marginBottom: "1.25rem" }}>关于我们</h2>
             <p style={{ fontFamily: "'Noto Sans SC', sans-serif", color: "rgba(245,240,225,0.7)", lineHeight: 1.9, marginBottom: "1rem", fontSize: "0.93rem" }}>
-              Backyard Studio Official 于2019年由<strong style={{ color: "var(--cream)" }}>Fahad Iqbal Butt</strong>创立，他曾就读于拉合尔国立艺术学院影视专业。今天，我们已成为迪拜最受认可的创意制作公司之一。
+              Backyard Studio Official 于2019年由<strong style={{ color: "var(--cream)" }}>Fahad Iqbal Butt</strong>创立，他曾就读于拉合尔国立艺术学院影视专业。团队自2023年起在迪拜运营。
             </p>
             <p style={{ fontFamily: "'Noto Sans SC', sans-serif", color: "rgba(245,240,225,0.7)", lineHeight: 1.9, marginBottom: "1.5rem", fontSize: "0.93rem" }}>
  后期制作团队由<strong style={{ color: "var(--cream)" }}>Syed Mazhar Zaidi</strong>领导，拥有20年以上电影导演和纪录片拍摄经验。我们航拍均在商业飞行执照下执行，覆盖阿联酋全部七个酋长国。
             </p>
             <a href="/zh/about" style={{ fontFamily: "'Noto Sans SC', sans-serif", color: "var(--gold)", textDecoration: "none", fontWeight: 600, borderBottom: "1px solid var(--gold)", paddingBottom: "2px" }}>了解我们的故事 →</a>
-          </div>
-          <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: "1rem" }}>
-            {[
-              { label: "婚礼摄影", val: "500+" },
-              { label: "企业宣传片", val: "300+" },
-              { label: "活动拍摄", val: "400+" },
-              { label: "广告片", val: "200+" },
-            ].map((item) => (
-              <div key={item.label} style={{ background: "rgba(212,175,55,0.05)", border: "1px solid rgba(212,175,55,0.15)", borderRadius: "4px", padding: "1.25rem", textAlign: "center" }}>
-                <div style={{ fontFamily: "'Noto Sans SC', sans-serif", fontSize: "1.75rem", fontWeight: 900, color: "var(--gold)" }}>{item.val}</div>
-                <div style={{ fontFamily: "'Noto Sans SC', sans-serif", color: "rgba(245,240,225,0.6)", fontSize: "0.8rem", marginTop: "0.25rem" }}>{item.label}</div>
-              </div>
-            ))}
           </div>
         </div>
       </section>
@@ -338,14 +239,14 @@ export default function ZhHomePage() {
           <div style={{ textAlign: "center", marginBottom: "3rem" }}>
             <p style={{ fontFamily: "'Noto Sans SC', sans-serif", color: "rgba(212,175,55,0.7)", fontSize: "0.85rem", letterSpacing: "0.1em", marginBottom: "0.75rem" }}>✦ 服务覆盖范围</p>
             <h2 style={{ fontFamily: "'Noto Sans SC', sans-serif", fontSize: "clamp(1.75rem, 4vw, 2.5rem)", fontWeight: 800, color: "var(--cream)" }}>覆盖阿联酋全境</h2>
-            <p style={{ fontFamily: "'Noto Sans SC', sans-serif", color: "rgba(245,240,225,0.55)", marginTop: "0.75rem" }}>我们的机动团队可在48小时内抵达阿联酋任何酋长国</p>
+            <p style={{ fontFamily: "'Noto Sans SC', sans-serif", color: "rgba(245,240,225,0.68)", marginTop: "0.75rem" }}>我们的机动团队可在48小时内抵达阿联酋任何酋长国</p>
           </div>
           <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(200px, 1fr))", gap: "1rem" }}>
             {UAE_CITIES_ZH.map((c) => (
               <div key={c.city} style={{ background: "rgba(255,255,255,0.03)", border: "1px solid rgba(212,175,55,0.12)", borderRadius: "4px", padding: "1.5rem", textAlign: "center" }}>
                 <div style={{ fontSize: "2rem", marginBottom: "0.5rem" }}>{c.icon}</div>
                 <div style={{ fontFamily: "'Noto Sans SC', sans-serif", color: "var(--cream)", fontWeight: 700, fontSize: "1.05rem" }}>{c.city}</div>
-                <div style={{ fontFamily: "'Noto Sans SC', sans-serif", color: "rgba(245,240,225,0.4)", fontSize: "0.75rem", marginTop: "0.25rem" }}>{c.en}</div>
+                <div style={{ fontFamily: "'Noto Sans SC', sans-serif", color: "rgba(245,240,225,0.62)", fontSize: "0.75rem", marginTop: "0.25rem" }}>{c.en}</div>
                 <div style={{ fontFamily: "'Noto Sans SC', sans-serif", color: "var(--gold)", fontSize: "0.72rem", marginTop: "0.5rem", background: "rgba(212,175,55,0.08)", padding: "0.2rem 0.6rem", borderRadius: "2px", display: "inline-block" }}>{c.note}</div>
               </div>
             ))}
@@ -353,31 +254,7 @@ export default function ZhHomePage() {
         </div>
       </section>
 
-      {/* TESTIMONIALS */}
-      <section style={{ padding: "5rem 2rem", background: "#0a0a0a" }}>
-        <div style={{ maxWidth: "1100px", margin: "0 auto" }}>
-          <div style={{ textAlign: "center", marginBottom: "3rem" }}>
-            <p style={{ fontFamily: "'Noto Sans SC', sans-serif", color: "rgba(212,175,55,0.7)", fontSize: "0.85rem", letterSpacing: "0.1em", marginBottom: "0.75rem" }}>✦ 客户评价</p>
-            <h2 style={{ fontFamily: "'Noto Sans SC', sans-serif", fontSize: "clamp(1.75rem, 4vw, 2.5rem)", fontWeight: 800, color: "var(--cream)" }}>客户怎么说</h2>
-          </div>
-          <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(280px, 1fr))", gap: "1.5rem" }}>
-            {TESTIMONIALS_ZH.map((t) => (
-              <div key={t.name} style={{ background: "rgba(255,255,255,0.03)", border: "1px solid rgba(212,175,55,0.12)", borderRadius: "4px", padding: "2rem" }}>
-                <div style={{ marginBottom: "1rem" }}>
-                  {"★".repeat(t.stars).split("").map((s, i) => (
-                    <span key={i} style={{ color: "var(--gold)", fontSize: "1rem" }}>{s}</span>
-                  ))}
-                </div>
-                <p style={{ fontFamily: "'Noto Sans SC', sans-serif", color: "rgba(245,240,225,0.8)", fontSize: "0.93rem", lineHeight: 1.8, marginBottom: "1.25rem", fontStyle: "italic" }}>&ldquo;{t.text}&rdquo;</p>
-                <div>
-                  <div style={{ fontFamily: "'Noto Sans SC', sans-serif", color: "var(--cream)", fontWeight: 700, fontSize: "0.9rem" }}>{t.name}</div>
-                  <div style={{ fontFamily: "'Noto Sans SC', sans-serif", color: "rgba(245,240,225,0.45)", fontSize: "0.8rem", marginTop: "0.2rem" }}>{t.role}</div>
-                </div>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
+      <LocalizedReviews locale="zh" />
 
       {/* BLOG PREVIEW */}
       <section style={{ padding: "5rem 2rem", background: "#111" }}>
@@ -391,7 +268,7 @@ export default function ZhHomePage() {
               <a key={post.slug} href={"/zh/blog/" + post.slug} style={{ textDecoration: "none", display: "block", background: "rgba(255,255,255,0.03)", border: "1px solid rgba(212,175,55,0.12)", borderRadius: "4px", padding: "1.75rem" }}>
                 <div style={{ fontFamily: "'Noto Sans SC', sans-serif", color: "var(--gold)", fontSize: "0.75rem", fontWeight: 600, marginBottom: "0.75rem", background: "rgba(212,175,55,0.08)", padding: "0.2rem 0.6rem", borderRadius: "2px", display: "inline-block" }}>{post.tag}</div>
                 <h3 style={{ fontFamily: "'Noto Sans SC', sans-serif", color: "var(--cream)", fontWeight: 700, fontSize: "0.95rem", lineHeight: 1.55, marginBottom: "0.75rem" }}>{post.title}</h3>
-                <div style={{ fontFamily: "'Noto Sans SC', sans-serif", color: "rgba(245,240,225,0.4)", fontSize: "0.78rem" }}>{post.date}</div>
+                <div style={{ fontFamily: "'Noto Sans SC', sans-serif", color: "rgba(245,240,225,0.62)", fontSize: "0.78rem" }}>{post.date}</div>
               </a>
             ))}
           </div>

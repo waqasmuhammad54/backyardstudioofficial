@@ -69,7 +69,7 @@ export default function ArLocationsPage() {
       <div style={{ background: "#111", padding: "4rem 2rem", textAlign: "center", borderBottom: "1px solid #2a2a2a" }}>
         <p style={{ color: "rgba(212,175,55,0.8)", fontSize: "0.7rem", letterSpacing: "0.3em", marginBottom: "0.75rem", textTransform: "uppercase" }}>تغطية شاملة</p>
         <h1 style={{ fontFamily: "Cairo, sans-serif", fontSize: "clamp(2.5rem,8vw,5rem)", fontWeight: 900, color: "var(--cream)", marginBottom: "1rem" }}>التغطية في الإمارات</h1>
-        <p style={{ fontFamily: "Cairo, sans-serif", color: "rgba(245,240,225,0.5)", maxWidth: "480px", margin: "0 auto", lineHeight: 1.8, fontSize: "0.9rem" }}>
+        <p style={{ fontFamily: "Cairo, sans-serif", color: "rgba(245,240,225,0.68)", maxWidth: "480px", margin: "0 auto", lineHeight: 1.8, fontSize: "0.9rem" }}>
           نصوّر في جميع الإمارات السبع — كل مدينة، كل حي، كل رؤية إبداعية.
         </p>
       </div>
@@ -88,7 +88,7 @@ export default function ArLocationsPage() {
               </div>
               <div style={{ padding: "1rem" }}>
                 <h2 style={{ fontFamily: "Cairo, sans-serif", color: "var(--cream)", fontWeight: 700, marginBottom: "0.4rem", fontSize: "0.95rem" }}>{e.name}</h2>
-                <p style={{ fontFamily: "Cairo, sans-serif", color: "rgba(245,240,225,0.4)", fontSize: "0.75rem", lineHeight: 1.6, margin: 0 }}>{e.desc}</p>
+                <p style={{ fontFamily: "Cairo, sans-serif", color: "rgba(245,240,225,0.62)", fontSize: "0.75rem", lineHeight: 1.6, margin: 0 }}>{e.desc}</p>
               </div>
             </a>
           ))}
@@ -103,7 +103,7 @@ export default function ArLocationsPage() {
             {LOCATIONS_FAQS.map((faq) => (
               <div key={faq.q} style={{ borderBottom: "1px solid #2a2a2a", paddingBottom: "1.25rem" }}>
                 <h3 style={{ fontFamily: "Cairo, sans-serif", color: "var(--cream)", fontWeight: 700, fontSize: "0.9rem", marginBottom: "0.5rem" }}>{faq.q}</h3>
-                <p style={{ fontFamily: "Cairo, sans-serif", color: "rgba(245,240,225,0.55)", fontSize: "0.85rem", lineHeight: 1.8, margin: 0 }}>{faq.a}</p>
+                <p style={{ fontFamily: "Cairo, sans-serif", color: "rgba(245,240,225,0.68)", fontSize: "0.85rem", lineHeight: 1.8, margin: 0 }}>{faq.a}</p>
               </div>
             ))}
           </div>

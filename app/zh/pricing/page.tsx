@@ -106,7 +106,7 @@ export default function ZhPricingPage() {
       <section style={{ background: "#111", padding: "6rem 2rem 4rem", textAlign: "center", borderBottom: "1px solid rgba(255,255,255,0.06)" }}>
         <p style={{ fontFamily: "'Noto Sans SC', sans-serif", color: "rgba(212,175,55,0.7)", fontSize: "0.8rem", letterSpacing: "0.2em", marginBottom: "1rem" }}>透明定价</p>
         <h1 style={{ fontFamily: "'Noto Sans SC', sans-serif", fontSize: "clamp(2.5rem, 8vw, 5rem)", fontWeight: 900, color: "var(--cream)", marginBottom: "1.5rem" }}>价格与套餐</h1>
-        <p style={{ fontFamily: "'Noto Sans SC', sans-serif", color: "rgba(245,240,225,0.5)", fontSize: "0.95rem", maxWidth: "600px", margin: "0 auto 2rem", lineHeight: 2 }}>
+        <p style={{ fontFamily: "'Noto Sans SC', sans-serif", color: "rgba(245,240,225,0.68)", fontSize: "0.95rem", maxWidth: "600px", margin: "0 auto 2rem", lineHeight: 2 }}>
           各类制作类型的参考套餐。所有价格以阿联酋迪拉姆（AED）计算，增值税另计。2小时内提供定制报价。
         </p>
         <div style={{ display: "flex", gap: "1rem", justifyContent: "center", flexWrap: "wrap" }}>
@@ -121,7 +121,7 @@ export default function ZhPricingPage() {
           <div style={{ maxWidth: "1200px", margin: "0 auto" }}>
             <p style={{ fontFamily: "'Noto Sans SC', sans-serif", color: "rgba(212,175,55,0.6)", fontSize: "0.75rem", letterSpacing: "0.2em", marginBottom: "0.5rem" }}>0{pi + 1}</p>
             <h2 style={{ fontFamily: "'Noto Sans SC', sans-serif", fontSize: "clamp(1.8rem, 4vw, 2.8rem)", fontWeight: 900, color: "var(--cream)", marginBottom: "0.75rem" }}>{pkg.category}</h2>
-            <p style={{ fontFamily: "'Noto Sans SC', sans-serif", color: "rgba(245,240,225,0.5)", fontSize: "0.9rem", marginBottom: "2.5rem", maxWidth: "700px", lineHeight: 1.9 }}>{pkg.intro}</p>
+            <p style={{ fontFamily: "'Noto Sans SC', sans-serif", color: "rgba(245,240,225,0.68)", fontSize: "0.9rem", marginBottom: "2.5rem", maxWidth: "700px", lineHeight: 1.9 }}>{pkg.intro}</p>
             <div style={{ display: "grid", gridTemplateColumns: `repeat(auto-fill, minmax(${pkg.plans.length >= 4 ? "230px" : "260px"}, 1fr))`, gap: "1.25rem" }}>
               {pkg.plans.map((plan) => (
                 <div key={plan.name} style={{ position: "relative", padding: "2rem", border: plan.featured ? "1px solid var(--gold)" : "1px solid rgba(255,255,255,0.08)", borderRadius: "4px", background: "#1a1a1a" }}>
@@ -131,7 +131,7 @@ export default function ZhPricingPage() {
                   <p style={{ fontFamily: "'Noto Sans SC', sans-serif", color: "var(--gold)", fontSize: "0.7rem", letterSpacing: "0.1em", marginBottom: "0.5rem" }}>{plan.label}</p>
                   <h3 style={{ fontFamily: "'Noto Sans SC', sans-serif", color: "var(--cream)", fontSize: "1.4rem", fontWeight: 900, marginBottom: "0.25rem" }}>{plan.name}</h3>
                   <p style={{ fontFamily: "'Noto Sans SC', sans-serif", color: "var(--gold)", fontSize: "1.5rem", fontWeight: 700, marginBottom: "1rem" }}>{plan.price}</p>
-                  <p style={{ fontFamily: "'Noto Sans SC', sans-serif", color: "rgba(245,240,225,0.5)", fontSize: "0.8rem", lineHeight: 1.8, marginBottom: "1.25rem" }}>{plan.desc}</p>
+                  <p style={{ fontFamily: "'Noto Sans SC', sans-serif", color: "rgba(245,240,225,0.68)", fontSize: "0.8rem", lineHeight: 1.8, marginBottom: "1.25rem" }}>{plan.desc}</p>
                   <ul style={{ listStyle: "none", padding: 0, margin: "0 0 1.5rem 0", display: "flex", flexDirection: "column", gap: "0.5rem" }}>
                     {plan.includes.map((item, ii) => (
                       <li key={ii} style={{ fontFamily: "'Noto Sans SC', sans-serif", color: "rgba(245,240,225,0.6)", fontSize: "0.78rem", display: "flex", gap: "0.5rem", alignItems: "flex-start", lineHeight: 1.6 }}>
@@ -151,7 +151,7 @@ export default function ZhPricingPage() {
       <section style={{ padding: "4rem 2rem", background: "#111", borderBottom: "1px solid rgba(255,255,255,0.05)" }}>
         <div style={{ maxWidth: "1200px", margin: "0 auto" }}>
           <h2 style={{ fontFamily: "'Noto Sans SC', sans-serif", fontSize: "clamp(1.8rem, 4vw, 2.8rem)", fontWeight: 900, color: "var(--cream)", marginBottom: "0.75rem" }}>其他服务 — 起步价</h2>
-          <p style={{ fontFamily: "'Noto Sans SC', sans-serif", color: "rgba(245,240,225,0.5)", fontSize: "0.9rem", marginBottom: "2.5rem" }}>所有项目均可在2小时内获得定制报价。</p>
+          <p style={{ fontFamily: "'Noto Sans SC', sans-serif", color: "rgba(245,240,225,0.68)", fontSize: "0.9rem", marginBottom: "2.5rem" }}>所有项目均可在2小时内获得定制报价。</p>
           <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fill, minmax(200px, 1fr))", gap: "1rem" }}>
             {[
               { service: "美食摄影", from: "1,500 AED" },
@@ -168,7 +168,7 @@ export default function ZhPricingPage() {
               { service: "短视频Reels（每拍摄日）", from: "2,500 AED" },
             ].map((s, i) => (
               <div key={i} style={{ padding: "1.25rem", background: "#1a1a1a", border: "1px solid rgba(255,255,255,0.07)", borderRadius: "2px" }}>
-                <p style={{ fontFamily: "'Noto Sans SC', sans-serif", color: "rgba(245,240,225,0.5)", fontSize: "0.78rem", marginBottom: "0.4rem" }}>{s.service}</p>
+                <p style={{ fontFamily: "'Noto Sans SC', sans-serif", color: "rgba(245,240,225,0.68)", fontSize: "0.78rem", marginBottom: "0.4rem" }}>{s.service}</p>
                 <p style={{ fontFamily: "'Noto Sans SC', sans-serif", color: "var(--cream)", fontWeight: 700, fontSize: "1.1rem" }}>{s.from}</p>
                 <p style={{ fontFamily: "'Noto Sans SC', sans-serif", color: "rgba(245,240,225,0.68)", fontSize: "0.7rem", marginTop: "0.25rem" }}>起步价</p>
               </div>
@@ -185,7 +185,7 @@ export default function ZhPricingPage() {
             {FAQS_ZH.map((faq, i) => (
               <div key={i} style={{ padding: "1.5rem", background: "#111", border: "1px solid rgba(255,255,255,0.07)", borderRadius: "2px" }}>
                 <p style={{ fontFamily: "'Noto Sans SC', sans-serif", color: "var(--cream)", fontWeight: 700, fontSize: "0.9rem", marginBottom: "0.75rem" }}>{faq.q}</p>
-                <p style={{ fontFamily: "'Noto Sans SC', sans-serif", color: "rgba(245,240,225,0.55)", fontSize: "0.85rem", lineHeight: 1.9, margin: 0 }}>{faq.a}</p>
+                <p style={{ fontFamily: "'Noto Sans SC', sans-serif", color: "rgba(245,240,225,0.68)", fontSize: "0.85rem", lineHeight: 1.9, margin: 0 }}>{faq.a}</p>
               </div>
             ))}
           </div>
@@ -196,7 +196,7 @@ export default function ZhPricingPage() {
       <section style={{ padding: "5rem 2rem", background: "#111", textAlign: "center", borderTop: "1px solid rgba(212,175,55,0.1)" }}>
         <p style={{ fontFamily: "'Noto Sans SC', sans-serif", color: "rgba(212,175,55,0.7)", fontSize: "0.8rem", letterSpacing: "0.2em", marginBottom: "1rem" }}>✦ 准备开始了吗？</p>
         <h2 style={{ fontFamily: "'Noto Sans SC', sans-serif", fontSize: "clamp(2rem, 5vw, 3.5rem)", fontWeight: 900, color: "var(--cream)", marginBottom: "1.5rem", lineHeight: 1.3 }}>2小时内获取<br /><span style={{ color: "var(--gold)" }}>您的专属报价</span></h2>
-        <p style={{ fontFamily: "'Noto Sans SC', sans-serif", color: "rgba(245,240,225,0.5)", fontSize: "0.95rem", marginBottom: "2.5rem", maxWidth: "500px", margin: "0 auto 2.5rem", lineHeight: 2 }}>告诉我们您的项目、档期与预算范围。我们每周7天响应每一份询价，承诺2小时内回复。</p>
+        <p style={{ fontFamily: "'Noto Sans SC', sans-serif", color: "rgba(245,240,225,0.68)", fontSize: "0.95rem", marginBottom: "2.5rem", maxWidth: "500px", margin: "0 auto 2.5rem", lineHeight: 2 }}>告诉我们您的项目、档期与预算范围。我们每周7天响应每一份询价，承诺2小时内回复。</p>
         <div style={{ display: "flex", gap: "1rem", justifyContent: "center", flexWrap: "wrap" }}>
           <a href="https://wa.me/971585882685" target="_blank" rel="noreferrer" style={{ background: "var(--gold)", color: "#000", padding: "0.9rem 2.5rem", fontFamily: "'Noto Sans SC', sans-serif", fontWeight: 700, borderRadius: "2px", textDecoration: "none", fontSize: "1rem" }}>立即WhatsApp咨询</a>
           <a href="/zh/contact" style={{ border: "1px solid rgba(212,175,55,0.4)", color: "var(--gold)", padding: "0.9rem 2.5rem", fontFamily: "'Noto Sans SC', sans-serif", fontWeight: 600, borderRadius: "2px", textDecoration: "none", fontSize: "1rem" }}>填写联系表格</a>

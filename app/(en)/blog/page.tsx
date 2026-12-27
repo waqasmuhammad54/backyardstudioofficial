@@ -25,7 +25,7 @@ export const metadata: Metadata = {
   alternates: alternatesFor("/blog"),
   openGraph: {
     title: "Production Blog Dubai — Video & Photography Guides UAE 2026",
-    description: "Expert production guides from Dubai's #1 studio — DVC costs, wedding tips, drone regulations, filming locations & social media strategy.",
+    description: "Expert production guides from a Dubai studio — DVC costs, wedding tips, drone regulations, filming locations & social media strategy.",
     type: "website",
     url: "https://www.backyardstudioofficial.com/blog",
     siteName: "Backyard Studio Official",
@@ -35,7 +35,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: "Production Blog Dubai | Backyard Studio Official",
-    description: "Expert guides on DVC costs, weddings, drone rules & social media content from Dubai's #1 production studio.",
+    description: "Expert guides on DVC costs, weddings, drone rules & social media content from a Dubai production studio.",
     images: ["/og-image.jpg"],
   },
 };
@@ -70,7 +70,7 @@ export default function BlogPage() {
         <h1 className="font-display text-6xl md:text-7xl text-white">BLOG</h1>
         <p className="text-[#a0a0a0] mt-4 max-w-xl mx-auto text-sm leading-relaxed">
           Expert insights on video production costs, UAE filming locations, wedding photography, social media strategy
-          and brand storytelling from Dubai&apos;s leading production studio.
+          and brand storytelling from a working Dubai production studio.
         </p>
       </div>
 
@@ -103,7 +103,7 @@ export default function BlogPage() {
               </div>
             </div>
             <div className="flex flex-col justify-center">
-              <div className="flex items-center gap-3 text-[#666] text-xs mb-4">
+              <div className="flex items-center gap-3 text-[#9a9a9a] text-xs mb-4">
                 <span>{featured.date}</span>
                 <span>&#183;</span>
                 <Clock size={11} />
@@ -147,13 +147,13 @@ export default function BlogPage() {
                   </div>
                 </div>
                 <div className="p-5">
-                  <div className="flex items-center gap-2 text-[#666] text-xs mb-3">
+                  <div className="flex items-center gap-2 text-[#9a9a9a] text-xs mb-3">
                     <span>{postDate(post)}</span><span>&#183;</span><Clock size={10} /><span>{post.readTime}</span>
                   </div>
                   <h3 className="text-white font-semibold text-sm leading-snug mb-2 group-hover:text-[#e8c547] transition-colors line-clamp-2">
                     {post.title}
                   </h3>
-                  <p className="text-[#666] text-xs leading-relaxed line-clamp-2">{postExcerpt(post)}</p>
+                  <p className="text-[#9a9a9a] text-xs leading-relaxed line-clamp-2">{postExcerpt(post)}</p>
                 </div>
               </Link>
             ))}

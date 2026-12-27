@@ -6,6 +6,7 @@ import Footer from "@/components/layout/Footer";
 import Navbar from "@/components/layout/Navbar";
 import CustomCursor from "@/components/shared/CustomCursor";
 import WhatsAppButton from "@/components/shared/WhatsAppButton";
+import MobileActionBar from "@/components/shared/MobileActionBar";
 
 interface EnglishSiteShellProps {
   children: React.ReactNode;
@@ -39,6 +40,7 @@ export default function EnglishSiteShell({
       <main id="main-content">{children}</main>
       <Footer />
       <WhatsAppButton />
+      <MobileActionBar />
       {measurementId ? <DeferredAnalytics measurementId={measurementId} /> : null}
     </>
   );

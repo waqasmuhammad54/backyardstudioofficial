@@ -238,7 +238,7 @@ export default function RuFooter() {
               </p>
               <p className="font-display text-xl" style={{ color: "var(--cream)" }}>2 ЧАСА</p>
               <p className="text-[10px] mt-1" style={{ color: "var(--muted)" }}>
-                Гарантируем ответ на все заявки
+                Наша цель для каждой заявки
               </p>
             </div>
           </div>

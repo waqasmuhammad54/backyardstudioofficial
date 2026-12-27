@@ -58,7 +58,7 @@ const PAGES: Record<string, ServicePage> = {
     title: "Corporate Video Production in Dubai 2026 | Backyard Studio Official",
     metaDescription: "Corporate video production in Dubai — brand films, company profiles, DVCs, DIFC, Business Bay, D3. Government & enterprise grade. From AED 7,000.",
     h1: "Corporate Video Production in Dubai",
-    subtitle: "DIFC. Business Bay. D3. Dubai's leading brands trust us with their story.",
+    subtitle: "DIFC. Business Bay. D3. Films for the companies that work there.",
     category: "CORPORATE VIDEO",
     intro: [
       "Dubai's corporate video market is among the most competitive in the world. Every major multinational, regional champion, and fast-growing SME in DIFC, Business Bay, Dubai Internet City, and Dubai Media City produces corporate content — and the bar is set by the best production companies in London, New York, and Singapore. Backyard Studio Official produces Dubai corporate video that competes at that level.",
@@ -125,7 +125,7 @@ const PAGES: Record<string, ServicePage> = {
       "Backyard Studio Official produces real estate photography for Dubai's developer and agency market across the full spectrum — from individual unit shoots for real estate agencies listing on Property Finder and Bayut, to full-scale developer launch campaigns covering show apartment hero photography, drone aerial documentation of masterplan sites, and lifestyle imagery placing Dubai properties in their broader community context.",
     ],
     highlights: [
-      { heading: "Show Apartment Photography", body: "Hero shots for Emaar, DAMAC, Nakheel, and boutique developer show apartments — styled, precision-lit, and delivered for both print brochures and international digital marketing campaigns." },
+      { heading: "Show Apartment Photography", body: "Hero shots of developer show apartments — styled, precision-lit, and delivered for both print brochures and international digital marketing campaigns." },
       { heading: "Aerial Drone Documentation", body: "Aerial coverage of Dubai development sites and completed communities. Palm Jumeirah drone permits, Downtown Dubai airspace, and JBR coastal aerial — managed by our team." },
       { heading: "Agency & Listing Photography", body: "Fast-turnaround unit photography for Dubai real estate agencies listing on Property Finder, Bayut, and international portals — delivered within 24 hours of the shoot." },
       { heading: "International Investor Content", body: "Photography formatted for international investor audiences: high-dynamic-range interiors, twilight exteriors, community lifestyle imagery, and aerial context shots that sell Dubai remotely." },
@@ -193,7 +193,7 @@ const PAGES: Record<string, ServicePage> = {
     category: "FOOD PHOTOGRAPHY",
     intro: [
       "Dubai has one of the world's most competitive restaurant markets, with thousands of new openings each year across Downtown, JBR, DIFC, Business Bay, La Mer, City Walk, and the Palm. In this environment, professional food photography isn't a marketing luxury — it's the primary tool that separates a fully-booked restaurant from an empty one. Every dish that looks extraordinary on Instagram is a reservation waiting to happen.",
-      "Backyard Studio Official is one of Dubai's leading food photography studios, producing content for restaurant menus, hotel F&B outlets, cloud kitchens, delivery platforms, social media campaigns, and franchise launch materials. We shoot with natural and controlled light, styled for the specific visual aesthetic each restaurant brand requires — from casual street food to Michelin-calibre fine dining.",
+      "Backyard Studio Official is a Dubai food photography studio producing content for restaurant menus, hotel F&B outlets, cloud kitchens, delivery platforms, social media campaigns, and franchise launch materials. We shoot with natural and controlled light, styled for the specific visual aesthetic each restaurant brand requires — from casual street food to Michelin-calibre fine dining.",
     ],
     highlights: [
       { heading: "Dubai Restaurant Menu Shoots", body: "Every dish shot at its absolute best for printed menus, QR codes, Talabat and Deliveroo thumbnails, and the restaurant website. We work before opening or between service sessions to minimise disruption." },
@@ -1606,7 +1606,7 @@ export default function CityServicePage({
       {/* Hero */}
       <section className="py-20 bg-[#0a0a0a] border-b border-[#1a1a1a]">
         <div className="container-xl">
-          <nav className="flex items-center gap-2 text-[#666] text-xs mb-6">
+          <nav className="flex items-center gap-2 text-[#9a9a9a] text-xs mb-6">
             <Link href="/locations" className="hover:text-[#e8c547] transition-colors">Locations</Link>
             <span>→</span>
             <Link href={`/locations/${params.city}`} className="hover:text-[#e8c547] transition-colors">{cityLabel}</Link>
@@ -1664,7 +1664,7 @@ export default function CityServicePage({
                 <div key={pkg} className={`flex justify-between items-center p-5 ${i < data.pricing.length - 1 ? "border-b border-[#1a1a1a]" : ""}`}>
                   <div>
                     <div className="text-white font-semibold text-sm">{pkg}</div>
-                    <div className="text-[#666] text-xs mt-0.5">{detail}</div>
+                    <div className="text-[#9a9a9a] text-xs mt-0.5">{detail}</div>
                   </div>
                   <div className="text-[#e8c547] font-bold text-sm whitespace-nowrap ml-4">{price}</div>
                 </div>
@@ -1674,7 +1674,7 @@ export default function CityServicePage({
             {data.sources && data.sources.length > 0 && (
               <div className="mt-12 p-6 bg-[#111] border border-[#2a2a2a] rounded-sm">
                 <h2 className="font-display text-2xl text-white mb-2">OFFICIAL PLANNING REFERENCES</h2>
-                <p className="text-[#777] text-sm leading-relaxed mb-5">
+                <p className="text-[#9a9a9a] text-sm leading-relaxed mb-5">
                   We check the current venue and authority requirements for each brief. These official resources are a useful starting point; final permissions depend on the exact event and location.
                 </p>
                 <ul className="space-y-4">
@@ -1688,7 +1688,7 @@ export default function CityServicePage({
                       >
                         {source.title} ↗
                       </a>
-                      <p className="text-[#777] text-xs leading-relaxed mt-1">{source.note}</p>
+                      <p className="text-[#9a9a9a] text-xs leading-relaxed mt-1">{source.note}</p>
                     </li>
                   ))}
                 </ul>
@@ -1716,7 +1716,7 @@ export default function CityServicePage({
               <a href="https://wa.me/971585882685" target="_blank" rel="noreferrer" className="btn-outline w-full block text-center">WhatsApp +971 58 588 2685</a>
             </div>
             <div className="p-5 bg-[#111] border border-[#2a2a2a] rounded-sm">
-              <p className="text-xs text-[#555] uppercase tracking-widest mb-3">More in {cityLabel}</p>
+              <p className="text-xs text-[#9a9a9a] uppercase tracking-widest mb-3">More in {cityLabel}</p>
               {Object.keys(PAGES)
                 .filter((k) => k.startsWith(params.city + "/") && k !== key)
                 .map((k) => {
@@ -1725,17 +1725,17 @@ export default function CityServicePage({
                     <Link key={k} href={`/locations/${params.city}/${s}`}
                       className="flex items-center justify-between py-2 text-[#a0a0a0] text-sm hover:text-[#e8c547] transition-colors border-b border-[#1a1a1a] last:border-0">
                       <span className="capitalize">{s.replace(/-/g, " ")}</span>
-                      <span className="text-[#555] text-xs">→</span>
+                      <span className="text-[#9a9a9a] text-xs">→</span>
                     </Link>
                   );
                 })}
             </div>
             <div className="p-5 bg-[#111] border border-[#2a2a2a] rounded-sm">
-              <p className="text-xs text-[#555] uppercase tracking-widest mb-3">Other Emirates</p>
+              <p className="text-xs text-[#9a9a9a] uppercase tracking-widest mb-3">Other Emirates</p>
               {([{ label: "Dubai", slug: "dubai" }, { label: "Abu Dhabi", slug: "abu-dhabi" }, { label: "Sharjah", slug: "sharjah" }, { label: "Ajman", slug: "ajman" }, { label: "Ras Al Khaimah", slug: "ras-al-khaimah" }, { label: "Fujairah", slug: "fujairah" }, { label: "Umm Al Quwain", slug: "umm-al-quwain" }] as const).map((c) => (
                 <Link key={c.slug} href={`/locations/${c.slug}`}
                   className="flex items-center justify-between py-1.5 text-[#a0a0a0] text-sm hover:text-[#e8c547] transition-colors border-b border-[#1a1a1a] last:border-0">
-                  <span>{c.label}</span><span className="text-[#555] text-xs">→</span>
+                  <span>{c.label}</span><span className="text-[#9a9a9a] text-xs">→</span>
                 </Link>
               ))}
             </div>

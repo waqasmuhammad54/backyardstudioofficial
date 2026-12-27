@@ -2,7 +2,8 @@ import type { Metadata } from "next";
 import AnswerSummary from "@/components/shared/AnswerSummary";
 import { alternatesFor } from "@/lib/hreflang";
 import Link from "next/link";
-import { Camera, Film, Video, Smartphone, Megaphone, MessageSquare, Image, Plane, Building2, Clapperboard, Car, Home, Mic, Youtube, Utensils, Package, Users, Shirt, MapPin, Tv, BookOpen, Hotel, Play, Star, Settings } from "lucide-react";
+import { ENTRY_PRICES, formatAed } from "@/lib/prices";
+import { Camera, Film, Video, Smartphone, Megaphone, MessageSquare, Image, Plane, Building2, Clapperboard, Car, Home, Mic, Youtube, Utensils, Package, Users, Shirt, MapPin, Tv, BookOpen, Hotel, Play, Star, Settings, Zap } from "lucide-react";
 import { faqSchema, itemListSchema, breadcrumbSchema } from "@/lib/structuredData";
 
 export const metadata: Metadata = {
@@ -32,11 +33,11 @@ const SERVICES_FAQS = [
   },
   {
     question: "Does Backyard Studio produce Instagram Reels and TikTok content in Dubai?",
-    answer: "Yes. Backyard Studio Official is one of Dubai's leading social media content studios. We produce Instagram Reels, TikTok videos, YouTube Shorts, and full social media content packages for UAE brands — from one-off shoots to monthly retainer packages. Our social content starts from AED 2,500 per shoot day.",
+    answer: "Yes. Backyard Studio Official is a Dubai production studio that produces Instagram Reels, TikTok videos, YouTube Shorts, and full social media content packages for UAE brands — from one-off shoots to monthly retainer packages. Our social content starts from AED 2,500 per shoot day.",
   },
   {
     question: "What are the prices for production services in Dubai?",
-    answer: "Backyard Studio Official's production services start from AED 1,500 for product photography, AED 3,000 for event coverage, AED 2,500 for Instagram Reels and social media content, AED 7,500 for wedding photography and videography packages, and AED 15,000 for DVCs and TV commercials. Final scope is confirmed in an itemised quote.",
+    answer: "Backyard Studio Official's production services start from AED 150 per image for product photography, AED 2,500 for event coverage, AED 2,500 for Instagram Reels and social media content, AED 7,500 for wedding photography and videography packages, and AED 15,000 for DVCs and TV commercials. Final scope is confirmed in an itemised quote.",
   },
   {
     question: "Does Backyard Studio offer drone or aerial filming across the UAE?",
@@ -55,16 +56,16 @@ const SERVICES_FAQS = [
 const SERVICES_ITEM_LIST = [
   { name: "Event Videography & Photography Dubai", url: "https://www.backyardstudioofficial.com/services/event-videography", description: "Full event coverage across all UAE emirates." },
   { name: "Wedding Photography & Videography Dubai", url: "https://www.backyardstudioofficial.com/services/wedding-photography", description: "Wedding photography and videography packages from AED 7,500." },
-  { name: "DVCs Digital Video Commercials Dubai", url: "https://www.backyardstudioofficial.com/services/dvcs", description: "High-production DVCs from AED 8,000." },
+  { name: "DVCs Digital Video Commercials Dubai", url: "https://www.backyardstudioofficial.com/services/dvcs", description: "Digital video commercials from AED 15,000." },
   { name: "Instagram Reels Production Dubai", url: "https://www.backyardstudioofficial.com/services/reels", description: "Algorithm-optimised Reels from AED 2,500." },
   { name: "TikTok Content Creation Dubai", url: "https://www.backyardstudioofficial.com/services/social-media-content", description: "Monthly TikTok content packages for UAE brands." },
-  { name: "Corporate Films Dubai", url: "https://www.backyardstudioofficial.com/services/corporate-films", description: "Brand films from AED 15,000." },
-  { name: "Real Estate Photography & Videography Dubai", url: "https://www.backyardstudioofficial.com/services/real-estate", description: "Property content from AED 2,000." },
+  { name: "Corporate Films Dubai", url: "https://www.backyardstudioofficial.com/services/corporate-films", description: "Corporate films from AED 5,000." },
+  { name: "Real Estate Photography & Videography Dubai", url: "https://www.backyardstudioofficial.com/services/real-estate", description: "Property photography from AED 800." },
   { name: "Product Photography Dubai", url: "https://www.backyardstudioofficial.com/services/product-shoots", description: "E-commerce product photography from AED 150 per image." },
   { name: "Hotel Photography Dubai", url: "https://www.backyardstudioofficial.com/services/hotel-photography", description: "Full hotel photography packages for UAE properties." },
   { name: "Automotive Video Production Dubai", url: "https://www.backyardstudioofficial.com/services/automotive", description: "Car commercials and automotive content in UAE." },
   { name: "Corporate Photography & Videography Dubai", url: "https://www.backyardstudioofficial.com/services/corporate-videography", description: "Executive headshots and company photography." },
-  { name: "Food Photography Dubai", url: "https://www.backyardstudioofficial.com/services/food", description: "Restaurant and F&B photography from AED 2,500." },
+  { name: "Food Photography Dubai", url: "https://www.backyardstudioofficial.com/services/food", description: "Restaurant and F&B photography from AED 1,500." },
   { name: "Fashion Photography Dubai", url: "https://www.backyardstudioofficial.com/services/fashion-shoots", description: "Editorial and lookbook shoots in UAE." },
   { name: "Testimonial Videos Dubai", url: "https://www.backyardstudioofficial.com/services/testimonial-videos", description: "Client testimonial video production UAE." },
   { name: "Podcast Production Dubai", url: "https://www.backyardstudioofficial.com/services/podcast", description: "Multi-camera video podcast production from AED 4,000." },
@@ -108,7 +109,8 @@ const SERVICES = [
   { icon: Car,          slug: "car-commercials",         label: "Car Commercials",                        desc: "Cinematic automotive brand campaigns, luxury car shoots, and dynamic on-road commercial production." },
   { icon: Megaphone,    slug: "ads-shooting",            label: "Ads Shooting",                           desc: "Meta, TikTok, YouTube, OOH and broadcast ad production for high-performing UAE campaigns." },
   // Content & Social
-  { icon: Video,        slug: "reels",                   label: "Reels & Short Films",                    desc: "Algorithm-optimised short-form content for Instagram, TikTok and YouTube Shorts." },
+  { icon: Zap,          slug: "same-day-reels",          label: "Same-Day Reels",                         desc: "Event and launch Reels filmed, edited and approved on the day." },
+  { icon: Video,        slug: "reels",                   label: "Reels & Short Films",                    desc: "Short-form content for Instagram, TikTok and YouTube Shorts." },
   { icon: Smartphone,   slug: "social-media-content",   label: "TikTok & Instagram Content",             desc: "Monthly content packages, strategy, and production for UAE brands and creators." },
   { icon: Mic,          slug: "podcast",                 label: "Podcast Videography",                    desc: "Multi-camera studio podcast production with broadcast audio and social clip cutting." },
   { icon: Youtube,      slug: "youtube-content",         label: "YouTube Videography",                    desc: "Full-service YouTube video production — scripting, filming, editing, thumbnails, and SEO." },
@@ -134,7 +136,7 @@ const CATEGORIES = [
   },
   {
     label: "Content & Social Media",
-    slugs: ["reels","social-media-content","podcast","youtube-content"],
+    slugs: ["reels","same-day-reels","social-media-content","podcast","youtube-content"],
   },
   {
     label: "Corporate & Brand",
@@ -175,7 +177,7 @@ export default function ServicesPage() {
         <p className="text-[#e8c547] text-xs tracking-[0.4em] uppercase font-semibold mb-3">WHAT WE DO</p>
         <h1 className="font-display text-6xl md:text-7xl text-white">SERVICES</h1>
         <p className="text-[#a0a0a0] mt-4 max-w-xl mx-auto text-sm leading-relaxed">
-          Dubai's most comprehensive production studio. Video, photography, commercials, social media, events, and specialist services — all delivered to broadcast standard across all 7 UAE emirates.
+          Video, photography, commercials, social media, events, and specialist services — with a published starting price for most services, across all 7 UAE emirates.
         </p>
       </div>
 
@@ -204,7 +206,11 @@ export default function ServicesPage() {
                       </div>
                       <h2 className="text-white font-bold text-base mb-2">{s.label}</h2>
                       <p className="text-[#a0a0a0] text-sm leading-relaxed mb-4">{s.desc}</p>
-                      <span className="text-[#e8c547] text-xs font-semibold tracking-wide">Learn More →</span>
+                      {ENTRY_PRICES[slug] ? (
+                        <p className="text-sm text-[#a0a0a0]"><span className="text-base font-semibold text-[#e8c547]">From {formatAed(ENTRY_PRICES[slug].amount)}</span> {ENTRY_PRICES[slug].unit}</p>
+                      ) : (
+                        <p className="text-sm font-semibold text-[#e8c547]">See details</p>
+                      )}
                     </Link>
                   );
                 })}
@@ -230,7 +236,7 @@ export default function ServicesPage() {
               <Link key={i.slug} href={`/industries/${i.slug}`}
                 className="group p-5 bg-[#1a1a1a] border border-[#2a2a2a] rounded-sm text-center card-glow">
                 <p className="text-white font-bold text-sm mb-1 group-hover:text-[#e8c547] transition-colors">{i.label}</p>
-                <p className="text-[#666] text-xs">{i.desc}</p>
+                <p className="text-[#9a9a9a] text-xs">{i.desc}</p>
               </Link>
             ))}
           </div>
@@ -250,17 +256,6 @@ export default function ServicesPage() {
               </div>
             ))}
           </div>
-        </div>
-      </section>
-
-      {/* CTA */}
-      <section className="py-16 bg-[#111111] text-center border-t border-[#2a2a2a]">
-        <p className="text-[#e8c547] text-xs tracking-[0.4em] uppercase font-semibold mb-4">READY TO START?</p>
-        <h2 className="font-display text-4xl md:text-5xl text-white mb-4">GET A QUOTE IN 2 HOURS</h2>
-        <p className="text-[#a0a0a0] mb-8 max-w-md mx-auto text-sm">Tell us about your project and we&apos;ll respond with a custom production plan within 2 hours.</p>
-        <div className="flex gap-4 justify-center">
-          <Link href="/contact" className="btn-gold">Request a Quote →</Link>
-          <a href="https://wa.me/971585882685" target="_blank" rel="noreferrer" className="btn-outline">WhatsApp Us</a>
         </div>
       </section>
     </div>

@@ -192,7 +192,7 @@ export default function BlogPostPage({ params }: { params: { slug: string } }) {
     video: { label: "video production services", href: "/services/corporate-videography" },
     photography: { label: "professional photography services", href: "/services/photo-shoots" },
     "social-media": { label: "social media production services", href: "/services/social-media-shoots" },
-    industry: { label: "industry production portfolios", href: "/production-portfolio" },
+    industry: { label: "published films", href: "/portfolio" },
   }[categoryHub];
   const faqJsonLd = post.faqs.length > 0 ? faqSchema(post.faqs) : null;
   const breadcrumbJsonLd = breadcrumbSchema([
@@ -262,7 +262,7 @@ export default function BlogPostPage({ params }: { params: { slug: string } }) {
             <ArrowLeft size={16} /> Back to Blog
           </Link>
 
-          <div className="flex flex-wrap items-center gap-4 text-[#666] text-xs mb-6 pb-6 border-b border-[#2a2a2a]">
+          <div className="flex flex-wrap items-center gap-4 text-[#9a9a9a] text-xs mb-6 pb-6 border-b border-[#2a2a2a]">
             <span className="flex items-center gap-1"><Calendar size={11} /> {postDate(post)}</span>
             <span className="flex items-center gap-1"><Clock size={11} /> {post.readTime} read</span>
             <span className="text-[#a0a0a0]">By {post.author}</span>
@@ -353,7 +353,7 @@ export default function BlogPostPage({ params }: { params: { slug: string } }) {
               <div className="p-6 bg-[#1a1a1a] border border-[#2a2a2a] rounded-sm">
                 <p className="text-[#e8c547] text-xs tracking-[0.3em] uppercase font-semibold mb-4">ABOUT THE STUDIO</p>
                 <p className="text-[#a0a0a0] text-xs leading-relaxed mb-4">
-                  Backyard Studio Official is Dubai&apos;s leading full-service production studio.
+                  Backyard Studio Official is a full-service production studio in Dubai.
                   2,400+ projects delivered across all 7 UAE emirates since 2019.
                 </p>
                 <Link href="/about" className="text-[#e8c547] text-xs font-semibold hover:underline">Learn more</Link>
@@ -369,31 +369,31 @@ export default function BlogPostPage({ params }: { params: { slug: string } }) {
                     <p className="text-white text-xs font-semibold leading-snug group-hover:text-[#e8c547] transition-colors">
                       Dubai Production Planning Guides
                     </p>
-                    <p className="text-[#666] text-[10px] mt-1">Permits, drone, briefing &amp; ROI</p>
+                    <p className="text-[#9a9a9a] text-[10px] mt-1">Permits, drone, briefing &amp; ROI</p>
                   </Link>
                   <Link href="/guides/video-production-brief-template" className="block group">
                     <p className="text-white text-xs font-semibold leading-snug group-hover:text-[#e8c547] transition-colors">
                       Free Video Production Brief
                     </p>
-                    <p className="text-[#666] text-[10px] mt-1">Editable Word template</p>
+                    <p className="text-[#9a9a9a] text-[10px] mt-1">Editable Word template</p>
                   </Link>
                   <Link href="/how-to-choose-a-production-company-in-dubai" className="block group">
                     <p className="text-white text-xs font-semibold leading-snug group-hover:text-[#e8c547] transition-colors">
                       How to Choose a Production Company in Dubai
                     </p>
-                    <p className="text-[#666] text-[10px] mt-1">10-point checklist &amp; red flags</p>
+                    <p className="text-[#9a9a9a] text-[10px] mt-1">10-point checklist &amp; red flags</p>
                   </Link>
                   <Link href="/uae-video-production-cost-report-2026" className="block group">
                     <p className="text-white text-xs font-semibold leading-snug group-hover:text-[#e8c547] transition-colors">
                       UAE Video Production Cost Report 2026
                     </p>
-                    <p className="text-[#666] text-[10px] mt-1">Rate bands &amp; budget breakdown</p>
+                    <p className="text-[#9a9a9a] text-[10px] mt-1">Rate bands &amp; budget breakdown</p>
                   </Link>
                   <Link href="/pricing" className="block group">
                     <p className="text-white text-xs font-semibold leading-snug group-hover:text-[#e8c547] transition-colors">
                       Our Published Pricing
                     </p>
-                    <p className="text-[#666] text-[10px] mt-1">Every tier, what&apos;s included</p>
+                    <p className="text-[#9a9a9a] text-[10px] mt-1">Every tier, what&apos;s included</p>
                   </Link>
                 </div>
               </div>
@@ -424,7 +424,7 @@ export default function BlogPostPage({ params }: { params: { slug: string } }) {
                         <p className="text-white text-xs font-semibold leading-snug group-hover:text-[#e8c547] transition-colors line-clamp-2">
                           {rp.title}
                         </p>
-                        <p className="text-[#666] text-[10px] mt-1">{rp.readTime} read</p>
+                        <p className="text-[#9a9a9a] text-[10px] mt-1">{rp.readTime} read</p>
                       </Link>
                     ))}
                   </div>

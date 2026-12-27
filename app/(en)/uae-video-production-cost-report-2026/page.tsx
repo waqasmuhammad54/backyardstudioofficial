@@ -254,7 +254,7 @@ export default function CostReportPage() {
           <Link href="/pricing" className="link-gold inline-flex items-center gap-1">
             AED pricing bands on /pricing <ArrowUpRight size={12} />
           </Link>
-          <span className="text-silver/40 mx-2">·</span>
+          <span className="text-silver/75 mx-2">·</span>
           <a href="#rate-bands" className="link-gold">
             Jump to rate bands in this report
           </a>
@@ -484,7 +484,7 @@ export default function CostReportPage() {
               { label: "Social media content", href: "/services/social-media-content" },
               { label: "Production in Dubai", href: "/locations/dubai" },
               { label: "Production in Abu Dhabi", href: "/locations/abu-dhabi" },
-              { label: "Case studies", href: "/case-studies" },
+              { label: "Our films", href: "/portfolio" },
             ].map((l) => (
               <Link
                 key={l.href}
@@ -511,7 +511,7 @@ export default function CostReportPage() {
           </div>
         </div>
 
-        <p className="text-silver/50 text-xs font-light mt-6 leading-relaxed">
+        <p className="text-silver/75 text-xs font-light mt-6 leading-relaxed">
           Published by Backyard Studio Official, a licensed UAE video and photo production company founded in
           2019, operating across all seven emirates since 2023. Last reviewed 5 August 2026.
         </p>

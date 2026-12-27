@@ -40,7 +40,7 @@ export default function InternationalJournalDirectory({
             className="rounded-sm border border-[#2a2a2a] bg-[#111] px-4 py-3 text-sm text-[#c0c0c0] hover:border-[#e8c547] hover:text-[#e8c547] transition-colors"
           >
             <span className="block font-semibold leading-relaxed">{post.title}</span>
-            <span className="mt-1 block text-xs text-[#666]">{linkLabel}</span>
+            <span className="mt-1 block text-xs text-[#9a9a9a]">{linkLabel}</span>
           </Link>
         ))}
       </div>

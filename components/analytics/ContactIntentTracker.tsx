@@ -94,12 +94,9 @@ export default function ContactIntentTracker() {
         page_path: pagePath,
       });
 
-      // `generate_lead` was previously fired only by the helpers in
-      // lib/trackLead.ts, which are wired to some buttons but not to every
-      // tel:/mailto:/wa.me link on the site. That is why GA4 showed 22
-      // contact_click but no matching generate_lead. Firing it here — behind
-      // the same dedupe as the CRM write — makes the Key Event count reflect
-      // every channel tap, not just the instrumented buttons.
+      // The only place a contact tap is counted as a lead. Buttons must not fire
+      // generate_lead themselves: until 28 Dec 2026 some did, and those taps were
+      // counted twice.
       if (recentlySent(method)) return;
 
       window.gtag?.("event", "generate_lead", {

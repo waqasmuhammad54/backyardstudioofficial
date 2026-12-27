@@ -1,61 +1,45 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-27T16:32:43.716Z",
+  "generatedAt": "2026-12-27T22:09:37.760Z",
   "source": "Verified live canonical crawl",
-  "pageCount": 196,
-  "imageReferenceCount": 705,
-  "uniqueImageCount": 106,
+  "pageCount": 255,
+  "imageReferenceCount": 937,
+  "uniqueImageCount": 111,
   "entries": [
     {
       "pageUrl": "https://www.backyardstudioofficial.com",
       "images": [
         {
-          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-04.webp",
-          "alt": "Fashion Shoots"
+          "loc": "https://www.backyardstudioofficial.com/images/work/dking-combat.webp",
+          "alt": ""
         },
         {
-          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-05.webp",
-          "alt": "Editorial photography by Backyard Studio Official Dubai"
+          "loc": "https://www.backyardstudioofficial.com/images/work/dubai-destination.webp",
+          "alt": ""
         },
         {
-          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-13.webp",
-          "alt": "Studio Fashion Series"
+          "loc": "https://www.backyardstudioofficial.com/images/work/echoes-b-roll.webp",
+          "alt": "A man lifting water from a river at sunset, from the Backyard Studio film Echoes of Untold Stories"
         },
         {
-          "loc": "https://www.backyardstudioofficial.com/images/events/event-01.webp",
-          "alt": "Production Company in Dubai"
+          "loc": "https://www.backyardstudioofficial.com/images/work/golden-temple.webp",
+          "alt": ""
         },
         {
-          "loc": "https://www.backyardstudioofficial.com/images/events/event-02.webp",
-          "alt": "Backyard Studio — Showreel 2026"
+          "loc": "https://www.backyardstudioofficial.com/images/work/pro-fitness.webp",
+          "alt": ""
         },
         {
-          "loc": "https://www.backyardstudioofficial.com/images/events/event-03.webp",
-          "alt": "Corporate photography by Backyard Studio Official Dubai"
+          "loc": "https://www.backyardstudioofficial.com/images/work/sadpara-documentary.webp",
+          "alt": ""
         },
         {
-          "loc": "https://www.backyardstudioofficial.com/images/events/event-04.webp",
-          "alt": "Office Celebration Shoot"
+          "loc": "https://www.backyardstudioofficial.com/images/work/showreel.webp",
+          "alt": ""
         },
         {
-          "loc": "https://www.backyardstudioofficial.com/images/products/product-03.webp",
-          "alt": "Luxury Perfume Campaign"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/team/studio-bts.webp",
-          "alt": "Backyard Studio photographer behind the scenes"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/wedding/wedding-01.webp",
-          "alt": "Wedding Shoots"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/wedding/wedding-05.webp",
-          "alt": "Couple Shoots"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/wedding/wedding-16.webp",
-          "alt": "Lifestyle photography by Backyard Studio Official Dubai"
+          "loc": "https://www.backyardstudioofficial.com/images/work/total-parco-dvc.webp",
+          "alt": ""
         }
       ]
     },
@@ -96,40 +80,36 @@
       "pageUrl": "https://www.backyardstudioofficial.com/ar",
       "images": [
         {
-          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-04.webp",
-          "alt": "تصوير الأزياء في دبي"
+          "loc": "https://www.backyardstudioofficial.com/images/work/dking-combat.webp",
+          "alt": ""
         },
         {
-          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-05.webp",
-          "alt": "تصوير الأزياء"
+          "loc": "https://www.backyardstudioofficial.com/images/work/dubai-destination.webp",
+          "alt": ""
         },
         {
-          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-13.webp",
-          "alt": "إنتاج المحتوى الإبداعي في دبي"
+          "loc": "https://www.backyardstudioofficial.com/images/work/echoes-b-roll.webp",
+          "alt": "لقطة من أعمالنا: رجل عند النهر وقت الغروب"
         },
         {
-          "loc": "https://www.backyardstudioofficial.com/images/events/event-01.webp",
-          "alt": "تصوير الفعاليات في دبي"
+          "loc": "https://www.backyardstudioofficial.com/images/work/golden-temple.webp",
+          "alt": ""
         },
         {
-          "loc": "https://www.backyardstudioofficial.com/images/events/event-03.webp",
-          "alt": "فعاليات مؤسسية"
+          "loc": "https://www.backyardstudioofficial.com/images/work/pro-fitness.webp",
+          "alt": ""
         },
         {
-          "loc": "https://www.backyardstudioofficial.com/images/events/event-04.webp",
-          "alt": "تصوير المؤتمرات في دبي"
+          "loc": "https://www.backyardstudioofficial.com/images/work/sadpara-documentary.webp",
+          "alt": ""
         },
         {
-          "loc": "https://www.backyardstudioofficial.com/images/products/product-03.webp",
-          "alt": "تصوير المنتجات في دبي"
+          "loc": "https://www.backyardstudioofficial.com/images/work/showreel.webp",
+          "alt": ""
         },
         {
-          "loc": "https://www.backyardstudioofficial.com/images/wedding/wedding-01.webp",
-          "alt": "تصوير حفل زفاف في دبي"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/wedding/wedding-16.webp",
-          "alt": "تصوير الزفاف"
+          "loc": "https://www.backyardstudioofficial.com/images/work/total-parco-dvc.webp",
+          "alt": ""
         }
       ]
     },
@@ -163,6 +143,521 @@
         {
           "loc": "https://www.backyardstudioofficial.com/images/team/waqas.webp",
           "alt": "وقاص محمد — مدير الاستراتيجية — باكيارد ستوديو دبي"
+        }
+      ]
+    },
+    {
+      "pageUrl": "https://www.backyardstudioofficial.com/ar/services/ads-shooting",
+      "images": [
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-04.webp",
+          "alt": "تصوير الإعلانات والحملات التسويقية — عمل 1"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/events/event-02.webp",
+          "alt": "تصوير الإعلانات والحملات التسويقية"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/events/event-03.webp",
+          "alt": "تصوير الإعلانات والحملات التسويقية — عمل 3"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/products/product-03.webp",
+          "alt": "تصوير الإعلانات والحملات التسويقية — عمل 2"
+        }
+      ]
+    },
+    {
+      "pageUrl": "https://www.backyardstudioofficial.com/ar/services/automotive",
+      "images": [
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-04.webp",
+          "alt": "تصوير السيارات في دبي والإمارات — عمل 1"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/events/event-02.webp",
+          "alt": "تصوير السيارات في دبي والإمارات"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/events/event-03.webp",
+          "alt": "تصوير السيارات في دبي والإمارات — عمل 2"
+        }
+      ]
+    },
+    {
+      "pageUrl": "https://www.backyardstudioofficial.com/ar/services/brand-events",
+      "images": [
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/events/event-01.webp",
+          "alt": "أحداث وإطلاقات العلامات التجارية"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/events/event-02.webp",
+          "alt": "أحداث وإطلاقات العلامات التجارية — عمل 1"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/events/event-05.webp",
+          "alt": "أحداث وإطلاقات العلامات التجارية — عمل 2"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/events/event-06.webp",
+          "alt": "أحداث وإطلاقات العلامات التجارية — عمل 3"
+        }
+      ]
+    },
+    {
+      "pageUrl": "https://www.backyardstudioofficial.com/ar/services/car-commercials",
+      "images": [
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-04.webp",
+          "alt": "إعلانات السيارات التجارية — دبي والإمارات — عمل 1"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-10.webp",
+          "alt": "إعلانات السيارات التجارية — دبي والإمارات — عمل 2"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/events/event-02.webp",
+          "alt": "إعلانات السيارات التجارية — دبي والإمارات"
+        }
+      ]
+    },
+    {
+      "pageUrl": "https://www.backyardstudioofficial.com/ar/services/corporate-brand-films",
+      "images": [
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-04.webp",
+          "alt": "أفلام هوية العلامة التجارية — دبي — عمل 2"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/events/event-01.webp",
+          "alt": "أفلام هوية العلامة التجارية — دبي — عمل 1"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/events/event-05.webp",
+          "alt": "أفلام هوية العلامة التجارية — دبي"
+        }
+      ]
+    },
+    {
+      "pageUrl": "https://www.backyardstudioofficial.com/ar/services/corporate-films",
+      "images": [
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/events/event-01.webp",
+          "alt": "أفلام الشركات والمؤسسات — دبي — عمل 1"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/events/event-05.webp",
+          "alt": "أفلام الشركات والمؤسسات — دبي"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/events/event-06.webp",
+          "alt": "أفلام الشركات والمؤسسات — دبي — عمل 2"
+        }
+      ]
+    },
+    {
+      "pageUrl": "https://www.backyardstudioofficial.com/ar/services/corporate-videography",
+      "images": [
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/events/event-01.webp",
+          "alt": "تصوير فيديو الشركات والمؤتمرات"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/events/event-03.webp",
+          "alt": "تصوير فيديو الشركات والمؤتمرات — عمل 2"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/events/event-05.webp",
+          "alt": "تصوير فيديو الشركات والمؤتمرات — عمل 1"
+        }
+      ]
+    },
+    {
+      "pageUrl": "https://www.backyardstudioofficial.com/ar/services/documentary",
+      "images": [
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-01.webp",
+          "alt": "إنتاج الأفلام الوثائقية — دبي والإمارات — عمل 2"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/events/event-01.webp",
+          "alt": "إنتاج الأفلام الوثائقية — دبي والإمارات — عمل 1"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/events/event-06.webp",
+          "alt": "إنتاج الأفلام الوثائقية — دبي والإمارات"
+        }
+      ]
+    },
+    {
+      "pageUrl": "https://www.backyardstudioofficial.com/ar/services/dvcs",
+      "images": [
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-04.webp",
+          "alt": "إعلانات DVC وفيديوهات تجارية دبي"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-05.webp",
+          "alt": "إعلانات DVC وفيديوهات تجارية دبي — عمل 1"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-10.webp",
+          "alt": "إعلانات DVC وفيديوهات تجارية دبي — عمل 3"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-13.webp",
+          "alt": "إعلانات DVC وفيديوهات تجارية دبي — عمل 2"
+        }
+      ]
+    },
+    {
+      "pageUrl": "https://www.backyardstudioofficial.com/ar/services/event-video-editing",
+      "images": [
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/events/event-01.webp",
+          "alt": "مونتاج فيديو الفعاليات — عمل 1"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/events/event-03.webp",
+          "alt": "مونتاج فيديو الفعاليات"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/events/event-05.webp",
+          "alt": "مونتاج فيديو الفعاليات — عمل 2"
+        }
+      ]
+    },
+    {
+      "pageUrl": "https://www.backyardstudioofficial.com/ar/services/event-videography",
+      "images": [
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/events/event-01.webp",
+          "alt": "تصوير فيديو الفعاليات والمؤتمرات"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/events/event-02.webp",
+          "alt": "تصوير فيديو الفعاليات والمؤتمرات — عمل 1"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/events/event-03.webp",
+          "alt": "تصوير فيديو الفعاليات والمؤتمرات — عمل 2"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/events/event-05.webp",
+          "alt": "تصوير فيديو الفعاليات والمؤتمرات — عمل 3"
+        }
+      ]
+    },
+    {
+      "pageUrl": "https://www.backyardstudioofficial.com/ar/services/fashion-shoots",
+      "images": [
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-04.webp",
+          "alt": "تصوير الأزياء والموضة في دبي — عمل 1"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-10.webp",
+          "alt": "تصوير الأزياء والموضة في دبي — عمل 2"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-13.webp",
+          "alt": "تصوير الأزياء والموضة في دبي — عمل 3"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-24.webp",
+          "alt": "تصوير الأزياء والموضة في دبي"
+        }
+      ]
+    },
+    {
+      "pageUrl": "https://www.backyardstudioofficial.com/ar/services/food",
+      "images": [
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-05.webp",
+          "alt": "تصوير الطعام والمطاعم في دبي — عمل 2"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/products/product-01.webp",
+          "alt": "تصوير الطعام والمطاعم في دبي — عمل 1"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/products/product-03.webp",
+          "alt": "تصوير الطعام والمطاعم في دبي"
+        }
+      ]
+    },
+    {
+      "pageUrl": "https://www.backyardstudioofficial.com/ar/services/hotel-photography",
+      "images": [
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-05.webp",
+          "alt": "تصوير الفنادق والمنتجعات في دبي — عمل 2"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/events/event-04.webp",
+          "alt": "تصوير الفنادق والمنتجعات في دبي — عمل 1"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/events/event-05.webp",
+          "alt": "تصوير الفنادق والمنتجعات في دبي"
+        }
+      ]
+    },
+    {
+      "pageUrl": "https://www.backyardstudioofficial.com/ar/services/photo-shoots",
+      "images": [
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-04.webp",
+          "alt": "جلسات تصوير احترافية دبي"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-13.webp",
+          "alt": "جلسات تصوير احترافية دبي — عمل 3"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/products/product-03.webp",
+          "alt": "جلسات تصوير احترافية دبي — عمل 2"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/wedding/wedding-06.webp",
+          "alt": "جلسات تصوير احترافية دبي — عمل 1"
+        }
+      ]
+    },
+    {
+      "pageUrl": "https://www.backyardstudioofficial.com/ar/services/podcast",
+      "images": [
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-01.webp",
+          "alt": "إنتاج البودكاست بدبي — عمل 2"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/events/event-02.webp",
+          "alt": "إنتاج البودكاست بدبي — عمل 1"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/events/event-04.webp",
+          "alt": "إنتاج البودكاست بدبي"
+        }
+      ]
+    },
+    {
+      "pageUrl": "https://www.backyardstudioofficial.com/ar/services/pre-post-production",
+      "images": [
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-01.webp",
+          "alt": "خدمات ما قبل وما بعد الإنتاج"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-04.webp",
+          "alt": "خدمات ما قبل وما بعد الإنتاج — عمل 1"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-13.webp",
+          "alt": "خدمات ما قبل وما بعد الإنتاج — عمل 2"
+        }
+      ]
+    },
+    {
+      "pageUrl": "https://www.backyardstudioofficial.com/ar/services/product-shoots",
+      "images": [
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-13.webp",
+          "alt": "تصوير المنتجات والبضائع دبي — عمل 2"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/products/product-01.webp",
+          "alt": "تصوير المنتجات والبضائع دبي"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/products/product-03.webp",
+          "alt": "تصوير المنتجات والبضائع دبي — عمل 1"
+        }
+      ]
+    },
+    {
+      "pageUrl": "https://www.backyardstudioofficial.com/ar/services/real-estate",
+      "images": [
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-13.webp",
+          "alt": "تصوير العقارات والمشاريع الإنشائية دبي — عمل 2"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/events/event-01.webp",
+          "alt": "تصوير العقارات والمشاريع الإنشائية دبي — عمل 1"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/events/event-05.webp",
+          "alt": "تصوير العقارات والمشاريع الإنشائية دبي"
+        }
+      ]
+    },
+    {
+      "pageUrl": "https://www.backyardstudioofficial.com/ar/services/reels",
+      "images": [
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-04.webp",
+          "alt": "إنتاج ريلز احترافية دبي — عمل 2"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-10.webp",
+          "alt": "إنتاج ريلز احترافية دبي — عمل 3"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-13.webp",
+          "alt": "إنتاج ريلز احترافية دبي"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-24.webp",
+          "alt": "إنتاج ريلز احترافية دبي — عمل 1"
+        }
+      ]
+    },
+    {
+      "pageUrl": "https://www.backyardstudioofficial.com/ar/services/social-media-content",
+      "images": [
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-01.webp",
+          "alt": "محتوى السوشيال ميديا دبي — عمل 1"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-04.webp",
+          "alt": "محتوى السوشيال ميديا دبي — عمل 2"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-05.webp",
+          "alt": "محتوى السوشيال ميديا دبي"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-13.webp",
+          "alt": "محتوى السوشيال ميديا دبي — عمل 3"
+        }
+      ]
+    },
+    {
+      "pageUrl": "https://www.backyardstudioofficial.com/ar/services/social-media-shoots",
+      "images": [
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-01.webp",
+          "alt": "جلسات تصوير السوشيال ميديا دبي — عمل 1"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-05.webp",
+          "alt": "جلسات تصوير السوشيال ميديا دبي"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-13.webp",
+          "alt": "جلسات تصوير السوشيال ميديا دبي — عمل 2"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-24.webp",
+          "alt": "جلسات تصوير السوشيال ميديا دبي — عمل 3"
+        }
+      ]
+    },
+    {
+      "pageUrl": "https://www.backyardstudioofficial.com/ar/services/testimonial-videos",
+      "images": [
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/events/event-01.webp",
+          "alt": "فيديوهات الشهادات والتقييمات — عمل 1"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/events/event-02.webp",
+          "alt": "فيديوهات الشهادات والتقييمات — عمل 2"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/events/event-04.webp",
+          "alt": "فيديوهات الشهادات والتقييمات"
+        }
+      ]
+    },
+    {
+      "pageUrl": "https://www.backyardstudioofficial.com/ar/services/travel-lifestyle",
+      "images": [
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-01.webp",
+          "alt": "تصوير السياحة ونمط الحياة في الإمارات — عمل 1"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-05.webp",
+          "alt": "تصوير السياحة ونمط الحياة في الإمارات — عمل 2"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-10.webp",
+          "alt": "تصوير السياحة ونمط الحياة في الإمارات"
+        }
+      ]
+    },
+    {
+      "pageUrl": "https://www.backyardstudioofficial.com/ar/services/tv-commercials",
+      "images": [
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-04.webp",
+          "alt": "إنتاج إعلانات التلفزيون — TVC دبي — عمل 1"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-13.webp",
+          "alt": "إنتاج إعلانات التلفزيون — TVC دبي"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/events/event-02.webp",
+          "alt": "إنتاج إعلانات التلفزيون — TVC دبي — عمل 2"
+        }
+      ]
+    },
+    {
+      "pageUrl": "https://www.backyardstudioofficial.com/ar/services/youtube-content",
+      "images": [
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-01.webp",
+          "alt": "إنتاج محتوى يوتيوب دبي"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-04.webp",
+          "alt": "إنتاج محتوى يوتيوب دبي — عمل 1"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-05.webp",
+          "alt": "إنتاج محتوى يوتيوب دبي — عمل 2"
+        }
+      ]
+    },
+    {
+      "pageUrl": "https://www.backyardstudioofficial.com/ar/testimonials",
+      "images": [
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/dking-combat.webp",
+          "alt": ""
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/dubai-destination.webp",
+          "alt": ""
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/echoes-b-roll.webp",
+          "alt": ""
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/golden-temple.webp",
+          "alt": ""
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/pro-fitness.webp",
+          "alt": ""
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/sadpara-documentary.webp",
+          "alt": ""
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/showreel.webp",
+          "alt": ""
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/total-parco-dvc.webp",
+          "alt": ""
         }
       ]
     },
@@ -314,10 +809,6 @@
           "alt": "GITEX & Exhibition Livestream Production UAE — Packages, Pricing & Guide 2026"
         },
         {
-          "loc": "https://www.backyardstudioofficial.com/images/blog/fashion-photography-dubai.jpg",
-          "alt": "Fashion Photography Dubai 2026 — Editorial, Lookbook & Brand Campaign Shoots"
-        },
-        {
           "loc": "https://www.backyardstudioofficial.com/images/blog/fashion-photography-ecommerce-shoots-videos-fashion-films-by-backyard-studio-official-3.png",
           "alt": "Fashion & E-Commerce Photography, Video & Reels UAE — Pricing, Process & Guide 2026"
         },
@@ -332,6 +823,10 @@
         {
           "loc": "https://www.backyardstudioofficial.com/images/blog/fujairah-photography-videography-banner.jpg",
           "alt": "Fujairah Photographer & Videographer 2026 — Photography & Video Production in Fujairah, UAE"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/blog/healthcare-video-photography-in-dubai.jpg",
+          "alt": "Dental Clinic, Hospital & Healthcare Video and Photography in the UAE — Patient-Friendly, Regulator-Aware Content (2026 Guide)"
         },
         {
           "loc": "https://www.backyardstudioofficial.com/images/blog/how-hotels-can-use-video-marketing-to-drive-direct-bookings.jpg",
@@ -426,12 +921,12 @@
           "alt": "You Sent Us a Professional Brief. Why Are You Shocked by a Professional Quote?"
         },
         {
-          "loc": "https://www.backyardstudioofficial.com/images/blog/youtube-production-dubai.jpg",
-          "alt": "YouTube Video Production Dubai 2026 — Full-Service Channel Strategy & Filming"
-        },
-        {
           "loc": "https://www.backyardstudioofficial.com/images/creative/creative-04.webp",
           "alt": "No, We Won't Start Filming Without the Deposit. Here's Exactly Why."
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/showreel.webp",
+          "alt": "YouTube Video Production Dubai 2026 — Full-Service Channel Strategy & Filming"
         }
       ]
     },
@@ -688,12 +1183,12 @@
       "pageUrl": "https://www.backyardstudioofficial.com/blog/brand-profile-revamp-individual-video-portfolio-uae-pricing-2026",
       "images": [
         {
-          "loc": "https://www.backyardstudioofficial.com/images/blog/youtube-production-dubai.jpg",
-          "alt": "YouTube Video Production Dubai 2026 — Full-Service Channel Strategy & Filming"
-        },
-        {
           "loc": "https://www.backyardstudioofficial.com/images/creative/creative-04.webp",
           "alt": "Brand Profile Revamp & Individual Video Portfolio UAE — Pricing 2026"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/showreel.webp",
+          "alt": "YouTube Video Production Dubai 2026 — Full-Service Channel Strategy & Filming"
         }
       ]
     },
@@ -788,12 +1283,8 @@
           "alt": "Corporate Headshots & Executive Portraits UAE — Pricing, Process & Guide 2026"
         },
         {
-          "loc": "https://www.backyardstudioofficial.com/images/blog/fashion-photography-dubai.jpg",
-          "alt": "Fashion Photography Dubai 2026 — Editorial, Lookbook & Brand Campaign Shoots"
-        },
-        {
           "loc": "https://www.backyardstudioofficial.com/images/blog/fashion-photography-ecommerce-shoots-videos-fashion-films-by-backyard-studio-official-3.png",
-          "alt": "Fashion & E-Commerce Photography, Video & Reels UAE — Pricing, Process & Guide 2026"
+          "alt": "Fashion Photography Dubai 2026 — Editorial, Lookbook & Brand Campaign Shoots"
         },
         {
           "loc": "https://www.backyardstudioofficial.com/images/blog/food-photography-for-backyard-studio-official.jpg",
@@ -942,6 +1433,10 @@
           "alt": "Filming-Only / Shoot-Only Video Production UAE — For Teams Who Edit In-House (Pricing 2026)"
         },
         {
+          "loc": "https://www.backyardstudioofficial.com/images/blog/healthcare-video-photography-in-dubai.jpg",
+          "alt": "Dental Clinic, Hospital & Healthcare Video and Photography in the UAE — Patient-Friendly, Regulator-Aware Content (2026 Guide)"
+        },
+        {
           "loc": "https://www.backyardstudioofficial.com/images/blog/how-hotels-can-use-video-marketing-to-drive-direct-bookings.jpg",
           "alt": "How Hotels Can Use Video Marketing to Drive Direct Bookings — UAE Guide 2026"
         },
@@ -1014,12 +1509,12 @@
           "alt": "You Sent Us a Professional Brief. Why Are You Shocked by a Professional Quote?"
         },
         {
-          "loc": "https://www.backyardstudioofficial.com/images/blog/youtube-production-dubai.jpg",
-          "alt": "YouTube Video Production Dubai 2026 — Full-Service Channel Strategy & Filming"
-        },
-        {
           "loc": "https://www.backyardstudioofficial.com/images/creative/creative-04.webp",
           "alt": "No, We Won't Start Filming Without the Deposit. Here's Exactly Why."
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/showreel.webp",
+          "alt": "YouTube Video Production Dubai 2026 — Full-Service Channel Strategy & Filming"
         }
       ]
     },
@@ -1222,6 +1717,27 @@
       ]
     },
     {
+      "pageUrl": "https://www.backyardstudioofficial.com/blog/dental-clinic-hospital-healthcare-video-and-photography-in-the-uae-patient-friendly-regulator-aware-content-2026-guide-2026",
+      "images": [
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/blog/backyard-studio-corporate-portfolio-showcase.jpg",
+          "alt": "Company Brand Portfolio in the UAE — Client Testimonials, Staff Professional Photoshoot at Your Office & Brand Content (From AED 25,000, 2026)"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/blog/dubai-startup-pitch-investor-videos.jpg",
+          "alt": "Startup Pitch Video & Investor Video Production in Dubai & UAE — Fundraising, Demo Day & Product Demo Films (2026 Guide)"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/blog/healthcare-video-photography-in-dubai.jpg",
+          "alt": "Dental Clinic, Hospital & Healthcare Video and Photography in the UAE — Patient-Friendly, Regulator-Aware Content (2026 Guide)"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/blog/uae-festive-campaign-content-studio.jpg",
+          "alt": "Festive Season & Sale Campaign Content in the UAE — White Friday, Dubai Shopping Festival, Diwali, Christmas & New Year Video and Photography (2026 Guide)"
+        }
+      ]
+    },
+    {
       "pageUrl": "https://www.backyardstudioofficial.com/blog/documentary-production-uae-pricing-process-guide-2026",
       "images": [
         {
@@ -1234,12 +1750,12 @@
       "pageUrl": "https://www.backyardstudioofficial.com/blog/drama-production-uae-tv-drama-digital-series-scripted-content-2026",
       "images": [
         {
-          "loc": "https://www.backyardstudioofficial.com/images/blog/youtube-production-dubai.jpg",
-          "alt": "YouTube Video Production Dubai 2026 — Full-Service Channel Strategy & Filming"
-        },
-        {
           "loc": "https://www.backyardstudioofficial.com/images/creative/creative-04.webp",
           "alt": "Drama Production UAE — TV Drama, Digital Series & Scripted Content 2026"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/showreel.webp",
+          "alt": "YouTube Video Production Dubai 2026 — Full-Service Channel Strategy & Filming"
         }
       ]
     },
@@ -1298,7 +1814,7 @@
       "pageUrl": "https://www.backyardstudioofficial.com/blog/event-videography-dubai-2026",
       "images": [
         {
-          "loc": "https://www.backyardstudioofficial.com/images/blog/youtube-production-dubai.jpg",
+          "loc": "https://www.backyardstudioofficial.com/images/work/showreel.webp",
           "alt": "YouTube Video Production Dubai 2026 — Full-Service Channel Strategy & Filming"
         }
       ]
@@ -1329,7 +1845,7 @@
       "pageUrl": "https://www.backyardstudioofficial.com/blog/fashion-photography-dubai-2026",
       "images": [
         {
-          "loc": "https://www.backyardstudioofficial.com/images/blog/fashion-photography-dubai.jpg",
+          "loc": "https://www.backyardstudioofficial.com/images/blog/fashion-photography-ecommerce-shoots-videos-fashion-films-by-backyard-studio-official-3.png",
           "alt": "Fashion Photography Dubai 2026 — Editorial, Lookbook & Brand Campaign Shoots"
         }
       ]
@@ -1608,7 +2124,7 @@
       "pageUrl": "https://www.backyardstudioofficial.com/blog/luxury-lifestyle-photography-dubai-2026",
       "images": [
         {
-          "loc": "https://www.backyardstudioofficial.com/images/blog/fashion-photography-dubai.jpg",
+          "loc": "https://www.backyardstudioofficial.com/images/blog/fashion-photography-ecommerce-shoots-videos-fashion-films-by-backyard-studio-official-3.png",
           "alt": "Fashion Photography Dubai 2026 — Editorial, Lookbook & Brand Campaign Shoots"
         }
       ]
@@ -1774,7 +2290,7 @@
           "alt": "Best Video Production Company in Dubai for Corporate Video (2026 Guide)"
         },
         {
-          "loc": "https://www.backyardstudioofficial.com/images/blog/youtube-production-dubai.jpg",
+          "loc": "https://www.backyardstudioofficial.com/images/work/showreel.webp",
           "alt": "YouTube Video Production Dubai 2026 — Full-Service Channel Strategy & Filming"
         }
       ]
@@ -1787,7 +2303,7 @@
           "alt": "Best Video Production Company in Dubai for Corporate Video (2026 Guide)"
         },
         {
-          "loc": "https://www.backyardstudioofficial.com/images/blog/youtube-production-dubai.jpg",
+          "loc": "https://www.backyardstudioofficial.com/images/work/showreel.webp",
           "alt": "YouTube Video Production Dubai 2026 — Full-Service Channel Strategy & Filming"
         }
       ]
@@ -1988,7 +2504,7 @@
       "pageUrl": "https://www.backyardstudioofficial.com/blog/social-media-content-creator-dubai-2026",
       "images": [
         {
-          "loc": "https://www.backyardstudioofficial.com/images/blog/fashion-photography-dubai.jpg",
+          "loc": "https://www.backyardstudioofficial.com/images/blog/fashion-photography-ecommerce-shoots-videos-fashion-films-by-backyard-studio-official-3.png",
           "alt": "Fashion Photography Dubai 2026 — Editorial, Lookbook & Brand Campaign Shoots"
         }
       ]
@@ -2084,12 +2600,12 @@
       "pageUrl": "https://www.backyardstudioofficial.com/blog/travel-videography-uae-pricing-services-guide-2026",
       "images": [
         {
-          "loc": "https://www.backyardstudioofficial.com/images/blog/youtube-production-dubai.jpg",
-          "alt": "YouTube Video Production Dubai 2026 — Full-Service Channel Strategy & Filming"
-        },
-        {
           "loc": "https://www.backyardstudioofficial.com/images/creative/creative-04.webp",
           "alt": "Travel Videography UAE — Pricing, Services & Guide 2026"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/showreel.webp",
+          "alt": "YouTube Video Production Dubai 2026 — Full-Service Channel Strategy & Filming"
         }
       ]
     },
@@ -2416,7 +2932,7 @@
           "alt": "Best Video Production Company in Dubai for Corporate Video (2026 Guide)"
         },
         {
-          "loc": "https://www.backyardstudioofficial.com/images/blog/youtube-production-dubai.jpg",
+          "loc": "https://www.backyardstudioofficial.com/images/work/showreel.webp",
           "alt": "YouTube Video Production Dubai 2026 — Full-Service Channel Strategy & Filming"
         }
       ]
@@ -2456,385 +2972,36 @@
       "pageUrl": "https://www.backyardstudioofficial.com/portfolio",
       "images": [
         {
-          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-01.webp",
-          "alt": "Neon Portrait Series"
+          "loc": "https://www.backyardstudioofficial.com/images/work/dking-combat.webp",
+          "alt": ""
         },
         {
-          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-04.webp",
-          "alt": "Neon Beauty Editorial"
+          "loc": "https://www.backyardstudioofficial.com/images/work/dubai-destination.webp",
+          "alt": ""
         },
         {
-          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-05.webp",
-          "alt": "UV Paint Art Direction"
+          "loc": "https://www.backyardstudioofficial.com/images/work/echoes-b-roll.webp",
+          "alt": ""
         },
         {
-          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-10.webp",
-          "alt": "Bold Makeup Campaign"
+          "loc": "https://www.backyardstudioofficial.com/images/work/golden-temple.webp",
+          "alt": ""
         },
         {
-          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-13.webp",
-          "alt": "Studio Fashion Series — Vol I"
+          "loc": "https://www.backyardstudioofficial.com/images/work/pro-fitness.webp",
+          "alt": ""
         },
         {
-          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-24.webp",
-          "alt": "Fluorescent Studio Shoot"
+          "loc": "https://www.backyardstudioofficial.com/images/work/sadpara-documentary.webp",
+          "alt": ""
         },
         {
-          "loc": "https://www.backyardstudioofficial.com/images/events/event-01.webp",
-          "alt": "Corporate Gala — Dubai"
+          "loc": "https://www.backyardstudioofficial.com/images/work/showreel.webp",
+          "alt": ""
         },
         {
-          "loc": "https://www.backyardstudioofficial.com/images/events/event-02.webp",
-          "alt": "Product Launch — Champagne Toast"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/events/event-03.webp",
-          "alt": "Office Celebration Series"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/events/event-04.webp",
-          "alt": "Executive Awards Night"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/events/event-05.webp",
-          "alt": "Annual Conference Coverage"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/events/event-06.webp",
-          "alt": "Team Celebration — Year End"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/products/product-01.webp",
-          "alt": "Skincare Editorial"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/products/product-03.webp",
-          "alt": "Luxury Perfume Campaign"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/products/product-05.webp",
-          "alt": "Fragrance Flat Lay Series"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/wedding/wedding-01.webp",
-          "alt": "Sunset Wedding — Abu Dhabi"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/wedding/wedding-02.webp",
-          "alt": "Lakeside Ceremony Film"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/wedding/wedding-05.webp",
-          "alt": "Golden Hour Bridal Portraits"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/wedding/wedding-08.webp",
-          "alt": "Romantic Dock Session"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/wedding/wedding-16.webp",
-          "alt": "Pier Wedding — Sunset Ceremony"
-        }
-      ]
-    },
-    {
-      "pageUrl": "https://www.backyardstudioofficial.com/portfolio/annual-conference",
-      "images": [
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/events/event-05.webp",
-          "alt": "Annual Conference Coverage"
-        }
-      ]
-    },
-    {
-      "pageUrl": "https://www.backyardstudioofficial.com/portfolio/bold-makeup-campaign",
-      "images": [
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-10.webp",
-          "alt": "Bold Makeup Campaign"
-        }
-      ]
-    },
-    {
-      "pageUrl": "https://www.backyardstudioofficial.com/portfolio/corporate-gala-dubai",
-      "images": [
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/events/event-01.webp",
-          "alt": "Corporate Gala — Dubai"
-        }
-      ]
-    },
-    {
-      "pageUrl": "https://www.backyardstudioofficial.com/portfolio/executive-awards",
-      "images": [
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/events/event-04.webp",
-          "alt": "Executive Awards Night"
-        }
-      ]
-    },
-    {
-      "pageUrl": "https://www.backyardstudioofficial.com/portfolio/fluorescent-studio",
-      "images": [
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-24.webp",
-          "alt": "Fluorescent Studio Shoot"
-        }
-      ]
-    },
-    {
-      "pageUrl": "https://www.backyardstudioofficial.com/portfolio/fragrance-flat-lay",
-      "images": [
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/products/product-05.webp",
-          "alt": "Fragrance Flat Lay Series"
-        }
-      ]
-    },
-    {
-      "pageUrl": "https://www.backyardstudioofficial.com/portfolio/golden-hour-bridal",
-      "images": [
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/wedding/wedding-05.webp",
-          "alt": "Golden Hour Bridal Portraits"
-        }
-      ]
-    },
-    {
-      "pageUrl": "https://www.backyardstudioofficial.com/portfolio/lakeside-ceremony",
-      "images": [
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/wedding/wedding-02.webp",
-          "alt": "Lakeside Ceremony Film"
-        }
-      ]
-    },
-    {
-      "pageUrl": "https://www.backyardstudioofficial.com/portfolio/luxury-perfume-campaign",
-      "images": [
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/products/product-03.webp",
-          "alt": "Luxury Perfume Campaign"
-        }
-      ]
-    },
-    {
-      "pageUrl": "https://www.backyardstudioofficial.com/portfolio/neon-beauty-editorial",
-      "images": [
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-04.webp",
-          "alt": "Neon Beauty Editorial"
-        }
-      ]
-    },
-    {
-      "pageUrl": "https://www.backyardstudioofficial.com/portfolio/neon-portrait-series",
-      "images": [
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-01.webp",
-          "alt": "Neon Portrait Series"
-        }
-      ]
-    },
-    {
-      "pageUrl": "https://www.backyardstudioofficial.com/portfolio/office-celebration",
-      "images": [
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/events/event-03.webp",
-          "alt": "Office Celebration Series"
-        }
-      ]
-    },
-    {
-      "pageUrl": "https://www.backyardstudioofficial.com/portfolio/pier-wedding",
-      "images": [
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/wedding/wedding-16.webp",
-          "alt": "Pier Wedding — Sunset Ceremony"
-        }
-      ]
-    },
-    {
-      "pageUrl": "https://www.backyardstudioofficial.com/portfolio/product-launch-event",
-      "images": [
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/events/event-02.webp",
-          "alt": "Product Launch — Champagne Toast"
-        }
-      ]
-    },
-    {
-      "pageUrl": "https://www.backyardstudioofficial.com/portfolio/romantic-dock-session",
-      "images": [
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/wedding/wedding-08.webp",
-          "alt": "Romantic Dock Session"
-        }
-      ]
-    },
-    {
-      "pageUrl": "https://www.backyardstudioofficial.com/portfolio/skincare-editorial",
-      "images": [
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/products/product-01.webp",
-          "alt": "Skincare Editorial"
-        }
-      ]
-    },
-    {
-      "pageUrl": "https://www.backyardstudioofficial.com/portfolio/studio-fashion-vol1",
-      "images": [
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-13.webp",
-          "alt": "Studio Fashion Series — Vol I"
-        }
-      ]
-    },
-    {
-      "pageUrl": "https://www.backyardstudioofficial.com/portfolio/sunset-wedding-abu-dhabi",
-      "images": [
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/wedding/wedding-01.webp",
-          "alt": "Sunset Wedding — Abu Dhabi"
-        }
-      ]
-    },
-    {
-      "pageUrl": "https://www.backyardstudioofficial.com/portfolio/uv-paint-art",
-      "images": [
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-05.webp",
-          "alt": "UV Paint Art Direction"
-        }
-      ]
-    },
-    {
-      "pageUrl": "https://www.backyardstudioofficial.com/portfolio/year-end-celebration",
-      "images": [
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/events/event-06.webp",
-          "alt": "Team Celebration — Year End"
-        }
-      ]
-    },
-    {
-      "pageUrl": "https://www.backyardstudioofficial.com/production-portfolio",
-      "images": [
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-04.webp",
-          "alt": "Fashion & Beauty Production Portfolio published work"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/events/event-01.webp",
-          "alt": "Corporate & Events Production Portfolio published work"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/products/product-03.webp",
-          "alt": "Product & E-Commerce Production Portfolio published work"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/wedding/wedding-01.webp",
-          "alt": "Weddings & Celebrations Production Portfolio published work"
-        }
-      ]
-    },
-    {
-      "pageUrl": "https://www.backyardstudioofficial.com/production-portfolio/corporate-events",
-      "images": [
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/events/event-01.webp",
-          "alt": "Corporate Gala — Dubai — Events production in Dubai"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/events/event-02.webp",
-          "alt": "Product Launch — Champagne Toast — Events production in Dubai"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/events/event-03.webp",
-          "alt": "Office Celebration Series — Events production in Dubai"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/events/event-04.webp",
-          "alt": "Executive Awards Night — Events production in Abu Dhabi"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/events/event-05.webp",
-          "alt": "Annual Conference Coverage — Corporate production in Dubai"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/events/event-06.webp",
-          "alt": "Team Celebration — Year End — Corporate production in Dubai"
-        }
-      ]
-    },
-    {
-      "pageUrl": "https://www.backyardstudioofficial.com/production-portfolio/fashion-beauty",
-      "images": [
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-01.webp",
-          "alt": "Neon Portrait Series — Creative production in Dubai"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-04.webp",
-          "alt": "Neon Beauty Editorial — Creative production in Dubai"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-05.webp",
-          "alt": "UV Paint Art Direction — Creative production in Dubai"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-10.webp",
-          "alt": "Bold Makeup Campaign — Creative production in Dubai"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-13.webp",
-          "alt": "Studio Fashion Series — Vol I — Creative production in Dubai"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-24.webp",
-          "alt": "Fluorescent Studio Shoot — Creative production in Dubai"
-        }
-      ]
-    },
-    {
-      "pageUrl": "https://www.backyardstudioofficial.com/production-portfolio/product-ecommerce",
-      "images": [
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/products/product-01.webp",
-          "alt": "Skincare Editorial — Products production in Dubai"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/products/product-03.webp",
-          "alt": "Luxury Perfume Campaign — Products production in Dubai"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/products/product-05.webp",
-          "alt": "Fragrance Flat Lay Series — Products production in Dubai"
-        }
-      ]
-    },
-    {
-      "pageUrl": "https://www.backyardstudioofficial.com/production-portfolio/weddings-celebrations",
-      "images": [
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/wedding/wedding-01.webp",
-          "alt": "Sunset Wedding — Abu Dhabi — Wedding production in Abu Dhabi"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/wedding/wedding-02.webp",
-          "alt": "Lakeside Ceremony Film — Wedding production in Dubai"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/wedding/wedding-05.webp",
-          "alt": "Golden Hour Bridal Portraits — Wedding production in Sharjah"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/wedding/wedding-08.webp",
-          "alt": "Romantic Dock Session — Wedding production in Dubai"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/wedding/wedding-16.webp",
-          "alt": "Pier Wedding — Sunset Ceremony — Wedding production in Dubai"
+          "loc": "https://www.backyardstudioofficial.com/images/work/total-parco-dvc.webp",
+          "alt": ""
         }
       ]
     },
@@ -2842,40 +3009,36 @@
       "pageUrl": "https://www.backyardstudioofficial.com/ru",
       "images": [
         {
-          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-04.webp",
-          "alt": "Фэшн-съёмка в Дубае"
+          "loc": "https://www.backyardstudioofficial.com/images/work/dking-combat.webp",
+          "alt": ""
         },
         {
-          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-05.webp",
-          "alt": "Фэшн-фотография"
+          "loc": "https://www.backyardstudioofficial.com/images/work/dubai-destination.webp",
+          "alt": ""
         },
         {
-          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-13.webp",
-          "alt": "Креативный контент"
+          "loc": "https://www.backyardstudioofficial.com/images/work/echoes-b-roll.webp",
+          "alt": "Кадр из нашего фильма: человек у реки на закате"
         },
         {
-          "loc": "https://www.backyardstudioofficial.com/images/events/event-01.webp",
-          "alt": "Съёмка мероприятий в Дубае"
+          "loc": "https://www.backyardstudioofficial.com/images/work/golden-temple.webp",
+          "alt": ""
         },
         {
-          "loc": "https://www.backyardstudioofficial.com/images/events/event-03.webp",
-          "alt": "Корпоративные события"
+          "loc": "https://www.backyardstudioofficial.com/images/work/pro-fitness.webp",
+          "alt": ""
         },
         {
-          "loc": "https://www.backyardstudioofficial.com/images/events/event-04.webp",
-          "alt": "Корпоративные мероприятия"
+          "loc": "https://www.backyardstudioofficial.com/images/work/sadpara-documentary.webp",
+          "alt": ""
         },
         {
-          "loc": "https://www.backyardstudioofficial.com/images/products/product-03.webp",
-          "alt": "Предметная съёмка"
+          "loc": "https://www.backyardstudioofficial.com/images/work/showreel.webp",
+          "alt": ""
         },
         {
-          "loc": "https://www.backyardstudioofficial.com/images/wedding/wedding-01.webp",
-          "alt": "Свадебная съёмка в Дубае"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/wedding/wedding-16.webp",
-          "alt": "Свадебная фотография"
+          "loc": "https://www.backyardstudioofficial.com/images/work/total-parco-dvc.webp",
+          "alt": ""
         }
       ]
     },
@@ -2913,15 +3076,530 @@
       ]
     },
     {
+      "pageUrl": "https://www.backyardstudioofficial.com/ru/services/ads-shooting",
+      "images": [
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-04.webp",
+          "alt": "Рекламная съёмка и маркетинговые кампании — работа 1"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/events/event-02.webp",
+          "alt": "Рекламная съёмка и маркетинговые кампании"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/events/event-03.webp",
+          "alt": "Рекламная съёмка и маркетинговые кампании — работа 3"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/products/product-03.webp",
+          "alt": "Рекламная съёмка и маркетинговые кампании — работа 2"
+        }
+      ]
+    },
+    {
+      "pageUrl": "https://www.backyardstudioofficial.com/ru/services/automotive",
+      "images": [
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-04.webp",
+          "alt": "Автомобильная фотосъёмка в Дубае — работа 1"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/events/event-02.webp",
+          "alt": "Автомобильная фотосъёмка в Дубае"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/events/event-03.webp",
+          "alt": "Автомобильная фотосъёмка в Дубае — работа 2"
+        }
+      ]
+    },
+    {
+      "pageUrl": "https://www.backyardstudioofficial.com/ru/services/brand-events",
+      "images": [
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/events/event-01.webp",
+          "alt": "Корпоративные мероприятия и запуски брендов"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/events/event-02.webp",
+          "alt": "Корпоративные мероприятия и запуски брендов — работа 1"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/events/event-05.webp",
+          "alt": "Корпоративные мероприятия и запуски брендов — работа 2"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/events/event-06.webp",
+          "alt": "Корпоративные мероприятия и запуски брендов — работа 3"
+        }
+      ]
+    },
+    {
+      "pageUrl": "https://www.backyardstudioofficial.com/ru/services/car-commercials",
+      "images": [
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-04.webp",
+          "alt": "Автомобильная реклама в Дубае и ОАЭ — работа 1"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-10.webp",
+          "alt": "Автомобильная реклама в Дубае и ОАЭ — работа 2"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/events/event-02.webp",
+          "alt": "Автомобильная реклама в Дубае и ОАЭ"
+        }
+      ]
+    },
+    {
+      "pageUrl": "https://www.backyardstudioofficial.com/ru/services/corporate-brand-films",
+      "images": [
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-04.webp",
+          "alt": "Корпоративные брендовые фильмы в Дубае — работа 2"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/events/event-01.webp",
+          "alt": "Корпоративные брендовые фильмы в Дубае — работа 1"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/events/event-05.webp",
+          "alt": "Корпоративные брендовые фильмы в Дубае"
+        }
+      ]
+    },
+    {
+      "pageUrl": "https://www.backyardstudioofficial.com/ru/services/corporate-films",
+      "images": [
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/events/event-01.webp",
+          "alt": "Корпоративные фильмы для компаний в Дубае — работа 1"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/events/event-05.webp",
+          "alt": "Корпоративные фильмы для компаний в Дубае"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/events/event-06.webp",
+          "alt": "Корпоративные фильмы для компаний в Дубае — работа 2"
+        }
+      ]
+    },
+    {
+      "pageUrl": "https://www.backyardstudioofficial.com/ru/services/corporate-videography",
+      "images": [
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/events/event-01.webp",
+          "alt": "Корпоративная видеосъёмка и конференции"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/events/event-03.webp",
+          "alt": "Корпоративная видеосъёмка и конференции — работа 2"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/events/event-05.webp",
+          "alt": "Корпоративная видеосъёмка и конференции — работа 1"
+        }
+      ]
+    },
+    {
+      "pageUrl": "https://www.backyardstudioofficial.com/ru/services/documentary",
+      "images": [
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-01.webp",
+          "alt": "Производство документальных фильмов в ОАЭ — работа 2"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/events/event-01.webp",
+          "alt": "Производство документальных фильмов в ОАЭ — работа 1"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/events/event-06.webp",
+          "alt": "Производство документальных фильмов в ОАЭ"
+        }
+      ]
+    },
+    {
+      "pageUrl": "https://www.backyardstudioofficial.com/ru/services/dvcs",
+      "images": [
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-04.webp",
+          "alt": "DVC и коммерческая видеосъёмка в Дубае"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-05.webp",
+          "alt": "DVC и коммерческая видеосъёмка в Дубае — работа 1"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-10.webp",
+          "alt": "DVC и коммерческая видеосъёмка в Дубае — работа 3"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-13.webp",
+          "alt": "DVC и коммерческая видеосъёмка в Дубае — работа 2"
+        }
+      ]
+    },
+    {
+      "pageUrl": "https://www.backyardstudioofficial.com/ru/services/event-video-editing",
+      "images": [
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/events/event-01.webp",
+          "alt": "Монтаж видео мероприятий — работа 1"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/events/event-03.webp",
+          "alt": "Монтаж видео мероприятий"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/events/event-05.webp",
+          "alt": "Монтаж видео мероприятий — работа 2"
+        }
+      ]
+    },
+    {
+      "pageUrl": "https://www.backyardstudioofficial.com/ru/services/event-videography",
+      "images": [
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/events/event-01.webp",
+          "alt": "Видеосъёмка мероприятий и конференций"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/events/event-02.webp",
+          "alt": "Видеосъёмка мероприятий и конференций — работа 1"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/events/event-03.webp",
+          "alt": "Видеосъёмка мероприятий и конференций — работа 2"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/events/event-05.webp",
+          "alt": "Видеосъёмка мероприятий и конференций — работа 3"
+        }
+      ]
+    },
+    {
+      "pageUrl": "https://www.backyardstudioofficial.com/ru/services/fashion-shoots",
+      "images": [
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-04.webp",
+          "alt": "Фэшн-съёмка в Дубае — работа 1"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-10.webp",
+          "alt": "Фэшн-съёмка в Дубае — работа 2"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-13.webp",
+          "alt": "Фэшн-съёмка в Дубае — работа 3"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-24.webp",
+          "alt": "Фэшн-съёмка в Дубае"
+        }
+      ]
+    },
+    {
+      "pageUrl": "https://www.backyardstudioofficial.com/ru/services/food",
+      "images": [
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-05.webp",
+          "alt": "Фуд-фотография для ресторанов в Дубае — работа 2"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/products/product-01.webp",
+          "alt": "Фуд-фотография для ресторанов в Дубае — работа 1"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/products/product-03.webp",
+          "alt": "Фуд-фотография для ресторанов в Дубае"
+        }
+      ]
+    },
+    {
+      "pageUrl": "https://www.backyardstudioofficial.com/ru/services/hotel-photography",
+      "images": [
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-05.webp",
+          "alt": "Фотосъёмка отелей и курортов в Дубае — работа 2"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/events/event-04.webp",
+          "alt": "Фотосъёмка отелей и курортов в Дубае — работа 1"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/events/event-05.webp",
+          "alt": "Фотосъёмка отелей и курортов в Дубае"
+        }
+      ]
+    },
+    {
+      "pageUrl": "https://www.backyardstudioofficial.com/ru/services/photo-shoots",
+      "images": [
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-04.webp",
+          "alt": "Профессиональные фотосессии в Дубае"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-13.webp",
+          "alt": "Профессиональные фотосессии в Дубае — работа 3"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/products/product-03.webp",
+          "alt": "Профессиональные фотосессии в Дубае — работа 2"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/wedding/wedding-06.webp",
+          "alt": "Профессиональные фотосессии в Дубае — работа 1"
+        }
+      ]
+    },
+    {
+      "pageUrl": "https://www.backyardstudioofficial.com/ru/services/podcast",
+      "images": [
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-01.webp",
+          "alt": "Производство подкастов в Дубае — работа 2"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/events/event-02.webp",
+          "alt": "Производство подкастов в Дубае — работа 1"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/events/event-04.webp",
+          "alt": "Производство подкастов в Дубае"
+        }
+      ]
+    },
+    {
+      "pageUrl": "https://www.backyardstudioofficial.com/ru/services/pre-post-production",
+      "images": [
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-01.webp",
+          "alt": "Пре- и постпродакшн-услуги"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-04.webp",
+          "alt": "Пре- и постпродакшн-услуги — работа 1"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-13.webp",
+          "alt": "Пре- и постпродакшн-услуги — работа 2"
+        }
+      ]
+    },
+    {
+      "pageUrl": "https://www.backyardstudioofficial.com/ru/services/product-shoots",
+      "images": [
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-13.webp",
+          "alt": "Съёмка продуктов для e-commerce в Дубае — работа 2"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/products/product-01.webp",
+          "alt": "Съёмка продуктов для e-commerce в Дубае"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/products/product-03.webp",
+          "alt": "Съёмка продуктов для e-commerce в Дубае — работа 1"
+        }
+      ]
+    },
+    {
+      "pageUrl": "https://www.backyardstudioofficial.com/ru/services/real-estate",
+      "images": [
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-13.webp",
+          "alt": "Фотосъёмка недвижимости в Дубае — работа 2"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/events/event-01.webp",
+          "alt": "Фотосъёмка недвижимости в Дубае — работа 1"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/events/event-05.webp",
+          "alt": "Фотосъёмка недвижимости в Дубае"
+        }
+      ]
+    },
+    {
+      "pageUrl": "https://www.backyardstudioofficial.com/ru/services/reels",
+      "images": [
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-04.webp",
+          "alt": "Производство Reels в Дубае — работа 2"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-10.webp",
+          "alt": "Производство Reels в Дубае — работа 3"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-13.webp",
+          "alt": "Производство Reels в Дубае"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-24.webp",
+          "alt": "Производство Reels в Дубае — работа 1"
+        }
+      ]
+    },
+    {
+      "pageUrl": "https://www.backyardstudioofficial.com/ru/services/social-media-content",
+      "images": [
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-01.webp",
+          "alt": "Контент для социальных сетей в Дубае — работа 1"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-04.webp",
+          "alt": "Контент для социальных сетей в Дубае — работа 2"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-05.webp",
+          "alt": "Контент для социальных сетей в Дубае"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-13.webp",
+          "alt": "Контент для социальных сетей в Дубае — работа 3"
+        }
+      ]
+    },
+    {
+      "pageUrl": "https://www.backyardstudioofficial.com/ru/services/social-media-shoots",
+      "images": [
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-01.webp",
+          "alt": "Фотосъёмка для социальных сетей в Дубае — работа 1"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-05.webp",
+          "alt": "Фотосъёмка для социальных сетей в Дубае"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-13.webp",
+          "alt": "Фотосъёмка для социальных сетей в Дубае — работа 2"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-24.webp",
+          "alt": "Фотосъёмка для социальных сетей в Дубае — работа 3"
+        }
+      ]
+    },
+    {
+      "pageUrl": "https://www.backyardstudioofficial.com/ru/services/testimonial-videos",
+      "images": [
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/events/event-01.webp",
+          "alt": "Видеоотзывы клиентов в Дубае — работа 1"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/events/event-02.webp",
+          "alt": "Видеоотзывы клиентов в Дубае — работа 2"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/events/event-04.webp",
+          "alt": "Видеоотзывы клиентов в Дубае"
+        }
+      ]
+    },
+    {
+      "pageUrl": "https://www.backyardstudioofficial.com/ru/services/travel-lifestyle",
+      "images": [
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-01.webp",
+          "alt": "Туристическая и lifestyle-съёмка в ОАЭ — работа 1"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-05.webp",
+          "alt": "Туристическая и lifestyle-съёмка в ОАЭ — работа 2"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-10.webp",
+          "alt": "Туристическая и lifestyle-съёмка в ОАЭ"
+        }
+      ]
+    },
+    {
+      "pageUrl": "https://www.backyardstudioofficial.com/ru/services/tv-commercials",
+      "images": [
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-04.webp",
+          "alt": "Производство телевизионной рекламы (TVC) в Дубае — работа 1"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-13.webp",
+          "alt": "Производство телевизионной рекламы (TVC) в Дубае"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/events/event-02.webp",
+          "alt": "Производство телевизионной рекламы (TVC) в Дубае — работа 2"
+        }
+      ]
+    },
+    {
+      "pageUrl": "https://www.backyardstudioofficial.com/ru/services/youtube-content",
+      "images": [
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-01.webp",
+          "alt": "Производство YouTube-контента в Дубае"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-04.webp",
+          "alt": "Производство YouTube-контента в Дубае — работа 1"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-05.webp",
+          "alt": "Производство YouTube-контента в Дубае — работа 2"
+        }
+      ]
+    },
+    {
+      "pageUrl": "https://www.backyardstudioofficial.com/ru/testimonials",
+      "images": [
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/dking-combat.webp",
+          "alt": ""
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/dubai-destination.webp",
+          "alt": ""
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/echoes-b-roll.webp",
+          "alt": ""
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/golden-temple.webp",
+          "alt": ""
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/pro-fitness.webp",
+          "alt": ""
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/sadpara-documentary.webp",
+          "alt": ""
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/showreel.webp",
+          "alt": ""
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/total-parco-dvc.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
       "pageUrl": "https://www.backyardstudioofficial.com/services/ads-shooting",
       "images": [
         {
           "loc": "https://www.backyardstudioofficial.com/images/creative/creative-04.webp",
-          "alt": "Ads Shooting Dubai — Meta, TikTok, YouTube & OOH Ad Production work sample 1"
+          "alt": "Visual reference 1 for Ads Shooting Dubai — Meta, TikTok, YouTube & OOH Ad Production"
         },
         {
           "loc": "https://www.backyardstudioofficial.com/images/creative/creative-13.webp",
-          "alt": "Ads Shooting Dubai — Meta, TikTok, YouTube & OOH Ad Production work sample 4"
+          "alt": "Visual reference 4 for Ads Shooting Dubai — Meta, TikTok, YouTube & OOH Ad Production"
         },
         {
           "loc": "https://www.backyardstudioofficial.com/images/events/event-02.webp",
@@ -2929,11 +3607,11 @@
         },
         {
           "loc": "https://www.backyardstudioofficial.com/images/events/event-03.webp",
-          "alt": "Ads Shooting Dubai — Meta, TikTok, YouTube & OOH Ad Production work sample 3"
+          "alt": "Visual reference 3 for Ads Shooting Dubai — Meta, TikTok, YouTube & OOH Ad Production"
         },
         {
           "loc": "https://www.backyardstudioofficial.com/images/products/product-03.webp",
-          "alt": "Ads Shooting Dubai — Meta, TikTok, YouTube & OOH Ad Production work sample 2"
+          "alt": "Visual reference 2 for Ads Shooting Dubai — Meta, TikTok, YouTube & OOH Ad Production"
         }
       ]
     },
@@ -2951,7 +3629,7 @@
       "images": [
         {
           "loc": "https://www.backyardstudioofficial.com/images/creative/creative-04.webp",
-          "alt": "Anniversary & Vow Renewal Photography work sample 1"
+          "alt": "Visual reference 1 for Anniversary & Vow Renewal Photography"
         },
         {
           "loc": "https://www.backyardstudioofficial.com/images/events/event-01.webp",
@@ -2959,7 +3637,7 @@
         },
         {
           "loc": "https://www.backyardstudioofficial.com/images/events/event-03.webp",
-          "alt": "Anniversary & Vow Renewal Photography work sample 2"
+          "alt": "Visual reference 2 for Anniversary & Vow Renewal Photography"
         }
       ]
     },
@@ -2968,11 +3646,11 @@
       "images": [
         {
           "loc": "https://www.backyardstudioofficial.com/images/creative/creative-04.webp",
-          "alt": "Automotive Videography & Photography Dubai — Car Shoots UAE work sample 1"
+          "alt": "Visual reference 1 for Automotive Videography & Photography Dubai — Car Shoots UAE"
         },
         {
           "loc": "https://www.backyardstudioofficial.com/images/creative/creative-10.webp",
-          "alt": "Automotive Videography & Photography Dubai — Car Shoots UAE work sample 3"
+          "alt": "Visual reference 3 for Automotive Videography & Photography Dubai — Car Shoots UAE"
         },
         {
           "loc": "https://www.backyardstudioofficial.com/images/events/event-02.webp",
@@ -2980,7 +3658,7 @@
         },
         {
           "loc": "https://www.backyardstudioofficial.com/images/events/event-03.webp",
-          "alt": "Automotive Videography & Photography Dubai — Car Shoots UAE work sample 2"
+          "alt": "Visual reference 2 for Automotive Videography & Photography Dubai — Car Shoots UAE"
         }
       ]
     },
@@ -2989,7 +3667,7 @@
       "images": [
         {
           "loc": "https://www.backyardstudioofficial.com/images/creative/creative-04.webp",
-          "alt": "Birthday & Celebration Photography work sample 1"
+          "alt": "Visual reference 1 for Birthday & Celebration Photography"
         },
         {
           "loc": "https://www.backyardstudioofficial.com/images/events/event-01.webp",
@@ -2997,7 +3675,7 @@
         },
         {
           "loc": "https://www.backyardstudioofficial.com/images/events/event-03.webp",
-          "alt": "Birthday & Celebration Photography work sample 2"
+          "alt": "Visual reference 2 for Birthday & Celebration Photography"
         }
       ]
     },
@@ -3006,18 +3684,18 @@
       "images": [
         {
           "loc": "https://www.backyardstudioofficial.com/images/events/event-01.webp",
-          "alt": "Brand Launch Events Dubai — Fashion Events, Corporate Events & Aftermovies UAE work sample 1"
+          "alt": "Visual reference 1 for Brand Launch Events Dubai — Fashion Events, Corporate Events & Aftermovies UAE"
         },
         {
           "loc": "https://www.backyardstudioofficial.com/images/events/event-02.webp",
-          "alt": "Brand Launch Events Dubai — Fashion Events, Corporate Events & Aftermovies UAE work sample 2"
+          "alt": "Visual reference 2 for Brand Launch Events Dubai — Fashion Events, Corporate Events & Aftermovies UAE"
         },
         {
           "loc": "https://www.backyardstudioofficial.com/images/events/event-05.webp",
-          "alt": "Brand Launch Events Dubai — Fashion Events, Corporate Events & Aftermovies UAE work sample 3"
+          "alt": "Visual reference 3 for Brand Launch Events Dubai — Fashion Events, Corporate Events & Aftermovies UAE"
         },
         {
-          "loc": "https://www.backyardstudioofficial.com/images/events/event-06.webp",
+          "loc": "https://www.backyardstudioofficial.com/images/work/showreel.webp",
           "alt": "Brand Launch Events Dubai — Fashion Events, Corporate Events & Aftermovies UAE"
         }
       ]
@@ -3026,16 +3704,8 @@
       "pageUrl": "https://www.backyardstudioofficial.com/services/car-commercials",
       "images": [
         {
-          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-10.webp",
-          "alt": "Car Commercial Production Dubai — Cinematic Automotive Films UAE work sample 1"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/events/event-02.webp",
-          "alt": "Car Commercial Production Dubai — Cinematic Automotive Films UAE"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/events/event-03.webp",
-          "alt": "Car Commercial Production Dubai — Cinematic Automotive Films UAE work sample 2"
+          "loc": "https://www.backyardstudioofficial.com/images/work/total-parco-dvc.webp",
+          "alt": "Car Commercial & Automotive Brand Film Production Dubai"
         }
       ]
     },
@@ -3048,15 +3718,15 @@
         },
         {
           "loc": "https://www.backyardstudioofficial.com/images/events/event-03.webp",
-          "alt": "Corporate Brand Films Dubai — Company Profile Videos & Office Branding UAE work sample 3"
+          "alt": "Visual reference 3 for Corporate Brand Films Dubai — Company Profile Videos & Office Branding UAE"
         },
         {
           "loc": "https://www.backyardstudioofficial.com/images/events/event-05.webp",
-          "alt": "Corporate Brand Films Dubai — Company Profile Videos & Office Branding UAE work sample 1"
+          "alt": "Visual reference 1 for Corporate Brand Films Dubai — Company Profile Videos & Office Branding UAE"
         },
         {
           "loc": "https://www.backyardstudioofficial.com/images/events/event-06.webp",
-          "alt": "Corporate Brand Films Dubai — Company Profile Videos & Office Branding UAE work sample 2"
+          "alt": "Visual reference 2 for Corporate Brand Films Dubai — Company Profile Videos & Office Branding UAE"
         }
       ]
     },
@@ -3065,11 +3735,11 @@
       "images": [
         {
           "loc": "https://www.backyardstudioofficial.com/images/events/event-01.webp",
-          "alt": "Corporate Films Dubai — Brand Documentaries, Culture & Investor Films UAE work sample 1"
+          "alt": "Visual reference 1 for Corporate Films Dubai — Brand Documentaries, Culture & Investor Films UAE"
         },
         {
           "loc": "https://www.backyardstudioofficial.com/images/events/event-03.webp",
-          "alt": "Corporate Films Dubai — Brand Documentaries, Culture & Investor Films UAE work sample 3"
+          "alt": "Visual reference 3 for Corporate Films Dubai — Brand Documentaries, Culture & Investor Films UAE"
         },
         {
           "loc": "https://www.backyardstudioofficial.com/images/events/event-05.webp",
@@ -3077,7 +3747,7 @@
         },
         {
           "loc": "https://www.backyardstudioofficial.com/images/events/event-06.webp",
-          "alt": "Corporate Films Dubai — Brand Documentaries, Culture & Investor Films UAE work sample 2"
+          "alt": "Visual reference 2 for Corporate Films Dubai — Brand Documentaries, Culture & Investor Films UAE"
         }
       ]
     },
@@ -3090,15 +3760,15 @@
         },
         {
           "loc": "https://www.backyardstudioofficial.com/images/events/event-03.webp",
-          "alt": "Corporate Videography & Photography Dubai — Business Content UAE work sample 2"
+          "alt": "Visual reference 2 for Corporate Videography & Photography Dubai — Business Content UAE"
         },
         {
           "loc": "https://www.backyardstudioofficial.com/images/events/event-05.webp",
-          "alt": "Corporate Videography & Photography Dubai — Business Content UAE work sample 1"
+          "alt": "Visual reference 1 for Corporate Videography & Photography Dubai — Business Content UAE"
         },
         {
           "loc": "https://www.backyardstudioofficial.com/images/events/event-06.webp",
-          "alt": "Corporate Videography & Photography Dubai — Business Content UAE work sample 3"
+          "alt": "Visual reference 3 for Corporate Videography & Photography Dubai — Business Content UAE"
         }
       ]
     },
@@ -3107,19 +3777,19 @@
       "images": [
         {
           "loc": "https://www.backyardstudioofficial.com/images/creative/creative-01.webp",
-          "alt": "Documentary Films Dubai — Magazine Editorial & Culture Storytelling UAE work sample 2"
+          "alt": "Visual reference 2 for Documentary Films Dubai — Magazine Editorial & Culture Storytelling UAE"
         },
         {
           "loc": "https://www.backyardstudioofficial.com/images/events/event-01.webp",
-          "alt": "Documentary Films Dubai — Magazine Editorial & Culture Storytelling UAE work sample 1"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/events/event-03.webp",
-          "alt": "Documentary Films Dubai — Magazine Editorial & Culture Storytelling UAE"
+          "alt": "Visual reference 1 for Documentary Films Dubai — Magazine Editorial & Culture Storytelling UAE"
         },
         {
           "loc": "https://www.backyardstudioofficial.com/images/events/event-06.webp",
-          "alt": "Documentary Films Dubai — Magazine Editorial & Culture Storytelling UAE work sample 3"
+          "alt": "Visual reference 3 for Documentary Films Dubai — Magazine Editorial & Culture Storytelling UAE"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/sadpara-documentary.webp",
+          "alt": "Documentary Films Dubai — Magazine Editorial & Culture Storytelling UAE"
         }
       ]
     },
@@ -3128,23 +3798,23 @@
       "images": [
         {
           "loc": "https://www.backyardstudioofficial.com/images/creative/creative-01.webp",
-          "alt": "DVCs — Digital Video Commercials work sample 4"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-04.webp",
-          "alt": "DVCs — Digital Video Commercials"
+          "alt": "Visual reference 4 for DVCs — Digital Video Commercials"
         },
         {
           "loc": "https://www.backyardstudioofficial.com/images/creative/creative-05.webp",
-          "alt": "DVCs — Digital Video Commercials work sample 1"
+          "alt": "Visual reference 1 for DVCs — Digital Video Commercials"
         },
         {
           "loc": "https://www.backyardstudioofficial.com/images/creative/creative-10.webp",
-          "alt": "DVCs — Digital Video Commercials work sample 3"
+          "alt": "Visual reference 3 for DVCs — Digital Video Commercials"
         },
         {
           "loc": "https://www.backyardstudioofficial.com/images/creative/creative-13.webp",
-          "alt": "DVCs — Digital Video Commercials work sample 2"
+          "alt": "Visual reference 2 for DVCs — Digital Video Commercials"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/total-parco-dvc.webp",
+          "alt": "DVCs — Digital Video Commercials"
         }
       ]
     },
@@ -3153,7 +3823,7 @@
       "images": [
         {
           "loc": "https://www.backyardstudioofficial.com/images/creative/creative-04.webp",
-          "alt": "Engagement & Proposal Photography work sample 1"
+          "alt": "Visual reference 1 for Engagement & Proposal Photography"
         },
         {
           "loc": "https://www.backyardstudioofficial.com/images/events/event-01.webp",
@@ -3161,7 +3831,7 @@
         },
         {
           "loc": "https://www.backyardstudioofficial.com/images/events/event-03.webp",
-          "alt": "Engagement & Proposal Photography work sample 2"
+          "alt": "Visual reference 2 for Engagement & Proposal Photography"
         }
       ]
     },
@@ -3170,7 +3840,7 @@
       "images": [
         {
           "loc": "https://www.backyardstudioofficial.com/images/events/event-01.webp",
-          "alt": "Event Video Editing Dubai — 48-Hour Highlight Reels & Post-Production UAE work sample 1"
+          "alt": "Visual reference 1 for Event Video Editing Dubai — 48-Hour Highlight Reels & Post-Production UAE"
         },
         {
           "loc": "https://www.backyardstudioofficial.com/images/events/event-03.webp",
@@ -3178,11 +3848,11 @@
         },
         {
           "loc": "https://www.backyardstudioofficial.com/images/events/event-05.webp",
-          "alt": "Event Video Editing Dubai — 48-Hour Highlight Reels & Post-Production UAE work sample 2"
+          "alt": "Visual reference 2 for Event Video Editing Dubai — 48-Hour Highlight Reels & Post-Production UAE"
         },
         {
           "loc": "https://www.backyardstudioofficial.com/images/events/event-06.webp",
-          "alt": "Event Video Editing Dubai — 48-Hour Highlight Reels & Post-Production UAE work sample 3"
+          "alt": "Visual reference 3 for Event Video Editing Dubai — 48-Hour Highlight Reels & Post-Production UAE"
         }
       ]
     },
@@ -3190,24 +3860,24 @@
       "pageUrl": "https://www.backyardstudioofficial.com/services/event-videography",
       "images": [
         {
-          "loc": "https://www.backyardstudioofficial.com/images/events/event-01.webp",
-          "alt": "Event Videography & Photography Dubai — Full-Service Event Coverage UAE"
-        },
-        {
           "loc": "https://www.backyardstudioofficial.com/images/events/event-02.webp",
-          "alt": "Event Videography & Photography Dubai — Full-Service Event Coverage UAE work sample 1"
+          "alt": "Visual reference 1 for Event Videography & Photography Dubai — Full-Service Event Coverage UAE"
         },
         {
           "loc": "https://www.backyardstudioofficial.com/images/events/event-03.webp",
-          "alt": "Event Videography & Photography Dubai — Full-Service Event Coverage UAE work sample 2"
+          "alt": "Visual reference 2 for Event Videography & Photography Dubai — Full-Service Event Coverage UAE"
         },
         {
           "loc": "https://www.backyardstudioofficial.com/images/events/event-05.webp",
-          "alt": "Event Videography & Photography Dubai — Full-Service Event Coverage UAE work sample 3"
+          "alt": "Visual reference 3 for Event Videography & Photography Dubai — Full-Service Event Coverage UAE"
         },
         {
           "loc": "https://www.backyardstudioofficial.com/images/events/event-06.webp",
-          "alt": "Event Videography & Photography Dubai — Full-Service Event Coverage UAE work sample 4"
+          "alt": "Visual reference 4 for Event Videography & Photography Dubai — Full-Service Event Coverage UAE"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/showreel.webp",
+          "alt": "Event Videography & Photography Dubai — Full-Service Event Coverage UAE"
         }
       ]
     },
@@ -3216,15 +3886,15 @@
       "images": [
         {
           "loc": "https://www.backyardstudioofficial.com/images/creative/creative-04.webp",
-          "alt": "Fashion Shoots Dubai — Luxury, Editorial & Campaign Photography UAE work sample 2"
+          "alt": "Visual reference 2 for Fashion Shoots Dubai — Luxury, Editorial & Campaign Photography UAE"
         },
         {
           "loc": "https://www.backyardstudioofficial.com/images/creative/creative-05.webp",
-          "alt": "Fashion Shoots Dubai — Luxury, Editorial & Campaign Photography UAE work sample 4"
+          "alt": "Visual reference 4 for Fashion Shoots Dubai — Luxury, Editorial & Campaign Photography UAE"
         },
         {
           "loc": "https://www.backyardstudioofficial.com/images/creative/creative-10.webp",
-          "alt": "Fashion Shoots Dubai — Luxury, Editorial & Campaign Photography UAE work sample 3"
+          "alt": "Visual reference 3 for Fashion Shoots Dubai — Luxury, Editorial & Campaign Photography UAE"
         },
         {
           "loc": "https://www.backyardstudioofficial.com/images/creative/creative-13.webp",
@@ -3232,7 +3902,7 @@
         },
         {
           "loc": "https://www.backyardstudioofficial.com/images/creative/creative-24.webp",
-          "alt": "Fashion Shoots Dubai — Luxury, Editorial & Campaign Photography UAE work sample 1"
+          "alt": "Visual reference 1 for Fashion Shoots Dubai — Luxury, Editorial & Campaign Photography UAE"
         }
       ]
     },
@@ -3250,15 +3920,15 @@
       "images": [
         {
           "loc": "https://www.backyardstudioofficial.com/images/creative/creative-04.webp",
-          "alt": "Food Videography & Photography Dubai — Restaurant & F&B Content UAE work sample 3"
+          "alt": "Visual reference 3 for Food Videography & Photography Dubai — Restaurant & F&B Content UAE"
         },
         {
           "loc": "https://www.backyardstudioofficial.com/images/creative/creative-13.webp",
-          "alt": "Food Videography & Photography Dubai — Restaurant & F&B Content UAE work sample 2"
+          "alt": "Visual reference 2 for Food Videography & Photography Dubai — Restaurant & F&B Content UAE"
         },
         {
           "loc": "https://www.backyardstudioofficial.com/images/products/product-01.webp",
-          "alt": "Food Videography & Photography Dubai — Restaurant & F&B Content UAE work sample 1"
+          "alt": "Visual reference 1 for Food Videography & Photography Dubai — Restaurant & F&B Content UAE"
         },
         {
           "loc": "https://www.backyardstudioofficial.com/images/products/product-03.webp",
@@ -3271,15 +3941,15 @@
       "images": [
         {
           "loc": "https://www.backyardstudioofficial.com/images/creative/creative-05.webp",
-          "alt": "Hotel Photography Dubai — Resort Campaigns & Property Lifestyle Shoots UAE work sample 3"
+          "alt": "Visual reference 3 for Hotel Photography Dubai — Resort Campaigns & Property Lifestyle Shoots UAE"
         },
         {
           "loc": "https://www.backyardstudioofficial.com/images/events/event-05.webp",
-          "alt": "Hotel Photography Dubai — Resort Campaigns & Property Lifestyle Shoots UAE work sample 2"
+          "alt": "Visual reference 2 for Hotel Photography Dubai — Resort Campaigns & Property Lifestyle Shoots UAE"
         },
         {
-          "loc": "https://www.backyardstudioofficial.com/images/wedding/wedding-01.webp",
-          "alt": "Hotel Photography Dubai — Resort Campaigns & Property Lifestyle Shoots UAE work sample 1"
+          "loc": "https://www.backyardstudioofficial.com/images/wedding/wedding-06.webp",
+          "alt": "Visual reference 1 for Hotel Photography Dubai — Resort Campaigns & Property Lifestyle Shoots UAE"
         },
         {
           "loc": "https://www.backyardstudioofficial.com/images/wedding/wedding-16.webp",
@@ -3292,23 +3962,23 @@
       "images": [
         {
           "loc": "https://www.backyardstudioofficial.com/images/events/event-01.webp",
-          "alt": "Live Streaming & Match Coverage work sample 3"
+          "alt": "Visual reference 3 for Live Streaming & Match Coverage"
         },
         {
           "loc": "https://www.backyardstudioofficial.com/images/events/event-02.webp",
-          "alt": "Live Streaming & Match Coverage work sample 1"
+          "alt": "Visual reference 1 for Live Streaming & Match Coverage"
         },
         {
           "loc": "https://www.backyardstudioofficial.com/images/events/event-04.webp",
-          "alt": "Live Streaming & Match Coverage work sample 2"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/events/event-05.webp",
-          "alt": "Live Streaming & Match Coverage"
+          "alt": "Visual reference 2 for Live Streaming & Match Coverage"
         },
         {
           "loc": "https://www.backyardstudioofficial.com/images/events/event-06.webp",
-          "alt": "Live Streaming & Match Coverage work sample 4"
+          "alt": "Visual reference 4 for Live Streaming & Match Coverage"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/showreel.webp",
+          "alt": "Live Streaming & Match Coverage"
         }
       ]
     },
@@ -3317,35 +3987,35 @@
       "images": [
         {
           "loc": "https://www.backyardstudioofficial.com/images/creative/creative-04.webp",
-          "alt": "Wedding & Photo Shoots — Dubai's Best Wedding Shoot Company"
+          "alt": "Wedding & Photo Shoots in Dubai"
         },
         {
           "loc": "https://www.backyardstudioofficial.com/images/creative/creative-10.webp",
-          "alt": "Wedding & Photo Shoots — Dubai's Best Wedding Shoot Company work sample 6"
+          "alt": "Visual reference 6 for Wedding & Photo Shoots in Dubai"
         },
         {
           "loc": "https://www.backyardstudioofficial.com/images/creative/creative-13.webp",
-          "alt": "Wedding & Photo Shoots — Dubai's Best Wedding Shoot Company work sample 3"
+          "alt": "Visual reference 3 for Wedding & Photo Shoots in Dubai"
         },
         {
           "loc": "https://www.backyardstudioofficial.com/images/products/product-01.webp",
-          "alt": "Wedding & Photo Shoots — Dubai's Best Wedding Shoot Company work sample 5"
+          "alt": "Visual reference 5 for Wedding & Photo Shoots in Dubai"
         },
         {
           "loc": "https://www.backyardstudioofficial.com/images/products/product-03.webp",
-          "alt": "Wedding & Photo Shoots — Dubai's Best Wedding Shoot Company work sample 2"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/wedding/wedding-01.webp",
-          "alt": "Wedding & Photo Shoots — Dubai's Best Wedding Shoot Company work sample 1"
+          "alt": "Visual reference 2 for Wedding & Photo Shoots in Dubai"
         },
         {
           "loc": "https://www.backyardstudioofficial.com/images/wedding/wedding-05.webp",
           "alt": "Couple Shoots"
         },
         {
+          "loc": "https://www.backyardstudioofficial.com/images/wedding/wedding-06.webp",
+          "alt": "Visual reference 1 for Wedding & Photo Shoots in Dubai"
+        },
+        {
           "loc": "https://www.backyardstudioofficial.com/images/wedding/wedding-16.webp",
-          "alt": "Wedding & Photo Shoots — Dubai's Best Wedding Shoot Company work sample 4"
+          "alt": "Visual reference 4 for Wedding & Photo Shoots in Dubai"
         }
       ]
     },
@@ -3354,15 +4024,15 @@
       "images": [
         {
           "loc": "https://www.backyardstudioofficial.com/images/creative/creative-01.webp",
-          "alt": "Video Podcast Production Dubai — Multi-Camera Filming UAE work sample 2"
+          "alt": "Visual reference 2 for Podcast Production Dubai — Video Podcast Recording & Editing UAE"
         },
         {
           "loc": "https://www.backyardstudioofficial.com/images/events/event-02.webp",
-          "alt": "Video Podcast Production Dubai — Multi-Camera Filming UAE work sample 1"
+          "alt": "Visual reference 1 for Podcast Production Dubai — Video Podcast Recording & Editing UAE"
         },
         {
           "loc": "https://www.backyardstudioofficial.com/images/events/event-04.webp",
-          "alt": "Video Podcast Production Dubai — Multi-Camera Filming UAE"
+          "alt": "Podcast Production Dubai — Video Podcast Recording & Editing UAE"
         }
       ]
     },
@@ -3371,15 +4041,15 @@
       "images": [
         {
           "loc": "https://www.backyardstudioofficial.com/images/creative/creative-01.webp",
-          "alt": "Pre-Production & Post-Production Services Dubai — Location Scouting, Casting, Editing & Retouching UAE work sample 1"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-10.webp",
-          "alt": "Pre-Production & Post-Production Services Dubai — Location Scouting, Casting, Editing & Retouching UAE"
+          "alt": "Visual reference 1 for Video Editing & Post-Production Dubai"
         },
         {
           "loc": "https://www.backyardstudioofficial.com/images/events/event-03.webp",
-          "alt": "Pre-Production & Post-Production Services Dubai — Location Scouting, Casting, Editing & Retouching UAE work sample 2"
+          "alt": "Visual reference 2 for Video Editing & Post-Production Dubai"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/echoes-b-roll.webp",
+          "alt": "Video Editing & Post-Production Dubai"
         }
       ]
     },
@@ -3397,19 +4067,19 @@
       "images": [
         {
           "loc": "https://www.backyardstudioofficial.com/images/creative/creative-04.webp",
-          "alt": "Product Videography & Photography Dubai — E-Commerce & Brand Shoots UAE work sample 2"
+          "alt": "Visual reference 2 for Product & E-Commerce Photography Dubai"
         },
         {
           "loc": "https://www.backyardstudioofficial.com/images/creative/creative-10.webp",
-          "alt": "Product Videography & Photography Dubai — E-Commerce & Brand Shoots UAE work sample 3"
+          "alt": "Visual reference 3 for Product & E-Commerce Photography Dubai"
         },
         {
           "loc": "https://www.backyardstudioofficial.com/images/products/product-01.webp",
-          "alt": "Product Videography & Photography Dubai — E-Commerce & Brand Shoots UAE"
+          "alt": "Product & E-Commerce Photography Dubai"
         },
         {
           "loc": "https://www.backyardstudioofficial.com/images/products/product-03.webp",
-          "alt": "Product Videography & Photography Dubai — E-Commerce & Brand Shoots UAE work sample 1"
+          "alt": "Visual reference 1 for Product & E-Commerce Photography Dubai"
         }
       ]
     },
@@ -3418,19 +4088,19 @@
       "images": [
         {
           "loc": "https://www.backyardstudioofficial.com/images/creative/creative-13.webp",
-          "alt": "Real Estate Videography & Photography Dubai — Property Shoots UAE work sample 2"
+          "alt": "Visual reference 2 for Real Estate Videography & Photography Dubai — Property Shoots UAE"
         },
         {
           "loc": "https://www.backyardstudioofficial.com/images/events/event-01.webp",
-          "alt": "Real Estate Videography & Photography Dubai — Property Shoots UAE work sample 1"
+          "alt": "Visual reference 1 for Real Estate Videography & Photography Dubai — Property Shoots UAE"
         },
         {
           "loc": "https://www.backyardstudioofficial.com/images/events/event-05.webp",
           "alt": "Real Estate Videography & Photography Dubai — Property Shoots UAE"
         },
         {
-          "loc": "https://www.backyardstudioofficial.com/images/wedding/wedding-01.webp",
-          "alt": "Real Estate Videography & Photography Dubai — Property Shoots UAE work sample 3"
+          "loc": "https://www.backyardstudioofficial.com/images/wedding/wedding-06.webp",
+          "alt": "Visual reference 3 for Real Estate Videography & Photography Dubai — Property Shoots UAE"
         }
       ]
     },
@@ -3439,44 +4109,32 @@
       "images": [
         {
           "loc": "https://www.backyardstudioofficial.com/images/creative/creative-04.webp",
-          "alt": "Instagram Reels & Short Film Production Dubai work sample 2"
+          "alt": "Visual reference 2 for Reels Production Dubai — Instagram Reels, TikTok & Shorts"
         },
         {
           "loc": "https://www.backyardstudioofficial.com/images/creative/creative-05.webp",
-          "alt": "Instagram Reels & Short Film Production Dubai work sample 4"
+          "alt": "Visual reference 4 for Reels Production Dubai — Instagram Reels, TikTok & Shorts"
         },
         {
           "loc": "https://www.backyardstudioofficial.com/images/creative/creative-10.webp",
-          "alt": "Instagram Reels & Short Film Production Dubai work sample 3"
+          "alt": "Visual reference 3 for Reels Production Dubai — Instagram Reels, TikTok & Shorts"
         },
         {
           "loc": "https://www.backyardstudioofficial.com/images/creative/creative-13.webp",
-          "alt": "Instagram Reels & Short Film Production Dubai"
+          "alt": "Reels Production Dubai — Instagram Reels, TikTok & Shorts"
         },
         {
           "loc": "https://www.backyardstudioofficial.com/images/creative/creative-24.webp",
-          "alt": "Instagram Reels & Short Film Production Dubai work sample 1"
+          "alt": "Visual reference 1 for Reels Production Dubai — Instagram Reels, TikTok & Shorts"
         }
       ]
     },
     {
-      "pageUrl": "https://www.backyardstudioofficial.com/services/reels-production",
+      "pageUrl": "https://www.backyardstudioofficial.com/services/same-day-reels",
       "images": [
         {
-          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-01.webp",
-          "alt": "Reels Production Dubai — TikTok Videos, Short-Form & Influencer Campaign Shoots UAE work sample 3"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-04.webp",
-          "alt": "Reels Production Dubai — TikTok Videos, Short-Form & Influencer Campaign Shoots UAE work sample 2"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-13.webp",
-          "alt": "Reels Production Dubai — TikTok Videos, Short-Form & Influencer Campaign Shoots UAE work sample 1"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-24.webp",
-          "alt": "Reels Production Dubai — TikTok Videos, Short-Form & Influencer Campaign Shoots UAE"
+          "loc": "https://www.backyardstudioofficial.com/images/work/showreel.webp",
+          "alt": "Same-Day Reels in Dubai"
         }
       ]
     },
@@ -3485,11 +4143,11 @@
       "images": [
         {
           "loc": "https://www.backyardstudioofficial.com/images/creative/creative-01.webp",
-          "alt": "Social Media Content Creation Dubai — TikTok, Instagram & YouTube work sample 1"
+          "alt": "Visual reference 1 for Social Media Content Creation Dubai — TikTok, Instagram & YouTube"
         },
         {
           "loc": "https://www.backyardstudioofficial.com/images/creative/creative-04.webp",
-          "alt": "Social Media Content Creation Dubai — TikTok, Instagram & YouTube work sample 2"
+          "alt": "Visual reference 2 for Social Media Content Creation Dubai — TikTok, Instagram & YouTube"
         },
         {
           "loc": "https://www.backyardstudioofficial.com/images/creative/creative-05.webp",
@@ -3497,11 +4155,11 @@
         },
         {
           "loc": "https://www.backyardstudioofficial.com/images/creative/creative-13.webp",
-          "alt": "Social Media Content Creation Dubai — TikTok, Instagram & YouTube work sample 3"
+          "alt": "Visual reference 3 for Social Media Content Creation Dubai — TikTok, Instagram & YouTube"
         },
         {
           "loc": "https://www.backyardstudioofficial.com/images/creative/creative-24.webp",
-          "alt": "Social Media Content Creation Dubai — TikTok, Instagram & YouTube work sample 4"
+          "alt": "Visual reference 4 for Social Media Content Creation Dubai — TikTok, Instagram & YouTube"
         }
       ]
     },
@@ -3510,11 +4168,11 @@
       "images": [
         {
           "loc": "https://www.backyardstudioofficial.com/images/creative/creative-01.webp",
-          "alt": "Social Media Videography & Photography Dubai work sample 1"
+          "alt": "Visual reference 1 for Social Media Videography & Photography Dubai"
         },
         {
           "loc": "https://www.backyardstudioofficial.com/images/creative/creative-04.webp",
-          "alt": "Social Media Videography & Photography Dubai work sample 4"
+          "alt": "Visual reference 4 for Social Media Videography & Photography Dubai"
         },
         {
           "loc": "https://www.backyardstudioofficial.com/images/creative/creative-05.webp",
@@ -3522,11 +4180,11 @@
         },
         {
           "loc": "https://www.backyardstudioofficial.com/images/creative/creative-13.webp",
-          "alt": "Social Media Videography & Photography Dubai work sample 2"
+          "alt": "Visual reference 2 for Social Media Videography & Photography Dubai"
         },
         {
           "loc": "https://www.backyardstudioofficial.com/images/creative/creative-24.webp",
-          "alt": "Social Media Videography & Photography Dubai work sample 3"
+          "alt": "Visual reference 3 for Social Media Videography & Photography Dubai"
         }
       ]
     },
@@ -3535,11 +4193,11 @@
       "images": [
         {
           "loc": "https://www.backyardstudioofficial.com/images/events/event-01.webp",
-          "alt": "Testimonial Videos Dubai — Authentic Client Review Video Production UAE work sample 1"
+          "alt": "Visual reference 1 for Testimonial Videos Dubai — Authentic Client Review Video Production UAE"
         },
         {
           "loc": "https://www.backyardstudioofficial.com/images/events/event-02.webp",
-          "alt": "Testimonial Videos Dubai — Authentic Client Review Video Production UAE work sample 2"
+          "alt": "Visual reference 2 for Testimonial Videos Dubai — Authentic Client Review Video Production UAE"
         },
         {
           "loc": "https://www.backyardstudioofficial.com/images/events/event-04.webp",
@@ -3547,7 +4205,7 @@
         },
         {
           "loc": "https://www.backyardstudioofficial.com/images/events/event-06.webp",
-          "alt": "Testimonial Videos Dubai — Authentic Client Review Video Production UAE work sample 3"
+          "alt": "Visual reference 3 for Testimonial Videos Dubai — Authentic Client Review Video Production UAE"
         }
       ]
     },
@@ -3556,19 +4214,19 @@
       "images": [
         {
           "loc": "https://www.backyardstudioofficial.com/images/creative/creative-05.webp",
-          "alt": "Travel & Lifestyle Campaigns Dubai — Hotel, Resort & Tourism Content UAE work sample 3"
+          "alt": "Visual reference 3 for Travel & Lifestyle Campaigns Dubai — Hotel, Resort & Tourism Content UAE"
         },
         {
           "loc": "https://www.backyardstudioofficial.com/images/events/event-05.webp",
-          "alt": "Travel & Lifestyle Campaigns Dubai — Hotel, Resort & Tourism Content UAE work sample 2"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/wedding/wedding-01.webp",
-          "alt": "Travel & Lifestyle Campaigns Dubai — Hotel, Resort & Tourism Content UAE"
+          "alt": "Visual reference 2 for Travel & Lifestyle Campaigns Dubai — Hotel, Resort & Tourism Content UAE"
         },
         {
           "loc": "https://www.backyardstudioofficial.com/images/wedding/wedding-02.webp",
-          "alt": "Travel & Lifestyle Campaigns Dubai — Hotel, Resort & Tourism Content UAE work sample 1"
+          "alt": "Visual reference 1 for Travel & Lifestyle Campaigns Dubai — Hotel, Resort & Tourism Content UAE"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/dubai-destination.webp",
+          "alt": "Travel & Lifestyle Campaigns Dubai — Hotel, Resort & Tourism Content UAE"
         }
       ]
     },
@@ -3576,20 +4234,20 @@
       "pageUrl": "https://www.backyardstudioofficial.com/services/tv-commercials",
       "images": [
         {
-          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-04.webp",
-          "alt": "TV Commercials & Brand Commercials Dubai — Broadcast Ad Production UAE"
-        },
-        {
           "loc": "https://www.backyardstudioofficial.com/images/creative/creative-05.webp",
-          "alt": "TV Commercials & Brand Commercials Dubai — Broadcast Ad Production UAE work sample 1"
+          "alt": "Visual reference 1 for TV Commercials & Brand Commercials Dubai — Broadcast Ad Production UAE"
         },
         {
           "loc": "https://www.backyardstudioofficial.com/images/creative/creative-13.webp",
-          "alt": "TV Commercials & Brand Commercials Dubai — Broadcast Ad Production UAE work sample 3"
+          "alt": "Visual reference 3 for TV Commercials & Brand Commercials Dubai — Broadcast Ad Production UAE"
         },
         {
           "loc": "https://www.backyardstudioofficial.com/images/events/event-02.webp",
-          "alt": "TV Commercials & Brand Commercials Dubai — Broadcast Ad Production UAE work sample 2"
+          "alt": "Visual reference 2 for TV Commercials & Brand Commercials Dubai — Broadcast Ad Production UAE"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/total-parco-dvc.webp",
+          "alt": "TV Commercials & Brand Commercials Dubai — Broadcast Ad Production UAE"
         }
       ]
     },
@@ -3597,16 +4255,16 @@
       "pageUrl": "https://www.backyardstudioofficial.com/services/wedding-photography",
       "images": [
         {
-          "loc": "https://www.backyardstudioofficial.com/images/wedding/wedding-01.webp",
-          "alt": "Wedding photography in Dubai by Backyard Studio Official"
-        },
-        {
           "loc": "https://www.backyardstudioofficial.com/images/wedding/wedding-02.webp",
           "alt": "Dubai wedding photography by Backyard Studio — 1"
         },
         {
           "loc": "https://www.backyardstudioofficial.com/images/wedding/wedding-05.webp",
           "alt": "Dubai wedding photography by Backyard Studio — 2"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/wedding/wedding-06.webp",
+          "alt": "Wedding photography in Dubai by Backyard Studio Official"
         },
         {
           "loc": "https://www.backyardstudioofficial.com/images/wedding/wedding-08.webp",
@@ -3684,12 +4342,12 @@
       "pageUrl": "https://www.backyardstudioofficial.com/services/wedding-videography",
       "images": [
         {
-          "loc": "https://www.backyardstudioofficial.com/images/wedding/wedding-01.webp",
-          "alt": "Wedding Films by Backyard Studio"
-        },
-        {
           "loc": "https://www.backyardstudioofficial.com/images/wedding/wedding-03.webp",
           "alt": "Wedding videographer in Dubai filming a cinematic wedding — Backyard Studio Official"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/wedding/wedding-06.webp",
+          "alt": "Wedding Films by Backyard Studio"
         }
       ]
     },
@@ -3702,15 +4360,32 @@
         },
         {
           "loc": "https://www.backyardstudioofficial.com/images/creative/creative-04.webp",
-          "alt": "YouTube Videography Dubai — Professional YouTube Video Production UAE work sample 1"
+          "alt": "Visual reference 1 for YouTube Videography Dubai — Professional YouTube Video Production UAE"
         },
         {
           "loc": "https://www.backyardstudioofficial.com/images/creative/creative-05.webp",
-          "alt": "YouTube Videography Dubai — Professional YouTube Video Production UAE work sample 2"
+          "alt": "Visual reference 2 for YouTube Videography Dubai — Professional YouTube Video Production UAE"
         },
         {
           "loc": "https://www.backyardstudioofficial.com/images/creative/creative-13.webp",
-          "alt": "YouTube Videography Dubai — Professional YouTube Video Production UAE work sample 3"
+          "alt": "Visual reference 3 for YouTube Videography Dubai — Professional YouTube Video Production UAE"
+        }
+      ]
+    },
+    {
+      "pageUrl": "https://www.backyardstudioofficial.com/testimonials",
+      "images": [
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/pro-fitness.webp",
+          "alt": ""
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/showreel.webp",
+          "alt": ""
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/total-parco-dvc.webp",
+          "alt": ""
         }
       ]
     },
@@ -3736,40 +4411,36 @@
       "pageUrl": "https://www.backyardstudioofficial.com/zh",
       "images": [
         {
-          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-04.webp",
-          "alt": "迪拜时装拍摄"
+          "loc": "https://www.backyardstudioofficial.com/images/work/dking-combat.webp",
+          "alt": ""
         },
         {
-          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-05.webp",
-          "alt": "时尚摄影"
+          "loc": "https://www.backyardstudioofficial.com/images/work/dubai-destination.webp",
+          "alt": ""
         },
         {
-          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-13.webp",
-          "alt": "迪拜创意内容制作"
+          "loc": "https://www.backyardstudioofficial.com/images/work/echoes-b-roll.webp",
+          "alt": "我们影片中的画面：日落时分河边的人"
         },
         {
-          "loc": "https://www.backyardstudioofficial.com/images/events/event-01.webp",
-          "alt": "迪拜活动摄影"
+          "loc": "https://www.backyardstudioofficial.com/images/work/golden-temple.webp",
+          "alt": ""
         },
         {
-          "loc": "https://www.backyardstudioofficial.com/images/events/event-03.webp",
-          "alt": "企业活动"
+          "loc": "https://www.backyardstudioofficial.com/images/work/pro-fitness.webp",
+          "alt": ""
         },
         {
-          "loc": "https://www.backyardstudioofficial.com/images/events/event-04.webp",
-          "alt": "迪拜企业活动"
+          "loc": "https://www.backyardstudioofficial.com/images/work/sadpara-documentary.webp",
+          "alt": ""
         },
         {
-          "loc": "https://www.backyardstudioofficial.com/images/products/product-03.webp",
-          "alt": "迪拜产品摄影"
+          "loc": "https://www.backyardstudioofficial.com/images/work/showreel.webp",
+          "alt": ""
         },
         {
-          "loc": "https://www.backyardstudioofficial.com/images/wedding/wedding-01.webp",
-          "alt": "迪拜婚礼摄影"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/wedding/wedding-16.webp",
-          "alt": "婚礼摄影"
+          "loc": "https://www.backyardstudioofficial.com/images/work/total-parco-dvc.webp",
+          "alt": ""
         }
       ]
     },
@@ -3803,6 +4474,558 @@
         {
           "loc": "https://www.backyardstudioofficial.com/images/team/waqas.webp",
           "alt": "瓦卡斯·穆罕默德 — 战略总监 — Backyard Studio迪拜"
+        }
+      ]
+    },
+    {
+      "pageUrl": "https://www.backyardstudioofficial.com/zh/portfolio",
+      "images": [
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/dking-combat.webp",
+          "alt": ""
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/dubai-destination.webp",
+          "alt": ""
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/echoes-b-roll.webp",
+          "alt": ""
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/golden-temple.webp",
+          "alt": ""
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/pro-fitness.webp",
+          "alt": ""
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/sadpara-documentary.webp",
+          "alt": ""
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/showreel.webp",
+          "alt": ""
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/total-parco-dvc.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "pageUrl": "https://www.backyardstudioofficial.com/zh/services/ads-shooting",
+      "images": [
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-04.webp",
+          "alt": "广告拍摄与营销活动制作 — 作品 1"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/events/event-02.webp",
+          "alt": "广告拍摄与营销活动制作"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/events/event-03.webp",
+          "alt": "广告拍摄与营销活动制作 — 作品 3"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/products/product-03.webp",
+          "alt": "广告拍摄与营销活动制作 — 作品 2"
+        }
+      ]
+    },
+    {
+      "pageUrl": "https://www.backyardstudioofficial.com/zh/services/automotive",
+      "images": [
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-04.webp",
+          "alt": "迪拜汽车摄影服务 — 作品 1"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/events/event-02.webp",
+          "alt": "迪拜汽车摄影服务"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/events/event-03.webp",
+          "alt": "迪拜汽车摄影服务 — 作品 2"
+        }
+      ]
+    },
+    {
+      "pageUrl": "https://www.backyardstudioofficial.com/zh/services/brand-events",
+      "images": [
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/events/event-01.webp",
+          "alt": "企业活动与品牌发布会"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/events/event-02.webp",
+          "alt": "企业活动与品牌发布会 — 作品 1"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/events/event-05.webp",
+          "alt": "企业活动与品牌发布会 — 作品 2"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/events/event-06.webp",
+          "alt": "企业活动与品牌发布会 — 作品 3"
+        }
+      ]
+    },
+    {
+      "pageUrl": "https://www.backyardstudioofficial.com/zh/services/car-commercials",
+      "images": [
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-04.webp",
+          "alt": "迪拜与阿联酋汽车广告制作 — 作品 1"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-10.webp",
+          "alt": "迪拜与阿联酋汽车广告制作 — 作品 2"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/events/event-02.webp",
+          "alt": "迪拜与阿联酋汽车广告制作"
+        }
+      ]
+    },
+    {
+      "pageUrl": "https://www.backyardstudioofficial.com/zh/services/corporate-brand-films",
+      "images": [
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-04.webp",
+          "alt": "迪拜企业品牌影片 — 作品 2"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/events/event-01.webp",
+          "alt": "迪拜企业品牌影片 — 作品 1"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/events/event-05.webp",
+          "alt": "迪拜企业品牌影片"
+        }
+      ]
+    },
+    {
+      "pageUrl": "https://www.backyardstudioofficial.com/zh/services/corporate-films",
+      "images": [
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/events/event-01.webp",
+          "alt": "迪拜企业形象片制作 — 作品 1"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/events/event-05.webp",
+          "alt": "迪拜企业形象片制作"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/events/event-06.webp",
+          "alt": "迪拜企业形象片制作 — 作品 2"
+        }
+      ]
+    },
+    {
+      "pageUrl": "https://www.backyardstudioofficial.com/zh/services/corporate-videography",
+      "images": [
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/events/event-01.webp",
+          "alt": "企业视频拍摄与会议记录"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/events/event-03.webp",
+          "alt": "企业视频拍摄与会议记录 — 作品 2"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/events/event-05.webp",
+          "alt": "企业视频拍摄与会议记录 — 作品 1"
+        }
+      ]
+    },
+    {
+      "pageUrl": "https://www.backyardstudioofficial.com/zh/services/documentary",
+      "images": [
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-01.webp",
+          "alt": "阿联酋纪录片制作 — 作品 2"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/events/event-01.webp",
+          "alt": "阿联酋纪录片制作 — 作品 1"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/events/event-06.webp",
+          "alt": "阿联酋纪录片制作"
+        }
+      ]
+    },
+    {
+      "pageUrl": "https://www.backyardstudioofficial.com/zh/services/dvcs",
+      "images": [
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-04.webp",
+          "alt": "迪拜DVC商业视频制作"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-05.webp",
+          "alt": "迪拜DVC商业视频制作 — 作品 1"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-10.webp",
+          "alt": "迪拜DVC商业视频制作 — 作品 3"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-13.webp",
+          "alt": "迪拜DVC商业视频制作 — 作品 2"
+        }
+      ]
+    },
+    {
+      "pageUrl": "https://www.backyardstudioofficial.com/zh/services/event-video-editing",
+      "images": [
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/events/event-01.webp",
+          "alt": "活动视频剪辑与后期制作 — 作品 1"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/events/event-03.webp",
+          "alt": "活动视频剪辑与后期制作"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/events/event-05.webp",
+          "alt": "活动视频剪辑与后期制作 — 作品 2"
+        }
+      ]
+    },
+    {
+      "pageUrl": "https://www.backyardstudioofficial.com/zh/services/event-videography",
+      "images": [
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/events/event-01.webp",
+          "alt": "活动与会议视频摄制"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/events/event-02.webp",
+          "alt": "活动与会议视频摄制 — 作品 1"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/events/event-03.webp",
+          "alt": "活动与会议视频摄制 — 作品 2"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/events/event-05.webp",
+          "alt": "活动与会议视频摄制 — 作品 3"
+        }
+      ]
+    },
+    {
+      "pageUrl": "https://www.backyardstudioofficial.com/zh/services/fashion-shoots",
+      "images": [
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-04.webp",
+          "alt": "迪拜时装摄影服务 — 作品 1"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-10.webp",
+          "alt": "迪拜时装摄影服务 — 作品 2"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-13.webp",
+          "alt": "迪拜时装摄影服务 — 作品 3"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-24.webp",
+          "alt": "迪拜时装摄影服务"
+        }
+      ]
+    },
+    {
+      "pageUrl": "https://www.backyardstudioofficial.com/zh/services/food",
+      "images": [
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-05.webp",
+          "alt": "迪拜餐厅美食摄影 — 作品 2"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/products/product-01.webp",
+          "alt": "迪拜餐厅美食摄影 — 作品 1"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/products/product-03.webp",
+          "alt": "迪拜餐厅美食摄影"
+        }
+      ]
+    },
+    {
+      "pageUrl": "https://www.backyardstudioofficial.com/zh/services/hotel-photography",
+      "images": [
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-05.webp",
+          "alt": "迪拜酒店与度假村摄影 — 作品 2"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/events/event-04.webp",
+          "alt": "迪拜酒店与度假村摄影 — 作品 1"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/events/event-05.webp",
+          "alt": "迪拜酒店与度假村摄影"
+        }
+      ]
+    },
+    {
+      "pageUrl": "https://www.backyardstudioofficial.com/zh/services/photo-shoots",
+      "images": [
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-04.webp",
+          "alt": "迪拜专业摄影服务"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-13.webp",
+          "alt": "迪拜专业摄影服务 — 作品 3"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/products/product-03.webp",
+          "alt": "迪拜专业摄影服务 — 作品 2"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/wedding/wedding-06.webp",
+          "alt": "迪拜专业摄影服务 — 作品 1"
+        }
+      ]
+    },
+    {
+      "pageUrl": "https://www.backyardstudioofficial.com/zh/services/podcast",
+      "images": [
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-01.webp",
+          "alt": "迪拜播客制作服务 — 作品 2"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/events/event-02.webp",
+          "alt": "迪拜播客制作服务 — 作品 1"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/events/event-04.webp",
+          "alt": "迪拜播客制作服务"
+        }
+      ]
+    },
+    {
+      "pageUrl": "https://www.backyardstudioofficial.com/zh/services/pre-post-production",
+      "images": [
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-01.webp",
+          "alt": "前期与后期制作服务"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-04.webp",
+          "alt": "前期与后期制作服务 — 作品 1"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-13.webp",
+          "alt": "前期与后期制作服务 — 作品 2"
+        }
+      ]
+    },
+    {
+      "pageUrl": "https://www.backyardstudioofficial.com/zh/services/product-shoots",
+      "images": [
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-13.webp",
+          "alt": "迪拜电商产品摄影 — 作品 2"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/products/product-01.webp",
+          "alt": "迪拜电商产品摄影"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/products/product-03.webp",
+          "alt": "迪拜电商产品摄影 — 作品 1"
+        }
+      ]
+    },
+    {
+      "pageUrl": "https://www.backyardstudioofficial.com/zh/services/real-estate",
+      "images": [
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-13.webp",
+          "alt": "迪拜房产摄影服务 — 作品 2"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/events/event-01.webp",
+          "alt": "迪拜房产摄影服务 — 作品 1"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/events/event-05.webp",
+          "alt": "迪拜房产摄影服务"
+        }
+      ]
+    },
+    {
+      "pageUrl": "https://www.backyardstudioofficial.com/zh/services/reels",
+      "images": [
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-04.webp",
+          "alt": "迪拜Reels短视频制作 — 作品 2"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-10.webp",
+          "alt": "迪拜Reels短视频制作 — 作品 3"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-13.webp",
+          "alt": "迪拜Reels短视频制作"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-24.webp",
+          "alt": "迪拜Reels短视频制作 — 作品 1"
+        }
+      ]
+    },
+    {
+      "pageUrl": "https://www.backyardstudioofficial.com/zh/services/social-media-content",
+      "images": [
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-01.webp",
+          "alt": "迪拜社交媒体内容制作 — 作品 1"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-04.webp",
+          "alt": "迪拜社交媒体内容制作 — 作品 2"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-05.webp",
+          "alt": "迪拜社交媒体内容制作"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-13.webp",
+          "alt": "迪拜社交媒体内容制作 — 作品 3"
+        }
+      ]
+    },
+    {
+      "pageUrl": "https://www.backyardstudioofficial.com/zh/services/social-media-shoots",
+      "images": [
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-01.webp",
+          "alt": "迪拜社交媒体专项拍摄 — 作品 1"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-05.webp",
+          "alt": "迪拜社交媒体专项拍摄"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-13.webp",
+          "alt": "迪拜社交媒体专项拍摄 — 作品 2"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-24.webp",
+          "alt": "迪拜社交媒体专项拍摄 — 作品 3"
+        }
+      ]
+    },
+    {
+      "pageUrl": "https://www.backyardstudioofficial.com/zh/services/testimonial-videos",
+      "images": [
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/events/event-01.webp",
+          "alt": "迪拜客户证言视频制作 — 作品 1"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/events/event-02.webp",
+          "alt": "迪拜客户证言视频制作 — 作品 2"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/events/event-04.webp",
+          "alt": "迪拜客户证言视频制作"
+        }
+      ]
+    },
+    {
+      "pageUrl": "https://www.backyardstudioofficial.com/zh/services/travel-lifestyle",
+      "images": [
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-01.webp",
+          "alt": "阿联酋旅游与生活方式摄影 — 作品 1"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-05.webp",
+          "alt": "阿联酋旅游与生活方式摄影 — 作品 2"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-10.webp",
+          "alt": "阿联酋旅游与生活方式摄影"
+        }
+      ]
+    },
+    {
+      "pageUrl": "https://www.backyardstudioofficial.com/zh/services/tv-commercials",
+      "images": [
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-04.webp",
+          "alt": "迪拜电视广告（TVC）制作 — 作品 1"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-13.webp",
+          "alt": "迪拜电视广告（TVC）制作"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/events/event-02.webp",
+          "alt": "迪拜电视广告（TVC）制作 — 作品 2"
+        }
+      ]
+    },
+    {
+      "pageUrl": "https://www.backyardstudioofficial.com/zh/services/youtube-content",
+      "images": [
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-01.webp",
+          "alt": "迪拜YouTube内容制作"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-04.webp",
+          "alt": "迪拜YouTube内容制作 — 作品 1"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-05.webp",
+          "alt": "迪拜YouTube内容制作 — 作品 2"
+        }
+      ]
+    },
+    {
+      "pageUrl": "https://www.backyardstudioofficial.com/zh/testimonials",
+      "images": [
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/dking-combat.webp",
+          "alt": ""
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/dubai-destination.webp",
+          "alt": ""
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/echoes-b-roll.webp",
+          "alt": ""
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/golden-temple.webp",
+          "alt": ""
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/pro-fitness.webp",
+          "alt": ""
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/sadpara-documentary.webp",
+          "alt": ""
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/showreel.webp",
+          "alt": ""
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/total-parco-dvc.webp",
+          "alt": ""
         }
       ]
     }

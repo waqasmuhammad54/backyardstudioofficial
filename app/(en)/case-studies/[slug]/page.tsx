@@ -135,7 +135,7 @@ export default function CaseStudyPage({ params }: Props) {
           {cs.stats.map((s) => (
             <div key={s.label}>
               <div style={{ fontFamily: "Inter, sans-serif", fontSize: "1.75rem", fontWeight: 800, color: "var(--gold)", lineHeight: 1 }}>{s.metric}</div>
-              <div style={{ fontFamily: "Inter, sans-serif", color: "rgba(245,240,225,0.5)", fontSize: "0.75rem", marginTop: "0.35rem", lineHeight: 1.35 }}>{s.label}</div>
+              <div style={{ fontFamily: "Inter, sans-serif", color: "rgba(245,240,225,0.68)", fontSize: "0.75rem", marginTop: "0.35rem", lineHeight: 1.35 }}>{s.label}</div>
             </div>
           ))}
         </div>
@@ -147,7 +147,7 @@ export default function CaseStudyPage({ params }: Props) {
 
           {/* Services used */}
           <div style={{ marginBottom: "3rem" }}>
-            <p style={{ fontFamily: "Inter, sans-serif", color: "rgba(245,240,225,0.4)", fontSize: "0.75rem", letterSpacing: "0.1em", textTransform: "uppercase", marginBottom: "0.75rem" }}>
+            <p style={{ fontFamily: "Inter, sans-serif", color: "rgba(245,240,225,0.62)", fontSize: "0.75rem", letterSpacing: "0.1em", textTransform: "uppercase", marginBottom: "0.75rem" }}>
               Services delivered
             </p>
             <div style={{ display: "flex", flexWrap: "wrap", gap: "0.5rem" }}>
@@ -171,7 +171,7 @@ export default function CaseStudyPage({ params }: Props) {
               <p style={{ fontFamily: "Inter, sans-serif", color: "var(--cream)", fontSize: "1.05rem", lineHeight: 1.7, fontStyle: "italic", marginBottom: "0.75rem" }}>
                 "{cs.quote}"
               </p>
-              <footer style={{ fontFamily: "Inter, sans-serif", color: "rgba(245,240,225,0.5)", fontSize: "0.85rem" }}>
+              <footer style={{ fontFamily: "Inter, sans-serif", color: "rgba(245,240,225,0.68)", fontSize: "0.85rem" }}>
                 {cs.quoteName}{cs.quoteRole ? `, ${cs.quoteRole}` : ""}
               </footer>
             </blockquote>
@@ -191,7 +191,7 @@ export default function CaseStudyPage({ params }: Props) {
           <a href="/contact" style={{ background: "var(--gold)", color: "#000", padding: "0.85rem 2rem", borderRadius: "2px", textDecoration: "none", fontFamily: "Inter, sans-serif", fontWeight: 700, fontSize: "0.9rem" }}>
             Get a Free Quote
           </a>
-          <Link href="/case-studies" style={{ background: "transparent", border: "1px solid rgba(212,175,55,0.4)", color: "var(--gold)", padding: "0.85rem 2rem", borderRadius: "2px", textDecoration: "none", fontFamily: "Inter, sans-serif", fontWeight: 600, fontSize: "0.9rem" }}>
+          <Link href="/portfolio" style={{ background: "transparent", border: "1px solid rgba(212,175,55,0.4)", color: "var(--gold)", padding: "0.85rem 2rem", borderRadius: "2px", textDecoration: "none", fontFamily: "Inter, sans-serif", fontWeight: 600, fontSize: "0.9rem" }}>
             See All Case Studies
           </Link>
         </div>
@@ -201,7 +201,7 @@ export default function CaseStudyPage({ params }: Props) {
       {relatedStudies.length > 0 && (
         <section style={{ padding: "4rem 2rem", background: "#0a0a0a", borderTop: "1px solid rgba(255,255,255,0.04)" }}>
           <div style={{ maxWidth: "900px", margin: "0 auto" }}>
-            <p style={{ fontFamily: "Inter, sans-serif", color: "rgba(245,240,225,0.4)", fontSize: "0.75rem", letterSpacing: "0.1em", textTransform: "uppercase", marginBottom: "1.5rem" }}>
+            <p style={{ fontFamily: "Inter, sans-serif", color: "rgba(245,240,225,0.62)", fontSize: "0.75rem", letterSpacing: "0.1em", textTransform: "uppercase", marginBottom: "1.5rem" }}>
               More case studies
             </p>
             <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(280px, 1fr))", gap: "1.5rem" }}>
@@ -212,7 +212,7 @@ export default function CaseStudyPage({ params }: Props) {
                     <div style={{ position: "absolute", inset: 0, background: "rgba(0,0,0,0.35)" }} />
                   </div>
                   <div style={{ padding: "1.25rem" }}>
-                    <p style={{ fontFamily: "Inter, sans-serif", color: "rgba(245,240,225,0.4)", fontSize: "0.7rem", textTransform: "uppercase", letterSpacing: "0.07em", marginBottom: "0.4rem" }}>{r.industry}</p>
+                    <p style={{ fontFamily: "Inter, sans-serif", color: "rgba(245,240,225,0.62)", fontSize: "0.7rem", textTransform: "uppercase", letterSpacing: "0.07em", marginBottom: "0.4rem" }}>{r.industry}</p>
                     <h3 style={{ fontFamily: "Inter, sans-serif", color: "var(--cream)", fontSize: "0.95rem", fontWeight: 700, lineHeight: 1.4, marginBottom: "0.5rem" }}>{r.headline}</h3>
                     <span style={{ fontFamily: "Inter, sans-serif", color: "var(--gold)", fontSize: "0.8rem" }}>Read case study →</span>
                   </div>

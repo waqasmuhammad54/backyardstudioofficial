@@ -3,10 +3,12 @@ import { alternatesFor } from "@/lib/hreflang";
 import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { ArrowLeft, Check, ArrowUpRight } from "lucide-react";
+import { ArrowLeft, Check, ArrowUpRight, ChevronDown } from "lucide-react";
 import VimeoEmbed from "@/components/shared/VimeoEmbed";
 import VideoProofSection from "@/components/shared/VideoProofSection";
-import AnswerSummary, { firstParagraph } from "@/components/shared/AnswerSummary";
+import { ENTRY_PRICES, formatAed } from "@/lib/prices";
+import AnswerSummary, { firstParagraph, firstSentence } from "@/components/shared/AnswerSummary";
+import { waLink } from "@/lib/whatsapp";
 import type { VIDEOS } from "@/lib/videos";
 import { breadcrumbSchema, faqSchema, servicePageSchema } from "@/lib/structuredData";
 import { stripBrandSuffix, withBrand } from "@/lib/seoTitle";
@@ -35,14 +37,22 @@ const SERVICE_YOUTUBE: Record<
 const SERVICE_VIDEOS: Record<string, { id: string; title: string; poster: string }> = {
   "photo-shoots":          { id: "1194038771", title: "Couple Shoots",  poster: "/images/wedding/wedding-05.webp" },
   "reels":                 { id: "1194038719", title: "Fashion Shoots", poster: "/images/creative/creative-04.webp" },
-  "dvcs":                  { id: "1194038719", title: "Fashion Shoots", poster: "/images/creative/creative-04.webp" },
+  "dvcs":                  { id: "1197640824", title: "Total PARCO commercial with Shoaib Akhtar", poster: "/images/work/total-parco-dvc.webp" },
+  "tv-commercials":        { id: "1197640824", title: "Total PARCO commercial with Shoaib Akhtar", poster: "/images/work/total-parco-dvc.webp" },
+  "car-commercials":       { id: "1197640824", title: "Total PARCO commercial with Shoaib Akhtar", poster: "/images/work/total-parco-dvc.webp" },
+  "documentary":           { id: "1195316550", title: "Sadpara, documentary short", poster: "/images/work/sadpara-documentary.webp" },
+  "travel-lifestyle":      { id: "1197642715", title: "Dubai destination film", poster: "/images/work/dubai-destination.webp" },
   "social-media-content":  { id: "1194038719", title: "Fashion Shoots", poster: "/images/creative/creative-04.webp" },
 };
 
 // Map slug -> real hero + gallery images
 const SERVICE_IMAGES: Record<string, { hero: string; gallery: string[] }> = {
+  "same-day-reels": {
+    hero: "/images/work/showreel.webp",
+    gallery: [],
+  },
   "live-streaming": {
-    hero: "/images/events/event-05.webp",
+    hero: "/images/work/showreel.webp",
     gallery: ["/images/events/event-02.webp", "/images/events/event-04.webp", "/images/events/event-01.webp", "/images/events/event-06.webp"],
   },
   "event-video-editing": {
@@ -50,7 +60,7 @@ const SERVICE_IMAGES: Record<string, { hero: string; gallery: string[] }> = {
     gallery: ["/images/events/event-01.webp", "/images/events/event-05.webp", "/images/events/event-06.webp"],
   },
   "dvcs": {
-    hero: "/images/creative/creative-04.webp",
+    hero: "/images/work/total-parco-dvc.webp",
     gallery: ["/images/creative/creative-05.webp", "/images/creative/creative-13.webp", "/images/creative/creative-10.webp", "/images/creative/creative-01.webp"],
   },
   "reels": {
@@ -59,7 +69,7 @@ const SERVICE_IMAGES: Record<string, { hero: string; gallery: string[] }> = {
   },
   "photo-shoots": {
     hero: "/images/creative/creative-04.webp",
-    gallery: ["/images/wedding/wedding-01.webp", "/images/products/product-03.webp", "/images/creative/creative-13.webp", "/images/wedding/wedding-16.webp", "/images/products/product-01.webp", "/images/creative/creative-10.webp"],
+    gallery: ["/images/wedding/wedding-06.webp", "/images/products/product-03.webp", "/images/creative/creative-13.webp", "/images/wedding/wedding-16.webp", "/images/products/product-01.webp", "/images/creative/creative-10.webp"],
   },
   "social-media-content": {
     hero: "/images/creative/creative-05.webp",
@@ -74,7 +84,7 @@ const SERVICE_IMAGES: Record<string, { hero: string; gallery: string[] }> = {
     gallery: ["/images/creative/creative-04.webp", "/images/products/product-03.webp", "/images/events/event-03.webp", "/images/creative/creative-13.webp"],
   },
   "aerial-drone": {
-    hero: "/images/wedding/wedding-01.webp",
+    hero: "/images/wedding/wedding-06.webp",
     gallery: ["/images/wedding/wedding-02.webp", "/images/wedding/wedding-16.webp"],
   },
   "corporate-films": {
@@ -91,7 +101,7 @@ const SERVICE_IMAGES: Record<string, { hero: string; gallery: string[] }> = {
   },
   "real-estate": {
     hero: "/images/events/event-05.webp",
-    gallery: ["/images/events/event-01.webp", "/images/creative/creative-13.webp", "/images/wedding/wedding-01.webp"],
+    gallery: ["/images/events/event-01.webp", "/images/creative/creative-13.webp", "/images/wedding/wedding-06.webp"],
   },
   "corporate-videography": {
     hero: "/images/events/event-01.webp",
@@ -106,7 +116,7 @@ const SERVICE_IMAGES: Record<string, { hero: string; gallery: string[] }> = {
     gallery: ["/images/creative/creative-04.webp", "/images/creative/creative-05.webp", "/images/creative/creative-13.webp"],
   },
   "event-videography": {
-    hero: "/images/events/event-01.webp",
+    hero: "/images/work/showreel.webp",
     gallery: ["/images/events/event-02.webp", "/images/events/event-03.webp", "/images/events/event-05.webp", "/images/events/event-06.webp"],
   },
   "food": {
@@ -122,39 +132,35 @@ const SERVICE_IMAGES: Record<string, { hero: string; gallery: string[] }> = {
     gallery: ["/images/creative/creative-24.webp", "/images/creative/creative-04.webp", "/images/creative/creative-10.webp", "/images/creative/creative-05.webp"],
   },
   "travel-lifestyle": {
-    hero: "/images/wedding/wedding-01.webp",
+    hero: "/images/work/dubai-destination.webp",
     gallery: ["/images/wedding/wedding-02.webp", "/images/events/event-05.webp", "/images/creative/creative-05.webp"],
   },
   "tv-commercials": {
-    hero: "/images/creative/creative-04.webp",
+    hero: "/images/work/total-parco-dvc.webp",
     gallery: ["/images/creative/creative-05.webp", "/images/events/event-02.webp", "/images/creative/creative-13.webp"],
   },
   "car-commercials": {
-    hero: "/images/events/event-02.webp",
-    gallery: ["/images/creative/creative-10.webp", "/images/events/event-03.webp"],
+    hero: "/images/work/total-parco-dvc.webp",
+    gallery: [],
   },
   "corporate-brand-films": {
     hero: "/images/events/event-01.webp",
     gallery: ["/images/events/event-05.webp", "/images/events/event-06.webp", "/images/events/event-03.webp"],
   },
   "documentary": {
-    hero: "/images/events/event-03.webp",
+    hero: "/images/work/sadpara-documentary.webp",
     gallery: ["/images/events/event-01.webp", "/images/creative/creative-01.webp", "/images/events/event-06.webp"],
   },
   "hotel-photography": {
     hero: "/images/wedding/wedding-16.webp",
-    gallery: ["/images/wedding/wedding-01.webp", "/images/events/event-05.webp", "/images/creative/creative-05.webp"],
-  },
-  "reels-production": {
-    hero: "/images/creative/creative-24.webp",
-    gallery: ["/images/creative/creative-13.webp", "/images/creative/creative-04.webp", "/images/creative/creative-01.webp"],
+    gallery: ["/images/wedding/wedding-06.webp", "/images/events/event-05.webp", "/images/creative/creative-05.webp"],
   },
   "brand-events": {
-    hero: "/images/events/event-06.webp",
+    hero: "/images/work/showreel.webp",
     gallery: ["/images/events/event-01.webp", "/images/events/event-02.webp", "/images/events/event-05.webp"],
   },
   "pre-post-production": {
-    hero: "/images/creative/creative-10.webp",
+    hero: "/images/work/echoes-b-roll.webp",
     gallery: ["/images/creative/creative-01.webp", "/images/events/event-03.webp"],
   },
 };
@@ -162,40 +168,6 @@ const SERVICE_IMAGES: Record<string, { hero: string; gallery: string[] }> = {
 const DEFAULT_IMAGES = {
   hero: "/images/events/event-01.webp",
   gallery: ["/images/creative/creative-04.webp", "/images/events/event-03.webp"],
-};
-
-// ─── Starting prices per service (AED) ───────────────────────────────────────
-const SERVICE_PRICES: Record<string, string> = {
-  // Life-event niches anchor to the published photo-shoots entry price rather
-  // than inventing a new number. /pricing must never be contradicted by a
-  // service page.
-  "engagement-photography": "1500",
-  "anniversary-photoshoot": "1500",
-  "birthday-photography": "1500",
-  "event-videography": "2000",
-  "event-video-editing": "800",
-  "dvcs": "8000",
-  "reels": "2500",
-  "photo-shoots": "1500",
-  "social-media-content": "2500",
-  "social-media-shoots": "3500",
-  "testimonial-videos": "3500",
-  "ads-shooting": "5000",
-  "aerial-drone": "2500",
-  "corporate-films": "15000",
-  "corporate-videography": "1500",
-  "podcast": "4000",
-  "youtube-content": "3500",
-  "automotive": "3000",
-  "real-estate": "2000",
-  "food": "2500",
-  "product-shoots": "1800",
-  "fashion-shoots": "5000",
-  "hotel-photography": "8000",
-  "brand-events": "5000",
-  "car-commercials": "25000",
-  "tv-commercials": "25000",
-  "corporate-brand-films": "15000",
 };
 
 const SERVICE_DATA: Record<string, { title: string; description: string; includes: string[]; faqs: { q: string; a: string }[] }> = {
@@ -327,8 +299,8 @@ const SERVICE_DATA: Record<string, { title: string; description: string; include
     ],
   },
   "photo-shoots": {
-    title: "Wedding & Photo Shoots — Dubai's Best Wedding Shoot Company",
-    description: "Backyard Studio Official is Dubai's top wedding shoot company and photo shoot studio. Whether it's a grand UAE wedding, an intimate pre-wedding shoot at sunset over the Burj Khalifa, or an editorial lifestyle shoot for your brand — our cinematic photography team captures every frame with intention.\n\nWe cover all wedding styles across the UAE: Arabic weddings, Indian weddings, Western weddings, civil ceremonies and destination events. Our pre-wedding packages are some of Dubai's most requested, with iconic locations from Dubai Creek to Louvre Abu Dhabi. Every shoot is styled, lit, and directed by our award-winning creative team.",
+    title: "Wedding & Photo Shoots in Dubai",
+    description: "Backyard Studio Official is a Dubai wedding and photo shoot studio. Whether it's a grand UAE wedding, an intimate pre-wedding shoot at sunset over the Burj Khalifa, or an editorial lifestyle shoot for your brand — our cinematic photography team captures every frame with intention.\n\nWe cover all wedding styles across the UAE: Arabic weddings, Indian weddings, Western weddings, civil ceremonies and destination events. Our pre-wedding packages are some of Dubai's most requested, with iconic locations from Dubai Creek to Louvre Abu Dhabi. Every shoot is styled, lit, and directed by our creative team.",
     includes: ["Full wedding day coverage", "Pre-wedding shoot session", "Edited gallery of 300–600 images", "Cinematic drone aerial shots", "Online delivery gallery", "Print-ready high-resolution files", "Social media optimised selects", "Engagement & lifestyle sessions", "Same-day preview (10 selects)", "48-hour full delivery"],
     faqs: [
       { q: "How much does a wedding photo shoot cost in Dubai?", a: "Wedding photography packages at Backyard Studio Official start from AED 3,500 for a half-day coverage and go up to AED 25,000+ for full-day multi-photographer packages with drone, video and same-day highlight reel. We provide transparent pricing and a free consultation within 2 hours." },
@@ -350,6 +322,27 @@ const SERVICE_DATA: Record<string, { title: string; description: string; include
       { q: "Do you offer media buying alongside production?", a: "We focus on production excellence. For media buying and campaign management, we have trusted agency partners we can recommend." },
     ],
   },
+  /* ── SAME-DAY REELS ───────────────────────────────────────────────────
+     Added 28 Dec 2026. Search Console, 28 days to 25 Dec: about 1,000
+     impressions across "same day reels dubai", "quick event reel dubai",
+     "reels in 2 hours dubai" and similar, at positions 20 to 45, with no page
+     of ours written for them. /services/reels stays the owner of planned
+     Reels production; this page owns the deadline. Do not add a fixed
+     "ready in 2 hours" promise: the studio has not published one. */
+  "same-day-reels": {
+    title: "Same-Day Reels in Dubai",
+    description: "Backyard Studio Official films and edits Reels on the same day for events, launches, openings and weddings in Dubai, from AED 2,500 for a half-day shoot. You post while people are still talking about the event, not a week later.\n\nSame-day delivery is planned before the shoot, not improvised after it. We agree the number of Reels, the posting time, the music, the logo and one person who can approve the cut. The crew shoots vertical from the start, sends selected clips to the editor during the event, and the first Reel goes out for approval while filming continues.\n\nTell us your posting time when you ask for a quote. If it is realistic for your schedule and venue, we confirm it in writing. If it is not, we say so before you book and suggest what can be ready in time, such as one hero Reel on the night and the rest the next day.",
+    includes: ["Vertical filming planned around your posting time", "One agreed hero Reel on the same day", "Remaining Reels within 24 to 48 hours", "Titles, logo and captions prepared before the event", "Colour, sound and music included in the edit", "Files sized for Instagram, TikTok, YouTube Shorts and Snapchat", "Full event highlight film available from the same shoot", "Arabic or English captions on request"],
+    faqs: [
+      { q: "How fast can you deliver a Reel in Dubai?", a: "The first Reel can be delivered on the day of the shoot when the content, music, branding and approver are agreed in advance. Further Reels normally follow within 24 to 48 hours. We confirm the exact time in your written quote." },
+      { q: "Can I get a Reel within 2 hours of the event?", a: "Sometimes. One short Reel from a single location, with branding ready and one approver on site, is the kind of brief where hours are realistic. Several Reels, interviews, subtitles in two languages or a long approval chain need more time. Send us the schedule and we will tell you what is possible before you book." },
+      { q: "How much do same-day Reels cost in Dubai?", a: "Filming starts from AED 2,500 for a half day and AED 5,500 for a full content day, excluding VAT. An on-site editor, extra Reels or a late finish are listed as separate lines, so you can see what the speed costs." },
+      { q: "What do you need from us for same-day delivery?", a: "Four things before the shoot: the running order, your logo and brand colours, the music or mood you want, and the name of one person who can approve the edit. A slow approval is the most common reason a same-day Reel is posted the next morning." },
+      { q: "Can you book at short notice?", a: "Yes, when a crew is free. WhatsApp +971 58 588 2685 with the date, venue and posting time. Some venues and all public locations need permission to film, and that can take longer to arrange than the crew." },
+      { q: "Do you make same-day Reels for weddings?", a: "Yes. A short teaser from the ceremony or entrance can be cut during the reception, and the full film follows on the normal wedding delivery schedule." },
+      { q: "Do you cover Abu Dhabi and Sharjah on the same terms?", a: "Yes. We work across all seven emirates at the same published prices. Travel time counts towards the posting time, so an Abu Dhabi event usually needs an editor on site." },
+    ],
+  },
   "reels": {
     title: "Reels Production Dubai — Instagram Reels, TikTok & Shorts",
     description: "Backyard Studio Official produces Instagram Reels and short-form video in Dubai from AED 2,500 — vertical-first content for Instagram, TikTok, YouTube Shorts and Snapchat, with published packages on our pricing page.\n\nEvery Reel is built on three pillars: a hook in under 1.5 seconds, platform-native visuals, and a natural CTA. UAE brands from F&B labels to luxury retailers use our social shoots for reach and conversion.",
@@ -359,7 +352,7 @@ const SERVICE_DATA: Record<string, { title: string; description: string; include
       { q: "Do you handle the concept and scripting for Reels?", a: "Yes. Our social media team develops the concept, script, shooting list, and trending audio recommendations before every shoot. You simply show up, we handle the rest." },
       { q: "Which platforms do you produce for?", a: "We produce for Instagram Reels, TikTok, YouTube Shorts, and Snapchat Spotlight. All content is delivered in the correct specs and aspect ratios for each platform." },
       { q: "Can you do regular monthly content packages?", a: "Absolutely. Our monthly retainer packages are our most popular offering for UAE brands — we plan, shoot, and deliver a full month of Reels content in one scheduled shoot day." },
-      { q: "What makes Backyard Studio's Reels different?", a: "We approach every Reel with a performance lens, not just aesthetics. Our content consistently achieves above-average organic reach because we understand what the Instagram and TikTok algorithms reward in the UAE market." },
+      { q: "What makes Backyard Studio's Reels different?", a: "We approach every Reel with a performance lens, not just aesthetics. Before the shoot we agree the opening shot, the message and the action you want from the viewer, and we cut every Reel for vertical first rather than cropping a horizontal film." },
       { q: "Do you shoot influencer and creator campaigns?", a: "Yes. Brands book us to film influencer and creator content to brand standard, with lighting, direction and editing, while keeping the creator's own on-camera style. Usage rights and approval rounds are agreed in writing before the shoot." },
       { q: "How fast can Reels be delivered?", a: "Standard turnaround is 24 to 48 hours after the shoot. Same-day edits can be planned for events and time-sensitive posts when the number of Reels and approval steps are agreed in advance." },
       { q: "How much do Instagram Reels cost in Dubai?", a: "Instagram Reels and short-form packages at Backyard Studio Official start from AED 2,500 per shoot day. See the published social packages on our pricing page, or request an itemised quote within 2 hours." },
@@ -367,14 +360,14 @@ const SERVICE_DATA: Record<string, { title: string; description: string; include
   },
   "social-media-content": {
     title: "Social Media Content Creation Dubai — TikTok, Instagram & YouTube",
-    description: "Backyard Studio Official is one of Dubai's top social media content creation companies. We produce full-spectrum social media shoots for Instagram, TikTok, YouTube, LinkedIn, and Snapchat — from single-product flat-lays to multi-location lifestyle campaigns that position your brand as a visual authority in your category.\n\nOur social media content packages are built around one principle: content that earns attention organically does not need a massive ad budget to perform. We work with UAE-based brands, international brands entering the UAE market, influencers, and public figures to build content ecosystems that grow audiences and drive measurable commercial results.\n\nWhether you need a TikTok content creator in Dubai for a one-off campaign, or a long-term social media production partner for monthly shoots, Backyard Studio Official delivers consistent, platform-native content at the speed social demands.",
+    description: "Backyard Studio Official is a Dubai studio for social media content. We produce full-spectrum social media shoots for Instagram, TikTok, YouTube, LinkedIn, and Snapchat — from single-product flat-lays to multi-location lifestyle campaigns that position your brand as a visual authority in your category.\n\nOur social media content packages are built around one principle: content that earns attention organically does not need a massive ad budget to perform. We work with UAE-based brands, international brands entering the UAE market, influencers, and public figures to build content ecosystems that grow audiences and drive measurable commercial results.\n\nWhether you need a TikTok content creator in Dubai for a one-off campaign, or a long-term social media production partner for monthly shoots, Backyard Studio Official delivers consistent, platform-native content at the speed social demands.",
     includes: ["Monthly content strategy & shoot planning", "Multi-platform shoot (Instagram, TikTok, YouTube)", "Professional studio or on-location shoots", "Lifestyle, product, and talking-head formats", "Editing, colour grading & captions", "Platform-specific sizing & export", "Hashtag & posting schedule recommendations", "Content calendar delivery"],
     faqs: [
       { q: "What types of social media content do you produce?", a: "We produce Instagram feed posts, Reels, Stories, TikTok videos, YouTube Shorts, YouTube long-form, LinkedIn video, product shots, lifestyle shoots, UGC-style content, and branded series. Basically anything your brand needs to show up consistently online." },
       { q: "Do you offer monthly social media content packages in Dubai?", a: "Yes. Our monthly content packages are designed for brands that need a consistent flow of high-quality content without the overhead of an in-house team. Packages start from a single shoot day per month and scale up to weekly production." },
       { q: "Can you create TikTok content for a UAE brand?", a: "Absolutely. TikTok content creation is one of our fastest-growing service lines. We produce TikTok-native content that respects the platform's culture, trends, and algorithm — not repurposed Instagram content. Our team stays current with UAE TikTok trends week-to-week." },
       { q: "Do you work with influencers and content creators?", a: "Yes. We work with both brands and individual creators. For influencers, we provide studio access, professional lighting, creative direction, and editing — everything you need to level up your content quality." },
-      { q: "How much does social media content production cost in Dubai?", a: "Social media content packages start from AED 2,500 for a half-day shoot with 3 to 5 deliverables. Monthly retainer packages offering consistent weekly content start from AED 6,000 per month. We provide a transparent quote within 2 hours of your brief." },
+      { q: "How much does social media content production cost in Dubai?", a: "Social media content packages start from AED 2,500 for a half-day shoot with 3 to 5 deliverables. Monthly packages start from AED 2,500, and the retainer with two shoot days a month from AED 8,000. We provide a transparent quote within 2 hours of your brief." },
     ],
   },
   "ads-shooting": {
@@ -410,7 +403,7 @@ const SERVICE_DATA: Record<string, { title: string; description: string; include
       { q: "Can you produce corporate films in Arabic?", a: "Yes. We offer full Arabic-language production including bilingual scripting, Arabic-speaking talent and presenters, professional voice-over, and Arabic subtitles and motion graphics for all Gulf Arabic dialects." },
       { q: "How long does a corporate film take to produce?", a: "A standard 2 to 5 minute corporate film typically takes 3 to 5 weeks from brief to delivery: 1 week for pre-production and approvals, 1 to 2 days of filming, and 2 to 3 weeks of post-production. Rush timelines are available." },
       { q: "Do you work with government and public sector entities in UAE?", a: "Yes. We have extensive experience producing content for UAE government entities, free zone authorities, and public sector organisations, including compliance with official brand guidelines and government communications protocols." },
-      { q: "What is the cost of a corporate film in Dubai?", a: "Corporate film budgets in Dubai typically range from AED 15,000 for a single-location 2-minute piece to AED 200,000+ for multi-day branded documentary productions. We provide detailed breakdowns and transparent quotes within 2 hours." },
+      { q: "What is the cost of a corporate film in Dubai?", a: "Corporate films at Backyard Studio Official start from AED 5,000 for a single-location piece. Interviews, extra shoot days, animation, voice-over and language versions add to that, and a multi-day branded documentary can pass AED 200,000. We provide detailed breakdowns and transparent quotes within 2 hours." },
     ],
   },
   "testimonial-videos": {
@@ -445,13 +438,13 @@ const SERVICE_DATA: Record<string, { title: string; description: string; include
       { q: "Can I get both photos and videos from a single shoot?", a: "Yes — our social media shoots are specifically designed to deliver both. A single day produces Reel/TikTok video content, Stories clips, and a full edited photo gallery for feed and ads, all in one unified creative session." },
       { q: "What industries do you shoot social media content for?", a: "We cover all major UAE sectors: F&B, hospitality, fashion, beauty, real estate, retail, fitness, healthcare, tech, and professional services. Our team adapts the creative approach to match your brand's visual identity and audience." },
       { q: "How many deliverables do I get from a shoot day?", a: "A typical full-day social media shoot produces 4–8 video clips (edited, platform-ready) and 30–80 edited photo selects depending on the number of looks and locations." },
-      { q: "Do you offer monthly social media shoot packages in Dubai?", a: "Yes. Monthly retainer packages are our most popular offering — one or two shoot days per month that keep your feed consistently stocked with fresh, on-brand content. Packages start from AED 3,500 per month." },
+      { q: "Do you offer monthly social media shoot packages in Dubai?", a: "Yes. There are three levels: AED 2,500, AED 3,500 and AED 4,500 a month. The always-on retainer with two shoot days a month is from AED 8,000. One-off half-day shoots start from AED 2,500." },
       { q: "Can you do social media shoots outside a studio?", a: "Absolutely. We shoot on location across all UAE — rooftops, beaches, cafés, showrooms, desert, and urban environments. We handle location scouting and permits as part of the package." },
     ],
   },
   "automotive": {
     title: "Automotive Videography & Photography Dubai — Car Shoots UAE",
-    description: "Backyard Studio Official is an automotive videography and photography studio in Dubai. Car shoots start from AED 3,000 for studio and on-road work — showroom campaigns, launch films, listing heroes and social cuts — with examples in our portfolio.\n\nWe work with brands, dealerships, private sellers, rental fleets and aftermarket businesses across all seven UAE emirates, using desert highways, coastal roads and city skylines as production backdrops.",
+    description: "Backyard Studio Official is an automotive videography and photography studio in Dubai. Car photography starts from AED 1,500 and video is quoted by scope — showroom campaigns, launch films, listing heroes and social cuts — each with its own shot list.\n\nWe work with brands, dealerships, private sellers, rental fleets and aftermarket businesses across all seven UAE emirates, using desert highways, coastal roads and city skylines as production backdrops.",
     includes: ["Studio & on-location automotive shoots", "Exterior & interior detail photography", "Dynamic on-road video with camera car", "Drone aerial car footage", "Paint & colour-accurate editing", "360° vehicle walkarounds", "Social media ready cuts (Reels/TikTok)", "Multi-format delivery for web & print"],
     faqs: [
       { q: "Do you offer dynamic (moving) car footage?", a: "Yes. We shoot moving vehicles using camera cars, tracking rigs, handheld gimbal passes, and drones for aerial perspective. We have experience capturing everything from slow lifestyle cruises to performance driving sequences." },
@@ -459,12 +452,12 @@ const SERVICE_DATA: Record<string, { title: string; description: string; include
       { q: "Do you photograph car interiors?", a: "Yes. Interior detail photography is a core part of our automotive packages — dashboard, stitching, ambient lighting, tech displays, and seat textures all shot at the detail level that listings and brand campaigns demand." },
       { q: "Which UAE areas are best for car shoots?", a: "Popular UAE automotive shoot locations include: Al Qudra desert road, Dubai Hatta mountain road, Sheikh Zayed Road flyovers (night shots), Dubai Marina waterfront, Jebel Jais in RAK, and Corniche Abu Dhabi." },
       { q: "Do you work with dealerships and fleet operators?", a: "Yes. We offer bulk and retainer packages for dealerships, fleet operators and automotive marketplaces that need consistent, high-quality imagery across their vehicle inventory." },
-      { q: "How much does automotive photography cost in Dubai?", a: "Automotive photography and videography packages at Backyard Studio Official start from AED 3,000. Compare published packages on our pricing page, or browse recent car and product work in the portfolio." },
+      { q: "How much does automotive photography cost in Dubai?", a: "Car photography at Backyard Studio Official starts from AED 1,500, and a dealership film from AED 8,000. Compare published packages on our pricing page." },
     ],
   },
   "real-estate": {
     title: "Real Estate Videography & Photography Dubai — Property Shoots UAE",
-    description: "Backyard Studio Official produces world-class real estate videography and photography for Dubai's most competitive property market. From DIFC penthouses and Palm Jumeirah villas to off-plan developer campaigns and commercial real estate portfolios — our property shoots combine architectural photography, walkthrough videography, and drone footage into a complete marketing asset package.\n\nIn Dubai's ultra-competitive real estate market, listing quality directly impacts price and time-on-market. Our real estate production team understands how to capture natural light, showcase space, and tell a lifestyle story that makes a buyer see themselves living in the property before they ever step inside.",
+    description: "Backyard Studio Official produces real estate videography and photography for Dubai's most competitive property market. From DIFC penthouses and Palm Jumeirah villas to off-plan developer campaigns and commercial real estate portfolios — our property shoots combine architectural photography, walkthrough videography, and drone footage into a complete marketing asset package.\n\nIn Dubai's ultra-competitive real estate market, listing quality directly impacts price and time-on-market. Our real estate production team understands how to capture natural light, showcase space, and tell a lifestyle story that makes a buyer see themselves living in the property before they ever step inside.",
     includes: ["Architectural interior & exterior photography", "Cinematic property walkthrough video", "Aerial drone footage", "Twilight & golden-hour exterior shots", "Virtual tour ready stills", "Floor plan overlay graphics", "Social media cuts (Reels/TikTok)", "Same-day preview delivery"],
     faqs: [
       { q: "Do you do drone photography for real estate in Dubai?", a: "Aerial coverage can be arranged as part of a property production when the exact location, date, operator, aircraft and required approvals are confirmed. Availability is never assumed from the district alone; the flight and filming permissions must match the specific mission. If approval or weather prevents a flight, we plan a ground-camera alternative." },
@@ -476,14 +469,14 @@ const SERVICE_DATA: Record<string, { title: string; description: string; include
   },
   "corporate-videography": {
     title: "Corporate Videography & Photography Dubai — Business Content UAE",
-    description: "Backyard Studio Official provides professional corporate videography and photography for Dubai and UAE businesses of all sizes. From C-suite headshots and team group photography to corporate event coverage, office environment videography, and executive interview filming — we make your people, culture, and brand look world-class on camera.\n\nCorporate content is no longer optional for UAE businesses competing for talent and clients. Your LinkedIn presence, investor deck, website, and recruitment materials all need consistent, high-quality corporate imagery and video to project the professionalism your brand deserves.",
+    description: "Backyard Studio Official provides professional corporate videography and photography for Dubai and UAE businesses of all sizes. From C-suite headshots and team group photography to corporate event coverage, office environment videography, and executive interview filming — we make your people, culture, and brand look their best on camera.\n\nCorporate content is no longer optional for UAE businesses competing for talent and clients. Your LinkedIn presence, investor deck, website, and recruitment materials all need consistent, high-quality corporate imagery and video to project the professionalism your brand deserves.",
     includes: ["Executive & team headshots", "Office environment & culture photography", "Corporate event photography & video", "Executive talking-head interviews", "Team & culture video content", "LinkedIn-optimised portrait sessions", "Multi-format delivery (web, print, social)", "Same-day preview selects"],
     faqs: [
       { q: "Can you do corporate headshots in our office?", a: "Yes. We bring our portable studio setup to your office — professional lighting, backdrop, and retouching — so your whole team can be photographed without leaving the building. We typically photograph 10–40 people per day depending on session length." },
       { q: "Do you offer corporate event photography and video?", a: "Yes. Corporate event coverage is one of our most requested services — from board meetings and AGMs to town halls, award ceremonies, and team-building events. We cover both photo and video in a single booking." },
       { q: "Can you produce LinkedIn video content for executives?", a: "Absolutely. We produce polished executive interview videos, thought leadership pieces, and brand story content optimised for LinkedIn — with on-camera coaching so your executives look confident and natural on screen." },
       { q: "Do you work with free zone companies and government entities?", a: "Yes. We have extensive experience with UAE free zone businesses, ADGM entities, and government-adjacent organisations — including compliance with official photography guidelines and security protocols at sensitive locations." },
-      { q: "How much does corporate photography cost in Dubai?", a: "Corporate headshot sessions in Dubai start from AED 500 for a single executive to AED 8,000 for a full-team studio day. Full corporate event coverage starts from AED 3,500. We provide transparent quotes within 2 hours of your brief." },
+      { q: "How much does corporate photography cost in Dubai?", a: "Corporate headshot sessions in Dubai start from AED 500 for a single executive to AED 8,000 for a full-team studio day. Half-day corporate event coverage starts from AED 2,500. We provide transparent quotes within 2 hours of your brief." },
     ],
   },
   "podcast": {
@@ -541,7 +534,7 @@ const SERVICE_DATA: Record<string, { title: string; description: string; include
   },
   "fashion-shoots": {
     title: "Fashion Shoots Dubai — Luxury, Editorial & Campaign Photography UAE",
-    description: "Backyard Studio Official is one of Dubai's premier fashion photography and videography studios. We produce luxury fashion campaigns, editorial fashion shoots, retail lookbook photography, kids fashion shoots, and seasonal collection campaigns (SS, FW, Pre-Spring, Resort) — for UAE-based designers, international labels, e-commerce brands, and global retailers using Dubai as a production base.\n\nDubai's position as a global fashion hub — combined with its extraordinary outdoor environments, world-class studio infrastructure, and diverse talent pool — makes it one of the most sought-after production locations for fashion brands worldwide. Backyard Studio Official brings cinematic direction, expert styling coordination, and editorial precision to every fashion production we touch.",
+    description: "Backyard Studio Official is a Dubai fashion photography and video studio. We produce luxury fashion campaigns, editorial fashion shoots, retail lookbook photography, kids fashion shoots, and seasonal collection campaigns (SS, FW, Pre-Spring, Resort) — for UAE-based designers, international labels, e-commerce brands, and global retailers using Dubai as a production base.\n\nDubai's position as a global fashion hub — combined with its extraordinary outdoor environments, world-class studio infrastructure, and diverse talent pool — makes it one of the most sought-after production locations for fashion brands worldwide. Backyard Studio Official brings cinematic direction, expert styling coordination, and editorial precision to every fashion production we touch.",
     includes: ["Creative direction & mood board development", "Luxury fashion photography (editorial & commercial)", "Campaign videography for runway, lookbooks & social", "Stylist, hair & make-up artist coordination", "Model casting & talent management", "Studio and on-location shoots across UAE", "Kids & family fashion shoot expertise", "Seasonal collection delivery (SS/FW/Pre-Spring/Resort)"],
     faqs: [
       { q: "Do you shoot luxury fashion campaigns in Dubai?", a: "Yes. Backyard Studio Official has produced luxury fashion campaigns for international and regional brands using Dubai's premium venues, desert landscapes, and architectural backdrops. We coordinate full production — casting, styling, location permits, photography and video — in a single brief." },
@@ -572,21 +565,21 @@ const SERVICE_DATA: Record<string, { title: string; description: string; include
       { q: "Can you produce social media ad versions alongside the TV commercial?", a: "Yes. We recommend producing a full suite: 30-second TVC, 15-second digital cut-down, 9:16 vertical for TikTok and Instagram, and a 6-second bumper for YouTube — all from the same shoot day, maximising production efficiency." },
       { q: "Do you produce Arabic-language commercials?", a: "Yes. Arabic-language commercial production is a core part of our offering — including bilingual scripting, Arabic-speaking on-screen talent, Gulf Arabic and MSA voice-over, and Arabic motion graphics and subtitles." },
       { q: "Can you produce product commercials for FMCG brands?", a: "Absolutely. FMCG product commercials — from food and beverage to personal care and household products — require specific production techniques for appetite appeal, product hero shots, and lifestyle integration. Our team has extensive FMCG commercial experience across UAE." },
-      { q: "How much does a TV commercial cost to produce in Dubai?", a: "TV commercial production in Dubai ranges from AED 50,000 for a focused single-location brand TVC to AED 500,000+ for multi-day productions with large casts, complex sets, and full VFX. We provide a detailed budget breakdown within 2 hours of receiving your brief." },
+      { q: "How much does a TV commercial cost to produce in Dubai?", a: "A broadcast-ready TV commercial at Backyard Studio Official starts from AED 45,000, and a digital-only commercial from AED 15,000. Budgets can pass AED 500,000 for multi-day productions with large casts, complex sets, and full VFX. We provide a detailed budget breakdown within 2 hours of receiving your brief." },
     ],
   },
   "car-commercials": {
     title: "Car Commercial & Automotive Brand Film Production Dubai",
-    description: "Backyard Studio Official plans and produces car commercials and automotive brand films in Dubai and across the UAE. Car-commercial production starts from AED 25,000 for a defined concept, shoot and edit; the written quote changes with the number of vehicles, locations, road-control or permit needs, talent, specialist rigs, visual effects, usage rights and delivery versions.\n\nHere, \"production studio\" means the end-to-end production team and workflow. It is not a claim that every brief is filmed in an owned drive-in soundstage: a controlled studio or cyclorama is sourced and itemised when the vehicle, lighting plan and campaign require one. Public-road filming, aerial work and restricted locations are considered only after the exact route, date, safety plan and approvals are checked.\n\nFor a useful proposal, send the vehicle make and model, number of vehicles, campaign objective, audience, intended media and usage period, preferred locations, target date, reference films and required master and cut-down formats. The reply should separate what is included, optional and excluded so a brand, dealership or agency can compare the scope rather than a headline price alone.",
+    description: "Backyard Studio Official plans and produces car commercials and automotive brand films in Dubai and across the UAE. A dealership film starts from AED 8,000 and a full commercial from AED 25,000, each covering a defined concept, shoot and edit; the written quote changes with the number of vehicles, locations, road-control or permit needs, talent, specialist rigs, visual effects, usage rights and delivery versions.\n\nHere, \"production studio\" means the end-to-end production team and workflow. It is not a claim that every brief is filmed in an owned drive-in soundstage: a controlled studio or cyclorama is sourced and itemised when the vehicle, lighting plan and campaign require one. Public-road filming, aerial work and restricted locations are considered only after the exact route, date, safety plan and approvals are checked.\n\nFor a useful proposal, send the vehicle make and model, number of vehicles, campaign objective, audience, intended media and usage period, preferred locations, target date, reference films and required master and cut-down formats. The reply should separate what is included, optional and excluded so a brand, dealership or agency can compare the scope rather than a headline price alone.",
     includes: ["Campaign objective, concept route and practical shot plan", "Vehicle count, hero features and interior-detail coverage", "Static, controlled-movement and location feasibility planning", "Crew, camera, lighting and grip matched to the approved scope", "Studio or location sourcing itemised where required", "Hero master plus agreed vertical, square and short cut-downs", "Music, talent and usage-rights requirements stated in writing", "Delivery schedule, review rounds and exclusions confirmed before booking"],
     faqs: [
       { q: "What should you look for in a studio for an automotive brand film?", a: "Look for five things: a written treatment that ties the film to the campaign objective; a lighting plan for reflective paint and glass; a vehicle-handling and safety plan for any movement; a permit and location plan checked before the date is fixed; and a delivery list that names the master, cut-downs, aspect ratios and usage period. A studio that cannot show those in the proposal is pricing a shoot, not a production." },
       { q: "Do you produce car launch films and reveal videos?", a: "Yes. A car launch or reveal film is usually built from a hero reveal, exterior walkaround, interior and technology details, and short vertical cut-downs for social media and dealer screens. The scope, number of vehicles, venue or location and delivery formats are fixed in the written proposal before booking." },
       { q: "What does car commercial production studio mean here?", a: "It means one production workflow for concept, pre-production, filming, post-production and delivery. If the brief needs a drive-in studio, cyclorama, track or other controlled venue, that facility is sourced and priced in the written proposal rather than implied as a standard inclusion." },
-      { q: "How much does car commercial production cost in Dubai?", a: "Backyard Studio Official publishes a starting price of AED 25,000 for car-commercial production. The final quote depends on vehicle count, shoot days, locations, controlled-driving requirements, crew and rigging, talent, permits, visual effects, music and usage rights, and the number of delivery formats." },
+      { q: "How much does car commercial production cost in Dubai?", a: "Backyard Studio Official publishes two starting prices: AED 8,000 for a dealership film and AED 25,000 for a full commercial. The final quote depends on vehicle count, shoot days, locations, controlled-driving requirements, crew and rigging, talent, permits, visual effects, music and usage rights, and the number of delivery formats." },
       { q: "What should an automotive brand include in the brief?", a: "Send the vehicle model and availability, campaign objective, audience, media plan and usage period, must-show features, reference films, preferred setting, target date and required master and cut-down formats. Those details are enough to prepare a useful first scope." },
       { q: "Can moving vehicles be filmed on UAE roads?", a: "Only when the proposed route, activity and camera method can be carried out safely and with the permissions required for that exact production. A public road, camera vehicle, closure or controlled-driving sequence is never assumed from a reference film; a static or controlled-location alternative is planned when approval is not practical." },
-      { q: "Are the studio, drone, talent and permits included in AED 25,000?", a: "Not automatically. The starting price is an entry point, not a promise that every optional production element is included. Studio hire, aerial work, talent, specialist vehicles, road control, location fees and permit costs appear as separate lines when the approved concept needs them." },
+      { q: "Are the studio, drone, talent and permits included in the starting price?", a: "Not automatically. The starting price is an entry point, not a promise that every optional production element is included. Studio hire, aerial work, talent, specialist vehicles, road control, location fees and permit costs appear as separate lines when the approved concept needs them." },
       { q: "How can we review relevant work before booking?", a: "Ask for a reel or treatment relevant to your vehicle type and intended deliverables. Backyard will distinguish owned work, collaborative credits and visual references, and will not present a design reference or an unverified performance result as a completed client campaign." },
     ],
   },
@@ -616,7 +609,7 @@ const SERVICE_DATA: Record<string, { title: string; description: string; include
   },
   "hotel-photography": {
     title: "Hotel Photography Dubai — Resort Campaigns & Property Lifestyle Shoots UAE",
-    description: "Backyard Studio Official is one of the UAE's premier hotel photography and resort campaign production studios. We produce complete hotel photography packages — from room and suite photography and F&B lifestyle imagery to spa and wellness content, pool and beach lifestyle shoots, and full resort campaign productions for international travel marketing.\n\nFor Dubai and Abu Dhabi's world-class hospitality market, imagery is everything. Our hotel photography team understands how to capture the specific visual language that luxury travellers respond to: aspirational but attainable, detailed but not clinical, premium but warm.",
+    description: "Backyard Studio Official photographs and films hotels and resorts across the UAE. We produce complete hotel photography packages — from room and suite photography and F&B lifestyle imagery to spa and wellness content, pool and beach lifestyle shoots, and full resort campaign productions for international travel marketing.\n\nFor Dubai and Abu Dhabi's world-class hospitality market, imagery is everything. Our hotel photography team understands how to capture the specific visual language that luxury travellers respond to: aspirational but attainable, detailed but not clinical, premium but warm.",
     includes: ["Full hotel room & suite photography", "F&B restaurant and bar lifestyle shoots", "Pool, beach & outdoor environment photography", "Spa and wellness content production", "Resort campaign photography and video", "Real estate video tours & property lifestyle shoots", "Drone aerials of resort and property", "OTA-optimised image delivery (Booking.com, Expedia, etc.)"],
     faqs: [
       { q: "What does a hotel photography package include?", a: "Our standard hotel photography package covers rooms and suites (all categories), public areas, restaurants and bars, pool and recreation facilities, spa, and exterior property. We deliver OTA-ready formats, social media crops, and print-resolution files from a single shoot." },
@@ -628,7 +621,7 @@ const SERVICE_DATA: Record<string, { title: string; description: string; include
   },
   "reels-production": {
     title: "Reels Production Dubai — TikTok Videos, Short-Form & Influencer Campaign Shoots UAE",
-    description: "Backyard Studio Official is one of Dubai's most experienced Reels and short-form content production studios. We produce Instagram Reels, TikTok-style videos, YouTube Shorts, and full influencer campaign shoots for UAE brands, agencies, and creators — with the speed, quality, and platform intelligence that top-performing content demands.\n\nShort-form content has become the primary battleground for brand attention in the UAE. Our Reels production team stays current with algorithm trends, platform-native aesthetics, and the specific content behaviours that drive saves, shares, and follower growth — so every piece of content we produce is built to perform, not just look good.",
+    description: "Backyard Studio Official is a Dubai studio for Reels and short-form video. We produce Instagram Reels, TikTok-style videos, YouTube Shorts, and full influencer campaign shoots for UAE brands, agencies, and creators — with the speed, quality, and platform intelligence that top-performing content demands.\n\nShort-form content has become the primary battleground for brand attention in the UAE. Our Reels production team stays current with algorithm trends, platform-native aesthetics, and the specific content behaviours that drive saves, shares, and follower growth — so every piece of content we produce is built to perform, not just look good.",
     includes: ["Concept development & scripting per Reel", "Platform-native directing (TikTok, Instagram, YouTube)", "Influencer direction & content coaching", "Trending audio sourcing & licensing", "Fast-cut, platform-optimised editing", "Caption and hashtag strategy per post", "All platforms delivery (9:16, 1:1, 4:5)", "Same-day or 24-hour turnaround available"],
     faqs: [
       { q: "What is the difference between your Reels production and social media content service?", a: "Reels production is our specialist short-form video service — focused specifically on producing individual high-performing Reel and TikTok pieces, often 3 to 8 per shoot day. Our social media content service is a broader monthly package covering strategy, photo, video, and content calendar." },
@@ -651,35 +644,38 @@ const SERVICE_DATA: Record<string, { title: string; description: string; include
     ],
   },
   "pre-post-production": {
-    title: "Pre-Production & Post-Production Services Dubai — Location Scouting, Casting, Editing & Retouching UAE",
-    description: "Backyard Studio Official offers comprehensive pre-production and post-production services as standalone offerings — for productions managed by other studios, in-house teams, or international brands that need specialist UAE production support.\n\nOur pre-production services include location scouting across all UAE emirates, model and talent casting, styling and wardrobe coordination, and full production planning. Our post-production team delivers video editing, colour grading, photo retouching, audio mixing, and motion graphics — to broadcast quality, at production company speed.",
-    includes: ["Location scouting across all 7 UAE emirates", "Model & talent casting (via agency and direct)", "Stylist, hair & make-up artist sourcing", "Production management & scheduling", "Video editing — all formats and lengths", "Professional colour grading (DaVinci Resolve)", "Photo retouching (beauty, product, architectural)", "Audio mixing & sound design"],
+    title: "Video Editing & Post-Production Dubai",
+    description: "Backyard Studio Official edits and finishes video in Dubai for clients who already have footage, and plans shoots for teams who only need the groundwork done. A 1 to 2 minute social edit from your own clips costs AED 800 to 1,500, and a 1 to 3 minute corporate edit AED 5,000 to 15,000.\n\nPost-production covers the edit, colour, sound, motion graphics, subtitles and exports for each platform. Footage can come from a phone, a mirrorless camera, a drone operator or another production company. Two revision rounds are included.\n\nPre-production covers location scouting across the seven emirates, casting, styling, scheduling and permit coordination. Studios and in-house teams from outside the UAE often book this part alone and bring their own director.",
+    includes: ["Video editing in all formats and lengths", "Colour grading in DaVinci Resolve", "Sound cleanup, mixing and licensed music", "Motion graphics, titles and subtitles", "Photo retouching for beauty, product and architecture", "Location scouting across all 7 emirates", "Model and talent casting", "Production scheduling and permit coordination"],
     faqs: [
-      { q: "Do you offer location scouting as a standalone service?", a: "Yes. Our location scouting team knows the UAE intimately — from permit-friendly public landmarks to private rooftops, heritage buildings, industrial spaces, and luxury residential locations. We provide a location report with photography, access details, and permit requirements for each shortlisted option." },
-      { q: "Can you handle model and talent casting for a Dubai shoot?", a: "Yes. We cast models, presenters, actors, extras, and real-people talent for shoots across the UAE — drawing on our network of established agencies and direct talent relationships. We cast for all demographics including Arabic, South Asian, Western, and all UAE-resident communities." },
-      { q: "Do you offer video editing for footage we shot ourselves?", a: "Yes. Our post-production team edits externally-shot footage — regardless of camera format or production house. We accept all major formats and deliver to your required spec and timeline." },
-      { q: "What colour grading software do you use?", a: "Our primary grading suite is DaVinci Resolve, with expertise in LUT-based grading, shot matching, and delivery to both online (web/social) and broadcast specifications. We also use Adobe Premiere Pro and After Effects for editorial and motion graphics work." },
-      { q: "Do you offer photo retouching as a standalone service?", a: "Yes. Beauty retouching, product retouching (background removal, reflections, compositing), architectural retouching (sky replacement, window pulls), and fashion retouching are all available as standalone post-production services." },
+      { q: "How much does video editing cost in Dubai?", a: "Our published guide prices are AED 800 to 1,500 for a 1 to 2 minute social Reel, AED 3,000 to 8,000 for a wedding highlight film and AED 5,000 to 15,000 for a 1 to 3 minute corporate edit, all from existing footage. A colour grade alone is AED 1,000 to 3,000 per video. The full table is in our post-production pricing guide." },
+      { q: "Can you edit footage we shot ourselves?", a: "Yes. Send DSLR, cinema camera, drone, phone, webinar or screen recordings through a cloud link or on a drive. We check the material first and tell you if anything will limit the result." },
+      { q: "How do we send you the files?", a: "A cloud link works for most projects. For large shoots, hand over a hard drive in Dubai. Keep your originals until the final files are approved." },
+      { q: "How many revisions are included?", a: "Two rounds. Collect everyone's comments into one list for each round. It keeps the edit moving and avoids paying for extra rounds." },
+      { q: "Do you offer location scouting as a separate service?", a: "Yes. You receive a location report with photographs, access details and the permission each place needs. Our Dubai filming permit guide explains how that approval works." },
+      { q: "Can you cast models and presenters for a Dubai shoot?", a: "Yes. We cast models, presenters, actors and extras through agencies and directly, and handle call times and releases." },
+      { q: "Do you offer photo retouching?", a: "Yes. Beauty, product, fashion and architectural retouching are available without a shoot. Send a few sample images for a price per image." },
     ],
   },
 
   "product-shoots": {
-    title: "Product Videography & Photography Dubai — E-Commerce & Brand Shoots UAE",
-    description: "Backyard Studio Official produces product videography and photography that converts browsers into buyers. Whether you need clean white-background e-commerce shots for your Noon or Amazon listing, lifestyle product photography that shows your product in use, hero brand imagery for your website and ads, or cinematic product reveal videos for social media — our product studio delivers commercial-quality results for UAE brands at every scale.\n\nProduct imagery is the single most impactful factor in e-commerce conversion. Our product shoot packages are designed to produce the full range of assets you need in a single, efficiently-run session — so you never have to choose between having great listing images and having great social media content.",
-    includes: ["White background e-commerce photography", "Lifestyle & in-context product shots", "360° product photography", "Product detail & texture close-ups", "Cinematic product reveal video", "Unboxing & packaging shots", "Social media cuts (Reels/TikTok)", "Print & web ready exports"],
+    title: "Product & E-Commerce Photography Dubai",
+    description: "Backyard Studio Official photographs products for online stores and marketplaces in Dubai from AED 150 per image, retouched and ready to upload. White-background packshots, lifestyle images and short product videos can come out of the same session.\n\nMost online stores need three things from a shoot: a clean main image that passes marketplace checks, two to five supporting angles, and at least one picture that shows size or use. We plan the shot list by SKU so every product gets the same angles and your category page looks consistent.\n\nYou can deliver products to us in Dubai or we can shoot at your warehouse, shop or office. Send your product list, or a link to your store, and we return a price per image with the number of shoot days.",
+    includes: ["White-background packshots", "Lifestyle and in-use images", "Detail and texture close-ups", "360° product photography", "Product reveal and demonstration video", "Background removal and retouching", "File names matched to your SKUs", "Exports for your store, marketplaces and social media"],
     faqs: [
-      { q: "Do you do white-background e-commerce product photography?", a: "Yes. Clean, white-background product photography for Noon, Amazon, Careem, and website listings is one of our most-requested services. We deliver background-removed, retouched files ready to upload directly to any e-commerce platform." },
-      { q: "Can you photograph my products in a lifestyle or real-world setting?", a: "Absolutely. Lifestyle product photography — showing your product in use, in context, or on model — is one of the most effective ways to increase conversion and social engagement. We incorporate lifestyle shots into every product shoot package." },
-      { q: "How many products can you photograph in a day?", a: "For standard e-commerce shots we typically photograph 30 to 60 products per day. For complex products with multiple angles and lifestyle setups, 10 to 20 per day. We plan the shoot schedule in advance to hit your target." },
-      { q: "Do you produce product videos for social media?", a: "Yes. Product Reels and TikTok videos are some of the highest-performing paid and organic ad formats. We produce product reveal videos, unboxing clips, and feature-highlight videos formatted for all major social platforms." },
-      { q: "Can you do product shoots for both UAE and international e-commerce markets?", a: "Yes. We deliver files formatted for UAE platforms (Noon, Namshi, Kibsons) and international platforms (Amazon, Shopify) simultaneously — understanding each platform's image requirements and using them to guide our shoot output." },
+      { q: "How much does product photography cost in Dubai?", a: "From AED 150 per finished image at Backyard Studio Official, excluding VAT. Reflective items such as watches and perfume, clothing on a model, props and styling raise the price. Larger batches usually lower it, because the lighting setup is shared." },
+      { q: "Do you shoot for Amazon and Noon listings?", a: "Yes. We shoot the main image on a pure white background and size the files for each marketplace. Marketplaces change their image rules, so we check the current ones for your category before the shoot." },
+      { q: "How many products can you photograph in a day?", a: "Usually 30 to 60 simple products, or 10 to 20 when each one needs several angles or styling. The product list decides it, so send that first." },
+      { q: "Can you make product videos in the same session?", a: "Yes. Reveal clips, unboxing and short demonstrations can be filmed on the same day, cut vertical for Reels and TikTok or horizontal for your product page." },
+      { q: "Do we need to be at the shoot?", a: "No. Many clients send the products with a shot list and approve the first images remotely. Come along if the products need special handling or styling decisions." },
+      { q: "Do you photograph fashion and clothing for online stores?", a: "Yes. Ghost-mannequin images start from AED 1,950 per session and on-model from AED 3,050. See the fashion shoots page for campaigns and lookbooks." },
     ],
   },
 };
 
 const DEFAULT_SERVICE = {
   title: "Production Service",
-  description: "Backyard Studio Official delivers world-class production across the UAE. Our team combines technical excellence with deep market knowledge to create content that genuinely moves your audience and drives measurable results for your brand.",
+  description: "Backyard Studio Official delivers video and photo production across the UAE. Our team combines technical excellence with deep market knowledge to create content that genuinely moves your audience and drives measurable results for your brand.",
   includes: ["Professional crew & equipment", "Creative direction", "Full post-production", "Multi-format delivery", "48hr standard turnaround", "Revisions included"],
   faqs: [
     { q: "How quickly can you start on a project?", a: "For most projects, we can mobilise within 48 to 72 hours of receiving a confirmed brief and deposit." },
@@ -698,7 +694,7 @@ const DEFAULT_SERVICE = {
 // (app/(en)/services/<name>/) are separate routes and are NOT part of this set.
 const SERVICE_SLUGS = [
     // Original services
-    "event-video-editing", "dvcs", "reels",
+    "event-video-editing", "dvcs", "reels", "same-day-reels",
     "photo-shoots", "social-media-content", "testimonial-videos",
     "ads-shooting", "corporate-films",
     // Phase 2 — vertical-specific
@@ -738,6 +734,11 @@ export function generateStaticParams() {
 }
 
 const SERVICE_METADATA: Record<string, { title: string; description: string; keywords: string[] }> = {
+  "same-day-reels": {
+    title: "Same-Day Reels Dubai | Event Reel Creator",
+    description: "Event and launch Reels filmed and edited the same day in Dubai, from AED 2,500 per half day. Tell us your posting time and we confirm it in writing.",
+    keywords: ["same day reels Dubai", "event reel Dubai", "instant reel creator Dubai", "same day event video Dubai", "reel creator Dubai"],
+  },
   "live-streaming": {
     // Leads with the price, like /pricing and the homepage. Published rates are
     // the differentiator nobody else in this SERP offers, and live production is
@@ -789,7 +790,7 @@ const SERVICE_METADATA: Record<string, { title: string; description: string; key
   },
   "photo-shoots": {
     title: "Wedding & Photo Shoots Dubai",
-    description: "Dubai's top wedding shoot company for pre-wedding photoshoots, wedding photography, editorial and lifestyle shoots.",
+    description: "A Dubai studio for pre-wedding photoshoots, wedding photography, editorial and lifestyle shoots.",
     keywords: ["best wedding shoot company Dubai", "top wedding shoot company Dubai", "wedding photography Dubai", "pre wedding photoshoot Dubai", "pre wedding photographers Dubai", "wedding photographer Dubai", "Indian wedding photography Dubai", "editorial photography Dubai"],
   },
   "dvcs": {
@@ -873,8 +874,8 @@ const SERVICE_METADATA: Record<string, { title: string; description: string; key
     keywords: ["food videography Dubai", "food photography Dubai", "restaurant photography UAE", "food content creation Dubai", "F&B photography Dubai", "food photographer Dubai UAE"],
   },
   "product-shoots": {
-    title: "Product Photography & Video Dubai",
-    description: "Professional product videography and photography in Dubai. E-commerce listing photos, lifestyle product shoots, 360° photography",
+    title: "Product & E-Commerce Photography Dubai",
+    description: "Product photography in Dubai from AED 150 per image. White-background and lifestyle shots for Amazon, Noon and your own store, retouched and ready to upload.",
     keywords: ["product photography Dubai", "product videography Dubai", "e-commerce photography UAE", "product shoot Dubai", "Amazon product photography Dubai", "Noon product photography UAE"],
   },
   "fashion-shoots": {
@@ -894,7 +895,7 @@ const SERVICE_METADATA: Record<string, { title: string; description: string; key
   },
   "car-commercials": {
     title: "Car Commercial Production House Dubai",
-    description: "Cinematic car commercials, launch films and automotive brand films in Dubai from AED 25,000. Concept, crew, studio or location and cut-downs, itemised.",
+    description: "Cinematic car commercials, launch films and automotive brand films in Dubai from AED 8,000. Concept, crew, studio or location and cut-downs, itemised.",
     keywords: ["car commercial production house", "car commercial production studio", "car commercial production Dubai", "automotive brand film production", "car launch video production", "cinematic car commercial", "automotive commercial production UAE", "luxury car photography Dubai", "car launch film UAE", "vehicle commercial production UAE"],
   },
   "corporate-brand-films": {
@@ -923,8 +924,8 @@ const SERVICE_METADATA: Record<string, { title: string; description: string; key
     keywords: ["brand launch event coverage Dubai", "fashion event photography UAE", "corporate event filming Dubai", "event aftermovie Dubai", "concert filming UAE", "brand event production Dubai"],
   },
   "pre-post-production": {
-    title: "Pre & Post Production Dubai",
-    description: "Full pre-production and post-production services in Dubai. Location scouting, model casting, styling, video editing, colour grading, photo retouching",
+    title: "Video Editing & Post-Production Dubai",
+    description: "Already have footage? Social edits AED 800 to 1,500, corporate edits AED 5,000 to 15,000. Colour, sound, subtitles and two revision rounds, in Dubai.",
     keywords: ["location scouting Dubai", "model casting Dubai UAE", "video editing company Dubai", "colour grading Dubai", "photo retouching UAE", "post production company Dubai"],
   },
 };
@@ -1029,13 +1030,20 @@ export default function ServicePage({ params }: { params: { slug: string } }) {
   };
   const imgs  = SERVICE_IMAGES[params.slug] || DEFAULT_IMAGES;
   const video = SERVICE_VIDEOS[params.slug] || null;
+  const price = ENTRY_PRICES[params.slug];
+  const whatsappHref = waLink(`Hi Backyard Studio, I'd like a quote for ${service.title}.`);
+  // The answer box already shows the opening sentence, so the article starts
+  // with whatever follows it instead of repeating it.
+  const paragraphs = service.description.split("\n\n");
+  const opening = firstSentence(paragraphs[0]);
+  const body = [paragraphs[0].replace(/\s+/g, " ").trim().slice(opening.length).trim(), ...paragraphs.slice(1)].filter(Boolean);
   const pageUrl = `https://www.backyardstudioofficial.com/services/${params.slug}`;
   const planningGuides = ({
     "corporate-films": [
       { label: "Corporate video cost guide", href: "/blog/corporate-videography-uae-pricing-process-booking-guide-2026" },
       { label: "Corporate video ROI calculator", href: "/guides/corporate-video-roi" },
       { label: "Free production brief template", href: "/guides/video-production-brief-template" },
-      { label: "Corporate portfolio", href: "/production-portfolio/corporate-events" },
+      { label: "Watch our films", href: "/portfolio" },
     ],
     "corporate-videography": [
       { label: "Corporate video cost guide", href: "/blog/corporate-videography-uae-pricing-process-booking-guide-2026" },
@@ -1045,11 +1053,11 @@ export default function ServicePage({ params }: { params: { slug: string } }) {
     "corporate-brand-films": [
       { label: "Corporate video cost guide", href: "/blog/corporate-videography-uae-pricing-process-booking-guide-2026" },
       { label: "Corporate video ROI calculator", href: "/guides/corporate-video-roi" },
-      { label: "Corporate portfolio", href: "/production-portfolio/corporate-events" },
+      { label: "Watch our films", href: "/portfolio" },
     ],
     "pre-post-production": [
+      { label: "Editing and post-production price table", href: "/blog/video-editing-post-production-only-services-uae-already-have-the-footage-pricing-guide-2026" },
       { label: "Dubai filming permit guide", href: "/guides/dubai-filming-permit" },
-      { label: "Drone filming checklist", href: "/guides/drone-filming-checklist-dubai" },
       { label: "Free production brief template", href: "/guides/video-production-brief-template" },
     ],
     "ads-shooting": [
@@ -1078,7 +1086,7 @@ export default function ServicePage({ params }: { params: { slug: string } }) {
     name: service.title,
     description: service.description.split("\n")[0],
     url: pageUrl,
-    price: SERVICE_PRICES[params.slug],
+    price: ENTRY_PRICES[params.slug] ? String(ENTRY_PRICES[params.slug].amount) : undefined,
   });
 
   return (
@@ -1093,7 +1101,7 @@ export default function ServicePage({ params }: { params: { slug: string } }) {
         <Image src={imgs.hero} alt={service.title} fill className="object-cover img-cinematic" sizes="100vw" priority />
         <div className="absolute inset-0" style={{ background: "linear-gradient(to bottom, rgba(5,5,5,0.3) 0%, rgba(5,5,5,0.75) 100%)" }} />
         <div className="relative container-xl h-full flex flex-col justify-end pb-12">
-          <Link href="/services" className="inline-flex items-center gap-2 text-silver/60 hover:text-gold transition-colors text-xs mb-4">
+          <Link href="/services" className="inline-flex items-center gap-2 text-silver/75 hover:text-gold transition-colors text-xs mb-4">
             <ArrowLeft size={14} /> All Services
           </Link>
           <p className="eyebrow mb-3">Backyard Studio Official</p>
@@ -1105,8 +1113,8 @@ export default function ServicePage({ params }: { params: { slug: string } }) {
         <AnswerSummary
           answer={firstParagraph(service.description)}
           takeaways={[
-            ...(SERVICE_PRICES[params.slug]
-              ? [<span key="price">Starts from AED {Number(SERVICE_PRICES[params.slug]).toLocaleString("en-US")}; the final quote is itemised by scope. <Link href="/pricing" className="link-gold">See published pricing</Link>.</span>]
+            ...(price
+              ? [<span key="price">From {formatAed(price.amount)} {price.unit}, excluding VAT. <Link href="/pricing" className="link-gold">See published pricing</Link></span>]
               : []),
             ...service.includes.slice(0, 2),
             "Available across all seven UAE emirates, subject to location access and any required permissions.",
@@ -1120,21 +1128,21 @@ export default function ServicePage({ params }: { params: { slug: string } }) {
 
           {/* Content column */}
           <div className="lg:col-span-2 space-y-6">
-            {service.description.split("\n\n").map((para, i) => (
-              <p key={i} className={`${i === 0 ? "text-cream/90 speakable" : "text-silver/70"} leading-relaxed text-base`}>{para}</p>
+            {body.map((para, i) => (
+              <p key={i} className={`${i === 0 ? "text-cream/90" : "text-silver/80"} leading-relaxed text-base`}>{para}</p>
             ))}
 
             {/* Gallery grid */}
             {imgs.gallery.length > 0 && (
               <div className="mt-12">
-                <p className="eyebrow mb-6">Our Work</p>
+                <p className="eyebrow mb-6">Visual references</p>
                 <div className="grid grid-cols-2 md:grid-cols-3 gap-3">
                   {imgs.gallery.map((src, i) => (
                     <div key={i} className={`relative overflow-hidden group ${i === 0 ? "col-span-2 md:col-span-1 md:row-span-2" : ""}`}>
                       <div className={`relative ${i === 0 ? "aspect-square md:h-full md:min-h-[280px]" : "aspect-video"}`}>
                         <Image
                           src={src}
-                          alt={`${service.title} work sample ${i + 1}`}
+                          alt={`Visual reference ${i + 1} for ${service.title}`}
                           fill
                           className="object-cover img-cinematic transition-transform duration-700 group-hover:scale-105"
                           sizes="(max-width: 768px) 50vw, 33vw"
@@ -1151,7 +1159,7 @@ export default function ServicePage({ params }: { params: { slug: string } }) {
             {/* Video embed */}
             {video && (
               <div className="mt-12">
-                <p className="eyebrow mb-6">Watch It In Action</p>
+                <p className="eyebrow mb-6">Watch our work</p>
                 <div className="overflow-hidden border" style={{ borderColor: "var(--border)" }}>
                   <VimeoEmbed
                     vimeoId={video.id}
@@ -1161,7 +1169,7 @@ export default function ServicePage({ params }: { params: { slug: string } }) {
                   />
                 </div>
                 <p className="text-xs mt-3" style={{ color: "var(--muted)" }}>
-                  {video.title} produced by Backyard Studio Official, UAE
+                  {video.title}. Produced by Backyard Studio Official.
                 </p>
               </div>
             )}
@@ -1182,19 +1190,20 @@ export default function ServicePage({ params }: { params: { slug: string } }) {
             {/* FAQs */}
             <div className="mt-12">
               <h2 className="font-display text-4xl text-cream mb-8">FAQs</h2>
-              <div className="space-y-3">
+              <div className="border-t" style={{ borderColor: "var(--border)" }}>
                 {service.faqs.map((faq, i) => (
-                  <div key={i} className="p-6 border" style={{ borderColor: "var(--border)", background: "var(--black-2)" }}>
-                    <p className="text-cream font-semibold text-sm mb-2">{faq.q}</p>
-                    <p className="text-silver/60 text-sm leading-relaxed">{faq.a}</p>
+                  <details key={faq.q} open={i === 0} className="faq-item group">
+                    <summary>
+                      <h3>{faq.q}</h3>
+                      <ChevronDown size={18} aria-hidden="true" className="faq-item__icon" />
+                    </summary>
+                    <p>{faq.a}</p>
                     {params.slug === "reels" && faq.q.toLowerCase().includes("cost") && (
-                      <p className="mt-3">
-                        <Link href="/uae-video-production-cost-report-2026#faq" className="text-xs link-gold">
-                          Compare Reels AED bands in the UAE Cost Report FAQ →
-                        </Link>
-                      </p>
+                      <Link href="/uae-video-production-cost-report-2026#faq" className="inline-block pb-6 text-xs link-gold">
+                        Compare Reels AED bands in the UAE Cost Report FAQ →
+                      </Link>
                     )}
-                  </div>
+                  </details>
                 ))}
               </div>
             </div>
@@ -1203,28 +1212,30 @@ export default function ServicePage({ params }: { params: { slug: string } }) {
           {/* Sidebar */}
           <div className="space-y-5 lg:pt-2">
             <div className="p-8 border" style={{ borderColor: "var(--gold)", background: "var(--black-2)" }}>
-              <h3 className="font-display text-3xl text-cream mb-2">GET A QUOTE</h3>
-              <p className="text-silver/60 text-sm mb-6 leading-relaxed">Tell us about your project. We respond within 2 hours.</p>
-              <Link href="/contact" className="btn-gold w-full justify-center flex items-center gap-2 mb-3">
-                Request a Quote <ArrowUpRight size={14} />
+              {price ? (
+                <>
+                  <p className="text-sm text-silver/80">Starts from</p>
+                  <p className="font-display text-5xl text-cream mt-1">{formatAed(price.amount)}</p>
+                  <p className="text-sm text-silver/80 mb-6">{price.unit}, excluding VAT</p>
+                </>
+              ) : (
+                <h2 className="font-display text-3xl text-cream mb-4">Get a quote</h2>
+              )}
+              <Link href={`/contact#${params.slug}`} className="btn-gold w-full justify-center flex items-center gap-2 mb-3">
+                <span>Get an itemised quote</span> <ArrowUpRight size={14} />
               </Link>
-              <a href="https://wa.me/971585882685" target="_blank" rel="noreferrer" className="btn-outline w-full justify-center flex items-center gap-2">
-                WhatsApp Us
+              <a href={whatsappHref} target="_blank" rel="noreferrer" className="btn-outline w-full justify-center flex items-center gap-2">
+                <span>Ask on WhatsApp</span>
               </a>
+              <p className="text-sm text-silver/80 mt-4 leading-relaxed">We reply within 2 hours, every day.</p>
             </div>
             <div className="p-6 border" style={{ borderColor: "var(--border)", background: "var(--black-2)" }}>
               <p className="text-[0.65rem] tracking-widest uppercase mb-4" style={{ color: "var(--muted)" }}>Available across</p>
               <div className="flex flex-wrap gap-2">
                 {["Dubai", "Abu Dhabi", "Sharjah", "Ajman", "RAK", "Fujairah", "UAQ"].map((c) => (
-                  <span key={c} className="text-xs px-3 py-1 border text-silver/60" style={{ borderColor: "var(--border)" }}>{c}</span>
+                  <span key={c} className="text-xs px-3 py-1 border text-silver/75" style={{ borderColor: "var(--border)" }}>{c}</span>
                 ))}
               </div>
-            </div>
-            <div className="p-6 border" style={{ borderColor: "var(--border)", background: "var(--black-2)" }}>
-              <div className="w-2 h-2 rounded-full mb-3" style={{ background: "var(--gold)" }} />
-              <p className="text-[0.65rem] tracking-widest uppercase mb-1" style={{ color: "var(--gold)" }}>Avg. Response</p>
-              <p className="font-display text-3xl text-cream">2 HOURS</p>
-              <p className="text-xs mt-1" style={{ color: "var(--muted)" }}>On all project briefs</p>
             </div>
             <div className="p-6 border" style={{ borderColor: "var(--border)", background: "var(--black-2)" }}>
               <p className="text-[0.65rem] tracking-widest uppercase mb-3" style={{ color: "var(--muted)" }}>Explore</p>
@@ -1232,10 +1243,19 @@ export default function ServicePage({ params }: { params: { slug: string } }) {
                 <Link href="/" className="block text-silver/70 hover:text-gold transition-colors">Home →</Link>
                 <Link href="/pricing" className="block text-silver/70 hover:text-gold transition-colors">Pricing →</Link>
                 <Link href="/portfolio" className="block text-silver/70 hover:text-gold transition-colors">Portfolio →</Link>
+                {params.slug === "same-day-reels" && (
+                  <>
+                    <Link href="/services/reels" className="block text-silver/75 hover:text-gold transition-colors">Planned Reels production →</Link>
+                    <Link href="/services/event-videography" className="block text-silver/75 hover:text-gold transition-colors">Event videography →</Link>
+                  </>
+                )}
+                {["event-videography", "brand-events", "social-media-shoots", "social-media-content"].includes(params.slug) && (
+                  <Link href="/services/same-day-reels" className="block text-silver/75 hover:text-gold transition-colors">Same-day Reels →</Link>
+                )}
                 {params.slug === "reels" && (
                   <>
+                    <Link href="/services/same-day-reels" className="block text-silver/75 hover:text-gold transition-colors">Same-day Reels →</Link>
                     <Link href="/uae-video-production-cost-report-2026#rate-bands" className="block text-silver/70 hover:text-gold transition-colors">AED Cost Report — Reels bands →</Link>
-                    <Link href="/services/wedding-photography" className="block text-silver/70 hover:text-gold transition-colors">Wedding Photography →</Link>
                   </>
                 )}
                 {["automotive", "car-commercials"].includes(params.slug) && (

@@ -19,6 +19,11 @@ const nextConfig = {
   async headers() {
     return [
       {
+        // File names carry a version, so they can be cached for good.
+        source: "/fonts/:path*",
+        headers: [{ key: "Cache-Control", value: "public, max-age=31536000, immutable" }],
+      },
+      {
         source: "/(.*)",
         headers: [
           { key: "X-Content-Type-Options",     value: "nosniff" },
@@ -34,11 +39,17 @@ const nextConfig = {
   },
   async redirects() {
     return [
-      // Correct two portfolio slugs linked by the former home-page preview.
-      // Preserve any links already discovered while consolidating them onto the
-      // canonical project records used by the portfolio and sitemap.
-      { source: "/portfolio/office-celebration-shoot", destination: "/portfolio/office-celebration", permanent: true },
-      { source: "/portfolio/studio-fashion-series", destination: "/portfolio/studio-fashion-vol1", permanent: true },
+      // 28 Dec 2026: 20 portfolio entries and four sector collections were built on
+      // stock library photographs with generic client labels. /portfolio now shows
+      // only films the studio has published, so the old URLs lead there.
+      { source: "/portfolio/:slug", destination: "/portfolio", permanent: true },
+      { source: "/production-portfolio", destination: "/portfolio", permanent: true },
+      { source: "/production-portfolio/:sector", destination: "/portfolio", permanent: true },
+      // The five case studies name clients and results ("AED 180M in 72 hours") for
+      // which no record was found. Temporary on purpose: if the owner has the
+      // evidence, delete these two lines and the pages come back unchanged.
+      { source: "/case-studies", destination: "/portfolio", permanent: false },
+      { source: "/case-studies/:slug", destination: "/portfolio", permanent: false },
       { source: "/home", destination: "/", permanent: true },
       {
         source: "/:path*",

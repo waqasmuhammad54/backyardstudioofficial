@@ -118,7 +118,7 @@ export default function ArFooter() {
             </Link>
 
             <p className="text-sm leading-relaxed mb-6 max-w-xs" style={{ color: "var(--muted)" }}>
-              شركة الإنتاج الإبداعي الرائدة في دبي والإمارات.
+              شركة إنتاج إبداعي في دبي والإمارات.
               محتوى سينمائي احترافي عبر جميع الإمارات السبع.
             </p>
 
@@ -243,7 +243,7 @@ export default function ArFooter() {
               </p>
               <p className="font-display text-xl" style={{ color: "var(--cream)" }}>ساعتان</p>
               <p className="text-[10px] mt-1" style={{ color: "var(--muted)" }}>
-                ضمان رد على جميع الطلبات
+                هدفنا لكل طلب
               </p>
             </div>
           </div>

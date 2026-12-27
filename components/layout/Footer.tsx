@@ -1,5 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
+import FooterCta from "@/components/layout/FooterCta";
 import { Instagram, Youtube, ArrowUpRight } from "lucide-react";
 import { PROJECTS_DELIVERED_DISPLAY } from "@/lib/brandStats";
 
@@ -13,6 +14,7 @@ const SERVICES = [
   { label: "Live Streaming",       href: "/services/live-streaming" },
   { label: "Event Video Editing",  href: "/services/event-video-editing" },
   { label: "DVCs",                 href: "/services/dvcs" },
+  { label: "Same-Day Reels", href: "/services/same-day-reels" },
   { label: "Reels & Short Films",  href: "/services/reels" },
   { label: "Photo Shoots",         href: "/services/photo-shoots" },
   { label: "Social Media Content", href: "/services/social-media-content" },
@@ -25,9 +27,7 @@ const SERVICES = [
 const COMPANY = [
   { label: "About Us",     href: "/about" },
   { label: "Portfolio",    href: "/portfolio" },
-  { label: "Portfolio by Industry", href: "/production-portfolio" },
   { label: "Pricing",      href: "/pricing" },
-  { label: "Case Studies", href: "/case-studies" },
   { label: "Blog",         href: "/blog" },
   { label: "Testimonials", href: "/testimonials" },
   { label: "Locations",    href: "/locations" },
@@ -79,40 +79,7 @@ export default function Footer() {
         }}
       />
 
-      {/* Big CTA bar */}
-      <div
-        className="border-b py-20 text-center relative"
-        style={{ borderColor: "var(--border)" }}
-      >
-        <p className="text-xs tracking-[0.5em] uppercase mb-6 font-medium" style={{ color: "var(--gold)" }}>
-          ✦ Ready to Create?
-        </p>
-        <h2
-          className="font-display leading-none mb-8"
-          style={{ fontSize: "clamp(3rem,8vw,7rem)", color: "var(--cream)" }}
-        >
-          START YOUR PROJECT
-        </h2>
-        <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-          <Link
-            href="/contact"
-            className="btn-gold group inline-flex items-center gap-3 px-10 py-4 font-display tracking-[0.2em] text-sm transition-all"
-            style={{ background: "var(--gold)", color: "var(--black)" }}
-          >
-            GET A FREE QUOTE
-            <ArrowUpRight size={16} className="transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />
-          </Link>
-          <a
-            href="https://wa.me/971585882685?text=Hi%20Backyard%20Studio%2C%20I%27m%20interested%20in%20your%20services"
-            target="_blank" rel="noreferrer"
-            className="btn-gold group inline-flex items-center gap-3 px-10 py-4 font-display tracking-[0.2em] text-sm transition-all"
-            style={{ background: "transparent", border: "1px solid var(--gold)", color: "var(--gold)" }}
-          >
-            WHATSAPP US
-            <ArrowUpRight size={16} className="transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />
-          </a>
-        </div>
-      </div>
+      <FooterCta />
 
       {/* Main grid */}
       <div className="container-xl py-16">
@@ -134,17 +101,13 @@ export default function Footer() {
             </Link>
 
             <p className="text-sm leading-relaxed mb-6 max-w-xs" style={{ color: "var(--muted)" }}>
-              Dubai&apos;s premier creative production studio. Cinematic content across every UAE emirate.
+              Video and photo production in Dubai, filming across all seven emirates.
             </p>
 
             {/* Credentials */}
             <div className="flex flex-col gap-2 mb-6">
-              {/* Policy tightened twice. The badge first named the regulator
-                  (asserted a licence Backyard does not hold), then softened it (but still named the regulator). Per owner instruction 13 Aug 2026 the
-                  aviation regulator is now NOT NAMED ANYWHERE in public copy, schema or metadata.
-                  Backyard has the facility to deliver aerial work — state the capability, never
-                  the credential. Do NOT reintroduce the regulator's name here or describe the
-                  arrangement as partner- or third-party-operated. */}
+              {/* Aerial wording for the whole site is decided in lib/aviationStatus.ts. The
+                  owner confirmed the licence on 8 Oct 2026; read that file before changing it. */}
               {["Aerial Coverage Available", "Pricing Published Openly", "UAE Operations Since 2023", `${PROJECTS_DELIVERED_DISPLAY} Projects Delivered`, "All 7 Emirates Covered"].map((badge) => (
                 <div key={badge} className="flex items-center gap-2">
                   <div className="w-1 h-1 rounded-full shrink-0" style={{ background: "var(--gold)" }} />
@@ -192,7 +155,7 @@ export default function Footer() {
             <ul className="space-y-2.5">
               {SERVICES.map((s) => (
                 <li key={s.href}>
-                  <Link href={s.href} className="text-xs transition-colors duration-200 hover:text-[var(--gold)]" style={{ color: "var(--muted)" }}>
+                  <Link href={s.href} className="inline-block py-0.5 text-sm transition-colors duration-200 hover:text-[var(--gold)]" style={{ color: "var(--silver)" }}>
                     {s.label}
                   </Link>
                 </li>
@@ -206,7 +169,7 @@ export default function Footer() {
             <ul className="space-y-2.5 mb-8">
               {INDUSTRIES.map((i) => (
                 <li key={i.href}>
-                  <Link href={i.href} className="text-xs transition-colors duration-200 hover:text-[var(--gold)]" style={{ color: "var(--muted)" }}>
+                  <Link href={i.href} className="inline-block py-0.5 text-sm transition-colors duration-200 hover:text-[var(--gold)]" style={{ color: "var(--silver)" }}>
                     {i.label}
                   </Link>
                 </li>
@@ -217,7 +180,7 @@ export default function Footer() {
             <ul className="space-y-2.5 mb-8">
               {COMPANY.map((c) => (
                 <li key={c.href}>
-                  <Link href={c.href} className="text-xs transition-colors duration-200 hover:text-[var(--gold)]" style={{ color: "var(--muted)" }}>
+                  <Link href={c.href} className="inline-block py-0.5 text-sm transition-colors duration-200 hover:text-[var(--gold)]" style={{ color: "var(--silver)" }}>
                     {c.label}
                   </Link>
                 </li>
@@ -228,7 +191,7 @@ export default function Footer() {
             <ul className="space-y-2.5">
               {GUIDES.map((g) => (
                 <li key={g.href}>
-                  <Link href={g.href} className="text-xs transition-colors duration-200 hover:text-[var(--gold)]" style={{ color: "var(--muted)" }}>
+                  <Link href={g.href} className="inline-block py-0.5 text-sm transition-colors duration-200 hover:text-[var(--gold)]" style={{ color: "var(--silver)" }}>
                     {g.label}
                   </Link>
                 </li>
@@ -262,7 +225,7 @@ export default function Footer() {
             <ul className="space-y-2.5 mb-6">
               {CITIES.map((c) => (
                 <li key={c.href}>
-                  <Link href={c.href} className="text-xs transition-colors duration-200 hover:text-[var(--gold)]" style={{ color: "var(--muted)" }}>
+                  <Link href={c.href} className="inline-block py-0.5 text-sm transition-colors duration-200 hover:text-[var(--gold)]" style={{ color: "var(--silver)" }}>
                     {c.label}
                   </Link>
                 </li>
@@ -274,7 +237,7 @@ export default function Footer() {
               <div className="w-1.5 h-1.5 rounded-full mb-2" style={{ background: "var(--gold)" }} />
               <p className="text-[10px] tracking-widest uppercase mb-1" style={{ color: "var(--gold)" }}>Response Time</p>
               <p className="font-display text-xl" style={{ color: "var(--cream)" }}>2 HOURS</p>
-              <p className="text-[10px] mt-1" style={{ color: "var(--muted)" }}>Guaranteed reply on all briefs</p>
+              <p className="text-[10px] mt-1" style={{ color: "var(--muted)" }}>Our target for every brief</p>
             </div>
           </div>
         </div>

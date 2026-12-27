@@ -234,7 +234,7 @@ export default function WeddingPackagesPage() {
                 <h2 className="font-display text-4xl text-cream">{pkg.name}</h2>
                 <p className="font-display text-3xl mt-2" style={{ color: "var(--gold)" }}>{pkg.price}</p>
                 <p className="text-xs mb-1" style={{ color: "var(--muted)" }}>{pkg.intl}</p>
-                <p className="text-silver/60 text-sm my-4 leading-relaxed">{pkg.desc}</p>
+                <p className="text-silver/75 text-sm my-4 leading-relaxed">{pkg.desc}</p>
                 <ul className="space-y-2.5 mb-8 flex-1">
                   {pkg.includes.map((item) => (
                     <li key={item} className="flex items-start gap-2">
@@ -277,7 +277,7 @@ export default function WeddingPackagesPage() {
               </p>
               <div className="mt-6 p-6 border" style={{ borderColor: "var(--gold)", background: "var(--black-2)" }}>
                 <p className="text-cream font-semibold text-sm mb-2">Not sure which package fits?</p>
-                <p className="text-silver/60 text-sm mb-4">Send your date, venue, and guest count on WhatsApp — tailored quote within 2 hours.</p>
+                <p className="text-silver/75 text-sm mb-4">Send your date, venue, and guest count on WhatsApp — tailored quote within 2 hours.</p>
                 <a href="https://wa.me/971585882685?text=Hi%2C%20I%27d%20like%20a%20wedding%20package%20quote" target="_blank" rel="noreferrer" className="btn-gold w-full justify-center flex items-center gap-2">
                   WhatsApp Us <ArrowUpRight size={14} />
                 </a>
@@ -292,7 +292,7 @@ export default function WeddingPackagesPage() {
               {FAQS.map((faq) => (
                 <div key={faq.q} className="p-6 border" style={{ borderColor: "var(--border)", background: "var(--black-2)" }}>
                   <p className="text-cream font-semibold text-sm mb-2">{faq.q}</p>
-                  <p className="text-silver/60 text-sm leading-relaxed">{faq.a}</p>
+                  <p className="text-silver/75 text-sm leading-relaxed">{faq.a}</p>
                 </div>
               ))}
             </div>

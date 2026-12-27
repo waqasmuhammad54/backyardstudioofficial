@@ -127,7 +127,7 @@ export default function WeddingVideographyPage() {
         <Image src="/images/wedding/wedding-03.webp" alt="Wedding videographer in Dubai filming a cinematic wedding — Backyard Studio Official" fill className="object-cover img-cinematic" sizes="100vw" priority />
         <div className="absolute inset-0" style={{ background: "linear-gradient(to bottom, rgba(5,5,5,0.3) 0%, rgba(5,5,5,0.75) 100%)" }} />
         <div className="relative container-xl h-full flex flex-col justify-end pb-12">
-          <Link href="/services" className="inline-flex items-center gap-2 text-silver/60 hover:text-gold transition-colors text-xs mb-4">
+          <Link href="/services" className="inline-flex items-center gap-2 text-silver/75 hover:text-gold transition-colors text-xs mb-4">
             <ArrowLeft size={14} /> All Services
           </Link>
           <p className="eyebrow mb-3">Coordinated Photo + Video · Current Packages · UAE-Wide Coverage</p>
@@ -155,7 +155,7 @@ export default function WeddingVideographyPage() {
             {/* Packages */}
             <div className="mt-12">
               <h2 className="font-display text-4xl text-cream mb-3">WEDDING VIDEOGRAPHY PACKAGES &amp; COST</h2>
-              <p className="text-silver/60 text-sm mb-8">
+              <p className="text-silver/75 text-sm mb-8">
                 Wedding videography in the UAE from AED 15,500 — every package includes photography too, so one team covers your entire day. No travel fees in any emirate.
               </p>
               <div className="grid md:grid-cols-3 gap-4">
@@ -184,7 +184,7 @@ export default function WeddingVideographyPage() {
             <div className="mt-12">
               <p className="eyebrow mb-6">Watch Our Wedding Films</p>
               <div className="overflow-hidden border" style={{ borderColor: "var(--border)" }}>
-                <VimeoEmbed vimeoId="1194038751" poster="/images/wedding/wedding-01.webp" title="Wedding Films by Backyard Studio" aspectRatio="16/9" />
+                <VimeoEmbed vimeoId="1194038751" poster="/images/wedding/wedding-06.webp" title="Wedding Films by Backyard Studio" aspectRatio="16/9" />
               </div>
               <p className="text-xs mt-3" style={{ color: "var(--muted)" }}>Cinematic wedding films produced by Backyard Studio Official, UAE</p>
             </div>
@@ -203,7 +203,7 @@ export default function WeddingVideographyPage() {
                 ].map(([title, desc]) => (
                   <div key={title} className="p-5 border" style={{ borderColor: "var(--border)", background: "var(--black-2)" }}>
                     <p className="text-cream font-semibold text-sm mb-1">{title}</p>
-                    <p className="text-silver/60 text-xs leading-relaxed">{desc}</p>
+                    <p className="text-silver/75 text-xs leading-relaxed">{desc}</p>
                   </div>
                 ))}
               </div>
@@ -216,7 +216,7 @@ export default function WeddingVideographyPage() {
                 {FAQS.map((faq) => (
                   <div key={faq.q} className="p-6 border" style={{ borderColor: "var(--border)", background: "var(--black-2)" }}>
                     <p className="text-cream font-semibold text-sm mb-2">{faq.q}</p>
-                    <p className="text-silver/60 text-sm leading-relaxed">{faq.a}</p>
+                    <p className="text-silver/75 text-sm leading-relaxed">{faq.a}</p>
                   </div>
                 ))}
               </div>
@@ -243,7 +243,7 @@ export default function WeddingVideographyPage() {
           <div className="space-y-5 lg:pt-2">
             <div className="p-8 border" style={{ borderColor: "var(--gold)", background: "var(--black-2)" }}>
               <h3 className="font-display text-3xl text-cream mb-2">CHECK YOUR DATE</h3>
-              <p className="text-silver/60 text-sm mb-6 leading-relaxed">Send your wedding date and venue — we reply within 2 hours with availability and a quote.</p>
+              <p className="text-silver/75 text-sm mb-6 leading-relaxed">Send your wedding date and venue — we reply within 2 hours with availability and a quote.</p>
               <Link href="/contact" className="btn-gold w-full justify-center flex items-center gap-2 mb-3">
                 Request a Quote <ArrowUpRight size={14} />
               </Link>
@@ -255,7 +255,7 @@ export default function WeddingVideographyPage() {
               <p className="text-[0.65rem] tracking-widest uppercase mb-4" style={{ color: "var(--muted)" }}>Filming across</p>
               <div className="flex flex-wrap gap-2">
                 {["Dubai", "Abu Dhabi", "Sharjah", "Ajman", "RAK", "Fujairah", "UAQ"].map((c) => (
-                  <span key={c} className="text-xs px-3 py-1 border text-silver/60" style={{ borderColor: "var(--border)" }}>{c}</span>
+                  <span key={c} className="text-xs px-3 py-1 border text-silver/75" style={{ borderColor: "var(--border)" }}>{c}</span>
                 ))}
               </div>
             </div>

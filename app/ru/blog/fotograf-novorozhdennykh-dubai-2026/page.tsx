@@ -59,9 +59,9 @@ export default function NewbornPhotographerRuPage() {
           lineHeight: "1.85",
         }}
       >
-        <nav style={{ fontSize: "0.8rem", color: "rgba(245,240,225,0.45)", marginBottom: "2rem" }}>
-          <a href="/ru" style={{ color: "rgba(245,240,225,0.45)", textDecoration: "none" }}>Главная</a>{" / "}
-          <a href="/ru/blog" style={{ color: "rgba(245,240,225,0.45)", textDecoration: "none" }}>Блог</a>{" / "}
+        <nav style={{ fontSize: "0.8rem", color: "rgba(245,240,225,0.62)", marginBottom: "2rem" }}>
+          <a href="/ru" style={{ color: "rgba(245,240,225,0.62)", textDecoration: "none" }}>Главная</a>{" / "}
+          <a href="/ru/blog" style={{ color: "rgba(245,240,225,0.62)", textDecoration: "none" }}>Блог</a>{" / "}
           <span>Фотограф новорождённых в Дубае</span>
         </nav>
 
@@ -75,7 +75,7 @@ export default function NewbornPhotographerRuPage() {
           <span style={{ color: "var(--gold)" }}>Первые дни жизни — в кадре навсегда</span>
         </h1>
 
-        <div style={{ display: "flex", gap: "1.5rem", fontSize: "0.85rem", color: "rgba(245,240,225,0.5)", marginBottom: "3rem", flexWrap: "wrap" }}>
+        <div style={{ display: "flex", gap: "1.5rem", fontSize: "0.85rem", color: "rgba(245,240,225,0.68)", marginBottom: "3rem", flexWrap: "wrap" }}>
           <span>Автор: Фахад Икбал Батт</span>
           <span>17 июня 2026</span>
           <span>8 минут чтения</span>

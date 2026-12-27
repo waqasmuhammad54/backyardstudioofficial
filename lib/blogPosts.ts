@@ -1141,7 +1141,7 @@ export const BLOG_POSTS: BlogPost[] = [
     date: "May 29, 2026",
     dateISO: "2026-05-29",
     readTime: "10 min read",
-    image: "/images/blog/youtube-production-dubai.jpg",
+    image: "/images/work/showreel.webp",
     excerpt:
       "YouTube is still the highest-ROI long-form video platform for Dubai brands that approach it with a proper strategy and production quality. Here is what full-service YouTube production looks like, what it costs in the UAE, and why most brands are leaving serious growth on the table.",
     author: "Fahad Iqbal Butt, Backyard Studio Official",
@@ -1229,7 +1229,7 @@ export const BLOG_POSTS: BlogPost[] = [
     date: "May 29, 2026",
     dateISO: "2026-05-29",
     readTime: "9 min read",
-    image: "/images/blog/fashion-photography-dubai.jpg",
+    image: "/images/blog/fashion-photography-ecommerce-shoots-videos-fashion-films-by-backyard-studio-official-3.png",
     excerpt:
       "Dubai is one of the world's strongest fashion photography markets — the locations, the light, and the production access are all here. Here is what professional fashion photography looks like across editorial, lookbook, model portfolio, and commercial campaign work in the UAE.",
     author: "Fahad Iqbal Butt, Backyard Studio Official",

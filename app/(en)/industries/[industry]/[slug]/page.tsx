@@ -1351,7 +1351,7 @@ const SUB_INDUSTRY_DATA: Record<string, Record<string, {
       relatedPosts: [
         { title: "Corporate Video Production Guide Dubai 2026", href: "/blog/corporate-video-production-dubai-2026" },
         { title: "Video Production Brief Template", href: "/guides/video-production-brief-template" },
-        { title: "Product & E-Commerce Portfolio", href: "/production-portfolio/product-ecommerce" },
+        { title: "Watch our films", href: "/portfolio" },
       ],
     },
   },
@@ -1461,8 +1461,8 @@ const SUB_INDUSTRY_DATA: Record<string, Record<string, {
       name: "Holiday Home Photography, Video & Reels",
       tagline: "Content for Listings, Direct Bookings and Social Discovery",
       heroImage: "https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?w=1920&q=80",
-      metaTitle: "Holiday Home Photography Dubai | Airbnb Reels",
-      metaDescription: "Holiday-home and Airbnb photography, walkthrough video, Instagram Reels and DVC production in Dubai for operators, owners and short-term rentals.",
+      metaTitle: "Airbnb & Holiday Home Photography Dubai | From AED 800",
+      metaDescription: "Airbnb and holiday home photography in Dubai from AED 800 per property. Listing photos, walkthrough video and Reels for owners and operators.",
       keywords: [
         "holiday home photography Dubai",
         "Airbnb photography Dubai",
@@ -2015,7 +2015,7 @@ const SUB_INDUSTRY_DATA: Record<string, Record<string, {
       relatedPosts: [
         { title: "Food Photography Guide Dubai 2026", href: "/blog/food-photography-guide-dubai-2026" },
         { title: "Menu Photography for Delivery Platforms", href: "/industries/food-beverage/menu-photography" },
-        { title: "Product & E-Commerce Portfolio", href: "/production-portfolio/product-ecommerce" },
+        { title: "Watch our films", href: "/portfolio" },
       ],
     },
 

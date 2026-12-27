@@ -53,23 +53,15 @@ export default function ContactPage() {
         { name: "Home", url: "https://www.backyardstudioofficial.com" },
         { name: "Contact", url: "https://www.backyardstudioofficial.com/contact" },
       ])) }} />
-      {/* Header */}
-      <div className="bg-[#111111] py-16 text-center border-b border-[#2a2a2a]">
-        <p className="text-[#e8c547] text-xs tracking-[0.4em] uppercase font-semibold mb-3">REACH OUT</p>
-        <h1 className="font-display text-6xl md:text-7xl text-white">CONTACT US</h1>
-        <p className="text-[#a0a0a0] mt-4 max-w-md mx-auto text-sm">
-          Send us your brief and we&apos;ll respond within 2 hours. Let&apos;s make something cinematic.
-        </p>
-      </div>
+      <h1 className="sr-only">Contact Backyard Studio Official</h1>
+      <ContactSection heading="Get your quote" />
 
-      <div className="container-xl pt-10">
+      <div className="container-xl py-14">
         <AnswerSummary
           answer="Send Backyard Studio your production brief by form, email or WhatsApp for an itemised response covering crew, locations, timing and deliverables."
           takeaways={["Include the objective, target audience and intended platforms.", "Share dates, locations, references and required formats.", "Mention any permit, privacy or access constraints already known.", "Production is available across all seven UAE emirates."]}
         />
       </div>
-
-      <ContactSection />
 
       {/* Contact FAQ */}
       <section className="py-16 border-t border-[#2a2a2a]" style={{ background: "var(--ink)" }}>
@@ -86,14 +78,6 @@ export default function ContactPage() {
         </div>
       </section>
 
-      <section className="py-14 bg-[#1a1a1a] border-t border-[#2a2a2a] text-center">
-        <p className="text-[#e8c547] text-xs tracking-[0.35em] uppercase mb-3">Dubai, United Arab Emirates</p>
-        <h2 className="font-display text-3xl text-white mb-3">PRODUCTION ACROSS ALL 7 EMIRATES</h2>
-        <p className="text-[#a0a0a0] text-sm mb-7">Dubai-based crews for projects throughout the UAE.</p>
-        <a href="https://wa.me/971585882685" target="_blank" rel="noreferrer" className="btn-gold inline-block">
-          Ask About Your Location →
-        </a>
-      </section>
     </div>
   );
 }

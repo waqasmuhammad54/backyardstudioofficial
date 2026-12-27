@@ -10,7 +10,7 @@ CREATE TABLE IF NOT EXISTS leads (
   service     TEXT DEFAULT '',
   budget      TEXT DEFAULT '',
   message     TEXT DEFAULT '',
-  status      TEXT DEFAULT 'new' CHECK (status IN ('new','contacted','qualified','closed','lost')),
+  status      TEXT DEFAULT 'new' CHECK (status IN ('new','intent','contacted','qualified','closed','lost')),
   notes       TEXT DEFAULT '',
   source      TEXT DEFAULT 'website-contact-form'
 );
@@ -19,11 +19,11 @@ CREATE TABLE IF NOT EXISTS leads (
 CREATE INDEX IF NOT EXISTS leads_status_idx ON leads(status);
 CREATE INDEX IF NOT EXISTS leads_created_at_idx ON leads(created_at DESC);
 
--- Disable RLS (we use service role key server-side, no public access needed)
-ALTER TABLE leads DISABLE ROW LEVEL SECURITY;
+-- RLS on with no policies: only the server-side service role key can read or write leads.
+ALTER TABLE leads ENABLE ROW LEVEL SECURITY;
 
 -- Optional: view to see lead stats
-CREATE OR REPLACE VIEW lead_stats AS
+CREATE OR REPLACE VIEW lead_stats WITH (security_invoker = on) AS
 SELECT
   status,
   COUNT(*) as count,

@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import "../globals.css";
 import CustomCursor from "@/components/shared/CustomCursor";
 import WhatsAppButton from "@/components/shared/WhatsAppButton";
+import MobileActionBar from "@/components/shared/MobileActionBar";
 import DeferredAnalytics from "@/components/analytics/DeferredAnalytics";
 import { CLIENTS } from "@/lib/clients";
 // Single source of truth — see the note on BRAND_SAME_AS in lib/structuredData.ts.
@@ -134,15 +135,6 @@ const ORGANIZATION_ZH = {
 export default function ChineseLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="zh-Hans" dir="ltr">
-      <head>
-        {/* Noto Sans SC for Chinese */}
-        <link rel="preconnect" href="https://fonts.googleapis.com" />
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
-        <link
-          href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;400;500;600;700;900&display=swap"
-          rel="stylesheet"
-        />
-      </head>
       <body>
       {/* LocalBusiness schema */}
       <script
@@ -165,13 +157,14 @@ export default function ChineseLayout({ children }: { children: React.ReactNode 
 
       <CustomCursor />
 
-      <div style={{ fontFamily: "'Noto Sans SC', sans-serif", minHeight: "100vh", display: "flex", flexDirection: "column" }}>
+      <div style={{ fontFamily: "'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans SC', sans-serif", minHeight: "100vh", display: "flex", flexDirection: "column" }}>
         <ZhNavbar />
         <main id="main-content" style={{ flex: 1, paddingTop: "80px" }}>{children}</main>
         <ZhFooter />
       </div>
 
       <WhatsAppButton />
+      <MobileActionBar locale="zh" />
 
       {GA_ID ? <DeferredAnalytics measurementId={GA_ID} /> : null}
       <ContactIntentTracker />

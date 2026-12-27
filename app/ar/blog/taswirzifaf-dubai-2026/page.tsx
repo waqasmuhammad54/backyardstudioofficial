@@ -67,10 +67,10 @@ export default function WeddingPhotographyArPage() {
         }}
       >
         {/* Breadcrumb */}
-        <nav style={{ fontSize: "0.8rem", color: "rgba(245,240,225,0.45)", marginBottom: "2rem" }}>
-          <a href="/ar" style={{ color: "rgba(245,240,225,0.45)", textDecoration: "none" }}>الرئيسية</a>
+        <nav style={{ fontSize: "0.8rem", color: "rgba(245,240,225,0.62)", marginBottom: "2rem" }}>
+          <a href="/ar" style={{ color: "rgba(245,240,225,0.62)", textDecoration: "none" }}>الرئيسية</a>
           {" / "}
-          <a href="/ar/blog" style={{ color: "rgba(245,240,225,0.45)", textDecoration: "none" }}>المدوّنة</a>
+          <a href="/ar/blog" style={{ color: "rgba(245,240,225,0.62)", textDecoration: "none" }}>المدوّنة</a>
           {" / "}
           <span>تصوير حفلات الزفاف في دبي 2026</span>
         </nav>
@@ -107,7 +107,7 @@ export default function WeddingPhotographyArPage() {
           <span style={{ color: "var(--gold)" }}>دليلك الكامل لاختيار المصور المثالي</span>
         </h1>
 
-        <div style={{ display: "flex", gap: "1.5rem", fontSize: "0.85rem", color: "rgba(245,240,225,0.5)", marginBottom: "3rem", flexWrap: "wrap" }}>
+        <div style={{ display: "flex", gap: "1.5rem", fontSize: "0.85rem", color: "rgba(245,240,225,0.68)", marginBottom: "3rem", flexWrap: "wrap" }}>
           <span>بقلم: فهد إقبال بت</span>
           <span>1 مايو 2026</span>
           <span>10 دقائق للقراءة</span>

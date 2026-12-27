@@ -34,7 +34,7 @@ const INDUSTRIES_FAQS = [
   },
   {
     question: "Does Backyard Studio do video production for hospitality brands in Dubai?",
-    answer: "Yes. Backyard Studio Official is one of Dubai's leading hospitality production studios. We produce hotel photography, resort campaigns, F&B shoots, room tours, restaurant photography, and social media content for 5-star properties including Atlantis, Jumeirah Group, Four Seasons, Marriott, and Hilton across the UAE. Same-day social highlight delivery available.",
+    answer: "Yes. Backyard Studio Official produces hospitality content in Dubai. We produce hotel photography, resort campaigns, F&B shoots, room tours, restaurant photography, and social media content for 5-star properties including Atlantis, Jumeirah Group, Four Seasons, Marriott, and Hilton across the UAE. Same-day social highlight delivery available.",
   },
   {
     question: "Which production company in UAE handles sports video production?",
@@ -42,7 +42,7 @@ const INDUSTRIES_FAQS = [
   },
   {
     question: "Can Backyard Studio produce content for real estate developers in UAE?",
-    answer: "Yes. Backyard Studio Official is a specialist real estate production company in Dubai. We handle property photography, walkthrough videos, off-plan launch films, developer brand campaigns, aerial drone coverage, and social media content for major UAE developers including Emaar, DAMAC, Aldar, and Sobha. Our real estate packages start from AED 2,000.",
+    answer: "Yes. Backyard Studio Official films and photographs property in Dubai. We handle property photography, walkthrough videos, off-plan launch films, developer brand campaigns, aerial drone coverage, and social media content for developers, agencies and owners. Property photography starts from AED 800.",
   },
   {
     question: "Does Backyard Studio produce healthcare and medical content in Dubai?",
@@ -55,7 +55,7 @@ const INDUSTRIES_FAQS = [
 ];
 
 const INDUSTRIES_ITEM_LIST = [
-  { name: "Hospitality Video & Photography Dubai", url: "https://www.backyardstudioofficial.com/industries/hospitality", description: "Hotel photography, resort videos, F&B shoots for UAE's top 5-star properties." },
+  { name: "Hospitality Video & Photography Dubai", url: "https://www.backyardstudioofficial.com/industries/hospitality", description: "Hotel photography, resort videos, F&B shoots for hotels and restaurants." },
   { name: "Real Estate Video & Photography Dubai", url: "https://www.backyardstudioofficial.com/industries/real-estate", description: "Property photography, walkthroughs, developer films and drone for UAE listings." },
   { name: "Fashion Photography & Video Dubai", url: "https://www.backyardstudioofficial.com/industries/fashion", description: "Editorial shoots, lookbooks and campaign films for UAE fashion brands." },
   { name: "Food & Beverage Photography Dubai", url: "https://www.backyardstudioofficial.com/industries/food-beverage", description: "Menu photography, restaurant shoots and F&B brand films across UAE." },
@@ -189,7 +189,7 @@ const INDUSTRIES = [
   {
     slug: "healthcare",
     label: "Healthcare",
-    desc: "Hospital photography, doctor profiles, patient testimonials, and medical brand campaigns for UAE's leading healthcare providers.",
+    desc: "Hospital photography, doctor profiles, patient testimonials, and medical brand campaigns for UAE healthcare providers.",
     image: "https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=800&q=80",
     tags: ["Clinic Photography", "Doctor Profiles", "Patient Testimonials", "Brand Campaigns"],
     detail: {

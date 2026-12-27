@@ -16,11 +16,11 @@ const SERVICE_IMAGES: Record<string, { hero: string; gallery: string[] }> = {
   "event-video-editing":{ hero:"/images/events/event-03.webp", gallery:["/images/events/event-01.webp","/images/events/event-05.webp"] },
   "dvcs":{ hero:"/images/creative/creative-04.webp", gallery:["/images/creative/creative-05.webp","/images/creative/creative-13.webp","/images/creative/creative-10.webp"] },
   "reels":{ hero:"/images/creative/creative-13.webp", gallery:["/images/creative/creative-24.webp","/images/creative/creative-04.webp","/images/creative/creative-10.webp"] },
-  "photo-shoots":{ hero:"/images/creative/creative-04.webp", gallery:["/images/wedding/wedding-01.webp","/images/products/product-03.webp","/images/creative/creative-13.webp"] },
+  "photo-shoots":{ hero:"/images/creative/creative-04.webp", gallery:["/images/wedding/wedding-06.webp","/images/products/product-03.webp","/images/creative/creative-13.webp"] },
   "social-media-content":{ hero:"/images/creative/creative-05.webp", gallery:["/images/creative/creative-01.webp","/images/creative/creative-04.webp","/images/creative/creative-13.webp"] },
   "testimonial-videos":{ hero:"/images/events/event-04.webp", gallery:["/images/events/event-01.webp","/images/events/event-02.webp"] },
   "ads-shooting":{ hero:"/images/events/event-02.webp", gallery:["/images/creative/creative-04.webp","/images/products/product-03.webp","/images/events/event-03.webp"] },
-  "aerial-drone":{ hero:"/images/wedding/wedding-01.webp", gallery:["/images/wedding/wedding-02.webp","/images/wedding/wedding-16.webp"] },
+  "aerial-drone":{ hero:"/images/wedding/wedding-06.webp", gallery:["/images/wedding/wedding-02.webp","/images/wedding/wedding-16.webp"] },
   "corporate-films":{ hero:"/images/events/event-05.webp", gallery:["/images/events/event-01.webp","/images/events/event-06.webp"] },
   "social-media-shoots":{ hero:"/images/creative/creative-05.webp", gallery:["/images/creative/creative-01.webp","/images/creative/creative-13.webp","/images/creative/creative-24.webp"] },
   "automotive":{ hero:"/images/events/event-02.webp", gallery:["/images/creative/creative-04.webp","/images/events/event-03.webp"] },
@@ -140,7 +140,7 @@ const SERVICE_AR: Record<string, { title: string; description: string; includes:
     faqs: [
       { q: "كم يستغرق إنتاج فيلم مؤسسي؟", a: "فيلم مؤسسي كامل يستغرق 2-3 أسابيع من المرحلة التحضيرية إلى التسليم النهائي." },
       { q: "ما مدة الفيلم المؤسسي المثالية؟", a: "2-5 دقائق للمواقع والعروض التقديمية، 60-90 ثانية للسوشيال ميديا والإعلانات." },
-      { q: "كم يكلّف الفيلم المؤسسي في دبي؟", a: "تبدأ أسعار الأفلام المؤسسية من 15,000 درهم للأفلام الرقمية وتصل إلى 100,000+ درهم للأفلام المؤسسية الفاخرة." },
+      { q: "كم يكلّف الفيلم المؤسسي في دبي؟", a: "تبدأ أسعار الأفلام المؤسسية من 5,000 درهم للفيلم في موقع واحد وتصل إلى 100,000+ درهم للأفلام المؤسسية الفاخرة." },
       { q: "هل تُضيفون الترجمات وترجمة الحوار؟", a: "نعم، نوفّر ترجمات عربية وإنجليزية وبلغات أخرى حسب الطلب مع ترجمة صوتية (دبلاج) عند الحاجة." },
     ],
   },
@@ -163,7 +163,7 @@ const SERVICE_AR: Record<string, { title: string; description: string; includes:
       { q: "ما أفضل مواقع تصوير السيارات في دبي؟", a: "نُوصي بخور دبي والمناطق الصناعية والمواقع الحضرية في وسط المدينة وطرق دبي العلوية الخلّابة." },
       { q: "هل تصوّرون سيارات فاخرة وسيارات السباق؟", a: "نعم، لدينا خبرة واسعة في تصوير السيارات الفاخرة (فيراري، لامبورغيني، رولز رويس) والسيارات التجارية." },
       { q: "هل التصوير الجوي مطلوب لتصوير السيارات؟", a: "التصوير الجوي اختياري لكنه يُضيف بُعداً رائعاً للتصوير — يبدأ من 2,000 درهم إضافياً." },
-      { q: "كم يكلّف تصوير سيارة في دبي؟", a: "تبدأ جلسات تصوير السيارات من 3,000 درهم لجلسة نصف يوم وتصل إلى 25,000+ درهم لإعلانات السيارات الكاملة." },
+      { q: "كم يكلّف تصوير سيارة في دبي؟", a: "يبدأ تصوير السيارات الفوتوغرافي من 1,500 درهم وتصل إلى 25,000+ درهم لإعلانات السيارات الكاملة." },
     ],
   },
   "real-estate": {
@@ -173,7 +173,7 @@ const SERVICE_AR: Record<string, { title: string; description: string; includes:
     faqs: [
       { q: "لماذا التصوير الاحترافي مهم لبيع العقارات؟", a: "العقارات التي تُصوَّر احترافياً تُباع بـ 32% أسرع وتحصل على 60% أكثر مشاهدة على منصات البيع." },
       { q: "هل تُصوّرون مشاريع التطوير قيد الإنشاء؟", a: "نعم، نُصوّر مراحل الإنشاء بالكامل ونُنتج فيديوهات تطوير المشروع من البداية للنهاية." },
-      { q: "ما التكلفة لتصوير عقار في دبي؟", a: "تصوير العقارات يبدأ من 2,000 درهم للشقق الصغيرة، ومن 5,000 درهم للفلل، ومن 10,000 درهم للمشاريع الكبيرة." },
+      { q: "ما التكلفة لتصوير عقار في دبي؟", a: "يبدأ تصوير العقارات من 800 درهم للعقار، ويُحدد السعر النهائي حسب المساحة وعدد الصور وإضافة الفيديو." },
       { q: "هل تُوفّرون صور التصوير الليلي للعقارات؟", a: "نعم، التصوير الليلي والغروب يُضيف قيمة استثنائية ويُدرج ضمن باقاتنا الكاملة." },
     ],
   },
@@ -226,7 +226,7 @@ const SERVICE_AR: Record<string, { title: string; description: string; includes:
     description: "تصوير أكل احترافي وجذاب يُبرز جمالية الطعام وإبداع الشيف لمطاعم دبي ومتاجر الغذاء وتطبيقات التوصيل — صور تُشهّي وتزيد المبيعات.\n\nخبرة واسعة مع أشهر مطاعم دبي وقوائم الطعام والحملات التسويقية للمأكولات.",
     includes: ["تصوير احترافي لقوائم الطعام","إضاءة وديكور متخصص للطعام","تعديل وتلوين بأسلوب مجلات الطعام","صور أفقية وعمودية وهوائية","تسليم خلال 24 ساعة","حقوق استخدام كاملة"],
     faqs: [
-      { q: "ما تكلفة تصوير الطعام في دبي؟", a: "يبدأ تصوير الطعام من 2,500 درهم لجلسة نصف يوم تشمل 20-40 طبقاً." },
+      { q: "ما تكلفة تصوير الطعام في دبي؟", a: "يبدأ تصوير الطعام من 1,500 درهم للجلسة، ويُحدد السعر النهائي حسب عدد الأطباق وإضافة الفيديو." },
       { q: "هل تصوّرون داخل المطعم أم في استوديو؟", a: "نصوّر في كلا المكانين — داخل المطعم للأجواء الحقيقية، أو في استوديو للتحكم الكامل بالإضاءة." },
       { q: "كم طبقاً يمكن تصويره في اليوم؟", a: "في جلسة نصف يوم: 15-25 طبقاً. يوم كامل: 30-60 طبقاً حسب التعقيد." },
       { q: "هل تُقدّمون خدمة تنسيق الطعام للتصوير؟", a: "نعم، نتعاون مع خبراء تنسيق الطعام لتقديم الأطباق بأجمل صورة ممكنة." },
@@ -239,7 +239,7 @@ const SERVICE_AR: Record<string, { title: string; description: string; includes:
     faqs: [
       { q: "كم منتجاً يمكن تصويره في اليوم؟", a: "في جلسة نصف يوم: 15-30 منتجاً. يوم كامل: 40-80 منتجاً حسب التعقيد." },
       { q: "هل تُوفّرون صور Amazon وNoon الجاهزة؟", a: "نعم، نُسلّم صوراً تُطابق متطلبات Amazon.ae وNoon والمتاجر الإلكترونية الإماراتية الكبرى." },
-      { q: "ما تكلفة تصوير المنتجات في دبي؟", a: "تبدأ من 1,800 درهم لجلسة تصوير 10-15 منتجاً على خلفية بيضاء." },
+      { q: "ما تكلفة تصوير المنتجات في دبي؟", a: "تبدأ من 150 درهماً للصورة الواحدة." },
       { q: "هل يمكن تضمين موديل في صور المنتج؟", a: "نعم، نُوفّر موديلات محترفين وملابس لصور المنتجات بنمط الحياة." },
     ],
   },
@@ -250,7 +250,7 @@ const SERVICE_AR: Record<string, { title: string; description: string; includes:
     faqs: [
       { q: "هل تُوفّرون موديلات لجلسات الأزياء؟", a: "نعم، نتعاون مع وكالات نمذجة رائدة في دبي لتوفير موديلات من جميع الجنسيات." },
       { q: "ما الفرق بين تصوير الأزياء الاستوديو والخارجي؟", a: "التصوير الاستوديو يُوفّر تحكماً كاملاً بالإضاءة والخلفية، بينما التصوير الخارجي يُضيف أجواء طبيعية وديناميكية." },
-      { q: "ما تكلفة جلسة تصوير الأزياء بدبي؟", a: "تبدأ من 5,000 درهم لجلسة نصف يوم مع موديل واحد وتصل إلى 20,000+ درهم لحملات أزياء كاملة." },
+      { q: "ما تكلفة جلسة تصوير الأزياء بدبي؟", a: "تبدأ من 1,950 درهماً للجلسة وتصل إلى 20,000+ درهم لحملات أزياء كاملة." },
       { q: "هل تصوّرون مجموعات العباءة والأزياء الخليجية؟", a: "نعم، لدينا خبرة واسعة في تصوير العبايات والجلاليب والأزياء الخليجية المحتشمة." },
     ],
   },
@@ -281,7 +281,7 @@ const SERVICE_AR: Record<string, { title: string; description: string; includes:
     description: "إعلانات سيارات تجارية بأعلى مستوى إنتاجي في الإمارات — تصوير سينمائي يُبرز قوة التصميم والأداء لوكالات السيارات العالمية وحملات إطلاق الموديلات الجديدة.\n\nخبرة في إنتاج إعلانات سيارات فاخرة ورياضية وعائلية وتجارية مع طاقم إنتاج متكامل.",
  includes: ["مخرج متخصص في إعلانات السيارات","تصوير على طرق دبي ومواقع مميزة","طائرة مسيّرة لقطات جوية","مونتاج ومؤثرات بصرية احترافية","موسيقى أصيلة أو مُرخَّصة","نسخ متعددة للتلفزيون والرقمي"],
     faqs: [
-      { q: "ما تكلفة إعلان سيارة في دبي؟", a: "تبدأ إعلانات السيارات من 25,000 درهم للإعلانات الرقمية وتصل إلى 150,000+ درهم للإنتاجات التلفزيونية الكاملة." },
+      { q: "ما تكلفة إعلان سيارة في دبي؟", a: "تبدأ إعلانات السيارات من 8,000 درهم لفيلم وكالة السيارات وتصل إلى 150,000+ درهم للإنتاجات التلفزيونية الكاملة." },
       { q: "هل يمكن التصوير على طرق دبي الرئيسية؟", a: "نتعامل مع الجهات المختصة لاستخراج تصاريح التصوير على الطرق والمناطق العامة في دبي." },
       { q: "هل تُوفّرون سائقي سيارات احترافيين للتصوير؟", a: "نعم، نتعاون مع سائقين مُدرَّبين على التصوير يُؤدّون مناورات محددة بأمان للحصول على أفضل اللقطات." },
       { q: "كم يستغرق إنتاج إعلان السيارة الكامل؟", a: "إعلانات السيارات الكاملة تستغرق 3-5 أسابيع من الإحاطة إلى التسليم." },
@@ -441,7 +441,7 @@ export default function ArServicePage({ params }: { params: { slug: string } }) 
         <img src={imgs.hero} alt={service.title} style={{ width: "100%", height: "100%", objectFit: "cover", display: "block" }} />
         <div style={{ position: "absolute", inset: 0, background: "linear-gradient(to bottom, rgba(5,5,5,0.25) 0%, rgba(5,5,5,0.8) 100%)" }} />
         <div style={{ position: "absolute", bottom: 0, insetInline: 0, padding: "3rem 2rem", maxWidth: "1200px", margin: "0 auto" }}>
-          <a href="/ar/services" style={{ display: "inline-flex", alignItems: "center", gap: "0.5rem", color: "rgba(245,240,225,0.55)", fontSize: "0.8rem", textDecoration: "none", marginBottom: "1rem", fontFamily: "Cairo, sans-serif" }}>← جميع الخدمات</a>
+          <a href="/ar/services" style={{ display: "inline-flex", alignItems: "center", gap: "0.5rem", color: "rgba(245,240,225,0.68)", fontSize: "0.8rem", textDecoration: "none", marginBottom: "1rem", fontFamily: "Cairo, sans-serif" }}>← جميع الخدمات</a>
           <p style={{ fontFamily: "Cairo, sans-serif", color: "rgba(212,175,55,0.8)", fontSize: "0.75rem", letterSpacing: "0.15em", marginBottom: "0.75rem" }}>باكيارد ستوديو أوفيشيال</p>
           <h1 style={{ fontFamily: "Cairo, sans-serif", fontSize: "clamp(2rem, 7vw, 5rem)", fontWeight: 900, color: "var(--cream)", lineHeight: 1.1 }}>{service.title}</h1>
         </div>
@@ -502,7 +502,7 @@ export default function ArServicePage({ params }: { params: { slug: string } }) 
                   {service.faqs.map((faq, i) => (
                     <div key={i} style={{ padding: "1.25rem 1.5rem", background: "#111", border: "1px solid rgba(255,255,255,0.07)", borderRadius: "2px" }}>
                       <p style={{ fontFamily: "Cairo, sans-serif", color: "var(--cream)", fontWeight: 700, fontSize: "0.88rem", marginBottom: "0.5rem" }}>{faq.q}</p>
-                      <p style={{ fontFamily: "Cairo, sans-serif", color: "rgba(245,240,225,0.55)", fontSize: "0.83rem", lineHeight: 1.8, margin: 0 }}>{faq.a}</p>
+                      <p style={{ fontFamily: "Cairo, sans-serif", color: "rgba(245,240,225,0.68)", fontSize: "0.83rem", lineHeight: 1.8, margin: 0 }}>{faq.a}</p>
                     </div>
                   ))}
                 </div>
@@ -514,7 +514,7 @@ export default function ArServicePage({ params }: { params: { slug: string } }) 
           <div style={{ position: "sticky", top: "80px", display: "flex", flexDirection: "column", gap: "1.25rem" }}>
             <div style={{ padding: "2rem", border: "1px solid var(--gold)", background: "#111", borderRadius: "4px" }}>
               <h3 style={{ fontFamily: "Cairo, sans-serif", fontSize: "1.5rem", fontWeight: 900, color: "var(--cream)", marginBottom: "0.5rem" }}>احصل على عرض سعر</h3>
-              <p style={{ fontFamily: "Cairo, sans-serif", color: "rgba(245,240,225,0.5)", fontSize: "0.82rem", lineHeight: 1.7, marginBottom: "1.5rem" }}>أخبرنا بمشروعك. نردّ خلال ساعتين.</p>
+              <p style={{ fontFamily: "Cairo, sans-serif", color: "rgba(245,240,225,0.68)", fontSize: "0.82rem", lineHeight: 1.7, marginBottom: "1.5rem" }}>أخبرنا بمشروعك. نردّ خلال ساعتين.</p>
               <a href="/ar/contact" style={{ display: "block", textAlign: "center", background: "var(--gold)", color: "#000", padding: "0.85rem 1rem", fontFamily: "Cairo, sans-serif", fontWeight: 700, borderRadius: "2px", textDecoration: "none", marginBottom: "0.75rem" }}>طلب عرض سعر</a>
               <a href="https://wa.me/971585882685" target="_blank" rel="noreferrer" style={{ display: "block", textAlign: "center", border: "1px solid rgba(212,175,55,0.4)", color: "var(--gold)", padding: "0.85rem 1rem", fontFamily: "Cairo, sans-serif", fontWeight: 600, borderRadius: "2px", textDecoration: "none" }}>واتساب</a>
             </div>
@@ -522,7 +522,7 @@ export default function ArServicePage({ params }: { params: { slug: string } }) 
               <p style={{ fontFamily: "Cairo, sans-serif", color: "rgba(212,175,55,0.6)", fontSize: "0.65rem", letterSpacing: "0.15em", marginBottom: "0.75rem" }}>متاحون في</p>
               <div style={{ display: "flex", flexWrap: "wrap", gap: "0.5rem" }}>
                 {["دبي", "أبوظبي", "الشارقة", "عجمان", "رأس الخيمة", "الفجيرة", "أم القيوين"].map((c) => (
-                  <span key={c} style={{ fontFamily: "Cairo, sans-serif", fontSize: "0.72rem", color: "rgba(245,240,225,0.55)", padding: "0.25rem 0.65rem", border: "1px solid rgba(255,255,255,0.1)", borderRadius: "2px" }}>{c}</span>
+                  <span key={c} style={{ fontFamily: "Cairo, sans-serif", fontSize: "0.72rem", color: "rgba(245,240,225,0.68)", padding: "0.25rem 0.65rem", border: "1px solid rgba(255,255,255,0.1)", borderRadius: "2px" }}>{c}</span>
                 ))}
               </div>
             </div>

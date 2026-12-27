@@ -126,7 +126,7 @@ export default function FlyingDressPhotoshootPage() {
         <Image src="/images/wedding/wedding-14.webp" alt="Flying dress photoshoot in the Dubai desert at sunset — Backyard Studio Official" fill className="object-cover img-cinematic" sizes="100vw" priority />
         <div className="absolute inset-0" style={{ background: "linear-gradient(to bottom, rgba(5,5,5,0.3) 0%, rgba(5,5,5,0.75) 100%)" }} />
         <div className="relative container-xl h-full flex flex-col justify-end pb-12">
-          <Link href="/services" className="inline-flex items-center gap-2 text-silver/60 hover:text-gold transition-colors text-xs mb-4">
+          <Link href="/services" className="inline-flex items-center gap-2 text-silver/75 hover:text-gold transition-colors text-xs mb-4">
             <ArrowLeft size={14} /> All Services
           </Link>
           <p className="eyebrow mb-3">Dress Included · From AED 1,499 · Desert, Beach &amp; Skyline</p>
@@ -154,7 +154,7 @@ export default function FlyingDressPhotoshootPage() {
             {/* Packages */}
             <div className="mt-12">
               <h2 className="font-display text-4xl text-cream mb-3">FLYING DRESS PACKAGES &amp; PRICES</h2>
-              <p className="text-silver/60 text-sm mb-8 speakable">
+              <p className="text-silver/75 text-sm mb-8 speakable">
                 Flying dress photoshoot packages in Dubai from AED 1,499 to AED 3,999 — dress rental included in every package, no hidden fees.
               </p>
               <div className="grid md:grid-cols-3 gap-4">
@@ -185,7 +185,7 @@ export default function FlyingDressPhotoshootPage() {
             {/* Locations */}
             <div className="mt-12" id="locations">
               <h2 className="font-display text-4xl text-cream mb-3">WHERE DO YOU SHOOT FLYING DRESS SESSIONS?</h2>
-              <p className="text-silver/60 text-sm mb-8 speakable">
+              <p className="text-silver/75 text-sm mb-8 speakable">
                 The best flying dress locations in Dubai are the desert dunes at golden hour, Kite Beach and JBR, the Palm Jumeirah boardwalk, and Downtown rooftops facing the Burj Khalifa.
               </p>
               <div className="grid sm:grid-cols-2 gap-4">
@@ -195,7 +195,7 @@ export default function FlyingDressPhotoshootPage() {
                       <MapPin size={16} className="shrink-0 mt-0.5" style={{ color: "var(--gold)" }} />
                       <div>
                         <p className="text-cream font-semibold text-sm mb-1">{loc.name}</p>
-                        <p className="text-silver/60 text-xs leading-relaxed">{loc.desc}</p>
+                        <p className="text-silver/75 text-xs leading-relaxed">{loc.desc}</p>
                       </div>
                     </div>
                   </div>
@@ -210,7 +210,7 @@ export default function FlyingDressPhotoshootPage() {
                 {FAQS.map((faq) => (
                   <div key={faq.q} className="p-6 border" style={{ borderColor: "var(--border)", background: "var(--black-2)" }}>
                     <p className="text-cream font-semibold text-sm mb-2">{faq.q}</p>
-                    <p className="text-silver/60 text-sm leading-relaxed">{faq.a}</p>
+                    <p className="text-silver/75 text-sm leading-relaxed">{faq.a}</p>
                   </div>
                 ))}
               </div>
@@ -221,7 +221,7 @@ export default function FlyingDressPhotoshootPage() {
           <div className="space-y-5 lg:pt-2">
             <div className="p-8 border" style={{ borderColor: "var(--gold)", background: "var(--black-2)" }}>
               <h3 className="font-display text-3xl text-cream mb-2">BOOK YOUR SESSION</h3>
-              <p className="text-silver/60 text-sm mb-6 leading-relaxed">Tell us your dates and dress colour — we reply within 2 hours with golden-hour slots.</p>
+              <p className="text-silver/75 text-sm mb-6 leading-relaxed">Tell us your dates and dress colour — we reply within 2 hours with golden-hour slots.</p>
               <Link href="/contact" className="btn-gold w-full justify-center flex items-center gap-2 mb-3">
                 Request a Quote <ArrowUpRight size={14} />
               </Link>

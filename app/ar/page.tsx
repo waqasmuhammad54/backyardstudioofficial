@@ -1,9 +1,11 @@
 import type { Metadata } from "next";
+import Image from "next/image";
+import { LocalizedRateCard, LocalizedReviews, LocalizedWork } from "@/components/home/LocalizedBlocks";
 
 export const metadata: Metadata = {
   title: { absolute: "شركة إنتاج فيديو وتصوير احترافي في دبي | باكيارد ستوديو" },
   description:
- "باكيارد ستوديو — شركة الإنتاج الرائدة في دبي. تصوير فيديو، أعراس، محتوى رقمي وطائرات مسيّرة ب الترخيص اللازم. أكثر من 2,400 مشروع. احصل على عرض سعر مجاني.",
+ "باكيارد ستوديو — شركة إنتاج فيديو في دبي. تصوير فيديو، أعراس، محتوى رقمي وطائرات مسيّرة ب الترخيص اللازم. أكثر من 2,400 مشروع. احصل على عرض سعر مجاني.",
   keywords: [
     "شركة انتاج فيديو في دبي",
     "أفضل شركة تصوير في دبي",
@@ -30,7 +32,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     title: "أفضل شركة إنتاج فيديو في دبي | باكيارد ستوديو أوفيشيال",
- description: "شركة الإنتاج الإبداعي الرائدة في دبي والإمارات. أكثر من 2,400 مشروع. الترخيص اللازمللطائرات المسيّرة. عرض سعر مجاني خلال ساعتين.",
+ description: "شركة إنتاج إبداعي في دبي والإمارات. أكثر من 2,400 مشروع. الترخيص اللازمللطائرات المسيّرة. عرض سعر مجاني خلال ساعتين.",
     url: "https://www.backyardstudioofficial.com/ar",
     siteName: "باكيارد ستوديو أوفيشيال",
     locale: "ar_AE",
@@ -77,27 +79,6 @@ const UAE_CITIES_AR = [
   { city: "رأس الخيمة", en: "Ras Al Khaimah", icon: "⛰️", note: "متاح في 48 ساعة" },
   { city: "الفجيرة", en: "Fujairah", icon: "🌊", note: "متاح في 48 ساعة" },
   { city: "أم القيوين", en: "Umm Al Quwain", icon: "⚓", note: "متاح في 48 ساعة" },
-];
-
-const TESTIMONIALS_AR = [
-  {
-    name: "فهد المنصور",
-    role: "مدير التسويق، شركة خليج التقنية",
-    text: "أنتج باكيارد ستوديو فيلمنا المؤسسي باحترافية عالية التزموا فيها بالمواعيد وتجاوزوا كل توقعاتنا. الجودة السينمائية للفيديو رفعت حضورنا الرقمي بشكل ملحوظ. ننصح بهم بشدة لكل شركة في الإمارات.",
-    stars: 5,
-  },
-  {
-    name: "مريم وخالد العبيدي",
-    role: "عروسان — حفل زفاف في دبي",
-    text: "صوّروا حفل زفافنا بأسلوب سينمائي رائع لم نتوقعه. كل لحظة وُثِّقت بعناية وحُبٍّ واضح للمهنة. استلمنا الهايلايت بعد 48 ساعة فقط! تجربة لن ننساها.",
-    stars: 5,
-  },
-  {
-    name: "نور الدين بن علي",
-    role: "مؤسس علامة فيروز للأزياء",
-    text: "تعاملنا معهم لإنتاج محتوى إنستغرام لمجموعتنا الجديدة. النتيجة كانت أفضل بكثير مما كنا نأمل — صور ومقاطع رقمية حققت ضعف التفاعل المعتاد. فريق محترف ومبدع.",
-    stars: 5,
-  },
 ];
 
 const BLOG_POSTS_AR = [
@@ -173,7 +154,8 @@ export default function ArabicHomePage() {
 
       {/* HERO */}
       <section style={{ minHeight: "90vh", display: "flex", alignItems: "center", justifyContent: "center", textAlign: "center", background: "linear-gradient(135deg, #0a0a0a 0%, #1a1a1a 50%, #0a0a0a 100%)", padding: "4rem 2rem", position: "relative", overflow: "hidden" }}>
-        <div style={{ position: "absolute", inset: 0, background: "radial-gradient(ellipse at center, rgba(212,175,55,0.08) 0%, transparent 70%)" }} />
+        <Image src="/images/work/echoes-b-roll.webp" alt="لقطة من أعمالنا: رجل عند النهر وقت الغروب" fill priority sizes="100vw" quality={70} style={{ objectFit: "cover" }} />
+        <div style={{ position: "absolute", inset: 0, background: "linear-gradient(to top, #0a0a0a 0%, rgba(5,5,5,0.62) 60%, rgba(5,5,5,0.5) 100%)" }} />
         <div style={{ position: "relative", maxWidth: "900px" }}>
           <div style={{ display: "inline-block", background: "rgba(212,175,55,0.1)", border: "1px solid rgba(212,175,55,0.3)", borderRadius: "2px", padding: "0.35rem 1rem", marginBottom: "1.5rem" }}>
             <span style={{ color: "var(--gold)", fontSize: "0.8rem", letterSpacing: "0.1em", fontWeight: 500 }}>دبي، الإمارات العربية المتحدة — منذ 2019</span>
@@ -209,29 +191,8 @@ export default function ArabicHomePage() {
         </div>
       </section>
 
-      {/* SHOWREEL */}
-      <section style={{ padding: "4rem 2rem", background: "#0a0a0a" }}>
-        <div style={{ maxWidth: "1100px", margin: "0 auto" }}>
-          <div style={{ textAlign: "center", marginBottom: "2rem" }}>
-            <div style={{ fontFamily: "Cairo, sans-serif", color: "rgba(212,175,55,0.7)", fontSize: "0.85rem", letterSpacing: "0.1em", marginBottom: "0.75rem" }}>أعمالنا المرئية</div>
-            <h2 style={{ fontFamily: "Cairo, sans-serif", fontSize: "clamp(1.5rem,4vw,2rem)", fontWeight: 900, color: "var(--cream)" }}>شاهد أعمالنا</h2>
-          </div>
-          <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(300px, 1fr))", gap: "1.25rem" }}>
-            {[
-              { id: "1194038771", label: "تصوير الأزواج" },
-              { id: "1194038751", label: "تصوير حفلات الزفاف" },
-              { id: "1194038719", label: "تصوير الأزياء والموضة" },
-            ].map((v) => (
-              <div key={v.id} style={{ borderRadius: "4px", overflow: "hidden", background: "#111", border: "1px solid rgba(212,175,55,0.12)" }}>
-                <div style={{ position: "relative", paddingBottom: "56.25%", height: 0 }}>
-                  <iframe src={"https://player.vimeo.com/video/" + v.id + "?badge=0&autopause=0&player_id=0&app_id=58479&dnt=1"} style={{ position: "absolute", top: 0, left: 0, width: "100%", height: "100%", border: 0 }} allow="autoplay; fullscreen; picture-in-picture" title={v.label} loading="lazy" />
-                </div>
-                <p style={{ fontFamily: "Cairo, sans-serif", color: "rgba(245,240,225,0.65)", fontSize: "0.85rem", padding: "0.75rem 1rem", margin: 0, textAlign: "center" }}>{v.label}</p>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
+      <LocalizedRateCard locale="ar" />
+      <LocalizedWork locale="ar" />
 
       {/* SERVICES */}
       <section style={{ padding: "5rem 2rem", background: "#0a0a0a" }}>
@@ -255,78 +216,18 @@ export default function ArabicHomePage() {
         </div>
       </section>
 
-      {/* PORTFOLIO PREVIEW */}
-      <section style={{ padding: "4rem 2rem", background: "#111" }}>
-        <div style={{ maxWidth: "1100px", margin: "0 auto" }}>
-          <div style={{ textAlign: "center", marginBottom: "2rem" }}>
-            <div style={{ fontFamily: "Cairo, sans-serif", color: "rgba(212,175,55,0.7)", fontSize: "0.85rem", letterSpacing: "0.1em", marginBottom: "0.75rem" }}>من أعمالنا</div>
-            <h2 style={{ fontFamily: "Cairo, sans-serif", fontSize: "clamp(1.5rem,4vw,2rem)", fontWeight: 900, color: "var(--cream)" }}>معرض الأعمال</h2>
-          </div>
-          <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fill, minmax(280px, 1fr))", gap: "0.75rem", marginBottom: "1.5rem" }}>
-            {[
-              { src: "/images/events/event-01.webp", alt: "تصوير الفعاليات في دبي" },
-              { src: "/images/creative/creative-04.webp", alt: "تصوير الأزياء في دبي" },
-              { src: "/images/products/product-03.webp", alt: "تصوير المنتجات في دبي" },
-              { src: "/images/wedding/wedding-01.webp", alt: "تصوير حفل زفاف في دبي" },
-              { src: "/images/events/event-04.webp", alt: "تصوير المؤتمرات في دبي" },
-              { src: "/images/creative/creative-13.webp", alt: "إنتاج المحتوى الإبداعي في دبي" },
-            ].map((img) => (
-              <a key={img.src} href="/ar/portfolio" style={{ display: "block", aspectRatio: "4/3", overflow: "hidden", borderRadius: "4px", background: "#0a0a0a" }}>
-                <img src={img.src} alt={img.alt} style={{ width: "100%", height: "100%", objectFit: "cover", display: "block" }} loading="lazy" />
-              </a>
-            ))}
-          </div>
-          <div style={{ textAlign: "center" }}>
-            <a href="/ar/portfolio" style={{ display: "inline-block", border: "1px solid var(--gold)", color: "var(--gold)", padding: "0.8rem 2rem", fontFamily: "Cairo, sans-serif", fontWeight: 700, borderRadius: "2px", textDecoration: "none" }}>عرض كل الأعمال ←</a>
-          </div>
-        </div>
-      </section>
-
-      {/* GALLERY STRIP */}
-      <section style={{ background: "#0a0a0a" }}>
-        <div style={{ display: "grid", gridTemplateColumns: "repeat(8, 1fr)", gap: "3px" }}>
-          {[
-            { src: "/images/events/event-01.webp", alt: "فعاليات دبي" },
-            { src: "/images/creative/creative-04.webp", alt: "أزياء وإبداع" },
-            { src: "/images/wedding/wedding-01.webp", alt: "أعراس دبي" },
-            { src: "/images/products/product-03.webp", alt: "تصوير المنتجات" },
-            { src: "/images/events/event-03.webp", alt: "فعاليات مؤسسية" },
-            { src: "/images/creative/creative-13.webp", alt: "إنتاج إبداعي" },
-            { src: "/images/wedding/wedding-16.webp", alt: "تصوير الزفاف" },
-            { src: "/images/creative/creative-05.webp", alt: "تصوير الأزياء" },
-          ].map((img) => (
-            <div key={img.src} style={{ aspectRatio: "1", overflow: "hidden" }}>
-              <img src={img.src} alt={img.alt} style={{ width: "100%", height: "100%", objectFit: "cover", display: "block" }} loading="lazy" />
-            </div>
-          ))}
-        </div>
-      </section>
-
       {/* ABOUT */}
       <section style={{ padding: "5rem 2rem", background: "#111" }}>
-        <div style={{ maxWidth: "900px", margin: "0 auto", display: "grid", gridTemplateColumns: "1fr 1fr", gap: "4rem", alignItems: "center" }}>
+        <div style={{ maxWidth: "900px", margin: "0 auto", display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(min(100%, 320px), 1fr))", gap: "3rem", alignItems: "center" }}>
           <div>
             <h2 style={{ fontFamily: "Cairo, sans-serif", fontSize: "clamp(1.5rem, 3.5vw, 2.25rem)", fontWeight: 700, color: "var(--cream)", marginBottom: "1.25rem" }}>من نحن</h2>
             <p style={{ fontFamily: "Cairo, sans-serif", color: "rgba(245,240,225,0.7)", lineHeight: 1.8, marginBottom: "1rem", fontSize: "0.95rem" }}>
-              تأسّس باكيارد ستوديو عام 2019 على يد <strong style={{ color: "var(--cream)" }}>فهد إقبال بط</strong>، المخرج السينمائي ومصور الأزياء الذي درس الفيلم والتلفزيون في الكلية الوطنية للفنون في لاهور. اليوم، نحن من أبرز شركات الإنتاج الإبداعي في دبي.
+              تأسّس باكيارد ستوديو عام 2019 على يد <strong style={{ color: "var(--cream)" }}>فهد إقبال بط</strong>، المخرج السينمائي ومصور الأزياء الذي درس الفيلم والتلفزيون في الكلية الوطنية للفنون في لاهور. يعمل الفريق من دبي منذ عام 2023.
             </p>
             <p style={{ fontFamily: "Cairo, sans-serif", color: "rgba(245,240,225,0.7)", lineHeight: 1.8, marginBottom: "1.5rem", fontSize: "0.95rem" }}>
               يترأس التوجه الإبداعي وما بعد الإنتاج <strong style={{ color: "var(--cream)" }}>سيد مظهر زيدي</strong>، المخرج السينمائي والمصور الوثائقي بخبرة تتجاوز 20 عاماً. يتوفر التصوير الجوي ضمن باقات الإنتاج المرخّصة ونعمل في جميع إمارات الدولة السبع.
             </p>
             <a href="/ar/about" style={{ color: "var(--gold)", textDecoration: "none", fontFamily: "Cairo, sans-serif", fontWeight: 600 }}>اقرأ قصتنا ←</a>
-          </div>
-          <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: "1rem" }}>
-            {[
-              { label: "تصوير الأعراس", val: "500+" },
-              { label: "أفلام مؤسسية", val: "300+" },
-              { label: "فعاليات كبرى", val: "400+" },
-              { label: "إعلانات تجارية", val: "200+" },
-            ].map((item) => (
-              <div key={item.label} style={{ background: "rgba(212,175,55,0.05)", border: "1px solid rgba(212,175,55,0.15)", borderRadius: "4px", padding: "1.25rem", textAlign: "center" }}>
-                <div style={{ fontFamily: "Cairo, sans-serif", fontSize: "1.75rem", fontWeight: 900, color: "var(--gold)" }}>{item.val}</div>
-                <div style={{ fontFamily: "Cairo, sans-serif", color: "rgba(245,240,225,0.6)", fontSize: "0.8rem", marginTop: "0.25rem" }}>{item.label}</div>
-              </div>
-            ))}
           </div>
         </div>
       </section>
@@ -356,14 +257,14 @@ export default function ArabicHomePage() {
           <div style={{ textAlign: "center", marginBottom: "3rem" }}>
             <p style={{ fontFamily: "Cairo, sans-serif", color: "rgba(212,175,55,0.7)", fontSize: "0.85rem", letterSpacing: "0.1em", marginBottom: "0.75rem" }}>✦ تغطيتنا الجغرافية</p>
             <h2 style={{ fontFamily: "Cairo, sans-serif", fontSize: "clamp(1.75rem, 4vw, 2.5rem)", fontWeight: 700, color: "var(--cream)" }}>نعمل في جميع إمارات الدولة</h2>
-            <p style={{ fontFamily: "Cairo, sans-serif", color: "rgba(245,240,225,0.55)", marginTop: "0.75rem" }}>فريقنا المتنقل جاهز للانتشار في 48 ساعة في أي إمارة</p>
+            <p style={{ fontFamily: "Cairo, sans-serif", color: "rgba(245,240,225,0.68)", marginTop: "0.75rem" }}>فريقنا المتنقل جاهز للانتشار في 48 ساعة في أي إمارة</p>
           </div>
           <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(200px, 1fr))", gap: "1rem" }}>
             {UAE_CITIES_AR.map((c) => (
               <div key={c.city} style={{ background: "rgba(255,255,255,0.03)", border: "1px solid rgba(212,175,55,0.12)", borderRadius: "4px", padding: "1.5rem", textAlign: "center" }}>
                 <div style={{ fontSize: "2rem", marginBottom: "0.5rem" }}>{c.icon}</div>
                 <div style={{ fontFamily: "Cairo, sans-serif", color: "var(--cream)", fontWeight: 700, fontSize: "1.05rem" }}>{c.city}</div>
-                <div style={{ fontFamily: "Cairo, sans-serif", color: "rgba(245,240,225,0.4)", fontSize: "0.75rem", marginTop: "0.25rem" }}>{c.en}</div>
+                <div style={{ fontFamily: "Cairo, sans-serif", color: "rgba(245,240,225,0.62)", fontSize: "0.75rem", marginTop: "0.25rem" }}>{c.en}</div>
                 <div style={{ fontFamily: "Cairo, sans-serif", color: "var(--gold)", fontSize: "0.72rem", marginTop: "0.5rem", background: "rgba(212,175,55,0.08)", padding: "0.2rem 0.6rem", borderRadius: "2px", display: "inline-block" }}>{c.note}</div>
               </div>
             ))}
@@ -371,31 +272,7 @@ export default function ArabicHomePage() {
         </div>
       </section>
 
-      {/* TESTIMONIALS */}
-      <section style={{ padding: "5rem 2rem", background: "#0a0a0a" }}>
-        <div style={{ maxWidth: "1100px", margin: "0 auto" }}>
-          <div style={{ textAlign: "center", marginBottom: "3rem" }}>
-            <p style={{ fontFamily: "Cairo, sans-serif", color: "rgba(212,175,55,0.7)", fontSize: "0.85rem", letterSpacing: "0.1em", marginBottom: "0.75rem" }}>✦ آراء عملائنا</p>
-            <h2 style={{ fontFamily: "Cairo, sans-serif", fontSize: "clamp(1.75rem, 4vw, 2.5rem)", fontWeight: 700, color: "var(--cream)" }}>ماذا يقول عملاؤنا</h2>
-          </div>
-          <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(280px, 1fr))", gap: "1.5rem" }}>
-            {TESTIMONIALS_AR.map((t) => (
-              <div key={t.name} style={{ background: "rgba(255,255,255,0.03)", border: "1px solid rgba(212,175,55,0.12)", borderRadius: "4px", padding: "2rem" }}>
-                <div style={{ marginBottom: "1rem" }}>
-                  {"★".repeat(t.stars).split("").map((s, i) => (
-                    <span key={i} style={{ color: "var(--gold)", fontSize: "1rem" }}>{s}</span>
-                  ))}
-                </div>
-                <p style={{ fontFamily: "Cairo, sans-serif", color: "rgba(245,240,225,0.8)", fontSize: "0.93rem", lineHeight: 1.75, marginBottom: "1.25rem", fontStyle: "italic" }}>&ldquo;{t.text}&rdquo;</p>
-                <div>
-                  <div style={{ fontFamily: "Cairo, sans-serif", color: "var(--cream)", fontWeight: 700, fontSize: "0.9rem" }}>{t.name}</div>
-                  <div style={{ fontFamily: "Cairo, sans-serif", color: "rgba(245,240,225,0.45)", fontSize: "0.8rem", marginTop: "0.2rem" }}>{t.role}</div>
-                </div>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
+      <LocalizedReviews locale="ar" />
 
       {/* BLOG PREVIEW */}
       <section style={{ padding: "5rem 2rem", background: "#111" }}>
@@ -409,7 +286,7 @@ export default function ArabicHomePage() {
               <a key={post.slug} href={"/ar/blog/" + post.slug} style={{ textDecoration: "none", display: "block", background: "rgba(255,255,255,0.03)", border: "1px solid rgba(212,175,55,0.12)", borderRadius: "4px", padding: "1.75rem" }}>
                 <div style={{ fontFamily: "Cairo, sans-serif", color: "var(--gold)", fontSize: "0.75rem", fontWeight: 600, marginBottom: "0.75rem", background: "rgba(212,175,55,0.08)", padding: "0.2rem 0.6rem", borderRadius: "2px", display: "inline-block" }}>{post.tag}</div>
                 <h3 style={{ fontFamily: "Cairo, sans-serif", color: "var(--cream)", fontWeight: 700, fontSize: "0.95rem", lineHeight: 1.55, marginBottom: "0.75rem" }}>{post.title}</h3>
-                <div style={{ fontFamily: "Cairo, sans-serif", color: "rgba(245,240,225,0.4)", fontSize: "0.78rem" }}>{post.date}</div>
+                <div style={{ fontFamily: "Cairo, sans-serif", color: "rgba(245,240,225,0.62)", fontSize: "0.78rem" }}>{post.date}</div>
               </a>
             ))}
           </div>
