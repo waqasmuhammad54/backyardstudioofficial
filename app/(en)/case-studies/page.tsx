@@ -6,7 +6,7 @@ import { CASE_STUDIES } from "@/lib/caseStudies";
 
 export const metadata: Metadata = {
   title: { absolute: "Case Studies | Video Production Dubai — Backyard Studio" },
-  description: "Real results from real projects. See how Backyard Studio's video production and photography in Dubai drove property sales, social media growth",
+  description: "Five Backyard Studio projects in Dubai with the brief, the work and the result: property, restaurants, tech, hotels and fashion. Client names are private under NDA.",
   keywords: [
     "video production case studies dubai",
     "production company portfolio dubai",
@@ -20,7 +20,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     title: "Case Studies | Video Production Dubai — Backyard Studio",
-    description: "Real results: AED 180M in property reservations, 4.2M social Reel views, 800K+ LinkedIn impressions. See our full case study portfolio.",
+    description: "Real results: AED 180M in property reservations, 4.2M social Reel views, 800K+ LinkedIn impressions. Client names are private under NDA.",
     url: "https://www.backyardstudioofficial.com/case-studies",
     siteName: "Backyard Studio Official",
     locale: "en_AE",
@@ -71,22 +71,22 @@ export default function CaseStudiesIndexPage() {
       />
 
       {/* Hero */}
-      <section style={{ background: "#111", padding: "4rem 2rem 3rem", textAlign: "center" }}>
+      <section style={{ background: "#111", padding: "10rem 1.5rem 3rem", textAlign: "center" }}>
         <p style={{ fontFamily: "Inter, sans-serif", color: "var(--gold)", fontSize: "0.85rem", letterSpacing: "0.12em", textTransform: "uppercase", marginBottom: "1rem" }}>
-          Portfolio
+          Under NDA
         </p>
-        <h1 style={{ fontFamily: "Inter, sans-serif", fontSize: "clamp(2rem, 5vw, 3.25rem)", fontWeight: 800, color: "var(--cream)", marginBottom: "1.25rem", lineHeight: 1.15 }}>
+        <h1 className="h-section" style={{ marginBottom: "1.25rem" }}>
           Case Studies
         </h1>
         <p style={{ fontFamily: "Inter, sans-serif", color: "rgba(245,240,225,0.65)", maxWidth: "600px", margin: "0 auto", lineHeight: 1.8, fontSize: "1rem" }}>
-          Production work is only worth as much as what it delivers for the client. Here is what our work has actually done — property sales generated, followers grown, impressions earned, and brands repositioned.
+          Five projects, with the brief, what we delivered and what happened next. These clients are under non-disclosure agreements, so we describe the work without naming them.
         </p>
       </section>
 
       <div style={{ maxWidth: "900px", margin: "0 auto", padding: "2.5rem 2rem 0" }}>
         <AnswerSummary
           answer="Backyard Studio case studies document selected client briefs, the production services delivered and the published project outcome."
-          takeaways={["Each case study identifies the client, sector and production type.", "Services delivered are listed before the project narrative.", "Related case studies and service pathways support comparison.", "Project claims should be read in the context stated on the individual page."]}
+          takeaways={["Client names are withheld under non-disclosure agreements.", "Services delivered are listed before the project narrative.", "Related case studies and service pathways support comparison.", "Pictures come from our other published work, because this footage is private."]}
         />
       </div>
 
@@ -119,7 +119,7 @@ export default function CaseStudiesIndexPage() {
               <div style={{ position: "relative", height: "220px", overflow: "hidden" }}>
                 <Image
                   src={cs.image}
-                  alt={`${cs.client} — ${cs.projectType}`}
+                  alt=""
                   fill
                   sizes="(max-width: 768px) 100vw, 50vw"
                   style={{ objectFit: "cover" }}

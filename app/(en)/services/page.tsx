@@ -199,7 +199,7 @@ export default function ServicesPage() {
                   if (!s) return null;
                   const Icon = s.icon;
                   return (
-                    <Link key={slug} href={`/services/${slug}`}
+                    <Link prefetch={false} key={slug} href={`/services/${slug}`}
                       className="group p-7 bg-[#1a1a1a] border border-[#2a2a2a] rounded-sm card-glow">
                       <div className="w-12 h-12 bg-[#e8c547]/10 rounded-sm flex items-center justify-center mb-5 group-hover:bg-[#e8c547]/20 transition-colors">
                         <Icon size={22} className="text-[#e8c547]" />
@@ -233,7 +233,7 @@ export default function ServicesPage() {
               { label: "Food & Beverage", slug: "food-beverage", desc: "Menus & delivery apps" },
               { label: "Corporate",       slug: "corporate",     desc: "Films & executive photos" },
             ].map((i) => (
-              <Link key={i.slug} href={`/industries/${i.slug}`}
+              <Link prefetch={false} key={i.slug} href={`/industries/${i.slug}`}
                 className="group p-5 bg-[#1a1a1a] border border-[#2a2a2a] rounded-sm text-center card-glow">
                 <p className="text-white font-bold text-sm mb-1 group-hover:text-[#e8c547] transition-colors">{i.label}</p>
                 <p className="text-[#9a9a9a] text-xs">{i.desc}</p>

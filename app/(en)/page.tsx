@@ -190,7 +190,7 @@ export default function HomePage() {
               { href: "/blog/filming-locations-dubai-2026", label: "Filming locations in Dubai" },
             ].map((item) => (
               <li key={item.href} className="border-t" style={{ borderColor: "var(--border)" }}>
-                <Link href={item.href} className="block py-4 text-lg text-cream transition-colors hover:text-[var(--gold-light)]">{item.label}</Link>
+                <Link prefetch={false} href={item.href} className="block py-4 text-lg text-cream transition-colors hover:text-[var(--gold-light)]">{item.label}</Link>
               </li>
             ))}
           </ul>
@@ -226,7 +226,7 @@ export default function HomePage() {
                   ["Video Editing Dubai", "/services/pre-post-production"],
                 ].map(([label, href]) => (
                   <li key={href}>
-                    <Link href={href} className="inline-block py-1 text-sm hover:underline" style={{ color: "var(--silver)" }}>
+                    <Link prefetch={false} href={href} className="inline-block py-1 text-sm hover:underline" style={{ color: "var(--silver)" }}>
                       {label}
                     </Link>
                   </li>
@@ -250,7 +250,7 @@ export default function HomePage() {
                   ["Real Estate Photography Dubai", "/services/real-estate"],
                 ].map(([label, href]) => (
                   <li key={href}>
-                    <Link href={href} className="inline-block py-1 text-sm hover:underline" style={{ color: "var(--silver)" }}>
+                    <Link prefetch={false} href={href} className="inline-block py-1 text-sm hover:underline" style={{ color: "var(--silver)" }}>
                       {label}
                     </Link>
                   </li>
@@ -273,7 +273,7 @@ export default function HomePage() {
                   ["Testimonial Videos Dubai", "/services/testimonial-videos"],
                 ].map(([label, href]) => (
                   <li key={href}>
-                    <Link href={href} className="inline-block py-1 text-sm hover:underline" style={{ color: "var(--silver)" }}>
+                    <Link prefetch={false} href={href} className="inline-block py-1 text-sm hover:underline" style={{ color: "var(--silver)" }}>
                       {label}
                     </Link>
                   </li>
@@ -300,7 +300,7 @@ export default function HomePage() {
                   ["Video Production Pricing", "/pricing"],
                 ].map(([label, href]) => (
                   <li key={href}>
-                    <Link href={href} className="inline-block py-1 text-sm hover:underline" style={{ color: "var(--silver)" }}>
+                    <Link prefetch={false} href={href} className="inline-block py-1 text-sm hover:underline" style={{ color: "var(--silver)" }}>
                       {label}
                     </Link>
                   </li>

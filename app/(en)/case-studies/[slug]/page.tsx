@@ -36,13 +36,13 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       siteName: "Backyard Studio Official",
       locale: "en_AE",
       type: "article",
-      images: [{ url: cs.image, width: 1200, height: 630, alt: `${cs.client} — ${cs.projectType}` }],
+      images: [{ url: `https://www.backyardstudioofficial.com${cs.image}`, width: 1200, height: 630, alt: `${cs.client} — ${cs.projectType}` }],
     },
     twitter: {
       card: "summary_large_image",
       title: cs.metaTitle,
       description: cs.metaDescription,
-      images: [cs.image],
+      images: [`https://www.backyardstudioofficial.com${cs.image}`],
     },
   };
 }
@@ -77,7 +77,7 @@ export default function CaseStudyPage({ params }: Props) {
             "@type": "Article",
             headline: cs.headline,
             description: cs.metaDescription,
-            image: cs.image,
+            image: `https://www.backyardstudioofficial.com${cs.image}`,
             datePublished: cs.dateISO,
             dateModified: cs.dateISO,
             author: { "@type": "Organization", "@id": "https://www.backyardstudioofficial.com/#organization", name: "Backyard Studio Official", url: "https://www.backyardstudioofficial.com" },
@@ -94,17 +94,17 @@ export default function CaseStudyPage({ params }: Props) {
       />
 
       {/* Hero image */}
-      <div style={{ position: "relative", height: "420px", overflow: "hidden" }}>
+      <div style={{ position: "relative", height: "clamp(420px, 60vh, 560px)", overflow: "hidden" }}>
         <Image
           src={cs.image}
-          alt={`${cs.client} — ${cs.projectType} case study`}
+          alt=""
           fill
           priority
           sizes="100vw"
           style={{ objectFit: "cover" }}
         />
         <div style={{ position: "absolute", inset: 0, background: "linear-gradient(to top, rgba(0,0,0,0.85) 0%, rgba(0,0,0,0.3) 60%)" }} />
-        <div style={{ position: "absolute", bottom: "2.5rem", left: "2rem", right: "2rem", maxWidth: "800px" }}>
+        <div style={{ position: "absolute", bottom: "2.5rem", left: 0, right: 0, maxWidth: "900px", margin: "0 auto", padding: "0 2rem" }}>
           <div style={{ display: "flex", gap: "0.5rem", marginBottom: "1rem", flexWrap: "wrap" }}>
             <span style={{ fontFamily: "Inter, sans-serif", background: "var(--gold)", color: "#000", fontSize: "0.7rem", fontWeight: 700, padding: "0.2rem 0.6rem", borderRadius: "2px", letterSpacing: "0.05em", textTransform: "uppercase" }}>
               {cs.industry}
@@ -124,14 +124,14 @@ export default function CaseStudyPage({ params }: Props) {
 
       <div style={{ maxWidth: "900px", margin: "0 auto", padding: "2.5rem 2rem 0" }}>
         <AnswerSummary
-          answer={`This case study documents ${cs.projectType.toLowerCase()} work delivered for ${cs.client} in the ${cs.industry.toLowerCase()} sector.`}
+          answer={`This case study documents ${cs.projectType.toLowerCase()} work delivered in the ${cs.industry.toLowerCase()} sector in Dubai. The client is under a non-disclosure agreement and is not named.`}
           takeaways={cs.services.slice(0, 4).map((service) => `Service delivered: ${service}`)}
         />
       </div>
 
       {/* Stats strip */}
       <section style={{ background: "#0d0d0d", borderBottom: "1px solid rgba(212,175,55,0.12)", padding: "2rem" }}>
-        <div style={{ maxWidth: "900px", margin: "0 auto", display: "grid", gridTemplateColumns: `repeat(${cs.stats.length}, 1fr)`, gap: "1rem", textAlign: "center" }}>
+        <div style={{ maxWidth: "900px", margin: "0 auto", display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(140px, 1fr))", gap: "1rem", textAlign: "center" }}>
           {cs.stats.map((s) => (
             <div key={s.label}>
               <div style={{ fontFamily: "Inter, sans-serif", fontSize: "1.75rem", fontWeight: 800, color: "var(--gold)", lineHeight: 1 }}>{s.metric}</div>
@@ -142,8 +142,11 @@ export default function CaseStudyPage({ params }: Props) {
       </section>
 
       {/* Body */}
-      <section style={{ padding: "5rem 2rem", background: "#0a0a0a" }}>
+      <section style={{ padding: "3.5rem 1.25rem", background: "#0a0a0a" }}>
         <div style={{ maxWidth: "760px", margin: "0 auto" }}>
+          <p style={{ color: "#a8a8a8", fontSize: "0.9rem", lineHeight: 1.6, marginBottom: "2.5rem" }}>
+            The client name is withheld under a non-disclosure agreement. The header picture is from our other published work, because this footage is private.
+          </p>
 
           {/* Services used */}
           <div style={{ marginBottom: "3rem" }}>
@@ -161,7 +164,7 @@ export default function CaseStudyPage({ params }: Props) {
 
           {/* Main content */}
           <div
-            style={{ fontFamily: "Inter, sans-serif", color: "rgba(245,240,225,0.8)", lineHeight: 1.9, fontSize: "0.975rem" }}
+            className="case-body"
             dangerouslySetInnerHTML={{ __html: cs.content }}
           />
 
@@ -191,7 +194,7 @@ export default function CaseStudyPage({ params }: Props) {
           <a href="/contact" style={{ background: "var(--gold)", color: "#000", padding: "0.85rem 2rem", borderRadius: "2px", textDecoration: "none", fontFamily: "Inter, sans-serif", fontWeight: 700, fontSize: "0.9rem" }}>
             Get a Free Quote
           </a>
-          <Link href="/portfolio" style={{ background: "transparent", border: "1px solid rgba(212,175,55,0.4)", color: "var(--gold)", padding: "0.85rem 2rem", borderRadius: "2px", textDecoration: "none", fontFamily: "Inter, sans-serif", fontWeight: 600, fontSize: "0.9rem" }}>
+          <Link href="/case-studies" style={{ background: "transparent", border: "1px solid rgba(212,175,55,0.4)", color: "var(--gold)", padding: "0.85rem 2rem", borderRadius: "2px", textDecoration: "none", fontFamily: "Inter, sans-serif", fontWeight: 600, fontSize: "0.9rem" }}>
             See All Case Studies
           </Link>
         </div>

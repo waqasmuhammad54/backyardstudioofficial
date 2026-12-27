@@ -28,7 +28,7 @@ export const metadata: Metadata = {
     type: "website",
     images: [{ url: "/images/wedding/wedding-17.webp", width: 1200, height: 630, alt: "Wedding Photographer Fujairah — Backyard Studio Official" }],
   },
-  twitter: { card: "summary_large_image", title: "Wedding Photographer Fujairah | From AED 3,500", description: "East coast beach weddings with mountain backdrops. 48-hour delivery.", images: ["/images/wedding/wedding-17.webp"] },
+  twitter: { card: "summary_large_image", title: "Wedding Photographer Fujairah | From AED 3,500", description: "East coast beach weddings with mountain backdrops. RAW files the same day.", images: ["/images/wedding/wedding-17.webp"] },
 };
 
 const FAQS = [
@@ -50,7 +50,7 @@ const FAQS = [
   },
   {
     q: "How fast is delivery for Fujairah weddings?",
-    a: "Same-day teaser on Gold and Platinum, full edited gallery and highlight film within 48 hours — guaranteed, regardless of emirate.",
+    a: "Same-day teaser on Gold and Platinum, full edited gallery and highlight film in 10–15 working days, with RAW files the same day.",
   },
 ];
 
@@ -109,7 +109,7 @@ export default function WeddingPhotographyFujairahPage() {
               Fujairah gives you what no other emirate can — a beach ceremony on the Gulf of Oman with the Hajar mountains rising behind your vows — and Backyard Studio Official photographs it at Dubai prices, from AED 3,500 with zero travel fees. We shoot at Le Méridien Al Aqah, Address Beach Resort, and the Sandy Beach stretch facing Snoopy Island, with drone aerials of the coastline. 2,400+ UAE productions; founders Fahad Iqbal Butt and Syed Mazhar Zaidi.
             </p>
             <p className="text-silver/70 leading-relaxed text-base">
-              East-coast light works differently: the sun rises over the sea here, so we build your timeline around sunrise couple portraits and late-afternoon mountain-shadow light. Every package includes 48-hour delivery; Gold adds the drone, a second crew pair, and a same-day teaser. Compare every tier on the <Link href="/wedding-packages" className="underline hover:text-gold">wedding packages page</Link>.
+              East-coast light works differently: the sun rises over the sea here, so we build your timeline around sunrise couple portraits and late-afternoon mountain-shadow light. Every package includes RAW files the same day and the final edit in 10–15 working days; Gold adds the drone, a second crew pair, and a same-day teaser. Compare every tier on the <Link href="/wedding-packages" className="underline hover:text-gold">wedding packages page</Link>.
             </p>
 
             <div className="mt-12">

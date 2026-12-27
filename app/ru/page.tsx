@@ -1,5 +1,5 @@
+import HeroMedia from "@/components/home/HeroMedia";
 import type { Metadata } from "next";
-import Image from "next/image";
 import { LocalizedRateCard, LocalizedReviews, LocalizedWork } from "@/components/home/LocalizedBlocks";
 
 export const metadata: Metadata = {
@@ -116,14 +116,14 @@ export default function RussianHomePage() {
 
       {/* HERO */}
       <section style={{ minHeight: "90vh", display: "flex", alignItems: "center", justifyContent: "center", textAlign: "center", background: "linear-gradient(135deg, #0a0a0a 0%, #1a1a1a 50%, #0a0a0a 100%)", padding: "4rem 2rem", position: "relative", overflow: "hidden" }}>
-        <Image src="/images/work/echoes-b-roll.webp" alt="Кадр из нашего фильма: человек у реки на закате" fill priority sizes="100vw" quality={70} style={{ objectFit: "cover" }} />
+        <HeroMedia alt="Съёмочная группа Backyard Studio в ОАЭ" pauseLabel="Остановить фоновое видео" playLabel="Включить фоновое видео" />
         <div style={{ position: "absolute", inset: 0, background: "linear-gradient(to top, #0a0a0a 0%, rgba(5,5,5,0.62) 60%, rgba(5,5,5,0.5) 100%)" }} />
         <div style={{ position: "relative", maxWidth: "900px" }}>
           <div style={{ display: "inline-block", background: "rgba(212,175,55,0.1)", border: "1px solid rgba(212,175,55,0.3)", borderRadius: "2px", padding: "0.35rem 1rem", marginBottom: "1.5rem" }}>
             <span style={{ color: "var(--gold)", fontSize: "0.8rem", letterSpacing: "0.1em", fontWeight: 500 }}>ДУБАЙ, ОАЭ — С 2019 ГОДА</span>
           </div>
-          <h1 style={{ fontFamily: "Inter, sans-serif", fontSize: "clamp(2.5rem, 6vw, 4.5rem)", fontWeight: 800, color: "var(--cream)", lineHeight: 1.15, marginBottom: "1.5rem" }}>
-            Лучшая студия{" "}
+          <h1 style={{ fontFamily: "Inter, sans-serif", fontSize: "clamp(2rem, 6vw, 4.5rem)", fontWeight: 800, color: "var(--cream)", lineHeight: 1.15, marginBottom: "1.5rem" }}>
+            Студия{" "}
             <span style={{ color: "var(--gold)" }}>видеопроизводства</span>
             {" "}в Дубае
           </h1>

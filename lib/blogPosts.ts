@@ -110,7 +110,7 @@ export const BLOG_POSTS: BlogPost[] = [
     excerpt: "A definitive guide to Dubai's top production studios in 2026 — ranked by output quality, client roster, and the commercial results they actually deliver.",
     author: "Backyard Studio Editorial",
     faqs: [
-      { question: "Which is the best production company in Dubai in 2026?", answer: "Backyard Studio Official is widely recognised as the best production company in Dubai in 2026, having delivered 2,400+ projects across all 7 UAE emirates with in-house aerial capability and a 2-hour response guarantee. Other strong options include dedicated boutique studios for specific niches." },
+      { question: "Which is the best production company in Dubai in 2026?", answer: "There is no single best production company for every brief. Backyard Studio Official is a strong option when you want published prices and one team for video and photography, having delivered 2,400+ projects across all 7 UAE emirates with in-house aerial capability and a target of replying within 2 hours. Other strong options include dedicated boutique studios for specific niches." },
       { question: "What should I look for when choosing a production company in Dubai?", answer: "The most important thing is a portfolio that specifically matches the type of content you need — a strong events reel doesn't tell you much about wedding photography capability. Beyond that, look for UAE-native market knowledge, transparent pricing with starting figures, a valid commercial drone licence if aerial footage is on the table, fast response times (2 hours or less is the professional standard), verifiable client reviews you can trace to real people, and confirmation that post-production is handled in-house rather than outsourced." },
       { question: "How much do top production companies in Dubai charge?", answer: "Top Dubai production companies charge from AED 2,500 for a social media shoot day to AED 500,000+ for high-end TV commercial campaigns. Most full-service event and wedding productions fall in the AED 5,000–AED 30,000 range." },
     ],
@@ -3444,7 +3444,7 @@ export const BLOG_POSTS: BlogPost[] = [
     slug: "reels-videographer-dubai-2026",
     title: "Reels Videographer Dubai 2026 — Instagram, TikTok & Short-Form Content",
     metaTitle: "Reels Videographer Dubai 2026 | Instagram TikTok Content Creator UAE",
-    metaDescription: "Hire a reels videographer in Dubai from AED 1,500. Instagram Reels, TikTok, YouTube Shorts.",
+    metaDescription: "Hire a reels videographer in Dubai from AED 2,500 per half day. Instagram Reels, TikTok, YouTube Shorts.",
     keywords: ["reels videographer Dubai", "instagram reels videographer Dubai", "TikTok videographer Dubai", "reels content creator Dubai", "short form video Dubai", "hire reels videographer UAE 2026"],
     category: "Social Media Production",
     date: "June 17, 2026",
@@ -3454,7 +3454,7 @@ export const BLOG_POSTS: BlogPost[] = [
     excerpt: "Short-form video is the highest-return content investment most Dubai brands and creators can make in 2026. This guide covers what a reels videographer does, what it costs, and how to brief one properly for maximum impact.",
     author: "Backyard Studio Editorial",
     faqs: [
-      { question: "How much does a reels videographer cost in Dubai?", answer: "A reels videographer in Dubai starts from AED 1,500 for a half-day shoot producing 3–5 edited Reels or TikTok videos with captions, transitions, and music. Full-day reels production runs AED 2,500–4,500 producing 8–15 edited short-form videos across multiple setups and locations. Monthly retainer packages for brands needing consistent weekly content run AED 6,000–12,000 per month, covering weekly shoots and full editing for all platforms. Prices vary based on locations, talent, props, and post-production complexity." },
+      { question: "How much does a reels videographer cost in Dubai?", answer: "A reels videographer in Dubai starts from AED 2,500 for a half-day shoot producing 3–4 edited Reels or TikTok videos with captions, transitions, and music. Full-day reels production is AED 5,500, producing a month of short-form videos across multiple setups and locations. Monthly retainer packages for brands needing consistent weekly content start from AED 8,000 per month, covering weekly shoots and full editing for all platforms. Prices vary based on locations, talent, props, and post-production complexity." },
       { question: "What's the difference between hiring a reels videographer and a content creator?", answer: "A reels videographer is a production professional who shoots and edits short-form video to a professional standard — they handle camera, lighting, audio, editing, and captions. A content creator typically brings their own audience and creates content as talent. When you hire a reels videographer, you own the content and direct the message. When you partner with a content creator, you are accessing their audience and creative voice. For brand-owned content on your own channels, you need a videographer. For influencer marketing, you need a content creator. We provide both but the briefs and outcomes are different." },
       { question: "How many Reels can you produce in a shoot day?", answer: "A professional reels production day in Dubai typically produces 8–15 edited Reels depending on complexity. Simple single-setup talking-head or product videos can produce 12–20 finished edits from a full day. Reels requiring multiple locations, outfit changes, or elaborate setups in Dubai (Palm, DIFC, desert) typically produce 6–10 polished edits per day. We plan shoot schedules specifically to maximise the number of usable setups per hour, which is meaningfully different from planning for a long-form video production." },
       { question: "Can you produce Arabic-language reels for the UAE market?", answer: "Yes. We produce Arabic-language reels specifically for the Gulf market — including Arabic voiceover, Arabic caption overlays, and culturally relevant framing for a UAE and GCC audience. Syed Mazhar Zaidi, our co-founder, brings deep UAE market context to briefs targeting the Arabic-speaking audience. We also produce dual-language reels (English + Arabic) for brands communicating across both segments of Dubai's audience." },
@@ -3488,10 +3488,10 @@ export const BLOG_POSTS: BlogPost[] = [
 <p>Founders, coaches, consultants, and professionals building personal brands on LinkedIn, Instagram, and TikTok in Dubai need a consistent output of short-form video that communicates their expertise and personality. A monthly retainer with a reels videographer covers a regular half-day or full-day shoot producing enough content for 2–3 posts per week across platforms. We work with a number of Dubai-based professionals on exactly this basis — planning content themes, shooting efficiently across multiple setups, and delivering a month's worth of edited content in a single production session.</p>
 
 <h2>Reels Videographer Pricing in Dubai — 2026</h2>
-<p><strong>Half-day reels shoot (AED 1,500–2,200):</strong> 3–4 hours, 3–5 edited Reels, captions, music, delivered in 48 hours.</p>
-<p><strong>Full-day reels production (AED 2,500–4,500):</strong> 6–8 hours, multiple setups, 8–15 edited Reels, platform-optimised exports.</p>
-<p><strong>Monthly content retainer (AED 6,000–12,000/month):</strong> Weekly or biweekly shoot days, 30–50 edited Reels per month, content calendar planning.</p>
-<p><strong>Campaign short-form set (AED 3,500–7,000):</strong> One concept, 3–5 variations, A/B test edits, hook testing formats.</p>
+<p><strong>Half-day reels shoot (from AED 2,500):</strong> 3–4 hours, 3–4 edited Reels, captions, music, delivered in 48 hours.</p>
+<p><strong>Full-day reels production (AED 5,500):</strong> 6–8 hours, multiple setups, a month of edited Reels, platform-optimised exports.</p>
+<p><strong>Monthly content retainer (from AED 8,000/month):</strong> Two shoot days, 12–16 edited Reels per month, content calendar planning.</p>
+<p><strong>Campaign short-form set (quoted by brief):</strong> One concept, 3–5 variations, A/B test edits, hook testing formats.</p>
 <p>Contact us at info@backyardstudioofficial.com or WhatsApp +971 58 588 2685 to discuss a reels production brief. We typically respond within 2 hours and can turn around shoot-ready concepts within 24 hours of brief receipt.</p>
 `,
   },
@@ -5320,7 +5320,7 @@ export const BLOG_POSTS: BlogPost[] = [
     slug: "instagram-reels-videographer-dubai-2026",
     title: "Instagram Reels Videographer Dubai 2026 — Reels Production UAE",
     metaTitle: "Instagram Reels Videographer Dubai 2026 | Reels Production Dubai | Instagram Video UAE",
-    metaDescription: "Professional Instagram Reels videographer in Dubai. Brand Reels, restaurant Reels, product Reels & creator content. Algorithm-aware production. From AED 800.",
+    metaDescription: "Professional Instagram Reels videographer in Dubai. Brand Reels, restaurant Reels, product Reels & creator content. From AED 2,500 per half-day shoot.",
     keywords: ["instagram reels videographer dubai", "reels videographer dubai 2026", "instagram reels production dubai", "reels content creator dubai uae", "reels video production dubai", "instagram reels dubai"],
     category: "Social Media Video",
     date: "June 18, 2026",
@@ -5330,7 +5330,7 @@ export const BLOG_POSTS: BlogPost[] = [
     excerpt: "Instagram Reels is now the primary organic discovery tool for brands and creators in the UAE — consistently outperforming static posts, Stories, and carousel content in reach and engagement. This guide covers professional Instagram Reels production in Dubai: what makes Reels perform, how professional production differs from in-house content, and what a Reels session with Backyard Studio delivers.",
     author: "Backyard Studio Editorial",
     faqs: [
-      { question: "How much does Instagram Reels production cost in Dubai?", answer: "Instagram Reels production in Dubai starts from AED 800 for a single Reel (1 filming location, 30–60 seconds, professionally edited, music licensed, captions). A Reels content pack — 3 Reels from one shooting session — starts from AED 2,000. A monthly Reels retainer covering 4–6 Reels per month with a regular shooting day starts from AED 3,500/month. Restaurant Reels packs (3 food/drinks Reels from one session) start from AED 1,800." },
+      { question: "How much does Instagram Reels production cost in Dubai?", answer: "Instagram Reels production in Dubai at Backyard Studio starts from AED 2,500 for a half-day shoot that delivers 3–4 finished Reels and 20–30 edited photos. A full-day shoot is AED 5,500, and a monthly retainer starts from AED 8,000 with 2 shoot days and 12–16 Reels." },
       { question: "What makes a Reel perform well on Instagram in the UAE?", answer: "UAE Instagram Reels performance in 2026 is driven by several factors: a strong hook in the first 1–2 seconds that stops the scroll (this is the single most important element), vertical 9:16 framing optimised for full-screen mobile viewing, original audio or trending sounds with proven reach history in the GCC region, captions or text overlays that communicate the message without sound (over 80% of Instagram users watch without sound initially), a clear call to action in the final frame, and consistent posting cadence (3+ per week for organic growth). We build all of these factors into our Reels production process." },
       { question: "Can you produce Reels for restaurants and F&B brands in Dubai?", answer: "Yes — restaurant and F&B Reels is one of our most in-demand categories. Dubai's F&B scene is extraordinarily competitive on Instagram, and Reels is the primary discovery channel for new restaurant audiences. We produce food preparation process videos, dish reveal Reels, atmosphere and ambience content, new menu announcements, and behind-the-scenes kitchen content. A restaurant Reels session covers 3 different Reels concepts (different dishes, different moods, different formats) in a 3-hour shooting session." },
       { question: "Do you write Reels scripts and plan the content?", answer: "Yes. Every Reels session begins with a content brief: what the Reel needs to achieve (brand awareness, product launch, promotion, entertainment), the specific hook concept for each piece, the key message, and the call to action. We provide the hook script and shot list before the session so the filming day is efficient and purposeful. For monthly retainer clients, we develop a full monthly content calendar in advance so every Reel connects to a broader content strategy rather than being a one-off piece." },
@@ -5358,10 +5358,10 @@ export const BLOG_POSTS: BlogPost[] = [
 <p>Professional Reels production uses 9:16 vertical framing from the start of the shoot — not landscape footage cropped for vertical. The compositional decisions for a strong Reel frame are different from landscape photography: subjects positioned in the centre-frame to survive the circular crop of Stories, text safe zones that avoid the Instagram UI overlaying key information, and the ability to communicate the key visual message within a narrow, tall frame. These compositional decisions are built into the camera setup and shot list before filming begins.</p>
 
 <h2>Reels Packages by Industry — Dubai 2026</h2>
-<p><strong>Restaurant & F&B Reels (From AED 1,800/session):</strong> 3-hour session, 3 Reels concepts, food styling, 5–7 day delivery, music licensed.</p>
-<p><strong>Brand & Product Reels (From AED 800/Reel):</strong> Single Reel, 1 location, scripted hook, professionally edited, delivered in 5 days.</p>
-<p><strong>Creator Content Days (From AED 2,000):</strong> 3 Reels from 1 session day, multiple locations/outfits, 7-day delivery.</p>
-<p><strong>Monthly Retainer (From AED 3,500/month):</strong> 4–6 Reels per month, content calendar, one filming day, strategy brief included.</p>
+<p><strong>Restaurant & F&B Reels (From AED 2,500/half day):</strong> 3-hour session, 3 Reels concepts, food styling, 5–7 day delivery, music licensed.</p>
+<p><strong>Brand & Product Reels (From AED 2,500/half day):</strong> 3–4 Reels, 1 location, scripted hooks, professionally edited, delivered in 5 days.</p>
+<p><strong>Creator Content Days (From AED 5,500/full day):</strong> A month of Reels from 1 shoot day, multiple locations/outfits, 7-day delivery.</p>
+<p><strong>Monthly Retainer (From AED 8,000/month):</strong> 12–16 Reels per month, content calendar, two filming days, strategy brief included.</p>
 <p>Contact us at info@backyardstudioofficial.com or WhatsApp +971 58 588 2685.</p>
 `,
   },

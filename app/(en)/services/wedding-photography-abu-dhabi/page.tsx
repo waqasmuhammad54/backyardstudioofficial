@@ -24,7 +24,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Wedding Photographer Abu Dhabi | From AED 3,500 — Backyard Studio Official",
     description:
-      "Photo + video wedding packages in Abu Dhabi with no travel fees — Emirates Palace, Saadiyat, Yas Island. licensed aerial partners, 48-hour delivery.",
+      "Photo + video wedding packages in Abu Dhabi with no travel fees — Emirates Palace, Saadiyat, Yas Island. licensed aerial partners, RAW files the same day.",
     url: PAGE_URL,
     siteName: "Backyard Studio Official",
     locale: "en_AE",
@@ -34,7 +34,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: "Wedding Photographer Abu Dhabi | From AED 3,500",
-    description: "Photo + video packages, no travel fees, licensed aerial partners, 48-hour delivery.",
+    description: "Photo + video packages, no travel fees, licensed aerial partners, RAW files the same day.",
     images: ["/images/wedding/wedding-09.webp"],
   },
 };
@@ -62,7 +62,7 @@ const FAQS = [
   },
   {
     q: "How fast is delivery for Abu Dhabi weddings?",
-    a: "The same as everywhere we shoot: a same-day teaser on Gold and Platinum packages, and the full edited gallery plus highlight film within 48 hours, contractually guaranteed.",
+    a: "The same as everywhere we shoot: a same-day teaser on Gold and Platinum packages, and the full edited gallery plus highlight film in 10–15 working days, with RAW files the same day.",
   },
 ];
 
@@ -80,14 +80,14 @@ const PACKAGES = [
     name: "Essential",
     price: "AED 7,500",
     label: "Affordable Photography",
-    includes: ["1 professional photographer", "3 hours of coverage", "100+ edited photos", "Online gallery", "48-hour delivery"],
+    includes: ["1 professional photographer", "3 hours of coverage", "100+ edited photos", "Online gallery", "RAW files the same day"],
     featured: false,
   },
   {
     name: "Gold",
     price: "AED 22,500",
     label: "Full-Day Wedding — Most Popular",
-    includes: ["2 photographers + 2 videographers", "10 hours of coverage", "400–600 edited photos", "Cinematic highlight film (5–8 min)", "Drone aerials", "Same-day teaser clip", "48-hour full delivery"],
+    includes: ["2 photographers + 2 videographers", "10 hours of coverage", "400–600 edited photos", "Cinematic highlight film (5–8 min)", "Drone aerials", "Same-day teaser clip", "Final edit in 10–15 working days"],
     featured: true,
   },
   {
@@ -127,7 +127,7 @@ export default function WeddingPhotographyAbuDhabiPage() {
           <Link href="/services" className="inline-flex items-center gap-2 text-silver/75 hover:text-gold transition-colors text-xs mb-4">
             <ArrowLeft size={14} /> All Services
           </Link>
-          <p className="eyebrow mb-3">No Travel Fees · Emirates Palace to Yas Island · 48-Hour Delivery</p>
+          <p className="eyebrow mb-3">No Travel Fees · Emirates Palace to Yas Island · RAW Files Same Day</p>
           <h1 className="font-display text-[clamp(2.2rem,6vw,5rem)] leading-none text-cream">WEDDING PHOTOGRAPHER ABU DHABI</h1>
         </div>
       </div>
@@ -146,7 +146,7 @@ export default function WeddingPhotographyAbuDhabiPage() {
               Backyard Studio Official is a wedding photographer Abu Dhabi couples book at Dubai prices — photography from AED 3,500 and AED 22,500 for a full wedding day with two photographers, two videographers, drone aerials, and a same-day teaser, with zero travel fees anywhere in the UAE. We shoot in Abu Dhabi multiple times a week: Emirates Palace ballrooms, Saadiyat beach ceremonies, Yas Island receptions, and private bridal halls across the capital.
             </p>
             <p className="text-silver/70 leading-relaxed text-base">
-              Every Abu Dhabi wedding gets the same production standards founders Fahad Iqbal Butt and Syed Mazhar Zaidi set for our 2,400+ UAE productions — paired shooters with backup cinema gear, venue scouting before the day, drone permissions arranged in advance, and your complete gallery delivered within 48 hours. For Emirati weddings, all-female crews with privacy-first workflows are available for bridal halls and ladies&apos; receptions.
+              Every Abu Dhabi wedding gets the same production standards founders Fahad Iqbal Butt and Syed Mazhar Zaidi set for our 2,400+ UAE productions — paired shooters with backup cinema gear, venue scouting before the day, drone permissions arranged in advance, and your complete gallery delivered in 10–15 working days. For Emirati weddings, all-female crews with privacy-first workflows are available for bridal halls and ladies&apos; receptions.
             </p>
 
             {/* Packages */}

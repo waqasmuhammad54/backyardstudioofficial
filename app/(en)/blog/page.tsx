@@ -57,7 +57,9 @@ export default function BlogPage() {
     return (Number.isNaN(bTime) ? 0 : bTime) - (Number.isNaN(aTime) ? 0 : aTime);
   });
   const featured = allPosts[0];
-  const rest = allPosts.slice(1);
+  // Pictures for the latest posts only. The page used to load all 206 of them.
+  const rest = allPosts.slice(1, 25);
+  const older = allPosts.slice(25);
 
   return (
     <div className="pt-24">
@@ -134,7 +136,7 @@ export default function BlogPage() {
 
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
             {rest.map((post) => (
-              <Link key={post.slug} href={`/blog/${post.slug}`}
+              <Link prefetch={false} key={post.slug} href={`/blog/${post.slug}`}
                 className="group block border border-[#2a2a2a] rounded-sm overflow-hidden bg-[#1a1a1a] card-glow">
                 <div className="aspect-video relative overflow-hidden">
                   <Image src={post.image} alt={post.title} fill
@@ -158,6 +160,15 @@ export default function BlogPage() {
               </Link>
             ))}
           </div>
+
+          <h2 className="font-display text-3xl text-white mt-16 mb-6">All other articles</h2>
+          <ul className="grid gap-x-10 md:grid-cols-2">
+            {older.map((post) => (
+              <li key={post.slug}>
+                <Link prefetch={false} href={`/blog/${post.slug}`} className="block border-b border-[#2a2a2a] py-3 text-base leading-snug text-[#d6d6d6] hover:text-[#e8c547] transition-colors">{post.title}</Link>
+              </li>
+            ))}
+          </ul>
 
           <div className="mt-16 p-8 bg-[#1a1a1a] border border-[#2a2a2a] rounded-sm text-center">
             <p className="text-[#e8c547] text-xs tracking-[0.4em] uppercase font-semibold mb-3">READY TO PRODUCE?</p>

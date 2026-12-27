@@ -21,14 +21,14 @@ export const metadata: Metadata = {
   alternates: { canonical: PAGE_URL },
   openGraph: {
     title: "Wedding Photographer Sharjah | From AED 3,500 — Backyard Studio Official",
-    description: "Photo + video wedding packages in Sharjah, female crews available, no travel fees. 48-hour delivery.",
+    description: "Photo + video wedding packages in Sharjah, female crews available, no travel fees. RAW files the same day.",
     url: PAGE_URL,
     siteName: "Backyard Studio Official",
     locale: "en_AE",
     type: "website",
     images: [{ url: "/images/wedding/wedding-12.webp", width: 1200, height: 630, alt: "Wedding Photographer Sharjah — Backyard Studio Official" }],
   },
-  twitter: { card: "summary_large_image", title: "Wedding Photographer Sharjah | From AED 3,500", description: "Photo + video packages, female crews available, 48-hour delivery.", images: ["/images/wedding/wedding-12.webp"] },
+  twitter: { card: "summary_large_image", title: "Wedding Photographer Sharjah | From AED 3,500", description: "Photo + video packages, female crews available, RAW files the same day.", images: ["/images/wedding/wedding-12.webp"] },
 };
 
 const FAQS = [
@@ -50,7 +50,7 @@ const FAQS = [
   },
   {
     q: "How fast is delivery for Sharjah weddings?",
-    a: "Same as everywhere: a same-day teaser on Gold and Platinum packages and the full edited gallery plus film within 48 hours, contractually guaranteed.",
+    a: "Same as everywhere: a same-day teaser on Gold and Platinum packages and the full edited gallery plus film in 10–15 working days, with RAW files the same day.",
   },
 ];
 
@@ -90,7 +90,7 @@ export default function WeddingPhotographySharjahPage() {
           <Link href="/weddings" className="inline-flex items-center gap-2 text-silver/75 hover:text-gold transition-colors text-xs mb-4">
             <ArrowLeft size={14} /> All Wedding Services
           </Link>
-          <p className="eyebrow mb-3">Female Crews Available · No Travel Fees · 48-Hour Delivery</p>
+          <p className="eyebrow mb-3">Female Crews Available · No Travel Fees · RAW Files Same Day</p>
           <h1 className="font-display text-[clamp(2.2rem,6vw,5rem)] leading-none text-cream">WEDDING PHOTOGRAPHER SHARJAH</h1>
         </div>
       </div>
@@ -109,7 +109,7 @@ export default function WeddingPhotographySharjahPage() {
               Backyard Studio Official covers Sharjah weddings at the same prices as Dubai — photography from AED 3,500, full photo + video days from AED 22,500 — with zero travel fees anywhere in the emirate, including Khor Fakkan and Kalba. Sharjah is where our all-female crews work most: ladies' halls at Sharjah Ladies Club, bridal halls across the city, and Emirati weddings where privacy rules everything. 2,400+ UAE productions, founders Fahad Iqbal Butt and Syed Mazhar Zaidi.
             </p>
             <p className="text-silver/70 leading-relaxed text-base">
-              Every package includes professionally edited photos and 48-hour delivery; Gold and Platinum add a second crew pair, drone aerials (where venue permissions allow), and a same-day teaser. Couple sessions at Al Majaz Waterfront and Al Noor Island slot beautifully between the ceremony and reception. Compare every tier on the <Link href="/wedding-packages" className="underline hover:text-gold">wedding packages page</Link>.
+              Every package includes professionally edited photos, RAW files the same day and the final edit in 10–15 working days; Gold and Platinum add a second crew pair, drone aerials (where venue permissions allow), and a same-day teaser. Couple sessions at Al Majaz Waterfront and Al Noor Island slot beautifully between the ceremony and reception. Compare every tier on the <Link href="/wedding-packages" className="underline hover:text-gold">wedding packages page</Link>.
             </p>
 
             <div className="mt-12">

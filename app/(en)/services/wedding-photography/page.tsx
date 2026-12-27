@@ -162,7 +162,7 @@ export default function WeddingPhotographyPage() {
           <Link href="/services" className="inline-flex items-center gap-2 text-silver/75 hover:text-gold transition-colors text-xs mb-4">
             <ArrowLeft size={14} /> All Services
           </Link>
-          <p className="eyebrow mb-3">Photo-Only From AED 3,500 · Photo + Video From AED 7,500 · All 7 Emirates · 48-Hour Delivery</p>
+          <p className="eyebrow mb-3">Photo-Only From AED 3,500 · Photo + Video From AED 7,500 · All 7 Emirates · RAW Files Same Day</p>
           <h1 className="font-display text-[clamp(2.5rem,7vw,6rem)] leading-none text-cream">WEDDING PHOTOGRAPHY DUBAI</h1>
         </div>
       </div>
@@ -234,7 +234,7 @@ export default function WeddingPhotographyPage() {
             <div className="mt-12">
               <p className="eyebrow mb-6">Watch Our Wedding Work</p>
               <div className="overflow-hidden border" style={{ borderColor: "var(--border)" }}>
-                <VimeoEmbed vimeoId="1194038751" poster="/images/wedding/wedding-06.webp" title="Wedding Shoots" aspectRatio="16/9" />
+                <VimeoEmbed vimeoId="1194038751" poster="/images/work/wedding-film.webp" title="Wedding Shoots" aspectRatio="16/9" />
               </div>
               <p className="text-xs mt-3" style={{ color: "var(--muted)" }}>Wedding films produced by Backyard Studio Official, UAE</p>
             </div>
@@ -291,8 +291,8 @@ export default function WeddingPhotographyPage() {
             <div className="p-6 border" style={{ borderColor: "var(--border)", background: "var(--black-2)" }}>
               <div className="w-2 h-2 rounded-full mb-3" style={{ background: "var(--gold)" }} />
               <p className="text-[0.65rem] tracking-widest uppercase mb-1" style={{ color: "var(--gold)" }}>Delivery</p>
-              <p className="font-display text-3xl text-cream">48 HOURS</p>
-              <p className="text-xs mt-1" style={{ color: "var(--muted)" }}>Same-day teaser on Gold &amp; Platinum</p>
+              <p className="font-display text-3xl text-cream">10–15 DAYS</p>
+              <p className="text-xs mt-1" style={{ color: "var(--muted)" }}>Working days. RAW files the same day.</p>
             </div>
             <div className="p-6 border" style={{ borderColor: "var(--border)", background: "var(--black-2)" }}>
               <p className="text-[0.65rem] tracking-widest uppercase mb-3" style={{ color: "var(--muted)" }}>Related services</p>

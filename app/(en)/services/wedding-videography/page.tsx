@@ -184,7 +184,7 @@ export default function WeddingVideographyPage() {
             <div className="mt-12">
               <p className="eyebrow mb-6">Watch Our Wedding Films</p>
               <div className="overflow-hidden border" style={{ borderColor: "var(--border)" }}>
-                <VimeoEmbed vimeoId="1194038751" poster="/images/wedding/wedding-06.webp" title="Wedding Films by Backyard Studio" aspectRatio="16/9" />
+                <VimeoEmbed vimeoId="1194038751" poster="/images/work/wedding-film.webp" title="Wedding Films by Backyard Studio" aspectRatio="16/9" />
               </div>
               <p className="text-xs mt-3" style={{ color: "var(--muted)" }}>Cinematic wedding films produced by Backyard Studio Official, UAE</p>
             </div>

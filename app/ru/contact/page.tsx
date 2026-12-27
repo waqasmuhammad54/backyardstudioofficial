@@ -27,7 +27,7 @@ export const metadata: Metadata = {
 
 const CONTACT_FAQS = [
   { q: "Как получить расчёт от Backyard Studio в Дубае?", a: "Вы можете получить бесплатный расчёт тремя способами: заполните контактную форму на этой странице, отправьте сообщение в WhatsApp на +971 58 588 2685 или напишите на info@backyardstudioofficial.com. Мы отвечаем в течение 2 часов 7 дней в неделю." },
-  { q: "Как быстро Backyard Studio отвечает на запросы?", a: "Backyard Studio Official гарантирует ответ на все запросы в течение 2 часов — включая вечера и выходные. Для срочных съёмок в тот же день звоните или пишите в WhatsApp напрямую на +971 58 588 2685." },
+  { q: "Как быстро Backyard Studio отвечает на запросы?", a: "Backyard Studio Official старается отвечать на все запросы в течение 2 часов — включая вечера и выходные. Для срочных съёмок в тот же день звоните или пишите в WhatsApp напрямую на +971 58 588 2685." },
   { q: "Где находится Backyard Studio в Дубае?", a: "Backyard Studio Official базируется в Дубае, ОАЭ, и охватывает все 7 эмиратов: Дубай, Абу-Даби, Шарджа, Аджман, Рас-эль-Хайма, Фуджейра и Умм-эль-Кайвайн. Мы можем развернуть съёмочную группу в любом эмирате за 24–48 часов." },
   { q: "Что включить в бриф на производство?", a: "Для точного расчёта укажите: дату съёмки (или примерные сроки), предпочтительную локацию, тип контента (видео/фото/оба), примерный хронометраж или список материалов, а также референсы или мудборды, если есть." },
 ];
@@ -109,7 +109,7 @@ export default function RuContactPage() {
                 ))}
               </div>
             </div>
-            <a href="https://wa.me/971585882685" target="_blank" rel="noreferrer" style={{ display: "block", textAlign: "center" as const, background: "#25D366", color: "#fff", padding: "1rem 2rem", fontFamily: "Inter, sans-serif", fontWeight: 700, borderRadius: "2px", textDecoration: "none", fontSize: "0.9rem" }}>
+            <a href="https://wa.me/971585882685" target="_blank" rel="noreferrer" style={{ display: "block", textAlign: "center" as const, background: "#25D366", color: "#052e16", padding: "1rem 2rem", fontFamily: "Inter, sans-serif", fontWeight: 700, borderRadius: "2px", textDecoration: "none", fontSize: "0.9rem" }}>
               Написать в WhatsApp →
             </a>
           </div>

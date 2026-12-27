@@ -73,7 +73,7 @@ export default function PortfolioPage() {
             </p>
             <div className="mt-8 flex flex-wrap gap-4">
               <a href={waLink("Hi Backyard Studio, could you send me examples of your work for my industry?")} target="_blank" rel="noreferrer" className="btn-gold"><span>Ask for examples</span><ArrowUpRight size={14} aria-hidden="true" /></a>
-              <Link href="/pricing" className="btn-outline"><span>See prices</span></Link>
+              <Link href="/case-studies" className="btn-outline"><span>Read case studies</span></Link>
             </div>
           </div>
           <AnswerSummary

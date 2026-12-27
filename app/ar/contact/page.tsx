@@ -27,7 +27,7 @@ export const metadata: Metadata = {
 
 const CONTACT_FAQS = [
   { q: "كيف أحصل على عرض سعر من باكيارد ستوديو في دبي؟", a: "يمكنك الحصول على عرض سعر مجاني بثلاث طرق: ملء نموذج التواصل في هذه الصفحة، أو إرسال رسالة واتساب على +971 58 588 2685، أو البريد الإلكتروني info@backyardstudioofficial.com. نرد خلال ساعتين 7 أيام في الأسبوع." },
-  { q: "ما مدة استجابة باكيارد ستوديو للاستفسارات؟", a: "نضمن الرد على جميع الاستفسارات خلال ساعتين بما فيها المساء وعطل نهاية الأسبوع. للتصوير العاجل في نفس اليوم، اتصل بنا أو تواصل عبر واتساب مباشرة على +971 58 588 2685." },
+  { q: "ما مدة استجابة باكيارد ستوديو للاستفسارات؟", a: "نسعى للرد على جميع الاستفسارات خلال ساعتين بما فيها المساء وعطل نهاية الأسبوع. للتصوير العاجل في نفس اليوم، اتصل بنا أو تواصل عبر واتساب مباشرة على +971 58 588 2685." },
   { q: "أين يقع باكيارد ستوديو في دبي؟", a: "يتمركز باكيارد ستوديو أوفيشيال في دبي ويغطي جميع الإمارات السبع: دبي، أبوظبي، الشارقة، عجمان، رأس الخيمة، الفجيرة، وأم القيوين. يمكننا تجهيز فريق التصوير في أي إمارة خلال 24-48 ساعة." },
   { q: "ما المعلومات التي أحتاج لتضمينها في موجز مشروعي؟", a: "للحصول على أدق عرض سعر، أرسل: تاريخ التصوير المطلوب أو الجدول الزمني التقريبي، الموقع المفضل، نوع المحتوى (فيديو/تصوير فوتوغرافي/كليهما)، المدة التقريبية أو المخرجات المطلوبة، وأي مراجع أو مزاج بصري لديك." },
 ];
@@ -100,7 +100,7 @@ export default function ArContactPage() {
             <div style={{ padding: "1.5rem", border: "1px solid var(--gold)", background: "#111", borderRadius: "4px" }}>
               <p style={{ fontFamily: "Cairo, sans-serif", color: "rgba(212,175,55,0.7)", fontSize: "0.7rem", letterSpacing: "0.15em", textTransform: "uppercase", marginBottom: "0.5rem" }}>وقت الاستجابة</p>
               <p style={{ fontFamily: "Cairo, sans-serif", fontSize: "2rem", fontWeight: 900, color: "var(--cream)", marginBottom: "0.25rem" }}>ساعتان</p>
-              <p style={{ fontFamily: "Cairo, sans-serif", color: "rgba(245,240,225,0.62)", fontSize: "0.8rem", margin: 0 }}>نضمن الرد على جميع الاستفسارات 7 أيام في الأسبوع</p>
+              <p style={{ fontFamily: "Cairo, sans-serif", color: "rgba(245,240,225,0.62)", fontSize: "0.8rem", margin: 0 }}>نسعى للرد على جميع الاستفسارات 7 أيام في الأسبوع</p>
             </div>
 
             <div style={{ padding: "1.5rem", border: "1px solid rgba(255,255,255,0.08)", background: "#111", borderRadius: "4px" }}>
@@ -112,7 +112,7 @@ export default function ArContactPage() {
               </div>
             </div>
 
-            <a href="https://wa.me/971585882685" target="_blank" rel="noreferrer" style={{ display: "block", textAlign: "center", background: "#25D366", color: "#fff", padding: "1rem 2rem", fontFamily: "Cairo, sans-serif", fontWeight: 700, borderRadius: "2px", textDecoration: "none", fontSize: "0.9rem" }}>
+            <a href="https://wa.me/971585882685" target="_blank" rel="noreferrer" style={{ display: "block", textAlign: "center", background: "#25D366", color: "#052e16", padding: "1rem 2rem", fontFamily: "Cairo, sans-serif", fontWeight: 700, borderRadius: "2px", textDecoration: "none", fontSize: "0.9rem" }}>
               تواصل عبر واتساب الآن →
             </a>
           </div>

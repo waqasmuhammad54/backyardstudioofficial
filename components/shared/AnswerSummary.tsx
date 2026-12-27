@@ -67,7 +67,16 @@ export function firstParagraph(value: string): string {
 
 export function firstSentence(value: string, maxLength = 280): string {
   const normalized = value.replace(/\s+/g, " ").trim();
-  const sentence = normalized.match(/^.*?[.!?。！？](?=\s|$)/)?.[0] ?? normalized;
+  // Take whole sentences until the answer says something. Copy that opens with
+  // a slogan ("Atlantis. Burj Al Arab.") used to be cut to its first word.
+  const sentences = normalized.match(/.*?[.!?。！？](?=\s|$)\s*|.+$/g) ?? [normalized];
+  const enough = /[\u3000-\u9fff]/.test(normalized) ? 24 : 70;
+  let sentence = "";
+  for (const part of sentences) {
+    sentence += part;
+    if (sentence.trim().length >= enough) break;
+  }
+  sentence = sentence.trim();
   if (sentence.length <= maxLength) return sentence;
 
   const shortened = sentence.slice(0, maxLength + 1);

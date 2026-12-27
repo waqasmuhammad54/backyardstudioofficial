@@ -484,7 +484,7 @@ export default function CostReportPage() {
               { label: "Social media content", href: "/services/social-media-content" },
               { label: "Production in Dubai", href: "/locations/dubai" },
               { label: "Production in Abu Dhabi", href: "/locations/abu-dhabi" },
-              { label: "Our films", href: "/portfolio" },
+              { label: "Case studies", href: "/case-studies" },
             ].map((l) => (
               <Link
                 key={l.href}

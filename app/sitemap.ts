@@ -2,6 +2,7 @@ import { MetadataRoute } from "next";
 import { CATEGORY_SLUGS } from "@/lib/blogPosts";
 import { getAllBlogPosts } from "@/lib/blogInventory";
 import { INDUSTRY_SUB_PAGES } from "@/lib/industrySubPages";
+import { CASE_STUDIES } from "@/lib/caseStudies";
 import { RESOURCE_GUIDES } from "@/lib/growthResources";
 import { INTERNATIONAL_BLOG_POSTS } from "@/lib/internationalBlogPosts";
 
@@ -202,6 +203,16 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.75,
   }));
 
+  const caseStudies: MetadataRoute.Sitemap = [
+    { url: BASE + "/case-studies", lastModified: upgradeDate, changeFrequency: "monthly" as const, priority: 0.85 },
+    ...CASE_STUDIES.map((study) => ({
+      url: BASE + "/case-studies/" + study.slug,
+      lastModified: upgradeDate,
+      changeFrequency: "monthly" as const,
+      priority: 0.8,
+    })),
+  ];
+
   // Materially new planning resources and evidence-led portfolio collections.
   // Keep their release date separate from `now` so adding these URLs does not
   // falsely refresh the other 485 established pages.
@@ -388,7 +399,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...uaqSubPages,
   ].map((entry) => ({ ...entry, lastModified: summaryReleaseDate }));
 
-  const entries = [...core, ...locationDetailPages, ...services, ...locations, ...industries, ...industrySubPages, ...growthResources, ...blogPosts, ...blogCategories, ...internationalBlogPosts, ...localizedServices, ...arCore, ...ruCore, ...zhCore];
+  const entries = [...core, ...locationDetailPages, ...services, ...locations, ...industries, ...industrySubPages, ...growthResources, ...caseStudies, ...blogPosts, ...blogCategories, ...internationalBlogPosts, ...localizedServices, ...arCore, ...ruCore, ...zhCore];
 
   return Array.from(
     new Map(

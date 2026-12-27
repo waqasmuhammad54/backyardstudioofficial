@@ -1,6 +1,6 @@
 import Link from "next/link";
 import WorkGrid from "@/components/shared/WorkGrid";
-import { WORK } from "@/lib/work";
+import { HOME_WORK } from "@/lib/work";
 import { CLIENT_NAMES } from "@/lib/clients";
 
 export default function SelectedWork() {
@@ -13,7 +13,8 @@ export default function SelectedWork() {
             Everything here is our own published footage. For examples closer to your project, <Link href="/contact" className="underline underline-offset-4" style={{ color: "var(--gold-light)" }}>ask us</Link> and we will send what the client allows us to share.
           </p>
         </div>
-        <WorkGrid items={WORK} />
+        <WorkGrid items={HOME_WORK} />
+        <Link href="/portfolio" className="btn-outline mt-8"><span>See all films</span></Link>
         <div className="mt-12">
           <h3 className="text-base font-semibold text-cream mb-3">Brands our team has produced work for</h3>
           <p className="text-base leading-loose text-silver">{CLIENT_NAMES.join(", ")}.</p>

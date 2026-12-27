@@ -1,4 +1,5 @@
 "use client";
+import { useMobileMenu } from "@/lib/useMobileMenu";
 import { useState, useEffect } from "react";
 import Image from "next/image";
 import Link from "next/link";
@@ -27,9 +28,7 @@ export default function Navbar() {
     return () => window.removeEventListener("scroll", fn);
   }, []);
 
-  useEffect(() => {
-    document.body.style.overflow = open ? "hidden" : "";
-  }, [open]);
+  useMobileMenu(open, () => setOpen(false));
 
   return (
     <header>
@@ -95,7 +94,7 @@ export default function Navbar() {
         id="mobile-navigation"
         className={`fixed inset-0 z-40 transition-all duration-700 ${open ? "opacity-100 pointer-events-auto" : "opacity-0 pointer-events-none"}`}
         style={{
-          background: "radial-gradient(ellipse at 20% 50%, rgba(212,160,23,0.06) 0%, #050505 60%)",
+          backgroundColor: "#050505", backgroundImage: "radial-gradient(ellipse at 20% 50%, rgba(212,160,23,0.06) 0%, #050505 60%)",
           visibility: open ? "visible" : "hidden",
         }}
       >
@@ -124,7 +123,7 @@ export default function Navbar() {
               { label: "Facebook",  href: "https://www.facebook.com/Backyardstudioofficial/" },
             ].map((s) => (
               <a key={s.label} href={s.href} target="_blank" rel="noreferrer"
-                className="text-[0.6rem] tracking-[0.3em] text-muted hover:text-gold-light transition-colors uppercase">{s.label}</a>
+                className="text-sm text-silver hover:text-gold-light transition-colors uppercase">{s.label}</a>
             ))}
           </div>
         </div>

@@ -1,3 +1,5 @@
+import WorkGrid from "@/components/shared/WorkGrid";
+import { HOLIDAY_HOME_WORK } from "@/lib/work";
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
@@ -2177,6 +2179,15 @@ export default function SubIndustryPage({
           ))}
         />
       </div>
+
+      {params.slug === "holiday-home-content" && (
+        <section className="pt-14">
+          <div className="container-xl">
+            <h2 className="font-display text-4xl mb-6" style={{ color: "var(--cream)" }}>Dubai apartments we have filmed</h2>
+            <WorkGrid items={HOLIDAY_HOME_WORK} row />
+          </div>
+        </section>
+      )}
 
       {/* ── INTRO + CHALLENGE / SOLUTION ── */}
       <section className="section-pad" style={{ background: "var(--black)" }}>

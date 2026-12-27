@@ -27,7 +27,7 @@ export const metadata: Metadata = {
 
 const CONTACT_FAQS = [
   { q: "如何获取 Backyard Studio 迪拜的报价？", a: "您可以通过三种方式获得免费报价：填写本页联系表单、发送 WhatsApp 消息至 +971 58 588 2685，或发送邮件至 info@backyardstudioofficial.com。我们每周7天均在2小时内回复。" },
-  { q: "Backyard Studio 多久回复咨询？", a: "Backyard Studio Official 保证在2小时内回复所有项目咨询——包括晚间和周末。如需当日紧急拍摄，请直接拨打或发送 WhatsApp 至 +971 58 588 2685。" },
+  { q: "Backyard Studio 多久回复咨询？", a: "Backyard Studio Official 力争在2小时内回复所有项目咨询——包括晚间和周末。如需当日紧急拍摄，请直接拨打或发送 WhatsApp 至 +971 58 588 2685。" },
   { q: "Backyard Studio 在迪拜的位置？", a: "Backyard Studio Official 总部位于迪拜，覆盖阿联酋全部7个酋长国：迪拜、阿布扎比、沙迦、阿治曼、哈伊马角、富查伊拉和乌姆盖万。我们可在24至48小时内将摄制团队部署至任何酋长国。" },
   { q: "制作简报应包含哪些信息？", a: "为获得最准确的报价，请提供：拍摄日期（或大致时间）、首选地点、所需内容类型（视频/摄影/两者）、大致时长或交付物清单，以及任何参考素材或情绪板。" },
 ];
@@ -109,7 +109,7 @@ export default function ZhContactPage() {
                 ))}
               </div>
             </div>
-            <a href="https://wa.me/971585882685" target="_blank" rel="noreferrer" style={{ display: "block", textAlign: "center" as const, background: "#25D366", color: "#fff", padding: "1rem 2rem", fontFamily: "'Noto Sans SC', sans-serif", fontWeight: 700, borderRadius: "2px", textDecoration: "none", fontSize: "0.9rem" }}>
+            <a href="https://wa.me/971585882685" target="_blank" rel="noreferrer" style={{ display: "block", textAlign: "center" as const, background: "#25D366", color: "#052e16", padding: "1rem 2rem", fontFamily: "'Noto Sans SC', sans-serif", fontWeight: 700, borderRadius: "2px", textDecoration: "none", fontSize: "0.9rem" }}>
               WhatsApp 立即咨询 →
             </a>
           </div>

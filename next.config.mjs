@@ -24,6 +24,14 @@ const nextConfig = {
         headers: [{ key: "Cache-Control", value: "public, max-age=31536000, immutable" }],
       },
       {
+        source: "/videos/:path*",
+        headers: [{ key: "Cache-Control", value: "public, max-age=31536000, immutable" }],
+      },
+      {
+        source: "/images/hero/:path*",
+        headers: [{ key: "Cache-Control", value: "public, max-age=31536000, immutable" }],
+      },
+      {
         source: "/(.*)",
         headers: [
           { key: "X-Content-Type-Options",     value: "nosniff" },
@@ -45,11 +53,6 @@ const nextConfig = {
       { source: "/portfolio/:slug", destination: "/portfolio", permanent: true },
       { source: "/production-portfolio", destination: "/portfolio", permanent: true },
       { source: "/production-portfolio/:sector", destination: "/portfolio", permanent: true },
-      // The five case studies name clients and results ("AED 180M in 72 hours") for
-      // which no record was found. Temporary on purpose: if the owner has the
-      // evidence, delete these two lines and the pages come back unchanged.
-      { source: "/case-studies", destination: "/portfolio", permanent: false },
-      { source: "/case-studies/:slug", destination: "/portfolio", permanent: false },
       { source: "/home", destination: "/", permanent: true },
       {
         source: "/:path*",

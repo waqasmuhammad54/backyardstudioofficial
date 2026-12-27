@@ -21,14 +21,14 @@ export const metadata: Metadata = {
   alternates: { canonical: PAGE_URL },
   openGraph: {
     title: "Wedding Photographer Ajman | From AED 3,500 — Backyard Studio Official",
-    description: "Ajman Saray, Fairmont & Al Zorah mangroves. Photo + video, female crews, no travel fees, 48-hour delivery.",
+    description: "Ajman Saray, Fairmont & Al Zorah mangroves. Photo + video, female crews, no travel fees, RAW files the same day.",
     url: PAGE_URL,
     siteName: "Backyard Studio Official",
     locale: "en_AE",
     type: "website",
     images: [{ url: "/images/wedding/wedding-13.webp", width: 1200, height: 630, alt: "Wedding Photographer Ajman — Backyard Studio Official" }],
   },
-  twitter: { card: "summary_large_image", title: "Wedding Photographer Ajman | From AED 3,500", description: "Beach resorts & Al Zorah mangroves. Female crews available. 48-hour delivery.", images: ["/images/wedding/wedding-13.webp"] },
+  twitter: { card: "summary_large_image", title: "Wedding Photographer Ajman | From AED 3,500", description: "Beach resorts & Al Zorah mangroves. Female crews available. RAW files the same day.", images: ["/images/wedding/wedding-13.webp"] },
 };
 
 const FAQS = [
@@ -50,7 +50,7 @@ const FAQS = [
   },
   {
     q: "How fast do we receive our Ajman wedding photos?",
-    a: "Same-day teaser on Gold and Platinum packages, complete edited gallery and highlight film within 48 hours — contractually guaranteed.",
+    a: "Same-day teaser on Gold and Platinum packages, complete edited gallery and highlight film in 10–15 working days, with RAW files the same day.",
   },
 ];
 
@@ -109,7 +109,7 @@ export default function WeddingPhotographyAjmanPage() {
               Backyard Studio Official photographs Ajman weddings at exactly our Dubai prices — from AED 3,500 with zero travel fees. The emirate punches far above its size for weddings: Ajman Saray and Fairmont beach ceremonies, the Oberoi at Al Zorah, and the mangrove channels that give couples a backdrop nowhere else in the UAE can match. Female crews are available for bridal halls, with the same privacy-first workflows we run in Sharjah. 2,400+ UAE productions; founders Fahad Iqbal Butt and Syed Mazhar Zaidi.
             </p>
             <p className="text-silver/70 leading-relaxed text-base">
-              Every package includes professionally edited photos and guaranteed 48-hour delivery; Gold and Platinum add drone aerials, a second crew pair, and a same-day teaser for Instagram. Compare every tier on the <Link href="/wedding-packages" className="underline hover:text-gold">wedding packages page</Link>.
+              Every package includes professionally edited photos and RAW files the same day, with the final edit in 10–15 working days; Gold and Platinum add drone aerials, a second crew pair, and a same-day teaser for Instagram. Compare every tier on the <Link href="/wedding-packages" className="underline hover:text-gold">wedding packages page</Link>.
             </p>
 
             <div className="mt-12">

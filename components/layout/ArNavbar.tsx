@@ -1,4 +1,5 @@
 "use client";
+import { useMobileMenu } from "@/lib/useMobileMenu";
 import { useState, useEffect } from "react";
 import Image from "next/image";
 import Link from "next/link";
@@ -34,9 +35,7 @@ export default function ArNavbar() {
     return () => window.removeEventListener("scroll", fn);
   }, []);
 
-  useEffect(() => {
-    document.body.style.overflow = open ? "hidden" : "";
-  }, [open]);
+  useMobileMenu(open, () => setOpen(false));
 
   return (
     <header>
@@ -147,7 +146,7 @@ export default function ArNavbar() {
           open ? "opacity-100 pointer-events-auto" : "opacity-0 pointer-events-none"
         }`}
         style={{
-          background: "radial-gradient(ellipse at 80% 50%, rgba(212,160,23,0.06) 0%, #050505 60%)",
+          backgroundColor: "#050505", backgroundImage: "radial-gradient(ellipse at 80% 50%, rgba(212,160,23,0.06) 0%, #050505 60%)",
         }}
       >
         <span className="absolute bottom-10 left-10 font-display text-[12rem] text-white/[0.02] leading-none select-none">

@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
 import { alternatesFor } from "@/lib/hreflang";
 import Link from "next/link";
+import { RateRows } from "@/components/home/RateCard";
+import { waLink } from "@/lib/whatsapp";
 import { Check, ArrowRight, Phone } from "lucide-react";
 import { faqSchema, breadcrumbSchema } from "@/lib/structuredData";
 import AnswerSummary from "@/components/shared/AnswerSummary";
@@ -55,9 +57,18 @@ const PACKAGES = [
     intro: "Dubai's most requested wedding production packages — from affordable photography to premium multi-day productions. RAW data delivered same day on every package. Wedding budgets in this band also appear in the UAE Video Production Cost Report 2026.",
     plans: [
       {
+        name: "Photo only",
+        price: "AED 3,500",
+        label: "Photography",
+        desc: "One photographer for a small ceremony. No video.",
+        includes: ["1 professional photographer", "3 hours of coverage", "Edited photos on an online drive link", "RAW data delivered same day", "10–15 working days delivery"],
+        cta: "Get Quote",
+        featured: false,
+      },
+      {
         name: "Essential",
         price: "AED 7,500",
-        label: "Affordable Photography",
+        label: "Photo and film",
         desc: "Professional photo + video coverage for intimate ceremonies and court weddings.",
         includes: [
           "1 professional photographer",
@@ -377,38 +388,20 @@ export default function PricingPage() {
         { name: "Home", url: "https://www.backyardstudioofficial.com" },
         { name: "Pricing", url: "https://www.backyardstudioofficial.com/pricing" },
       ])) }} />
-      {/* Header */}
-      <div className="bg-[#111111] py-16 text-center border-b border-[#2a2a2a]">
-        <p className="text-[#e8c547] text-xs tracking-[0.4em] uppercase font-semibold mb-3">TRANSPARENT PRICING</p>
-        <h1 className="font-display text-5xl md:text-7xl text-white">VIDEO PRODUCTION PRICING DUBAI</h1>
-        <p className="text-[#e8e8e8] mt-5 max-w-2xl mx-auto text-base leading-relaxed speakable">
-          Video production pricing in Dubai at Backyard Studio Official starts from AED 2,500 for social/Reels, AED 2,500 for events, AED 7,500 for wedding photo+video, and AED 15,000 for DVCs — same published rates across all seven UAE emirates.
-        </p>
-        <p className="text-[#a0a0a0] mt-3 max-w-xl mx-auto text-sm leading-relaxed">
-          Compare starting packages below. Prices are in AED and exclude applicable VAT; final scope is confirmed in an itemised quote.
-        </p>
-        <div className="flex flex-wrap gap-3 justify-center mt-6 text-sm">
-          <Link href="/" className="text-[#a0a0a0] hover:text-[#e8c547] transition-colors">Home</Link>
-          <span className="text-[#2a2a2a]">·</span>
-          <Link href="/services/reels" className="text-[#a0a0a0] hover:text-[#e8c547] transition-colors">Reels</Link>
-          <span className="text-[#2a2a2a]">·</span>
-          <Link href="/services/wedding-photography" className="text-[#a0a0a0] hover:text-[#e8c547] transition-colors">Weddings</Link>
-          <span className="text-[#2a2a2a]">·</span>
-          <Link href="/services/automotive" className="text-[#a0a0a0] hover:text-[#e8c547] transition-colors">Automotive</Link>
-          <span className="text-[#2a2a2a]">·</span>
-          <Link href="/portfolio" className="text-[#a0a0a0] hover:text-[#e8c547] transition-colors">Portfolio</Link>
-          <span className="text-[#2a2a2a]">·</span>
-          <Link href="/uae-video-production-cost-report-2026#rate-bands" className="text-[#e8c547] hover:text-[#e8c547] transition-colors">AED Cost Report</Link>
-          <span className="text-[#2a2a2a]">·</span>
-          <Link href="/blog/corporate-videography-uae-pricing-process-booking-guide-2026" className="text-[#a0a0a0] hover:text-[#e8c547] transition-colors">Corporate Cost Guide</Link>
-          <span className="text-[#2a2a2a]">·</span>
-          <Link href="/blog/video-podcast-production-dubai-2026" className="text-[#a0a0a0] hover:text-[#e8c547] transition-colors">Podcast Setup Guide</Link>
+      {/* Header: the prices come first, because that is what the visitor asked. */}
+      <section style={{ background: "var(--black)" }}>
+        <div className="container-xl pt-16 pb-8">
+          <h1 className="h-section">Video production prices in Dubai</h1>
+          <p className="lead mt-5 speakable">
+            Starting prices in AED, excluding VAT. Every quote is itemised, and the full packages are below.
+          </p>
         </div>
-        <div className="flex gap-4 justify-center mt-8">
-          <a href="https://wa.me/971585882685" target="_blank" rel="noreferrer" className="btn-gold">WhatsApp for Custom Quote</a>
-          <Link href="/contact" className="btn-outline">Request a Quote</Link>
+        <RateRows />
+        <div className="container-xl flex flex-wrap gap-4 pt-10">
+          <Link href="/contact" className="btn-gold"><span>Get a written quote</span></Link>
+          <a href={waLink("Hi Backyard Studio, I would like a price for a shoot.")} target="_blank" rel="noreferrer" className="btn-outline"><span>Ask on WhatsApp</span></a>
         </div>
-      </div>
+      </section>
 
       <div className="container-xl pt-10">
         <AnswerSummary
@@ -446,7 +439,7 @@ export default function PricingPage() {
                 <div className="mb-12" />
               )}
 
-              <div className={`grid grid-cols-1 md:grid-cols-2 ${pkg.plans.length >= 4 ? "lg:grid-cols-4" : "lg:grid-cols-3"} gap-6`}>
+              <div className={`grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6`}>
                 {pkg.plans.map((plan) => (
                   <div
                     key={plan.name}
@@ -460,10 +453,10 @@ export default function PricingPage() {
                     <p className="text-[#e8c547] text-xs tracking-widest uppercase mb-1">{plan.label}</p>
                     <h3 className="text-white font-display text-3xl mb-1">{plan.name.toUpperCase()}</h3>
                     <p className="text-[#e8c547] text-2xl font-bold mb-4">{plan.price}</p>
-                    <p className="text-[#a0a0a0] text-xs leading-relaxed mb-6">{plan.desc}</p>
+                    <p className="text-[#c8c8c8] text-sm leading-relaxed mb-6">{plan.desc}</p>
                     <ul className="space-y-2 mb-8">
                       {plan.includes.map((item) => (
-                        <li key={item} className="flex items-start gap-2 text-xs text-[#a0a0a0]">
+                        <li key={item} className="flex items-start gap-2 text-sm text-[#c8c8c8]">
                           <Check size={13} className="text-[#e8c547] shrink-0 mt-0.5" />
                           {item}
                         </li>
@@ -589,6 +582,10 @@ export default function PricingPage() {
               <p className="text-[#9a9a9a] text-xs">10-point checklist, red flags, and the questions to ask.</p>
             </Link>
           </div>
+          <p className="mt-8 flex flex-wrap gap-x-8 gap-y-3 text-base">
+            <Link href="/blog/corporate-videography-uae-pricing-process-booking-guide-2026" className="underline underline-offset-4" style={{ color: "var(--gold-light)" }}>Corporate video cost guide</Link>
+            <Link href="/blog/video-podcast-production-dubai-2026" className="underline underline-offset-4" style={{ color: "var(--gold-light)" }}>Podcast setup guide</Link>
+          </p>
         </div>
       </section>
 

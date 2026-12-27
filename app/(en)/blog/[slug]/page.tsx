@@ -401,7 +401,7 @@ export default function BlogPostPage({ params }: { params: { slug: string } }) {
               <div className="p-6 bg-[#111111] rounded-sm" style={{ border: "1px solid rgba(232,197,71,0.3)" }}>
                 <p className="text-[#e8c547] text-xs tracking-[0.3em] uppercase font-semibold mb-3">GET A QUOTE</p>
                 <p className="text-[#a0a0a0] text-xs leading-relaxed mb-4">
-                  2-hour response guaranteed. Tell us about your project.
+                  We aim to reply within 2 hours. Tell us about your project.
                 </p>
                 <div className="space-y-2">
                   <Link href="/contact" className="block text-center btn-gold text-xs py-2 px-4">Request a Quote</Link>

@@ -11,6 +11,8 @@ import AnswerSummary, { firstParagraph, firstSentence } from "@/components/share
 import { waLink } from "@/lib/whatsapp";
 import type { VIDEOS } from "@/lib/videos";
 import { breadcrumbSchema, faqSchema, servicePageSchema } from "@/lib/structuredData";
+import WorkGrid from "@/components/shared/WorkGrid";
+import { SERVICE_WORK } from "@/lib/work";
 import { stripBrandSuffix, withBrand } from "@/lib/seoTitle";
 
 /**
@@ -35,93 +37,93 @@ const SERVICE_YOUTUBE: Record<
 
 // Vimeo video embeds per service slug
 const SERVICE_VIDEOS: Record<string, { id: string; title: string; poster: string }> = {
-  "photo-shoots":          { id: "1194038771", title: "Couple Shoots",  poster: "/images/wedding/wedding-05.webp" },
-  "reels":                 { id: "1194038719", title: "Fashion Shoots", poster: "/images/creative/creative-04.webp" },
+  "photo-shoots":          { id: "1194038771", title: "Couple shoot film", poster: "/images/work/couple-film.webp" },
+  "fashion-shoots":        { id: "1194038719", title: "Fashion shoot film", poster: "/images/work/fashion-film.webp" },
   "dvcs":                  { id: "1197640824", title: "Total PARCO commercial with Shoaib Akhtar", poster: "/images/work/total-parco-dvc.webp" },
   "tv-commercials":        { id: "1197640824", title: "Total PARCO commercial with Shoaib Akhtar", poster: "/images/work/total-parco-dvc.webp" },
   "car-commercials":       { id: "1197640824", title: "Total PARCO commercial with Shoaib Akhtar", poster: "/images/work/total-parco-dvc.webp" },
   "documentary":           { id: "1195316550", title: "Sadpara, documentary short", poster: "/images/work/sadpara-documentary.webp" },
   "travel-lifestyle":      { id: "1197642715", title: "Dubai destination film", poster: "/images/work/dubai-destination.webp" },
-  "social-media-content":  { id: "1194038719", title: "Fashion Shoots", poster: "/images/creative/creative-04.webp" },
 };
 
-// Map slug -> real hero + gallery images
+// Hero and gallery per service. An empty hero gives a plain header: better than a
+// photo of something else. Galleries stay only where the pictures show the service.
 const SERVICE_IMAGES: Record<string, { hero: string; gallery: string[] }> = {
   "same-day-reels": {
-    hero: "/images/work/showreel.webp",
+    hero: "/images/hero/hero-wide-v1.webp",
     gallery: [],
   },
   "live-streaming": {
-    hero: "/images/work/showreel.webp",
-    gallery: ["/images/events/event-02.webp", "/images/events/event-04.webp", "/images/events/event-01.webp", "/images/events/event-06.webp"],
+    hero: "/images/hero/hero-wide-v1.webp",
+    gallery: [],
   },
   "event-video-editing": {
-    hero: "/images/events/event-03.webp",
-    gallery: ["/images/events/event-01.webp", "/images/events/event-05.webp", "/images/events/event-06.webp"],
+    hero: "/images/hero/hero-wide-v1.webp",
+    gallery: [],
   },
   "dvcs": {
     hero: "/images/work/total-parco-dvc.webp",
-    gallery: ["/images/creative/creative-05.webp", "/images/creative/creative-13.webp", "/images/creative/creative-10.webp", "/images/creative/creative-01.webp"],
+    gallery: [],
   },
   "reels": {
-    hero: "/images/creative/creative-13.webp",
-    gallery: ["/images/creative/creative-24.webp", "/images/creative/creative-04.webp", "/images/creative/creative-10.webp", "/images/creative/creative-05.webp"],
+    hero: "",
+    gallery: [],
   },
   "photo-shoots": {
     hero: "/images/creative/creative-04.webp",
     gallery: ["/images/wedding/wedding-06.webp", "/images/products/product-03.webp", "/images/creative/creative-13.webp", "/images/wedding/wedding-16.webp", "/images/products/product-01.webp", "/images/creative/creative-10.webp"],
   },
   "social-media-content": {
-    hero: "/images/creative/creative-05.webp",
-    gallery: ["/images/creative/creative-01.webp", "/images/creative/creative-04.webp", "/images/creative/creative-13.webp", "/images/creative/creative-24.webp"],
+    hero: "",
+    gallery: [],
   },
   "testimonial-videos": {
-    hero: "/images/events/event-04.webp",
-    gallery: ["/images/events/event-01.webp", "/images/events/event-02.webp", "/images/events/event-06.webp"],
+    hero: "",
+    gallery: [],
   },
   "ads-shooting": {
-    hero: "/images/events/event-02.webp",
-    gallery: ["/images/creative/creative-04.webp", "/images/products/product-03.webp", "/images/events/event-03.webp", "/images/creative/creative-13.webp"],
+    hero: "/images/work/total-parco-dvc.webp",
+    gallery: [],
   },
   "aerial-drone": {
-    hero: "/images/wedding/wedding-06.webp",
-    gallery: ["/images/wedding/wedding-02.webp", "/images/wedding/wedding-16.webp"],
+    hero: "/images/work/dubai-destination.webp",
+    gallery: [],
   },
   "corporate-films": {
-    hero: "/images/events/event-05.webp",
-    gallery: ["/images/events/event-01.webp", "/images/events/event-06.webp", "/images/events/event-03.webp"],
+    hero: "/images/hero/hero-wide-v1.webp",
+    gallery: [],
   },
   "social-media-shoots": {
-    hero: "/images/creative/creative-05.webp",
-    gallery: ["/images/creative/creative-01.webp", "/images/creative/creative-13.webp", "/images/creative/creative-24.webp", "/images/creative/creative-04.webp"],
+    hero: "",
+    gallery: [],
   },
   "automotive": {
-    hero: "/images/events/event-02.webp",
-    gallery: ["/images/creative/creative-04.webp", "/images/events/event-03.webp", "/images/creative/creative-10.webp"],
+    hero: "/images/work/total-parco-dvc.webp",
+    gallery: [],
   },
   "real-estate": {
-    hero: "/images/events/event-05.webp",
-    gallery: ["/images/events/event-01.webp", "/images/creative/creative-13.webp", "/images/wedding/wedding-06.webp"],
+    hero: "/images/work/dubai-destination.webp",
+    gallery: [],
   },
   "corporate-videography": {
-    hero: "/images/events/event-01.webp",
-    gallery: ["/images/events/event-05.webp", "/images/events/event-03.webp", "/images/events/event-06.webp"],
+    hero: "",
+    gallery: [],
   },
   "podcast": {
-    hero: "/images/events/event-04.webp",
-    gallery: ["/images/events/event-02.webp", "/images/creative/creative-01.webp"],
+    hero: "",
+    gallery: [],
   },
   "youtube-content": {
-    hero: "/images/creative/creative-01.webp",
-    gallery: ["/images/creative/creative-04.webp", "/images/creative/creative-05.webp", "/images/creative/creative-13.webp"],
+    hero: "",
+    gallery: [],
   },
   "event-videography": {
-    hero: "/images/work/showreel.webp",
-    gallery: ["/images/events/event-02.webp", "/images/events/event-03.webp", "/images/events/event-05.webp", "/images/events/event-06.webp"],
+    hero: "/images/hero/hero-wide-v1.webp",
+    gallery: [],
   },
   "food": {
-    hero: "/images/products/product-03.webp",
-    gallery: ["/images/products/product-01.webp", "/images/creative/creative-13.webp", "/images/creative/creative-04.webp"],
+    hero: "",
+    gallery: [],
   },
   "product-shoots": {
     hero: "/images/products/product-01.webp",
@@ -133,35 +135,35 @@ const SERVICE_IMAGES: Record<string, { hero: string; gallery: string[] }> = {
   },
   "travel-lifestyle": {
     hero: "/images/work/dubai-destination.webp",
-    gallery: ["/images/wedding/wedding-02.webp", "/images/events/event-05.webp", "/images/creative/creative-05.webp"],
+    gallery: [],
   },
   "tv-commercials": {
     hero: "/images/work/total-parco-dvc.webp",
-    gallery: ["/images/creative/creative-05.webp", "/images/events/event-02.webp", "/images/creative/creative-13.webp"],
+    gallery: [],
   },
   "car-commercials": {
     hero: "/images/work/total-parco-dvc.webp",
     gallery: [],
   },
   "corporate-brand-films": {
-    hero: "/images/events/event-01.webp",
-    gallery: ["/images/events/event-05.webp", "/images/events/event-06.webp", "/images/events/event-03.webp"],
+    hero: "/images/hero/hero-wide-v1.webp",
+    gallery: [],
   },
   "documentary": {
     hero: "/images/work/sadpara-documentary.webp",
-    gallery: ["/images/events/event-01.webp", "/images/creative/creative-01.webp", "/images/events/event-06.webp"],
+    gallery: [],
   },
   "hotel-photography": {
-    hero: "/images/wedding/wedding-16.webp",
-    gallery: ["/images/wedding/wedding-06.webp", "/images/events/event-05.webp", "/images/creative/creative-05.webp"],
+    hero: "/images/work/dubai-destination.webp",
+    gallery: [],
   },
   "brand-events": {
-    hero: "/images/work/showreel.webp",
-    gallery: ["/images/events/event-01.webp", "/images/events/event-02.webp", "/images/events/event-05.webp"],
+    hero: "/images/hero/hero-wide-v1.webp",
+    gallery: [],
   },
   "pre-post-production": {
-    hero: "/images/work/echoes-b-roll.webp",
-    gallery: ["/images/creative/creative-01.webp", "/images/events/event-03.webp"],
+    hero: "",
+    gallery: [],
   },
 };
 
@@ -510,7 +512,7 @@ const SERVICE_DATA: Record<string, { title: string; description: string; include
   },
   "event-videography": {
     title: "Event Videography & Photography Dubai — Full-Service Event Coverage UAE",
-    description: "Backyard Studio Official delivers complete event videography and photography coverage across Dubai and all 7 UAE emirates. Our event production teams combine cinematic video with editorial-quality photography in a single, seamlessly coordinated booking — so every element of your event is documented with purpose, precision, and a compelling visual story.\n\nFrom corporate conferences at the Dubai World Trade Centre to gala dinners at Burj Al Arab, award ceremonies, product launches, summits, charity events, and private celebrations — we have covered over 2,400 events since 2019. Our teams know UAE venues, handle permits, and deliver with the reliability that event organisers, PRs, and brand managers need.",
+    description: "Backyard Studio Official delivers complete event videography and photography coverage across Dubai and all 7 UAE emirates. Our event production teams combine cinematic video with editorial-quality photography in a single, seamlessly coordinated booking — so every element of your event is documented with purpose, precision, and a compelling visual story.\n\nFrom corporate conferences at the Dubai World Trade Centre to gala dinners at Burj Al Arab, award ceremonies, product launches, summits, charity events, and private celebrations — we plan each one around its venue, programme and approval rules. Our teams know UAE venues, handle permits, and deliver with the reliability that event organisers, PRs, and brand managers need.",
     includes: ["Multi-camera video coverage", "Editorial event photography", "Same-day social media teaser", "48-hour highlight reel delivery", "Full edited photo gallery", "Social media cut-downs (Reels/TikTok)", "On-site audio recording", "Coverage report & press-ready files"],
     faqs: [
       { q: "Can you cover both photography and videography for our event?", a: "Yes. Our event teams are specifically built to cover both simultaneously — with dedicated photographers and videographers coordinated by a single production director. One booking, complete coverage, unified creative direction." },
@@ -1030,6 +1032,7 @@ export default function ServicePage({ params }: { params: { slug: string } }) {
   };
   const imgs  = SERVICE_IMAGES[params.slug] || DEFAULT_IMAGES;
   const video = SERVICE_VIDEOS[params.slug] || null;
+  const serviceWork = SERVICE_WORK[params.slug] ?? [];
   const price = ENTRY_PRICES[params.slug];
   const whatsappHref = waLink(`Hi Backyard Studio, I'd like a quote for ${service.title}.`);
   // The answer box already shows the opening sentence, so the article starts
@@ -1097,9 +1100,13 @@ export default function ServicePage({ params }: { params: { slug: string } }) {
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(serviceFaqSchema) }} />
       )}
       {/* Cinematic hero */}
-      <div className="relative h-[60vh] min-h-[420px] overflow-hidden">
-        <Image src={imgs.hero} alt={service.title} fill className="object-cover img-cinematic" sizes="100vw" priority />
-        <div className="absolute inset-0" style={{ background: "linear-gradient(to bottom, rgba(5,5,5,0.3) 0%, rgba(5,5,5,0.75) 100%)" }} />
+      <div className={imgs.hero ? "relative h-[60vh] min-h-[420px] overflow-hidden" : "relative pt-36"}>
+        {imgs.hero && (
+          <>
+            <Image src={imgs.hero} alt="" fill className="object-cover" sizes="100vw" priority />
+            <div className="absolute inset-0" style={{ background: "linear-gradient(to bottom, rgba(5,5,5,0.55) 0%, rgba(5,5,5,0.25) 35%, rgba(5,5,5,0.92) 100%)" }} />
+          </>
+        )}
         <div className="relative container-xl h-full flex flex-col justify-end pb-12">
           <Link href="/services" className="inline-flex items-center gap-2 text-silver/75 hover:text-gold transition-colors text-xs mb-4">
             <ArrowLeft size={14} /> All Services
@@ -1122,6 +1129,15 @@ export default function ServicePage({ params }: { params: { slug: string } }) {
         />
       </div>
 
+      {serviceWork.length > 0 && (
+        <section className="pt-16" style={{ background: "var(--black)" }}>
+          <div className="container-xl">
+            <h2 className="font-display text-4xl text-cream mb-6">Our work</h2>
+            <WorkGrid items={serviceWork} row />
+          </div>
+        </section>
+      )}
+
       {/* Main content */}
       <section className="section-pad" style={{ background: "var(--black)" }}>
         <div className="container-xl grid lg:grid-cols-3 gap-16">
@@ -1133,7 +1149,7 @@ export default function ServicePage({ params }: { params: { slug: string } }) {
             ))}
 
             {/* Gallery grid */}
-            {imgs.gallery.length > 0 && (
+            {imgs.gallery.length > 0 && serviceWork.length === 0 && (
               <div className="mt-12">
                 <p className="eyebrow mb-6">Visual references</p>
                 <div className="grid grid-cols-2 md:grid-cols-3 gap-3">
@@ -1142,7 +1158,7 @@ export default function ServicePage({ params }: { params: { slug: string } }) {
                       <div className={`relative ${i === 0 ? "aspect-square md:h-full md:min-h-[280px]" : "aspect-video"}`}>
                         <Image
                           src={src}
-                          alt={`Visual reference ${i + 1} for ${service.title}`}
+                          alt=""
                           fill
                           className="object-cover img-cinematic transition-transform duration-700 group-hover:scale-105"
                           sizes="(max-width: 768px) 50vw, 33vw"

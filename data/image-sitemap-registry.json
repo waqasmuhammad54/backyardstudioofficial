@@ -1,36 +1,40 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-27T22:09:37.760Z",
+  "generatedAt": "2026-12-27T22:52:41.135Z",
   "source": "Verified live canonical crawl",
-  "pageCount": 255,
-  "imageReferenceCount": 937,
-  "uniqueImageCount": 111,
+  "pageCount": 266,
+  "imageReferenceCount": 932,
+  "uniqueImageCount": 121,
   "entries": [
     {
       "pageUrl": "https://www.backyardstudioofficial.com",
       "images": [
         {
-          "loc": "https://www.backyardstudioofficial.com/images/work/dking-combat.webp",
+          "loc": "https://www.backyardstudioofficial.com/images/hero/hero-wide-v1.webp",
+          "alt": "Backyard Studio filming in the UAE"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/corporate-training.webp",
           "alt": ""
         },
         {
-          "loc": "https://www.backyardstudioofficial.com/images/work/dubai-destination.webp",
+          "loc": "https://www.backyardstudioofficial.com/images/work/fashion-film.webp",
           "alt": ""
         },
         {
-          "loc": "https://www.backyardstudioofficial.com/images/work/echoes-b-roll.webp",
-          "alt": "A man lifting water from a river at sunset, from the Backyard Studio film Echoes of Untold Stories"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/work/golden-temple.webp",
+          "loc": "https://www.backyardstudioofficial.com/images/work/marina-holiday-home.webp",
           "alt": ""
         },
         {
-          "loc": "https://www.backyardstudioofficial.com/images/work/pro-fitness.webp",
+          "loc": "https://www.backyardstudioofficial.com/images/work/restaurant-bts.webp",
           "alt": ""
         },
         {
           "loc": "https://www.backyardstudioofficial.com/images/work/sadpara-documentary.webp",
+          "alt": ""
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/show-jumping.webp",
           "alt": ""
         },
         {
@@ -39,6 +43,10 @@
         },
         {
           "loc": "https://www.backyardstudioofficial.com/images/work/total-parco-dvc.webp",
+          "alt": ""
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/wedding-film.webp",
           "alt": ""
         }
       ]
@@ -80,27 +88,31 @@
       "pageUrl": "https://www.backyardstudioofficial.com/ar",
       "images": [
         {
-          "loc": "https://www.backyardstudioofficial.com/images/work/dking-combat.webp",
+          "loc": "https://www.backyardstudioofficial.com/images/hero/hero-wide-v1.webp",
+          "alt": "فريق باكيارد ستوديو أثناء التصوير في الإمارات"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/corporate-training.webp",
           "alt": ""
         },
         {
-          "loc": "https://www.backyardstudioofficial.com/images/work/dubai-destination.webp",
+          "loc": "https://www.backyardstudioofficial.com/images/work/fashion-film.webp",
           "alt": ""
         },
         {
-          "loc": "https://www.backyardstudioofficial.com/images/work/echoes-b-roll.webp",
-          "alt": "لقطة من أعمالنا: رجل عند النهر وقت الغروب"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/work/golden-temple.webp",
+          "loc": "https://www.backyardstudioofficial.com/images/work/marina-holiday-home.webp",
           "alt": ""
         },
         {
-          "loc": "https://www.backyardstudioofficial.com/images/work/pro-fitness.webp",
+          "loc": "https://www.backyardstudioofficial.com/images/work/restaurant-bts.webp",
           "alt": ""
         },
         {
           "loc": "https://www.backyardstudioofficial.com/images/work/sadpara-documentary.webp",
+          "alt": ""
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/show-jumping.webp",
           "alt": ""
         },
         {
@@ -109,6 +121,10 @@
         },
         {
           "loc": "https://www.backyardstudioofficial.com/images/work/total-parco-dvc.webp",
+          "alt": ""
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/wedding-film.webp",
           "alt": ""
         }
       ]
@@ -628,27 +644,27 @@
       "pageUrl": "https://www.backyardstudioofficial.com/ar/testimonials",
       "images": [
         {
-          "loc": "https://www.backyardstudioofficial.com/images/work/dking-combat.webp",
+          "loc": "https://www.backyardstudioofficial.com/images/work/corporate-training.webp",
           "alt": ""
         },
         {
-          "loc": "https://www.backyardstudioofficial.com/images/work/dubai-destination.webp",
+          "loc": "https://www.backyardstudioofficial.com/images/work/fashion-film.webp",
           "alt": ""
         },
         {
-          "loc": "https://www.backyardstudioofficial.com/images/work/echoes-b-roll.webp",
+          "loc": "https://www.backyardstudioofficial.com/images/work/marina-holiday-home.webp",
           "alt": ""
         },
         {
-          "loc": "https://www.backyardstudioofficial.com/images/work/golden-temple.webp",
-          "alt": ""
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/work/pro-fitness.webp",
+          "loc": "https://www.backyardstudioofficial.com/images/work/restaurant-bts.webp",
           "alt": ""
         },
         {
           "loc": "https://www.backyardstudioofficial.com/images/work/sadpara-documentary.webp",
+          "alt": ""
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/show-jumping.webp",
           "alt": ""
         },
         {
@@ -658,24 +674,16 @@
         {
           "loc": "https://www.backyardstudioofficial.com/images/work/total-parco-dvc.webp",
           "alt": ""
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/wedding-film.webp",
+          "alt": ""
         }
       ]
     },
     {
       "pageUrl": "https://www.backyardstudioofficial.com/blog",
       "images": [
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/blog/360-virtual-tour-matterport-photography-uae.jpg",
-          "alt": "360° Virtual Tour & Matterport Photography UAE — Pricing, Process & Guide 2026"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/blog/aeo-and-geo-by-backyard-studio-official.jpg",
-          "alt": "AI Search & AEO for UAE Brands — How Video Content Gets You Cited by ChatGPT, Google AI Overviews & Perplexity (2026)"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/blog/ai-avatar-virtual-presenter-video-production-uae.jpg",
-          "alt": "AI Avatar & Virtual Presenter Video Production UAE — Pricing, Process & Guide 2026"
-        },
         {
           "loc": "https://www.backyardstudioofficial.com/images/blog/ajman-photography-videography-banner.jpg",
           "alt": "Ajman Photographer & Videographer 2026 — Photography & Video Production in Ajman, UAE"
@@ -689,24 +697,12 @@
           "alt": "Company Brand Portfolio in the UAE — Client Testimonials, Staff Professional Photoshoot at Your Office & Brand Content (From AED 25,000, 2026)"
         },
         {
-          "loc": "https://www.backyardstudioofficial.com/images/blog/backyard-studio-official-corporate.png",
-          "alt": "Office & Workplace Video Production UAE — HQ Films, Drone Coverage & Culture Videos 2026"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/blog/backyard-studio-official-uae.jpg",
-          "alt": "Best Video Production Company in UAE — Complete Guide & Checklist 2026"
-        },
-        {
           "loc": "https://www.backyardstudioofficial.com/images/blog/backyard-studio-social-media-packages.jpg",
           "alt": "Social Media Content Creation Packages for Brands in the UAE — Posts & Reels From AED 5,500 Per Month (2026 Pricing)"
         },
         {
           "loc": "https://www.backyardstudioofficial.com/images/blog/backyard-studio-uaq-promotional-banner.jpg",
           "alt": "Umm Al Quwain Photographer & Videographer 2026 — Photography & Video Production in UAQ, UAE"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/blog/best-filming-locations-across-all-7-uae-emirates.jpg",
-          "alt": "Best Filming Locations Across All 7 UAE Emirates — A Location Scout's Guide 2026"
         },
         {
           "loc": "https://www.backyardstudioofficial.com/images/blog/best-time-of-year-to-film-in-the-uae.jpg",
@@ -717,74 +713,6 @@
           "alt": "Best Video Length for Instagram Reels vs a Professional Brand Video — What's the Actual Difference? (2026)"
         },
         {
-          "loc": "https://www.backyardstudioofficial.com/images/blog/campaign-content-by-backyard-studio-official.png",
-          "alt": "Ramadan & Eid Campaign Content Production UAE — Pricing, Process & Guide 2026"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/blog/chatgpt-image-jul-16-2026-03-00-05-pm.png",
-          "alt": "Comparing Video Production Agencies in the UAE for a Product Launch (2026 Guide)"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/blog/chatgpt-image-jul-17-2026-05_01_09-pm.png",
-          "alt": "Best Video Production Company in Dubai for Corporate Video (2026 Guide)"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/blog/chatgpt-image-jul-20-2026-02_19_51-pm.png",
-          "alt": "How to Plan Your Video Shoot Around Your Budget (Without Cutting the Wrong Corners)"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/blog/chatgpt-image-jul-21-2026-01_37_31-pm.png",
-          "alt": "\\\"But That Studio Quoted Me Less\\\": Why Cheaper Isn't the Same as Better"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/blog/chatgpt-image-jul-22-2026-03_49_38-pm.png",
-          "alt": "Ten Thousand Questions, Zero Budget: The Conversation Every Production House Knows Too Well"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/blog/chatgpt-image-jul-23-2026-02_13_31-pm.png",
-          "alt": "Why Your First Video Doesn't Need to Be Perfect — It Needs to Be Consistent"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/blog/chatgpt-image-jul-24-2026-03_08_51-pm.png",
-          "alt": "What Actually Changes When Your Filmmaker Has a Degree, Not Just a Diploma"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/blog/chatgpt-image-jul-27-2026-01_08_30-pm.png",
-          "alt": "How to Plan Your Video Shoot in Dubai: A Simple 4-Step Guide"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/blog/chatgpt-image-jul-30-2026-05_12_48-pm.png",
-          "alt": "Car Commercial Production Studio in the UAE — Full Capability Guide (2026)"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/blog/chatgpt-image-jul-30-2026-07_21_56-pm.png",
-          "alt": "Wedding Photography Packages in Dubai — Real 2026 Pricing Guide"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/blog/chatgpt-image-jul-31-2026-06_51_24-pm.png",
-          "alt": "We're an Agency, Not Just a Studio — Here's What That Actually Means for Your Quote"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/blog/construction-progress-photography-timelapse-video-production-uae.jpg",
-          "alt": "Construction Progress Photography & Timelapse Video Production UAE — Pricing, Process & Guide 2026"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/blog/corporate-documentary-by-backyard-studio-official.png",
-          "alt": "Corporate Documentary & Annual Report Film Production UAE — Pricing, Process & Guide 2026"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/blog/corporate-headshots-executive-portraits-uae-by-backyard-studio-official.jpg",
-          "alt": "Corporate Headshots & Executive Portraits UAE — Pricing, Process & Guide 2026"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/blog/corporate-training-e-learning-video-production-uae.jpg",
-          "alt": "Corporate Training & E-Learning Video Production UAE — Pricing, Process & Guide 2026"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/blog/corporate-video-cost-uae-hero-v2.webp",
-          "alt": "How Much Does a Corporate Video Cost in the UAE? 2026 Guide"
-        },
-        {
           "loc": "https://www.backyardstudioofficial.com/images/blog/dubai-restaurant-brand-launch-package.jpg",
           "alt": "Restaurant & Product Brand Launch Package UAE — Food Photography, Product Shoots & Website, Bundled (2026)"
         },
@@ -793,32 +721,8 @@
           "alt": "Startup Pitch Video & Investor Video Production in Dubai & UAE — Fundraising, Demo Day & Product Demo Films (2026 Guide)"
         },
         {
-          "loc": "https://www.backyardstudioofficial.com/images/blog/dvc-vs-tvc-by-backyard-studio-official.jpg",
-          "alt": "DVC vs TVC — What's the Difference? Complete UAE Guide 2026"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/blog/esthetic-clinic-and-medical-spa-video-production-backyard-studio-official.jpg",
-          "alt": "Aesthetic Clinic & Medical Spa Video Production UAE — DHA-Compliant Content, Pricing & Guide 2026"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/blog/event-coverage-by-backyard-studio-official.png",
-          "alt": "Government & Exhibition Event Videography UAE — Pricing, Process & Guide 2026"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/blog/exhibition-livestream-backyard-studio-official.jpg",
-          "alt": "GITEX & Exhibition Livestream Production UAE — Packages, Pricing & Guide 2026"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/blog/fashion-photography-ecommerce-shoots-videos-fashion-films-by-backyard-studio-official-3.png",
-          "alt": "Fashion & E-Commerce Photography, Video & Reels UAE — Pricing, Process & Guide 2026"
-        },
-        {
           "loc": "https://www.backyardstudioofficial.com/images/blog/filming-only-shoot-only-video-production-uae.jpg",
           "alt": "Filming-Only / Shoot-Only Video Production UAE — For Teams Who Edit In-House (Pricing 2026)"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/blog/food-photography-for-backyard-studio-official.jpg",
-          "alt": "Restaurant & Menu Photography and Video Production UAE — Pricing, Process & Guide 2026"
         },
         {
           "loc": "https://www.backyardstudioofficial.com/images/blog/fujairah-photography-videography-banner.jpg",
@@ -841,10 +745,6 @@
           "alt": "How to Prepare for a Corporate Video Shoot — UAE Client Checklist 2026"
         },
         {
-          "loc": "https://www.backyardstudioofficial.com/images/blog/influencer-ugc-content-production-uae-by-backyard-studio-official.png",
-          "alt": "Influencer & UGC Content Production UAE — Pricing, Process & Guide 2026"
-        },
-        {
           "loc": "https://www.backyardstudioofficial.com/images/blog/luxury-holiday-home-photography-in-dubai.jpg",
           "alt": "Holiday Home & Airbnb Photography and Reels in Dubai & UAE — Monthly Social Media Content From AED 8,000 (2026)"
         },
@@ -857,36 +757,12 @@
           "alt": "Yacht & Boat Photography and Videography in Dubai & UAE — Charter, Brokerage & Owner Content (2026 Pricing Guide)"
         },
         {
-          "loc": "https://www.backyardstudioofficial.com/images/blog/monthly-content-retainer-uae-2026-backyard-studio-official.jpg",
-          "alt": "Monthly Content Production for UAE Businesses — Idea to Delivery, A to Z (Pricing Guide 2026)"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/blog/mutli-locations-franchise-backyard-studio-official.jpg",
-          "alt": "Multi-Location Franchise Video & Photography Production UAE — Pricing, Process & Guide 2026"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/blog/off-plan-project-launch-video-by-backyard-studio-official.jpg",
-          "alt": "Off-Plan Real Estate Project Launch Video Production UAE — CGI, Drone & Pricing Guide 2026"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/blog/podcast-uae-guide-hero-v2.webp",
-          "alt": "How to Start a Video Podcast in the UAE: Dubai Guide 2026"
-        },
-        {
           "loc": "https://www.backyardstudioofficial.com/images/blog/ras-al-khaimah-creative-studio-showcase.jpg",
           "alt": "Ras Al Khaimah Photographer & Videographer 2026 — Photography & Video Production in RAK, UAE"
         },
         {
-          "loc": "https://www.backyardstudioofficial.com/images/blog/schools-and-university-event-and-yearbook-photography-and-photography.jpg",
-          "alt": "School & University Event and Yearbook Videography UAE — Pricing, Process & Guide 2026"
-        },
-        {
           "loc": "https://www.backyardstudioofficial.com/images/blog/uae-festive-campaign-content-studio.jpg",
           "alt": "Festive Season & Sale Campaign Content in the UAE — White Friday, Dubai Shopping Festival, Diwali, Christmas & New Year Video and Photography (2026 Guide)"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/blog/uae-national-day-campaign-video-photography-production.jpg",
-          "alt": "UAE National Day Campaign Video & Photography Production — Pricing, Process & Guide 2026"
         },
         {
           "loc": "https://www.backyardstudioofficial.com/images/blog/uae-recruitment-video-production-banner.jpg",
@@ -901,32 +777,12 @@
           "alt": "Video Marketing Statistics UAE 2026 — Why Video Now Dominates Digital Marketing in the Emirates"
         },
         {
-          "loc": "https://www.backyardstudioofficial.com/images/blog/web-app-development-for-uae-businesses-by-backyard-studio-official.jpg",
-          "alt": "Web App Development for UAE Businesses — Pricing, Process & Guide 2026"
-        },
-        {
           "loc": "https://www.backyardstudioofficial.com/images/blog/what-makes-a-good-property-video.jpg",
           "alt": "What Makes a Good Property Video? A Buyer-Tested Checklist for UAE Listings (2026)"
         },
         {
-          "loc": "https://www.backyardstudioofficial.com/images/blog/whatsapp-image-2026-08-24-at-8.52.00-pm.jpg",
-          "alt": "Dubai Filming Permit Fees & Fines 2026 — Why Backyard Studio Official Never Skips One"
-        },
-        {
           "loc": "https://www.backyardstudioofficial.com/images/blog/why-can-t-you-show-us-your-best-work.jpg",
           "alt": "Why Can't You Show Us Your Best Work? Understanding NDAs in Video & Photo Production"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/blog/why-is-video-production-so-expensive-uae-backyard-studio-official.jpg",
-          "alt": "You Sent Us a Professional Brief. Why Are You Shocked by a Professional Quote?"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-04.webp",
-          "alt": "No, We Won't Start Filming Without the Deposit. Here's Exactly Why."
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/work/showreel.webp",
-          "alt": "YouTube Video Production Dubai 2026 — Full-Service Channel Strategy & Filming"
         }
       ]
     },
@@ -2938,6 +2794,116 @@
       ]
     },
     {
+      "pageUrl": "https://www.backyardstudioofficial.com/case-studies",
+      "images": [
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/dubai-destination.webp",
+          "alt": ""
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/fashion-film.webp",
+          "alt": ""
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/marina-holiday-home.webp",
+          "alt": ""
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/restaurant-bts.webp",
+          "alt": ""
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/showreel.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "pageUrl": "https://www.backyardstudioofficial.com/case-studies/corporate-event-video-production-dubai",
+      "images": [
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/dubai-destination.webp",
+          "alt": "Dubai property developer"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/restaurant-bts.webp",
+          "alt": "Dubai restaurant group"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/showreel.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "pageUrl": "https://www.backyardstudioofficial.com/case-studies/fashion-campaign-production-dubai",
+      "images": [
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/dubai-destination.webp",
+          "alt": "Dubai property developer"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/fashion-film.webp",
+          "alt": ""
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/restaurant-bts.webp",
+          "alt": "Dubai restaurant group"
+        }
+      ]
+    },
+    {
+      "pageUrl": "https://www.backyardstudioofficial.com/case-studies/hotel-brand-film-dubai",
+      "images": [
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/dubai-destination.webp",
+          "alt": "Dubai property developer"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/marina-holiday-home.webp",
+          "alt": ""
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/restaurant-bts.webp",
+          "alt": "Dubai restaurant group"
+        }
+      ]
+    },
+    {
+      "pageUrl": "https://www.backyardstudioofficial.com/case-studies/real-estate-video-campaign-dubai",
+      "images": [
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/dubai-destination.webp",
+          "alt": ""
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/restaurant-bts.webp",
+          "alt": "Dubai restaurant group"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/showreel.webp",
+          "alt": "B2B software company"
+        }
+      ]
+    },
+    {
+      "pageUrl": "https://www.backyardstudioofficial.com/case-studies/social-media-content-production-dubai",
+      "images": [
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/dubai-destination.webp",
+          "alt": "Dubai property developer"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/restaurant-bts.webp",
+          "alt": ""
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/showreel.webp",
+          "alt": "B2B software company"
+        }
+      ]
+    },
+    {
       "pageUrl": "https://www.backyardstudioofficial.com/industries/corporate/manufacturing-video",
       "images": [
         {
@@ -2947,6 +2913,23 @@
         {
           "loc": "https://www.backyardstudioofficial.com/images/industries/elevaya-lift-video-production.webp",
           "alt": "Contemporary passenger lift used in Elevaya content production"
+        }
+      ]
+    },
+    {
+      "pageUrl": "https://www.backyardstudioofficial.com/industries/hospitality/holiday-home-content",
+      "images": [
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/apartment-tour.webp",
+          "alt": ""
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/before-after.webp",
+          "alt": ""
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/marina-holiday-home.webp",
+          "alt": ""
         }
       ]
     },
@@ -2969,8 +2952,196 @@
       ]
     },
     {
+      "pageUrl": "https://www.backyardstudioofficial.com/locations/abu-dhabi",
+      "images": [
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/corporate-training.webp",
+          "alt": ""
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/marina-holiday-home.webp",
+          "alt": ""
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/restaurant-bts.webp",
+          "alt": ""
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/showreel.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "pageUrl": "https://www.backyardstudioofficial.com/locations/ajman",
+      "images": [
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/corporate-training.webp",
+          "alt": ""
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/marina-holiday-home.webp",
+          "alt": ""
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/restaurant-bts.webp",
+          "alt": ""
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/showreel.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "pageUrl": "https://www.backyardstudioofficial.com/locations/al-ain",
+      "images": [
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/corporate-training.webp",
+          "alt": ""
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/marina-holiday-home.webp",
+          "alt": ""
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/restaurant-bts.webp",
+          "alt": ""
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/showreel.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "pageUrl": "https://www.backyardstudioofficial.com/locations/dubai",
+      "images": [
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/corporate-training.webp",
+          "alt": ""
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/marina-holiday-home.webp",
+          "alt": ""
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/restaurant-bts.webp",
+          "alt": ""
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/showreel.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "pageUrl": "https://www.backyardstudioofficial.com/locations/fujairah",
+      "images": [
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/corporate-training.webp",
+          "alt": ""
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/marina-holiday-home.webp",
+          "alt": ""
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/restaurant-bts.webp",
+          "alt": ""
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/showreel.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "pageUrl": "https://www.backyardstudioofficial.com/locations/ras-al-khaimah",
+      "images": [
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/corporate-training.webp",
+          "alt": ""
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/marina-holiday-home.webp",
+          "alt": ""
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/restaurant-bts.webp",
+          "alt": ""
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/showreel.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "pageUrl": "https://www.backyardstudioofficial.com/locations/sharjah",
+      "images": [
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/corporate-training.webp",
+          "alt": ""
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/marina-holiday-home.webp",
+          "alt": ""
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/restaurant-bts.webp",
+          "alt": ""
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/showreel.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "pageUrl": "https://www.backyardstudioofficial.com/locations/umm-al-quwain",
+      "images": [
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/corporate-training.webp",
+          "alt": ""
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/marina-holiday-home.webp",
+          "alt": ""
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/restaurant-bts.webp",
+          "alt": ""
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/showreel.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
       "pageUrl": "https://www.backyardstudioofficial.com/portfolio",
       "images": [
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/apartment-tour.webp",
+          "alt": ""
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/before-after.webp",
+          "alt": ""
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/corporate-gala.webp",
+          "alt": ""
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/corporate-training.webp",
+          "alt": ""
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/couple-film.webp",
+          "alt": ""
+        },
         {
           "loc": "https://www.backyardstudioofficial.com/images/work/dking-combat.webp",
           "alt": ""
@@ -2980,11 +3151,15 @@
           "alt": ""
         },
         {
-          "loc": "https://www.backyardstudioofficial.com/images/work/echoes-b-roll.webp",
+          "loc": "https://www.backyardstudioofficial.com/images/work/fashion-film.webp",
           "alt": ""
         },
         {
-          "loc": "https://www.backyardstudioofficial.com/images/work/golden-temple.webp",
+          "loc": "https://www.backyardstudioofficial.com/images/work/marina-holiday-home.webp",
+          "alt": ""
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/on-location.webp",
           "alt": ""
         },
         {
@@ -2992,7 +3167,15 @@
           "alt": ""
         },
         {
+          "loc": "https://www.backyardstudioofficial.com/images/work/restaurant-bts.webp",
+          "alt": ""
+        },
+        {
           "loc": "https://www.backyardstudioofficial.com/images/work/sadpara-documentary.webp",
+          "alt": ""
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/show-jumping.webp",
           "alt": ""
         },
         {
@@ -3001,6 +3184,10 @@
         },
         {
           "loc": "https://www.backyardstudioofficial.com/images/work/total-parco-dvc.webp",
+          "alt": ""
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/wedding-film.webp",
           "alt": ""
         }
       ]
@@ -3009,27 +3196,31 @@
       "pageUrl": "https://www.backyardstudioofficial.com/ru",
       "images": [
         {
-          "loc": "https://www.backyardstudioofficial.com/images/work/dking-combat.webp",
+          "loc": "https://www.backyardstudioofficial.com/images/hero/hero-wide-v1.webp",
+          "alt": "Съёмочная группа Backyard Studio в ОАЭ"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/corporate-training.webp",
           "alt": ""
         },
         {
-          "loc": "https://www.backyardstudioofficial.com/images/work/dubai-destination.webp",
+          "loc": "https://www.backyardstudioofficial.com/images/work/fashion-film.webp",
           "alt": ""
         },
         {
-          "loc": "https://www.backyardstudioofficial.com/images/work/echoes-b-roll.webp",
-          "alt": "Кадр из нашего фильма: человек у реки на закате"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/work/golden-temple.webp",
+          "loc": "https://www.backyardstudioofficial.com/images/work/marina-holiday-home.webp",
           "alt": ""
         },
         {
-          "loc": "https://www.backyardstudioofficial.com/images/work/pro-fitness.webp",
+          "loc": "https://www.backyardstudioofficial.com/images/work/restaurant-bts.webp",
           "alt": ""
         },
         {
           "loc": "https://www.backyardstudioofficial.com/images/work/sadpara-documentary.webp",
+          "alt": ""
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/show-jumping.webp",
           "alt": ""
         },
         {
@@ -3038,6 +3229,10 @@
         },
         {
           "loc": "https://www.backyardstudioofficial.com/images/work/total-parco-dvc.webp",
+          "alt": ""
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/wedding-film.webp",
           "alt": ""
         }
       ]
@@ -3557,27 +3752,27 @@
       "pageUrl": "https://www.backyardstudioofficial.com/ru/testimonials",
       "images": [
         {
-          "loc": "https://www.backyardstudioofficial.com/images/work/dking-combat.webp",
+          "loc": "https://www.backyardstudioofficial.com/images/work/corporate-training.webp",
           "alt": ""
         },
         {
-          "loc": "https://www.backyardstudioofficial.com/images/work/dubai-destination.webp",
+          "loc": "https://www.backyardstudioofficial.com/images/work/fashion-film.webp",
           "alt": ""
         },
         {
-          "loc": "https://www.backyardstudioofficial.com/images/work/echoes-b-roll.webp",
+          "loc": "https://www.backyardstudioofficial.com/images/work/marina-holiday-home.webp",
           "alt": ""
         },
         {
-          "loc": "https://www.backyardstudioofficial.com/images/work/golden-temple.webp",
-          "alt": ""
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/work/pro-fitness.webp",
+          "loc": "https://www.backyardstudioofficial.com/images/work/restaurant-bts.webp",
           "alt": ""
         },
         {
           "loc": "https://www.backyardstudioofficial.com/images/work/sadpara-documentary.webp",
+          "alt": ""
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/show-jumping.webp",
           "alt": ""
         },
         {
@@ -3587,6 +3782,10 @@
         {
           "loc": "https://www.backyardstudioofficial.com/images/work/total-parco-dvc.webp",
           "alt": ""
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/wedding-film.webp",
+          "alt": ""
         }
       ]
     },
@@ -3594,24 +3793,8 @@
       "pageUrl": "https://www.backyardstudioofficial.com/services/ads-shooting",
       "images": [
         {
-          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-04.webp",
-          "alt": "Visual reference 1 for Ads Shooting Dubai — Meta, TikTok, YouTube & OOH Ad Production"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-13.webp",
-          "alt": "Visual reference 4 for Ads Shooting Dubai — Meta, TikTok, YouTube & OOH Ad Production"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/events/event-02.webp",
-          "alt": "Ads Shooting Dubai — Meta, TikTok, YouTube & OOH Ad Production"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/events/event-03.webp",
-          "alt": "Visual reference 3 for Ads Shooting Dubai — Meta, TikTok, YouTube & OOH Ad Production"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/products/product-03.webp",
-          "alt": "Visual reference 2 for Ads Shooting Dubai — Meta, TikTok, YouTube & OOH Ad Production"
+          "loc": "https://www.backyardstudioofficial.com/images/work/total-parco-dvc.webp",
+          "alt": ""
         }
       ]
     },
@@ -3629,15 +3812,15 @@
       "images": [
         {
           "loc": "https://www.backyardstudioofficial.com/images/creative/creative-04.webp",
-          "alt": "Visual reference 1 for Anniversary & Vow Renewal Photography"
+          "alt": ""
         },
         {
           "loc": "https://www.backyardstudioofficial.com/images/events/event-01.webp",
-          "alt": "Anniversary & Vow Renewal Photography"
+          "alt": ""
         },
         {
           "loc": "https://www.backyardstudioofficial.com/images/events/event-03.webp",
-          "alt": "Visual reference 2 for Anniversary & Vow Renewal Photography"
+          "alt": ""
         }
       ]
     },
@@ -3645,20 +3828,8 @@
       "pageUrl": "https://www.backyardstudioofficial.com/services/automotive",
       "images": [
         {
-          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-04.webp",
-          "alt": "Visual reference 1 for Automotive Videography & Photography Dubai — Car Shoots UAE"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-10.webp",
-          "alt": "Visual reference 3 for Automotive Videography & Photography Dubai — Car Shoots UAE"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/events/event-02.webp",
-          "alt": "Automotive Videography & Photography Dubai — Car Shoots UAE"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/events/event-03.webp",
-          "alt": "Visual reference 2 for Automotive Videography & Photography Dubai — Car Shoots UAE"
+          "loc": "https://www.backyardstudioofficial.com/images/work/total-parco-dvc.webp",
+          "alt": ""
         }
       ]
     },
@@ -3667,15 +3838,15 @@
       "images": [
         {
           "loc": "https://www.backyardstudioofficial.com/images/creative/creative-04.webp",
-          "alt": "Visual reference 1 for Birthday & Celebration Photography"
+          "alt": ""
         },
         {
           "loc": "https://www.backyardstudioofficial.com/images/events/event-01.webp",
-          "alt": "Birthday & Celebration Photography"
+          "alt": ""
         },
         {
           "loc": "https://www.backyardstudioofficial.com/images/events/event-03.webp",
-          "alt": "Visual reference 2 for Birthday & Celebration Photography"
+          "alt": ""
         }
       ]
     },
@@ -3683,20 +3854,12 @@
       "pageUrl": "https://www.backyardstudioofficial.com/services/brand-events",
       "images": [
         {
-          "loc": "https://www.backyardstudioofficial.com/images/events/event-01.webp",
-          "alt": "Visual reference 1 for Brand Launch Events Dubai — Fashion Events, Corporate Events & Aftermovies UAE"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/events/event-02.webp",
-          "alt": "Visual reference 2 for Brand Launch Events Dubai — Fashion Events, Corporate Events & Aftermovies UAE"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/events/event-05.webp",
-          "alt": "Visual reference 3 for Brand Launch Events Dubai — Fashion Events, Corporate Events & Aftermovies UAE"
+          "loc": "https://www.backyardstudioofficial.com/images/hero/hero-wide-v1.webp",
+          "alt": ""
         },
         {
           "loc": "https://www.backyardstudioofficial.com/images/work/showreel.webp",
-          "alt": "Brand Launch Events Dubai — Fashion Events, Corporate Events & Aftermovies UAE"
+          "alt": ""
         }
       ]
     },
@@ -3705,7 +3868,7 @@
       "images": [
         {
           "loc": "https://www.backyardstudioofficial.com/images/work/total-parco-dvc.webp",
-          "alt": "Car Commercial & Automotive Brand Film Production Dubai"
+          "alt": "Total PARCO commercial with Shoaib Akhtar"
         }
       ]
     },
@@ -3713,20 +3876,16 @@
       "pageUrl": "https://www.backyardstudioofficial.com/services/corporate-brand-films",
       "images": [
         {
-          "loc": "https://www.backyardstudioofficial.com/images/events/event-01.webp",
-          "alt": "Corporate Brand Films Dubai — Company Profile Videos & Office Branding UAE"
+          "loc": "https://www.backyardstudioofficial.com/images/hero/hero-wide-v1.webp",
+          "alt": ""
         },
         {
-          "loc": "https://www.backyardstudioofficial.com/images/events/event-03.webp",
-          "alt": "Visual reference 3 for Corporate Brand Films Dubai — Company Profile Videos & Office Branding UAE"
+          "loc": "https://www.backyardstudioofficial.com/images/work/corporate-training.webp",
+          "alt": ""
         },
         {
-          "loc": "https://www.backyardstudioofficial.com/images/events/event-05.webp",
-          "alt": "Visual reference 1 for Corporate Brand Films Dubai — Company Profile Videos & Office Branding UAE"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/events/event-06.webp",
-          "alt": "Visual reference 2 for Corporate Brand Films Dubai — Company Profile Videos & Office Branding UAE"
+          "loc": "https://www.backyardstudioofficial.com/images/work/showreel.webp",
+          "alt": ""
         }
       ]
     },
@@ -3734,20 +3893,16 @@
       "pageUrl": "https://www.backyardstudioofficial.com/services/corporate-films",
       "images": [
         {
-          "loc": "https://www.backyardstudioofficial.com/images/events/event-01.webp",
-          "alt": "Visual reference 1 for Corporate Films Dubai — Brand Documentaries, Culture & Investor Films UAE"
+          "loc": "https://www.backyardstudioofficial.com/images/hero/hero-wide-v1.webp",
+          "alt": ""
         },
         {
-          "loc": "https://www.backyardstudioofficial.com/images/events/event-03.webp",
-          "alt": "Visual reference 3 for Corporate Films Dubai — Brand Documentaries, Culture & Investor Films UAE"
+          "loc": "https://www.backyardstudioofficial.com/images/work/corporate-training.webp",
+          "alt": ""
         },
         {
-          "loc": "https://www.backyardstudioofficial.com/images/events/event-05.webp",
-          "alt": "Corporate Films Dubai — Brand Documentaries, Culture & Investor Films UAE"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/events/event-06.webp",
-          "alt": "Visual reference 2 for Corporate Films Dubai — Brand Documentaries, Culture & Investor Films UAE"
+          "loc": "https://www.backyardstudioofficial.com/images/work/showreel.webp",
+          "alt": ""
         }
       ]
     },
@@ -3755,20 +3910,12 @@
       "pageUrl": "https://www.backyardstudioofficial.com/services/corporate-videography",
       "images": [
         {
-          "loc": "https://www.backyardstudioofficial.com/images/events/event-01.webp",
-          "alt": "Corporate Videography & Photography Dubai — Business Content UAE"
+          "loc": "https://www.backyardstudioofficial.com/images/work/corporate-training.webp",
+          "alt": ""
         },
         {
-          "loc": "https://www.backyardstudioofficial.com/images/events/event-03.webp",
-          "alt": "Visual reference 2 for Corporate Videography & Photography Dubai — Business Content UAE"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/events/event-05.webp",
-          "alt": "Visual reference 1 for Corporate Videography & Photography Dubai — Business Content UAE"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/events/event-06.webp",
-          "alt": "Visual reference 3 for Corporate Videography & Photography Dubai — Business Content UAE"
+          "loc": "https://www.backyardstudioofficial.com/images/work/showreel.webp",
+          "alt": ""
         }
       ]
     },
@@ -3776,20 +3923,8 @@
       "pageUrl": "https://www.backyardstudioofficial.com/services/documentary",
       "images": [
         {
-          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-01.webp",
-          "alt": "Visual reference 2 for Documentary Films Dubai — Magazine Editorial & Culture Storytelling UAE"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/events/event-01.webp",
-          "alt": "Visual reference 1 for Documentary Films Dubai — Magazine Editorial & Culture Storytelling UAE"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/events/event-06.webp",
-          "alt": "Visual reference 3 for Documentary Films Dubai — Magazine Editorial & Culture Storytelling UAE"
-        },
-        {
           "loc": "https://www.backyardstudioofficial.com/images/work/sadpara-documentary.webp",
-          "alt": "Documentary Films Dubai — Magazine Editorial & Culture Storytelling UAE"
+          "alt": "Sadpara, documentary short"
         }
       ]
     },
@@ -3797,24 +3932,8 @@
       "pageUrl": "https://www.backyardstudioofficial.com/services/dvcs",
       "images": [
         {
-          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-01.webp",
-          "alt": "Visual reference 4 for DVCs — Digital Video Commercials"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-05.webp",
-          "alt": "Visual reference 1 for DVCs — Digital Video Commercials"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-10.webp",
-          "alt": "Visual reference 3 for DVCs — Digital Video Commercials"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-13.webp",
-          "alt": "Visual reference 2 for DVCs — Digital Video Commercials"
-        },
-        {
           "loc": "https://www.backyardstudioofficial.com/images/work/total-parco-dvc.webp",
-          "alt": "DVCs — Digital Video Commercials"
+          "alt": "Total PARCO commercial with Shoaib Akhtar"
         }
       ]
     },
@@ -3823,15 +3942,15 @@
       "images": [
         {
           "loc": "https://www.backyardstudioofficial.com/images/creative/creative-04.webp",
-          "alt": "Visual reference 1 for Engagement & Proposal Photography"
+          "alt": ""
         },
         {
           "loc": "https://www.backyardstudioofficial.com/images/events/event-01.webp",
-          "alt": "Engagement & Proposal Photography"
+          "alt": ""
         },
         {
           "loc": "https://www.backyardstudioofficial.com/images/events/event-03.webp",
-          "alt": "Visual reference 2 for Engagement & Proposal Photography"
+          "alt": ""
         }
       ]
     },
@@ -3839,20 +3958,16 @@
       "pageUrl": "https://www.backyardstudioofficial.com/services/event-video-editing",
       "images": [
         {
-          "loc": "https://www.backyardstudioofficial.com/images/events/event-01.webp",
-          "alt": "Visual reference 1 for Event Video Editing Dubai — 48-Hour Highlight Reels & Post-Production UAE"
+          "loc": "https://www.backyardstudioofficial.com/images/hero/hero-wide-v1.webp",
+          "alt": ""
         },
         {
-          "loc": "https://www.backyardstudioofficial.com/images/events/event-03.webp",
-          "alt": "Event Video Editing Dubai — 48-Hour Highlight Reels & Post-Production UAE"
+          "loc": "https://www.backyardstudioofficial.com/images/work/show-jumping.webp",
+          "alt": ""
         },
         {
-          "loc": "https://www.backyardstudioofficial.com/images/events/event-05.webp",
-          "alt": "Visual reference 2 for Event Video Editing Dubai — 48-Hour Highlight Reels & Post-Production UAE"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/events/event-06.webp",
-          "alt": "Visual reference 3 for Event Video Editing Dubai — 48-Hour Highlight Reels & Post-Production UAE"
+          "loc": "https://www.backyardstudioofficial.com/images/work/showreel.webp",
+          "alt": ""
         }
       ]
     },
@@ -3860,24 +3975,20 @@
       "pageUrl": "https://www.backyardstudioofficial.com/services/event-videography",
       "images": [
         {
-          "loc": "https://www.backyardstudioofficial.com/images/events/event-02.webp",
-          "alt": "Visual reference 1 for Event Videography & Photography Dubai — Full-Service Event Coverage UAE"
+          "loc": "https://www.backyardstudioofficial.com/images/hero/hero-wide-v1.webp",
+          "alt": ""
         },
         {
-          "loc": "https://www.backyardstudioofficial.com/images/events/event-03.webp",
-          "alt": "Visual reference 2 for Event Videography & Photography Dubai — Full-Service Event Coverage UAE"
+          "loc": "https://www.backyardstudioofficial.com/images/work/on-location.webp",
+          "alt": ""
         },
         {
-          "loc": "https://www.backyardstudioofficial.com/images/events/event-05.webp",
-          "alt": "Visual reference 3 for Event Videography & Photography Dubai — Full-Service Event Coverage UAE"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/events/event-06.webp",
-          "alt": "Visual reference 4 for Event Videography & Photography Dubai — Full-Service Event Coverage UAE"
+          "loc": "https://www.backyardstudioofficial.com/images/work/show-jumping.webp",
+          "alt": ""
         },
         {
           "loc": "https://www.backyardstudioofficial.com/images/work/showreel.webp",
-          "alt": "Event Videography & Photography Dubai — Full-Service Event Coverage UAE"
+          "alt": ""
         }
       ]
     },
@@ -3886,23 +3997,27 @@
       "images": [
         {
           "loc": "https://www.backyardstudioofficial.com/images/creative/creative-04.webp",
-          "alt": "Visual reference 2 for Fashion Shoots Dubai — Luxury, Editorial & Campaign Photography UAE"
+          "alt": ""
         },
         {
           "loc": "https://www.backyardstudioofficial.com/images/creative/creative-05.webp",
-          "alt": "Visual reference 4 for Fashion Shoots Dubai — Luxury, Editorial & Campaign Photography UAE"
+          "alt": ""
         },
         {
           "loc": "https://www.backyardstudioofficial.com/images/creative/creative-10.webp",
-          "alt": "Visual reference 3 for Fashion Shoots Dubai — Luxury, Editorial & Campaign Photography UAE"
+          "alt": ""
         },
         {
           "loc": "https://www.backyardstudioofficial.com/images/creative/creative-13.webp",
-          "alt": "Fashion Shoots Dubai — Luxury, Editorial & Campaign Photography UAE"
+          "alt": ""
         },
         {
           "loc": "https://www.backyardstudioofficial.com/images/creative/creative-24.webp",
-          "alt": "Visual reference 1 for Fashion Shoots Dubai — Luxury, Editorial & Campaign Photography UAE"
+          "alt": ""
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/fashion-film.webp",
+          "alt": "Fashion shoot film"
         }
       ]
     },
@@ -3919,20 +4034,8 @@
       "pageUrl": "https://www.backyardstudioofficial.com/services/food",
       "images": [
         {
-          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-04.webp",
-          "alt": "Visual reference 3 for Food Videography & Photography Dubai — Restaurant & F&B Content UAE"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-13.webp",
-          "alt": "Visual reference 2 for Food Videography & Photography Dubai — Restaurant & F&B Content UAE"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/products/product-01.webp",
-          "alt": "Visual reference 1 for Food Videography & Photography Dubai — Restaurant & F&B Content UAE"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/products/product-03.webp",
-          "alt": "Food Videography & Photography Dubai — Restaurant & F&B Content UAE"
+          "loc": "https://www.backyardstudioofficial.com/images/work/restaurant-bts.webp",
+          "alt": ""
         }
       ]
     },
@@ -3940,20 +4043,16 @@
       "pageUrl": "https://www.backyardstudioofficial.com/services/hotel-photography",
       "images": [
         {
-          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-05.webp",
-          "alt": "Visual reference 3 for Hotel Photography Dubai — Resort Campaigns & Property Lifestyle Shoots UAE"
+          "loc": "https://www.backyardstudioofficial.com/images/work/apartment-tour.webp",
+          "alt": ""
         },
         {
-          "loc": "https://www.backyardstudioofficial.com/images/events/event-05.webp",
-          "alt": "Visual reference 2 for Hotel Photography Dubai — Resort Campaigns & Property Lifestyle Shoots UAE"
+          "loc": "https://www.backyardstudioofficial.com/images/work/dubai-destination.webp",
+          "alt": ""
         },
         {
-          "loc": "https://www.backyardstudioofficial.com/images/wedding/wedding-06.webp",
-          "alt": "Visual reference 1 for Hotel Photography Dubai — Resort Campaigns & Property Lifestyle Shoots UAE"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/wedding/wedding-16.webp",
-          "alt": "Hotel Photography Dubai — Resort Campaigns & Property Lifestyle Shoots UAE"
+          "loc": "https://www.backyardstudioofficial.com/images/work/marina-holiday-home.webp",
+          "alt": ""
         }
       ]
     },
@@ -3961,24 +4060,12 @@
       "pageUrl": "https://www.backyardstudioofficial.com/services/live-streaming",
       "images": [
         {
-          "loc": "https://www.backyardstudioofficial.com/images/events/event-01.webp",
-          "alt": "Visual reference 3 for Live Streaming & Match Coverage"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/events/event-02.webp",
-          "alt": "Visual reference 1 for Live Streaming & Match Coverage"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/events/event-04.webp",
-          "alt": "Visual reference 2 for Live Streaming & Match Coverage"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/events/event-06.webp",
-          "alt": "Visual reference 4 for Live Streaming & Match Coverage"
+          "loc": "https://www.backyardstudioofficial.com/images/hero/hero-wide-v1.webp",
+          "alt": ""
         },
         {
           "loc": "https://www.backyardstudioofficial.com/images/work/showreel.webp",
-          "alt": "Live Streaming & Match Coverage"
+          "alt": ""
         }
       ]
     },
@@ -3987,69 +4074,35 @@
       "images": [
         {
           "loc": "https://www.backyardstudioofficial.com/images/creative/creative-04.webp",
-          "alt": "Wedding & Photo Shoots in Dubai"
+          "alt": ""
         },
         {
           "loc": "https://www.backyardstudioofficial.com/images/creative/creative-10.webp",
-          "alt": "Visual reference 6 for Wedding & Photo Shoots in Dubai"
+          "alt": ""
         },
         {
           "loc": "https://www.backyardstudioofficial.com/images/creative/creative-13.webp",
-          "alt": "Visual reference 3 for Wedding & Photo Shoots in Dubai"
+          "alt": ""
         },
         {
           "loc": "https://www.backyardstudioofficial.com/images/products/product-01.webp",
-          "alt": "Visual reference 5 for Wedding & Photo Shoots in Dubai"
+          "alt": ""
         },
         {
           "loc": "https://www.backyardstudioofficial.com/images/products/product-03.webp",
-          "alt": "Visual reference 2 for Wedding & Photo Shoots in Dubai"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/wedding/wedding-05.webp",
-          "alt": "Couple Shoots"
+          "alt": ""
         },
         {
           "loc": "https://www.backyardstudioofficial.com/images/wedding/wedding-06.webp",
-          "alt": "Visual reference 1 for Wedding & Photo Shoots in Dubai"
+          "alt": ""
         },
         {
           "loc": "https://www.backyardstudioofficial.com/images/wedding/wedding-16.webp",
-          "alt": "Visual reference 4 for Wedding & Photo Shoots in Dubai"
-        }
-      ]
-    },
-    {
-      "pageUrl": "https://www.backyardstudioofficial.com/services/podcast",
-      "images": [
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-01.webp",
-          "alt": "Visual reference 2 for Podcast Production Dubai — Video Podcast Recording & Editing UAE"
+          "alt": ""
         },
         {
-          "loc": "https://www.backyardstudioofficial.com/images/events/event-02.webp",
-          "alt": "Visual reference 1 for Podcast Production Dubai — Video Podcast Recording & Editing UAE"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/events/event-04.webp",
-          "alt": "Podcast Production Dubai — Video Podcast Recording & Editing UAE"
-        }
-      ]
-    },
-    {
-      "pageUrl": "https://www.backyardstudioofficial.com/services/pre-post-production",
-      "images": [
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-01.webp",
-          "alt": "Visual reference 1 for Video Editing & Post-Production Dubai"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/events/event-03.webp",
-          "alt": "Visual reference 2 for Video Editing & Post-Production Dubai"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/work/echoes-b-roll.webp",
-          "alt": "Video Editing & Post-Production Dubai"
+          "loc": "https://www.backyardstudioofficial.com/images/work/couple-film.webp",
+          "alt": "Couple shoot film"
         }
       ]
     },
@@ -4059,6 +4112,10 @@
         {
           "loc": "https://www.backyardstudioofficial.com/images/wedding/wedding-05.webp",
           "alt": "Pre-wedding photoshoot in Dubai — couple at sunset by Backyard Studio Official"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/couple-film.webp",
+          "alt": "Couple Shoots"
         }
       ]
     },
@@ -4067,19 +4124,19 @@
       "images": [
         {
           "loc": "https://www.backyardstudioofficial.com/images/creative/creative-04.webp",
-          "alt": "Visual reference 2 for Product & E-Commerce Photography Dubai"
+          "alt": ""
         },
         {
           "loc": "https://www.backyardstudioofficial.com/images/creative/creative-10.webp",
-          "alt": "Visual reference 3 for Product & E-Commerce Photography Dubai"
+          "alt": ""
         },
         {
           "loc": "https://www.backyardstudioofficial.com/images/products/product-01.webp",
-          "alt": "Product & E-Commerce Photography Dubai"
+          "alt": ""
         },
         {
           "loc": "https://www.backyardstudioofficial.com/images/products/product-03.webp",
-          "alt": "Visual reference 1 for Product & E-Commerce Photography Dubai"
+          "alt": ""
         }
       ]
     },
@@ -4087,20 +4144,20 @@
       "pageUrl": "https://www.backyardstudioofficial.com/services/real-estate",
       "images": [
         {
-          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-13.webp",
-          "alt": "Visual reference 2 for Real Estate Videography & Photography Dubai — Property Shoots UAE"
+          "loc": "https://www.backyardstudioofficial.com/images/work/apartment-tour.webp",
+          "alt": ""
         },
         {
-          "loc": "https://www.backyardstudioofficial.com/images/events/event-01.webp",
-          "alt": "Visual reference 1 for Real Estate Videography & Photography Dubai — Property Shoots UAE"
+          "loc": "https://www.backyardstudioofficial.com/images/work/before-after.webp",
+          "alt": ""
         },
         {
-          "loc": "https://www.backyardstudioofficial.com/images/events/event-05.webp",
-          "alt": "Real Estate Videography & Photography Dubai — Property Shoots UAE"
+          "loc": "https://www.backyardstudioofficial.com/images/work/dubai-destination.webp",
+          "alt": ""
         },
         {
-          "loc": "https://www.backyardstudioofficial.com/images/wedding/wedding-06.webp",
-          "alt": "Visual reference 3 for Real Estate Videography & Photography Dubai — Property Shoots UAE"
+          "loc": "https://www.backyardstudioofficial.com/images/work/marina-holiday-home.webp",
+          "alt": ""
         }
       ]
     },
@@ -4108,24 +4165,20 @@
       "pageUrl": "https://www.backyardstudioofficial.com/services/reels",
       "images": [
         {
-          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-04.webp",
-          "alt": "Visual reference 2 for Reels Production Dubai — Instagram Reels, TikTok & Shorts"
+          "loc": "https://www.backyardstudioofficial.com/images/work/marina-holiday-home.webp",
+          "alt": ""
         },
         {
-          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-05.webp",
-          "alt": "Visual reference 4 for Reels Production Dubai — Instagram Reels, TikTok & Shorts"
+          "loc": "https://www.backyardstudioofficial.com/images/work/pro-fitness.webp",
+          "alt": ""
         },
         {
-          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-10.webp",
-          "alt": "Visual reference 3 for Reels Production Dubai — Instagram Reels, TikTok & Shorts"
+          "loc": "https://www.backyardstudioofficial.com/images/work/restaurant-bts.webp",
+          "alt": ""
         },
         {
-          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-13.webp",
-          "alt": "Reels Production Dubai — Instagram Reels, TikTok & Shorts"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-24.webp",
-          "alt": "Visual reference 1 for Reels Production Dubai — Instagram Reels, TikTok & Shorts"
+          "loc": "https://www.backyardstudioofficial.com/images/work/show-jumping.webp",
+          "alt": ""
         }
       ]
     },
@@ -4133,8 +4186,20 @@
       "pageUrl": "https://www.backyardstudioofficial.com/services/same-day-reels",
       "images": [
         {
-          "loc": "https://www.backyardstudioofficial.com/images/work/showreel.webp",
-          "alt": "Same-Day Reels in Dubai"
+          "loc": "https://www.backyardstudioofficial.com/images/hero/hero-wide-v1.webp",
+          "alt": ""
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/on-location.webp",
+          "alt": ""
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/restaurant-bts.webp",
+          "alt": ""
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/show-jumping.webp",
+          "alt": ""
         }
       ]
     },
@@ -4142,24 +4207,16 @@
       "pageUrl": "https://www.backyardstudioofficial.com/services/social-media-content",
       "images": [
         {
-          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-01.webp",
-          "alt": "Visual reference 1 for Social Media Content Creation Dubai — TikTok, Instagram & YouTube"
+          "loc": "https://www.backyardstudioofficial.com/images/work/marina-holiday-home.webp",
+          "alt": ""
         },
         {
-          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-04.webp",
-          "alt": "Visual reference 2 for Social Media Content Creation Dubai — TikTok, Instagram & YouTube"
+          "loc": "https://www.backyardstudioofficial.com/images/work/pro-fitness.webp",
+          "alt": ""
         },
         {
-          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-05.webp",
-          "alt": "Social Media Content Creation Dubai — TikTok, Instagram & YouTube"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-13.webp",
-          "alt": "Visual reference 3 for Social Media Content Creation Dubai — TikTok, Instagram & YouTube"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-24.webp",
-          "alt": "Visual reference 4 for Social Media Content Creation Dubai — TikTok, Instagram & YouTube"
+          "loc": "https://www.backyardstudioofficial.com/images/work/restaurant-bts.webp",
+          "alt": ""
         }
       ]
     },
@@ -4167,45 +4224,16 @@
       "pageUrl": "https://www.backyardstudioofficial.com/services/social-media-shoots",
       "images": [
         {
-          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-01.webp",
-          "alt": "Visual reference 1 for Social Media Videography & Photography Dubai"
+          "loc": "https://www.backyardstudioofficial.com/images/work/on-location.webp",
+          "alt": ""
         },
         {
-          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-04.webp",
-          "alt": "Visual reference 4 for Social Media Videography & Photography Dubai"
+          "loc": "https://www.backyardstudioofficial.com/images/work/restaurant-bts.webp",
+          "alt": ""
         },
         {
-          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-05.webp",
-          "alt": "Social Media Videography & Photography Dubai"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-13.webp",
-          "alt": "Visual reference 2 for Social Media Videography & Photography Dubai"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-24.webp",
-          "alt": "Visual reference 3 for Social Media Videography & Photography Dubai"
-        }
-      ]
-    },
-    {
-      "pageUrl": "https://www.backyardstudioofficial.com/services/testimonial-videos",
-      "images": [
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/events/event-01.webp",
-          "alt": "Visual reference 1 for Testimonial Videos Dubai — Authentic Client Review Video Production UAE"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/events/event-02.webp",
-          "alt": "Visual reference 2 for Testimonial Videos Dubai — Authentic Client Review Video Production UAE"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/events/event-04.webp",
-          "alt": "Testimonial Videos Dubai — Authentic Client Review Video Production UAE"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/events/event-06.webp",
-          "alt": "Visual reference 3 for Testimonial Videos Dubai — Authentic Client Review Video Production UAE"
+          "loc": "https://www.backyardstudioofficial.com/images/work/show-jumping.webp",
+          "alt": ""
         }
       ]
     },
@@ -4213,20 +4241,8 @@
       "pageUrl": "https://www.backyardstudioofficial.com/services/travel-lifestyle",
       "images": [
         {
-          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-05.webp",
-          "alt": "Visual reference 3 for Travel & Lifestyle Campaigns Dubai — Hotel, Resort & Tourism Content UAE"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/events/event-05.webp",
-          "alt": "Visual reference 2 for Travel & Lifestyle Campaigns Dubai — Hotel, Resort & Tourism Content UAE"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/wedding/wedding-02.webp",
-          "alt": "Visual reference 1 for Travel & Lifestyle Campaigns Dubai — Hotel, Resort & Tourism Content UAE"
-        },
-        {
           "loc": "https://www.backyardstudioofficial.com/images/work/dubai-destination.webp",
-          "alt": "Travel & Lifestyle Campaigns Dubai — Hotel, Resort & Tourism Content UAE"
+          "alt": "Dubai destination film"
         }
       ]
     },
@@ -4234,20 +4250,8 @@
       "pageUrl": "https://www.backyardstudioofficial.com/services/tv-commercials",
       "images": [
         {
-          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-05.webp",
-          "alt": "Visual reference 1 for TV Commercials & Brand Commercials Dubai — Broadcast Ad Production UAE"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-13.webp",
-          "alt": "Visual reference 3 for TV Commercials & Brand Commercials Dubai — Broadcast Ad Production UAE"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/events/event-02.webp",
-          "alt": "Visual reference 2 for TV Commercials & Brand Commercials Dubai — Broadcast Ad Production UAE"
-        },
-        {
           "loc": "https://www.backyardstudioofficial.com/images/work/total-parco-dvc.webp",
-          "alt": "TV Commercials & Brand Commercials Dubai — Broadcast Ad Production UAE"
+          "alt": "Total PARCO commercial with Shoaib Akhtar"
         }
       ]
     },
@@ -4281,6 +4285,10 @@
         {
           "loc": "https://www.backyardstudioofficial.com/images/wedding/wedding-16.webp",
           "alt": "Dubai wedding photography by Backyard Studio — 6"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/wedding-film.webp",
+          "alt": "Wedding Shoots"
         }
       ]
     },
@@ -4346,29 +4354,8 @@
           "alt": "Wedding videographer in Dubai filming a cinematic wedding — Backyard Studio Official"
         },
         {
-          "loc": "https://www.backyardstudioofficial.com/images/wedding/wedding-06.webp",
+          "loc": "https://www.backyardstudioofficial.com/images/work/wedding-film.webp",
           "alt": "Wedding Films by Backyard Studio"
-        }
-      ]
-    },
-    {
-      "pageUrl": "https://www.backyardstudioofficial.com/services/youtube-content",
-      "images": [
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-01.webp",
-          "alt": "YouTube Videography Dubai — Professional YouTube Video Production UAE"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-04.webp",
-          "alt": "Visual reference 1 for YouTube Videography Dubai — Professional YouTube Video Production UAE"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-05.webp",
-          "alt": "Visual reference 2 for YouTube Videography Dubai — Professional YouTube Video Production UAE"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-13.webp",
-          "alt": "Visual reference 3 for YouTube Videography Dubai — Professional YouTube Video Production UAE"
         }
       ]
     },
@@ -4376,15 +4363,15 @@
       "pageUrl": "https://www.backyardstudioofficial.com/testimonials",
       "images": [
         {
-          "loc": "https://www.backyardstudioofficial.com/images/work/pro-fitness.webp",
+          "loc": "https://www.backyardstudioofficial.com/images/work/marina-holiday-home.webp",
+          "alt": ""
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/restaurant-bts.webp",
           "alt": ""
         },
         {
           "loc": "https://www.backyardstudioofficial.com/images/work/showreel.webp",
-          "alt": ""
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/work/total-parco-dvc.webp",
           "alt": ""
         }
       ]
@@ -4411,27 +4398,31 @@
       "pageUrl": "https://www.backyardstudioofficial.com/zh",
       "images": [
         {
-          "loc": "https://www.backyardstudioofficial.com/images/work/dking-combat.webp",
+          "loc": "https://www.backyardstudioofficial.com/images/hero/hero-wide-v1.webp",
+          "alt": "Backyard Studio 在阿联酋拍摄现场"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/corporate-training.webp",
           "alt": ""
         },
         {
-          "loc": "https://www.backyardstudioofficial.com/images/work/dubai-destination.webp",
+          "loc": "https://www.backyardstudioofficial.com/images/work/fashion-film.webp",
           "alt": ""
         },
         {
-          "loc": "https://www.backyardstudioofficial.com/images/work/echoes-b-roll.webp",
-          "alt": "我们影片中的画面：日落时分河边的人"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/work/golden-temple.webp",
+          "loc": "https://www.backyardstudioofficial.com/images/work/marina-holiday-home.webp",
           "alt": ""
         },
         {
-          "loc": "https://www.backyardstudioofficial.com/images/work/pro-fitness.webp",
+          "loc": "https://www.backyardstudioofficial.com/images/work/restaurant-bts.webp",
           "alt": ""
         },
         {
           "loc": "https://www.backyardstudioofficial.com/images/work/sadpara-documentary.webp",
+          "alt": ""
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/show-jumping.webp",
           "alt": ""
         },
         {
@@ -4440,6 +4431,10 @@
         },
         {
           "loc": "https://www.backyardstudioofficial.com/images/work/total-parco-dvc.webp",
+          "alt": ""
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/wedding-film.webp",
           "alt": ""
         }
       ]
@@ -4481,6 +4476,26 @@
       "pageUrl": "https://www.backyardstudioofficial.com/zh/portfolio",
       "images": [
         {
+          "loc": "https://www.backyardstudioofficial.com/images/work/apartment-tour.webp",
+          "alt": ""
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/before-after.webp",
+          "alt": ""
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/corporate-gala.webp",
+          "alt": ""
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/corporate-training.webp",
+          "alt": ""
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/couple-film.webp",
+          "alt": ""
+        },
+        {
           "loc": "https://www.backyardstudioofficial.com/images/work/dking-combat.webp",
           "alt": ""
         },
@@ -4489,11 +4504,15 @@
           "alt": ""
         },
         {
-          "loc": "https://www.backyardstudioofficial.com/images/work/echoes-b-roll.webp",
+          "loc": "https://www.backyardstudioofficial.com/images/work/fashion-film.webp",
           "alt": ""
         },
         {
-          "loc": "https://www.backyardstudioofficial.com/images/work/golden-temple.webp",
+          "loc": "https://www.backyardstudioofficial.com/images/work/marina-holiday-home.webp",
+          "alt": ""
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/on-location.webp",
           "alt": ""
         },
         {
@@ -4501,7 +4520,15 @@
           "alt": ""
         },
         {
+          "loc": "https://www.backyardstudioofficial.com/images/work/restaurant-bts.webp",
+          "alt": ""
+        },
+        {
           "loc": "https://www.backyardstudioofficial.com/images/work/sadpara-documentary.webp",
+          "alt": ""
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/show-jumping.webp",
           "alt": ""
         },
         {
@@ -4510,6 +4537,10 @@
         },
         {
           "loc": "https://www.backyardstudioofficial.com/images/work/total-parco-dvc.webp",
+          "alt": ""
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/wedding-film.webp",
           "alt": ""
         }
       ]
@@ -4996,27 +5027,27 @@
       "pageUrl": "https://www.backyardstudioofficial.com/zh/testimonials",
       "images": [
         {
-          "loc": "https://www.backyardstudioofficial.com/images/work/dking-combat.webp",
+          "loc": "https://www.backyardstudioofficial.com/images/work/corporate-training.webp",
           "alt": ""
         },
         {
-          "loc": "https://www.backyardstudioofficial.com/images/work/dubai-destination.webp",
+          "loc": "https://www.backyardstudioofficial.com/images/work/fashion-film.webp",
           "alt": ""
         },
         {
-          "loc": "https://www.backyardstudioofficial.com/images/work/echoes-b-roll.webp",
+          "loc": "https://www.backyardstudioofficial.com/images/work/marina-holiday-home.webp",
           "alt": ""
         },
         {
-          "loc": "https://www.backyardstudioofficial.com/images/work/golden-temple.webp",
-          "alt": ""
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/work/pro-fitness.webp",
+          "loc": "https://www.backyardstudioofficial.com/images/work/restaurant-bts.webp",
           "alt": ""
         },
         {
           "loc": "https://www.backyardstudioofficial.com/images/work/sadpara-documentary.webp",
+          "alt": ""
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/show-jumping.webp",
           "alt": ""
         },
         {
@@ -5025,6 +5056,10 @@
         },
         {
           "loc": "https://www.backyardstudioofficial.com/images/work/total-parco-dvc.webp",
+          "alt": ""
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/wedding-film.webp",
           "alt": ""
         }
       ]

@@ -495,7 +495,7 @@ export default function HowToChoosePage() {
               { label: "Wedding photography Dubai", href: "/services/wedding-photography" },
               { label: "Social media content", href: "/services/social-media-content" },
               { label: "Production in Dubai", href: "/locations/dubai" },
-              { label: "Our films", href: "/portfolio" },
+              { label: "Case studies", href: "/case-studies" },
               { label: "Industries we produce for", href: "/industries" },
               { label: "What video production costs in Dubai", href: "/blog/how-much-does-video-production-cost-dubai-2026" },
             ].map((l) => (

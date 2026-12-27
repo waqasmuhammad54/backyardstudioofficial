@@ -27,6 +27,7 @@ const SERVICES = [
 const COMPANY = [
   { label: "About Us",     href: "/about" },
   { label: "Portfolio",    href: "/portfolio" },
+  { label: "Case Studies",    href: "/case-studies" },
   { label: "Pricing",      href: "/pricing" },
   { label: "Blog",         href: "/blog" },
   { label: "Testimonials", href: "/testimonials" },
@@ -155,7 +156,7 @@ export default function Footer() {
             <ul className="space-y-2.5">
               {SERVICES.map((s) => (
                 <li key={s.href}>
-                  <Link href={s.href} className="inline-block py-0.5 text-sm transition-colors duration-200 hover:text-[var(--gold)]" style={{ color: "var(--silver)" }}>
+                  <Link prefetch={false} href={s.href} className="inline-block py-0.5 text-sm transition-colors duration-200 hover:text-[var(--gold)]" style={{ color: "var(--silver)" }}>
                     {s.label}
                   </Link>
                 </li>
@@ -169,7 +170,7 @@ export default function Footer() {
             <ul className="space-y-2.5 mb-8">
               {INDUSTRIES.map((i) => (
                 <li key={i.href}>
-                  <Link href={i.href} className="inline-block py-0.5 text-sm transition-colors duration-200 hover:text-[var(--gold)]" style={{ color: "var(--silver)" }}>
+                  <Link prefetch={false} href={i.href} className="inline-block py-0.5 text-sm transition-colors duration-200 hover:text-[var(--gold)]" style={{ color: "var(--silver)" }}>
                     {i.label}
                   </Link>
                 </li>
@@ -180,7 +181,7 @@ export default function Footer() {
             <ul className="space-y-2.5 mb-8">
               {COMPANY.map((c) => (
                 <li key={c.href}>
-                  <Link href={c.href} className="inline-block py-0.5 text-sm transition-colors duration-200 hover:text-[var(--gold)]" style={{ color: "var(--silver)" }}>
+                  <Link prefetch={false} href={c.href} className="inline-block py-0.5 text-sm transition-colors duration-200 hover:text-[var(--gold)]" style={{ color: "var(--silver)" }}>
                     {c.label}
                   </Link>
                 </li>
@@ -191,7 +192,7 @@ export default function Footer() {
             <ul className="space-y-2.5">
               {GUIDES.map((g) => (
                 <li key={g.href}>
-                  <Link href={g.href} className="inline-block py-0.5 text-sm transition-colors duration-200 hover:text-[var(--gold)]" style={{ color: "var(--silver)" }}>
+                  <Link prefetch={false} href={g.href} className="inline-block py-0.5 text-sm transition-colors duration-200 hover:text-[var(--gold)]" style={{ color: "var(--silver)" }}>
                     {g.label}
                   </Link>
                 </li>
@@ -225,7 +226,7 @@ export default function Footer() {
             <ul className="space-y-2.5 mb-6">
               {CITIES.map((c) => (
                 <li key={c.href}>
-                  <Link href={c.href} className="inline-block py-0.5 text-sm transition-colors duration-200 hover:text-[var(--gold)]" style={{ color: "var(--silver)" }}>
+                  <Link prefetch={false} href={c.href} className="inline-block py-0.5 text-sm transition-colors duration-200 hover:text-[var(--gold)]" style={{ color: "var(--silver)" }}>
                     {c.label}
                   </Link>
                 </li>
@@ -255,7 +256,7 @@ export default function Footer() {
               { label: "Terms", href: "/terms" },
               { label: "Sitemap", href: "/sitemap" },
             ].map((l) => (
-              <Link key={l.href} href={l.href} className="text-xs transition-colors hover:text-[var(--gold)]" style={{ color: "var(--muted)" }}>
+              <Link prefetch={false} key={l.href} href={l.href} className="text-xs transition-colors hover:text-[var(--gold)]" style={{ color: "var(--muted)" }}>
                 {l.label}
               </Link>
             ))}

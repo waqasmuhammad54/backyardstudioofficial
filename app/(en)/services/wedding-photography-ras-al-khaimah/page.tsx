@@ -24,14 +24,14 @@ export const metadata: Metadata = {
   alternates: { canonical: PAGE_URL },
   openGraph: {
     title: "Wedding Photographer Ras Al Khaimah | From AED 3,500 — Backyard Studio Official",
-    description: "Beach & desert resort weddings — Waldorf, Ritz-Carlton Al Wadi, Rixos. licensed aerial partners, no travel fees, 48-hour delivery.",
+    description: "Beach & desert resort weddings — Waldorf, Ritz-Carlton Al Wadi, Rixos. licensed aerial partners, no travel fees, RAW files the same day.",
     url: PAGE_URL,
     siteName: "Backyard Studio Official",
     locale: "en_AE",
     type: "website",
     images: [{ url: "/images/wedding/wedding-15.webp", width: 1200, height: 630, alt: "Wedding Photographer Ras Al Khaimah — Backyard Studio Official" }],
   },
-  twitter: { card: "summary_large_image", title: "Wedding Photographer Ras Al Khaimah | From AED 3,500", description: "Beach & desert resort weddings with drone aerials. 48-hour delivery.", images: ["/images/wedding/wedding-15.webp"] },
+  twitter: { card: "summary_large_image", title: "Wedding Photographer Ras Al Khaimah | From AED 3,500", description: "Beach & desert resort weddings with drone aerials. RAW files the same day.", images: ["/images/wedding/wedding-15.webp"] },
 };
 
 const FAQS = [
@@ -49,7 +49,7 @@ const FAQS = [
   },
   {
     q: "Do you cover destination weddings for couples flying into RAK?",
-    a: "Constantly — RAK's resorts are a destination-wedding hub for UK, Indian, and Russian couples. We coordinate directly with your hotel's events team, handle timeline planning around golden hour, and deliver your complete gallery within 48 hours so you fly home with everything.",
+    a: "Constantly — RAK's resorts are a destination-wedding hub for UK, Indian, and Russian couples. We coordinate directly with your hotel's events team, handle timeline planning around golden hour, and deliver your RAW files the same day so you fly home with everything; the edited gallery follows in 10–15 working days.",
   },
   {
     q: "Can we do a Jebel Jais couple shoot?",
@@ -93,7 +93,7 @@ export default function WeddingPhotographyRAKPage() {
           <Link href="/weddings" className="inline-flex items-center gap-2 text-silver/75 hover:text-gold transition-colors text-xs mb-4">
             <ArrowLeft size={14} /> All Wedding Services
           </Link>
-          <p className="eyebrow mb-3">Beach · Desert · Jebel Jais — No Travel Fees · 48-Hour Delivery</p>
+          <p className="eyebrow mb-3">Beach · Desert · Jebel Jais — No Travel Fees · RAW Files Same Day</p>
           <h1 className="font-display text-[clamp(2rem,5.5vw,4.5rem)] leading-none text-cream">WEDDING PHOTOGRAPHER RAS AL KHAIMAH</h1>
         </div>
       </div>
@@ -112,7 +112,7 @@ export default function WeddingPhotographyRAKPage() {
               Ras Al Khaimah is the UAE&apos;s destination-wedding emirate, and Backyard Studio Official photographs it at Dubai prices — from AED 3,500 with zero travel fees. We shoot beach ceremonies at Waldorf Astoria and Rixos Bab Al Bahr, tented desert weddings at The Ritz-Carlton Al Wadi, and sunset couple sessions on Jebel Jais above the clouds — with drone aerials over the Al Marjan coastline. 2,400+ UAE productions; founders Fahad Iqbal Butt and Syed Mazhar Zaidi.
             </p>
             <p className="text-silver/70 leading-relaxed text-base">
-              Half the couples we photograph in RAK fly in from abroad. We coordinate with your resort&apos;s events team, plan the timeline around golden hour, and deliver the complete gallery and highlight film within 48 hours — before most couples have left the resort. Compare every tier on the <Link href="/wedding-packages" className="underline hover:text-gold">wedding packages page</Link>.
+              Half the couples we photograph in RAK fly in from abroad. We coordinate with your resort&apos;s events team, plan the timeline around golden hour, and deliver the complete gallery and highlight film in 10–15 working days, with RAW files the same day. Compare every tier on the <Link href="/wedding-packages" className="underline hover:text-gold">wedding packages page</Link>.
             </p>
 
             <div className="mt-12">

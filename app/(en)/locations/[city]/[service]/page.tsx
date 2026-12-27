@@ -26,21 +26,22 @@ const PAGES: Record<string, ServicePage> = {
 
   "dubai/wedding-photography": {
     title: "Wedding Photography in Dubai 2026 | Backyard Studio Official",
-    metaDescription: "Professional wedding photography in Dubai — Atlantis The Palm, Burj Al Arab, Armani Hotel, Palace Downtown, One&Only. From AED 5,000.",
+    metaDescription: "Professional wedding photography in Dubai — Atlantis The Palm, Burj Al Arab, Armani Hotel, Palace Downtown, One&Only. Photo-only from AED 3,500.",
     h1: "Wedding Photography in Dubai",
     subtitle: "Atlantis. Burj Al Arab. Palace Downtown. Dubai's most cinematic weddings, documented.",
     category: "WEDDING PHOTOGRAPHY",
     intro: [
-      "Dubai is the UAE's wedding capital — and Backyard Studio Official has been one of its leading wedding photography teams since 2019. Atlantis The Palm, Burj Al Arab, Armani Hotel Downtown, Palace Downtown, One&Only The Palm, W Dubai, Address Sky View, The Ritz-Carlton DIFC — we have produced weddings at every major venue in the city, and we know each one's permit requirements, best camera positions, and lighting conditions at every time of day.",
+      "Dubai is the UAE's wedding capital — and Backyard Studio Official photographs and films weddings across the city. Atlantis The Palm, Burj Al Arab, Armani Hotel Downtown, Palace Downtown, One&Only The Palm, W Dubai, Address Sky View, The Ritz-Carlton DIFC — each one has its own permit requirements, best camera positions and lighting at every time of day.",
       "We cover every wedding format in Dubai: Arabic weddings with gender-separated coverage and all-female crews for ladies-only ceremonies, Indian multi-day events spanning Mehendi through Reception, Western destination weddings with international guest lists, and intimate nikah ceremonies at mosques or private residences. Our Dubai wedding teams shoot on cinema-grade camera systems and deliver same-day Teaser reels that guests expect before the event ends.",
     ],
     highlights: [
-      { heading: "Atlantis & Palm Jumeirah Venues", body: "Atlantis The Palm, Waldorf Astoria Palm, One&Only The Palm — the gold standard of Dubai's luxury wedding portfolio. We have produced hundreds of weddings across these properties and know every corridor, ballroom, and beach setup." },
+      { heading: "Atlantis & Palm Jumeirah Venues", body: "Atlantis The Palm, Waldorf Astoria Palm, One&Only The Palm — the gold standard of Dubai's luxury wedding portfolio. Each property has its own vendor rules, ballroom light and beach access, so we agree positions and timings with the venue before the day." },
       { heading: "Downtown & DIFC", body: "Armani Hotel, Address Downtown, The Ritz-Carlton DIFC, Four Seasons DIFC — Dubai's most cinematic urban skyline as your wedding backdrop. Our teams know exactly where to position for the Burj Khalifa at golden hour." },
-      { heading: "Indian Multi-Day Weddings", body: "300+ Indian weddings delivered in Dubai. We understand Mehendi energy, Sangeet stage choreography, Barat positioning, and Reception first-dance moments. Two photographers, same-day Teaser, 48-hour full delivery." },
+      { heading: "Indian Multi-Day Weddings", body: "We plan the full run of events. We understand Mehendi energy, Sangeet stage choreography, Barat positioning, and Reception first-dance moments. Two photographers, RAW files the same day and the final edit in 10–15 working days." },
       { heading: "Same-Day Teaser Delivery", body: "Our editing team starts cutting the Teaser reel during the reception itself. Most Dubai weddings receive a 90-second highlight clip before midnight. It's what the market expects and what we deliver." },
     ],
     pricing: [
+      { pkg: "Photo only", detail: "1 photographer / 3 hours / RAW files same day", price: "From AED 3,500" },
       { pkg: "Essential", detail: "Photo + video for intimate ceremonies & court weddings", price: "From AED 7,500" },
       { pkg: "Silver", detail: "2 photographers + 2 videographers / half-day coverage", price: "From AED 15,500" },
       { pkg: "Gold", detail: "Full-day wedding — album, highlights, 3 reels, couple shoot", price: "From AED 22,500" },
@@ -48,15 +49,15 @@ const PAGES: Record<string, ServicePage> = {
     ],
     faqs: [
       { q: "Which wedding venues in Dubai does Backyard Studio Official cover?", a: "We cover every major Dubai wedding venue including Atlantis The Palm, Burj Al Arab, Armani Hotel, Palace Downtown, Address Downtown, One&Only The Palm, W Dubai, The Ritz-Carlton DIFC, Waldorf Astoria Palm, Jumeirah Al Qasr, Bulgari Resort Dubai, and private villas across the emirate." },
-      { q: "Do you provide same-day Teaser reels for Dubai weddings?", a: "Yes. Same-day Teaser delivery is standard for Dubai weddings. Our editing team starts cutting during the event using wireless transfer from cameras to editor. Most clients receive a 60–90 second highlight reel before midnight on the wedding day. Full film delivery is within 48 hours." },
-      { q: "How much does wedding photography in Dubai cost?", a: "Wedding photography in Dubai starts from AED 7,500 for our Essential photo + video package and AED 22,500 for the most popular Gold full-day package with two photographers, two videographers, album, highlights, and reels. Premium multi-day Platinum productions are AED 65,000. We provide exact quotes within 2 hours." },
+      { q: "Do you provide same-day Teaser reels for Dubai weddings?", a: "A same-day teaser can be planned as an add-on. Tell us before the wedding, because it needs an editor working during the event. RAW files are delivered the same day, and the edited photos and film follow in 10–15 working days." },
+      { q: "How much does wedding photography in Dubai cost?", a: "Photo-only coverage starts from AED 3,500 for 3 hours. Photo and film together starts from AED 7,500 for our Essential photo + video package and AED 22,500 for the most popular Gold full-day package with two photographers, two videographers, album, highlights, and reels. Premium multi-day Platinum productions are AED 65,000. We provide exact quotes within 2 hours." },
       { q: "Can you provide all-female photography crews for Arabic weddings in Dubai?", a: "Yes. For ladies-only ceremonies and gender-separated Arabic wedding formats, Backyard Studio Official can staff all-female photography and videography crews in Dubai, arranged in advance based on the event schedule and coverage brief." },
     ],
   },
 
   "dubai/corporate-video": {
     title: "Corporate Video Production in Dubai 2026 | Backyard Studio Official",
-    metaDescription: "Corporate video production in Dubai — brand films, company profiles, DVCs, DIFC, Business Bay, D3. Government & enterprise grade. From AED 7,000.",
+    metaDescription: "Corporate video production in Dubai — brand films, company profiles, DVCs, DIFC, Business Bay, D3. Government & enterprise grade. From AED 5,000.",
     h1: "Corporate Video Production in Dubai",
     subtitle: "DIFC. Business Bay. D3. Films for the companies that work there.",
     category: "CORPORATE VIDEO",
@@ -71,7 +72,7 @@ const PAGES: Record<string, ServicePage> = {
       { heading: "Same-Day Social Cuts", body: "For product launches and press events where social momentum matters, our editing team delivers a 60-second social cut within 3 hours of filming ending. Full film follows within 48 hours." },
     ],
     pricing: [
-      { pkg: "Corporate Profile", detail: "1 filming day / 3–5 min film / 2 revisions", price: "From AED 7,000" },
+      { pkg: "Corporate Profile", detail: "1 filming day / 3–5 min film / 2 revisions", price: "From AED 5,000" },
       { pkg: "DVC / Brand Film", detail: "Multi-day production / script to delivery", price: "From AED 15,000" },
       { pkg: "Social Media Sprint", detail: "1 day / 5–8 short-form clips / branded edit", price: "From AED 6,000" },
       { pkg: "Monthly Retainer", detail: "2 filming days/month / social + long-form", price: "From AED 8,000 / mo" },
@@ -79,14 +80,14 @@ const PAGES: Record<string, ServicePage> = {
     faqs: [
       { q: "What types of corporate video does Backyard Studio Official produce in Dubai?", a: "We produce company profile films, DVC brand films, product launch videos, testimonial series, executive interviews, event highlight reels, social media content sprints, investor relations video, government communications content, and training or internal communications films across Dubai." },
       { q: "Can you produce corporate video for DIFC-registered financial services companies in Dubai?", a: "Yes. Backyard Studio Official produces corporate video for financial services companies registered in DIFC, including fund launch films, executive profile content, investor briefings, and company profile productions that meet international financial services communication standards." },
-      { q: "How much does corporate video production cost in Dubai?", a: "A standard single-day corporate profile film in Dubai ranges from AED 7,000 to AED 18,000 depending on crew size, duration, and post-production. DVC and brand film productions start from AED 15,000. Monthly content retainer packages from AED 2,500 per month. Exact quotes within 2 hours of brief receipt." },
+      { q: "How much does corporate video production cost in Dubai?", a: "A standard single-day corporate profile film in Dubai ranges from AED 5,000 to AED 18,000 depending on crew size, duration, and post-production. DVC and brand film productions start from AED 15,000. Monthly content retainer packages from AED 2,500 per month. Exact quotes within 2 hours of brief receipt." },
       { q: "Do you handle Dubai filming permits for corporate video productions?", a: "Yes. Backyard Studio Official coordinates Dubai filming permit applications as part of our production service, including Dubai Films and Games Commission (DFGC, formerly the Dubai Film and TV Commission) public-space permits and venue permissions for DIFC, master-developer districts, and major exhibition venues. Lead times depend on the authority, location and crew footprint, so permit windows are confirmed during pre-production." },
     ],
   },
 
   "dubai/event-photography": {
     title: "Event Photography in Dubai 2026 | Backyard Studio Official",
-    metaDescription: "Professional event photography in Dubai — DWTC, Madinat Jumeirah, Coca-Cola Arena, DIFC, hotel galas. Same-day social delivery. From AED 3,000.",
+    metaDescription: "Professional event photography in Dubai — DWTC, Madinat Jumeirah, Coca-Cola Arena, DIFC, hotel galas. Same-day social delivery. From AED 2,500.",
     h1: "Event Photography in Dubai",
     subtitle: "DWTC. Madinat Jumeirah. Atlantis. Every Dubai event, documented at the highest level.",
     category: "EVENT PHOTOGRAPHY",
@@ -101,7 +102,7 @@ const PAGES: Record<string, ServicePage> = {
       { heading: "Same-Day Social Content", body: "30 polished images delivered within 2 hours of your Dubai event ending. For launches, activations, and awards nights where social momentum matters most." },
     ],
     pricing: [
-      { pkg: "Half Day (4 hrs)", detail: "1 photographer / 50 edited images", price: "From AED 3,000" },
+      { pkg: "Half Day (4 hrs)", detail: "1 photographer / 50 edited images", price: "From AED 2,500" },
       { pkg: "Full Day (8–10 hrs)", detail: "1 photographer / 100 edited images", price: "From AED 5,000" },
       { pkg: "Conference Package", detail: "2 photographers / multi-day / same-day delivery", price: "From AED 8,000 / day" },
       { pkg: "Photo + Video", detail: "Photographer + videographer / highlight reel", price: "From AED 7,500" },
@@ -294,6 +295,7 @@ const PAGES: Record<string, ServicePage> = {
       { heading: "All-Female Photography Teams", body: "For ladies-only ceremonies and gender-separated Arabic or South Asian wedding formats, we provide an all-female photography and videography crew — the same production quality, fully culturally appropriate." },
     ],
     pricing: [
+      { pkg: "Photo only", detail: "1 photographer / 3 hours / RAW files same day", price: "From AED 3,500" },
       { pkg: "Essential", detail: "Photo + video for intimate ceremonies & nikah", price: "From AED 7,500" },
       { pkg: "Silver", detail: "2 photographers + 2 videographers / half-day coverage", price: "From AED 15,500" },
       { pkg: "Gold", detail: "Full-day wedding — album, highlights, 3 reels, couple shoot", price: "From AED 22,500" },
@@ -302,14 +304,14 @@ const PAGES: Record<string, ServicePage> = {
     faqs: [
       { q: "Which Abu Dhabi wedding venues does Backyard Studio Official cover?", a: "We cover all major Abu Dhabi wedding venues including Emirates Palace Mandarin Oriental, St. Regis Saadiyat Island, Rosewood Abu Dhabi, Grand Hyatt Abu Dhabi, W Abu Dhabi Yas Island, Park Hyatt Saadiyat, Yas Hotel, and private estates across the capital." },
       { q: "Do you provide all-female wedding photography crews in Abu Dhabi?", a: "Yes. For Arabic weddings and events requiring gender-separated coverage, Backyard Studio Official provides fully all-female photography and videography crews in Abu Dhabi. Our female photographers cover ladies-only ceremony halls at the same professional standard as our main teams." },
-      { q: "How much does wedding photography in Abu Dhabi cost?", a: "Abu Dhabi wedding photography starts from AED 7,500 for our Essential photo + video package and AED 22,500 for the most popular Gold full-day package with two photographers and two videographers. Premium multi-day Platinum productions are AED 65,000. We provide exact quotes within 2 hours of receiving your brief." },
+      { q: "How much does wedding photography in Abu Dhabi cost?", a: "Photo-only coverage starts from AED 3,500 for 3 hours. Photo and film together starts from AED 7,500 for our Essential photo + video package and AED 22,500 for the most popular Gold full-day package with two photographers and two videographers. Premium multi-day Platinum productions are AED 65,000. We provide exact quotes within 2 hours of receiving your brief." },
       { q: "How far in advance should I book a wedding photographer in Abu Dhabi?", a: "We recommend booking 6 to 12 months in advance, especially for the October to March peak season. Abu Dhabi's premium venues are heavily booked during this period and the best photography teams fill up quickly. Contact us as soon as your venue and date are confirmed." },
     ],
   },
 
   "abu-dhabi/corporate-video": {
     title: "Corporate Video Production Abu Dhabi | Backyard Studio Official",
-    metaDescription: "Corporate video production in Abu Dhabi — government entities, ADGM, Mubadala, Aldar, Yas Island brands. From AED 8,000.",
+    metaDescription: "Corporate video production in Abu Dhabi — government entities, ADGM, Mubadala, Aldar, Yas Island brands. From AED 5,000.",
     h1: "Corporate Video Production in Abu Dhabi",
     subtitle: "Government entities. ADGM. Sovereign wealth. We produce to the capital's highest standards.",
     category: "CORPORATE VIDEO",
@@ -324,7 +326,7 @@ const PAGES: Record<string, ServicePage> = {
       { heading: "Yas Island & Miral Content", body: "Theme park attraction launches, hotel opening campaigns, F1 Abu Dhabi Grand Prix coverage, and Yas Bay Waterfront activations — we know Yas Island's production environment and accreditation processes." },
     ],
     pricing: [
-      { pkg: "Corporate Profile", detail: "1 filming day / 3–5 min film / 2 revision rounds", price: "From AED 8,000" },
+      { pkg: "Corporate Profile", detail: "1 filming day / 3–5 min film / 2 revision rounds", price: "From AED 5,000" },
       { pkg: "Government / Institutional", detail: "Multi-day production / Arabic + English delivery", price: "From AED 18,000" },
       { pkg: "Event + Brand Film", detail: "Event coverage + brand story edit", price: "From AED 12,000" },
       { pkg: "Monthly Retainer", detail: "2 filming days/month / social + long-form", price: "From AED 9,000 / mo" },
@@ -332,14 +334,14 @@ const PAGES: Record<string, ServicePage> = {
     faqs: [
       { q: "Do you produce corporate video for Abu Dhabi government entities?", a: "Yes. Backyard Studio Official produces corporate and institutional content for Abu Dhabi's government and semi-government sector, including entity brand films, event coverage, Arabic-language communications content, and investor-facing productions that meet the UAE government's communication standards and protocol requirements." },
       { q: "Can you produce content at ADGM or Al Maryah Island?", a: "Yes. We regularly produce corporate film and photography content for companies based in Abu Dhabi Global Market and across Al Maryah Island. Our ADGM content meets international financial services production standards with fast turnaround for time-sensitive investor communications and event coverage." },
-      { q: "What is the cost of corporate video production in Abu Dhabi?", a: "A standard single-day corporate profile film in Abu Dhabi ranges from AED 8,000 to AED 20,000 depending on crew size, duration, and post-production complexity. Government and institutional productions with multi-day filming and bilingual delivery are quoted individually. We provide exact proposals within 2 hours of receiving a brief." },
+      { q: "What is the cost of corporate video production in Abu Dhabi?", a: "A standard single-day corporate profile film in Abu Dhabi ranges from AED 5,000 to AED 20,000 depending on crew size, duration, and post-production complexity. Government and institutional productions with multi-day filming and bilingual delivery are quoted individually. We provide exact proposals within 2 hours of receiving a brief." },
       { q: "How do you handle Abu Dhabi production permits for corporate shoots?", a: "Backyard Studio Official manages all Abu Dhabi production permits as part of our standard service. Most commercial locations require coordination through the relevant property or authority. Government facilities and certain public spaces require prior approval. We build permit timelines into our pre-production schedule — typically 72 to 96 hours for most Abu Dhabi commercial locations." },
     ],
   },
 
   "abu-dhabi/event-photography": {
     title: "Event Photography in Abu Dhabi 2026 | Backyard Studio Official",
-    metaDescription: "Professional event photography in Abu Dhabi — ADNEC, Yas Bay, ADGM, luxury hotel events, government galas, corporate conferences. From AED 3,500.",
+    metaDescription: "Professional event photography in Abu Dhabi — ADNEC, Yas Bay, ADGM, luxury hotel events, government galas, corporate conferences. From AED 2,500.",
     h1: "Event Photography in Abu Dhabi",
     subtitle: "ADNEC. Yas Bay Arena. ADGM. We cover every venue in the UAE capital.",
     category: "EVENT PHOTOGRAPHY",
@@ -354,7 +356,7 @@ const PAGES: Record<string, ServicePage> = {
       { heading: "Same-Day Social Delivery", body: "For launches, activations, and events where social momentum matters, we deliver 20–30 edited images within 2–3 hours of the event ending. Full gallery follows within 48 hours." },
     ],
     pricing: [
-      { pkg: "Half Day (4 hrs)", detail: "1 photographer / 50 edited images", price: "From AED 3,500" },
+      { pkg: "Half Day (4 hrs)", detail: "1 photographer / 50 edited images", price: "From AED 2,500" },
       { pkg: "Full Day (8–10 hrs)", detail: "1 photographer / 100 edited images", price: "From AED 5,500" },
       { pkg: "Conference Package", detail: "2 photographers / multi-day / same-day delivery", price: "From AED 9,000 / day" },
       { pkg: "Photo + Video", detail: "Photographer + videographer / highlight reel", price: "From AED 8,000" },
@@ -1524,6 +1526,15 @@ export async function generateMetadata({
 
 // ─── Page ─────────────────────────────────────────────────────────────────────
 
+/** One full sentence with the service, the place and the first price. */
+function localAnswer(data: ServicePage, city: string): string {
+  const service = data.h1.replace(/ (?:in|on|at) .*$/, "").toLowerCase();
+  const place = data.h1.match(/ (?:in|on|at) (.*)$/)?.[1] ?? city;
+  const first = data.pricing.find((row) => row.price.startsWith("From AED"));
+  const price = first ? ` Prices start ${first.price.charAt(0).toLowerCase()}${first.price.slice(1)}, excluding VAT (${first.pkg} package).` : "";
+  return `Backyard Studio Official provides ${service} in ${place}, with the crew, deliverables and timing confirmed in a written quote.${price}`;
+}
+
 export default function CityServicePage({
   params,
 }: {
@@ -1623,7 +1634,7 @@ export default function CityServicePage({
 
       <div className="container-xl pt-10">
         <AnswerSummary
-          answer={data.subtitle}
+          answer={<>{localAnswer(data, cityLabel)}</>}
           takeaways={data.highlights.slice(0, 4).map((highlight) => (
             <span key={highlight.heading}><strong className="text-white">{highlight.heading}:</strong> {highlight.body}</span>
           ))}

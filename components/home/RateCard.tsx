@@ -15,6 +15,28 @@ const ROWS = [
   { slug: "food", name: "Food and restaurants", desc: "Menu, delivery-app and campaign photography." },
 ];
 
+export function RateRows() {
+  return (
+    <div className="container-xl">
+      <ul className="rate-card" role="list">
+        {ROWS.map((row) => {
+          const price = ENTRY_PRICES[row.slug];
+          return (
+            <li key={row.slug}>
+              <Link prefetch={false} href={`/services/${row.slug}`}>
+                <span className="rate-card__name">{row.name}</span>
+                <span className="rate-card__price">{formatAed(price.amount)}</span>
+                <span className="rate-card__desc">{row.desc}</span>
+                <span className="rate-card__unit">{price.unit}</span>
+              </Link>
+            </li>
+          );
+        })}
+      </ul>
+    </div>
+  );
+}
+
 export default function RateCard() {
   return (
     <section id="prices" className="section-pad" style={{ background: "var(--black)" }}>
@@ -25,21 +47,9 @@ export default function RateCard() {
             Starting prices for our most booked services, excluding VAT. Your quote lists each item separately.
           </p>
         </div>
-        <ul className="rate-card" role="list">
-          {ROWS.map((row) => {
-            const price = ENTRY_PRICES[row.slug];
-            return (
-              <li key={row.slug}>
-                <Link href={`/services/${row.slug}`}>
-                  <span className="rate-card__name">{row.name}</span>
-                  <span className="rate-card__price">{formatAed(price.amount)}</span>
-                  <span className="rate-card__desc">{row.desc}</span>
-                  <span className="rate-card__unit">{price.unit}</span>
-                </Link>
-              </li>
-            );
-          })}
-        </ul>
+      </div>
+      <RateRows />
+      <div className="container-xl">
         <div className="mt-10 flex flex-wrap gap-4">
           <Link href="/pricing" className="btn-gold"><span>See full packages</span><ArrowUpRight size={14} aria-hidden="true" /></Link>
           <Link href="/services" className="btn-outline"><span>All services</span></Link>

@@ -1,6 +1,6 @@
 import WorkGrid from "@/components/shared/WorkGrid";
 import { ENTRY_PRICES } from "@/lib/prices";
-import { WORK } from "@/lib/work";
+import { HOME_WORK, WORK } from "@/lib/work";
 import { GOOGLE_RATING, GOOGLE_REVIEW_COUNT, GOOGLE_REVIEW_EXTRACTS, GOOGLE_REVIEWS_URL } from "@/lib/googleReviews";
 import { waLink } from "@/lib/whatsapp";
 
@@ -99,36 +99,39 @@ export function LocalizedRateCard({ locale }: { locale: Locale }) {
 
 /* ── Films ──────────────────────────────────────────────────────────── */
 
-const WORK_COPY: Record<Locale, { heading: string; intro: string; play: string; close: string; kinds: Record<string, string>; notes: Record<string, string>; titles: Record<string, string> }> = {
+const WORK_COPY: Record<Locale, { heading: string; intro: string; play: string; close: string; sound: string; kinds: Record<string, string>; notes: Record<string, string>; titles: Record<string, string> }> = {
   ar: {
     heading: "شاهد أعمالنا",
     intro: "كل ما يظهر هنا من تصويرنا ومنشور على قنواتنا. اضغط على أي فيلم لمشاهدته.",
     play: "تشغيل", close: "إغلاق الفيديو",
-    titles: { showreel: "العرض التعريفي للاستوديو", dubai: "دبي" },
-    kinds: { showreel: "فعاليات وشركات وأسلوب حياة", "total-parco": "إعلان رقمي", sadpara: "فيلم وثائقي قصير", dubai: "فيلم وجهة سياحية", "pro-fitness": "ريلز نادٍ رياضي", "dking-combat": "تعاون رياضي", echoes: "لقطات وثائقية", "golden-temple": "فيلم سفر" },
+    sound: "شاهده مع الصوت على إنستغرام",
+    titles: { "before-after": "قبل وبعد", "wedding-film": "فيلم زفاف", "couple-film": "جلسة تصوير ثنائي", "fashion-film": "جلسة أزياء", "corporate-gala": "حفل شركات", "restaurant-bts": "تصوير مطعم", "marina-holiday-home": "شقة عطلات في المارينا", "show-jumping": "قفز الحواجز ليلاً", "corporate-training": "ورشة السلامة في العمل", "on-location": "في موقع التصوير", "apartment-tour": "شقة مفروشة", showreel: "العرض التعريفي للاستوديو", dubai: "دبي" },
+    kinds: { "before-after": "ريلز ديكور", "wedding-film": "حفلات زفاف", "couple-film": "ما قبل الزفاف", "fashion-film": "فيلم أزياء", "corporate-gala": "أبرز لقطات فعالية", "restaurant-bts": "ريلز طعام وكواليس", "marina-holiday-home": "جولة عقارية", "show-jumping": "ريلز فروسية", "corporate-training": "فيلم تدريب مؤسسي", "on-location": "كواليس", "apartment-tour": "جولة عقارية", showreel: "فعاليات وشركات وأسلوب حياة", "total-parco": "إعلان رقمي", sadpara: "فيلم وثائقي قصير", dubai: "فيلم وجهة سياحية", "pro-fitness": "ريلز نادٍ رياضي", "dking-combat": "تعاون رياضي", echoes: "لقطات وثائقية", "golden-temple": "فيلم سفر" },
     notes: { showreel: "46 ثانية من أعمالنا في الإمارات." },
   },
   ru: {
     heading: "Наши фильмы",
     intro: "Здесь только наши собственные съёмки, опубликованные на наших каналах. Нажмите на любой фильм, чтобы посмотреть.",
     play: "Смотреть", close: "Закрыть видео",
-    titles: { showreel: "Шоурил студии", dubai: "Дубай" },
-    kinds: { showreel: "Мероприятия, бизнес, лайфстайл", "total-parco": "Рекламный ролик", sadpara: "Короткий документальный фильм", dubai: "Фильм о городе", "pro-fitness": "Reels для фитнес-клуба", "dking-combat": "Спортивная коллаборация", echoes: "Наблюдательная съёмка", "golden-temple": "Тревел-фильм" },
+    sound: "Смотреть со звуком в Instagram",
+    titles: { "before-after": "До и после", "wedding-film": "Свадебный фильм", "couple-film": "Съёмка пары", "fashion-film": "Модная съёмка", "corporate-gala": "Корпоративный гала-вечер", "restaurant-bts": "Съёмка ресторана", "marina-holiday-home": "Апартаменты в Марине", "show-jumping": "Ночной конкур", "corporate-training": "Тренинг по безопасности", "on-location": "На площадке", "apartment-tour": "Апартаменты с дизайном", showreel: "Шоурил студии", dubai: "Дубай" },
+    kinds: { "before-after": "Интерьерный ролик", "wedding-film": "Свадьбы", "couple-film": "Love story", "fashion-film": "Fashion-фильм", "corporate-gala": "Хайлайт мероприятия", "restaurant-bts": "Food-ролик и бэкстейдж", "marina-holiday-home": "Видеотур", "show-jumping": "Конный спорт, Reels", "corporate-training": "Корпоративный учебный фильм", "on-location": "Бэкстейдж", "apartment-tour": "Видеотур", showreel: "Мероприятия, бизнес, лайфстайл", "total-parco": "Рекламный ролик", sadpara: "Короткий документальный фильм", dubai: "Фильм о городе", "pro-fitness": "Reels для фитнес-клуба", "dking-combat": "Спортивная коллаборация", echoes: "Наблюдательная съёмка", "golden-temple": "Тревел-фильм" },
     notes: { showreel: "46 секунд из наших съёмок в ОАЭ." },
   },
   zh: {
     heading: "我们的影片",
     intro: "这里全部是我们自己拍摄并公开发布的作品，点击即可播放。",
     play: "播放", close: "关闭视频",
-    titles: { showreel: "工作室作品集锦", dubai: "迪拜" },
-    kinds: { showreel: "活动、企业、生活方式", "total-parco": "数字广告", sadpara: "纪录短片", dubai: "目的地影片", "pro-fitness": "健身短视频", "dking-combat": "体育合作", echoes: "纪实素材", "golden-temple": "旅行影片" },
+    sound: "在 Instagram 上观看有声版",
+    titles: { "before-after": "改造前后", "wedding-film": "婚礼影片", "couple-film": "情侣拍摄", "fashion-film": "时尚拍摄", "corporate-gala": "企业晚宴", "restaurant-bts": "餐厅拍摄", "marina-holiday-home": "码头度假公寓", "show-jumping": "夜间马术障碍赛", "corporate-training": "职场安全培训", "on-location": "拍摄现场", "apartment-tour": "精装公寓", showreel: "工作室作品集锦", dubai: "迪拜" },
+    kinds: { "before-after": "室内短视频", "wedding-film": "婚礼", "couple-film": "婚前影片", "fashion-film": "时尚影片", "corporate-gala": "活动精华", "restaurant-bts": "美食短视频与幕后", "marina-holiday-home": "房产导览", "show-jumping": "马术短视频", "corporate-training": "企业培训影片", "on-location": "幕后花絮", "apartment-tour": "房产导览", showreel: "活动、企业、生活方式", "total-parco": "数字广告", sadpara: "纪录短片", dubai: "目的地影片", "pro-fitness": "健身短视频", "dking-combat": "体育合作", echoes: "纪实素材", "golden-temple": "旅行影片" },
     notes: { showreel: "46 秒，来自我们在阿联酋的拍摄。" },
   },
 };
 
 export function LocalizedWork({ locale, heading = true }: { locale: Locale; heading?: boolean }) {
   const copy = WORK_COPY[locale];
-  const items = WORK.map((item) => ({
+  const items = (heading ? HOME_WORK : WORK).map((item) => ({
     ...item,
     title: copy.titles[item.id] ?? item.title,
     kind: copy.kinds[item.id] ?? item.kind,
@@ -140,7 +143,7 @@ export function LocalizedWork({ locale, heading = true }: { locale: Locale; head
       <div className="container-xl">
         {heading && <h2 style={HEADING}>{copy.heading}</h2>}
         <p className="lead mt-4 mb-8">{copy.intro}</p>
-        <WorkGrid items={items} playLabel={copy.play} closeLabel={copy.close} />
+        <WorkGrid items={items} playLabel={copy.play} closeLabel={copy.close} soundLabel={copy.sound} />
       </div>
     </section>
   );

@@ -1,5 +1,5 @@
+import HeroMedia from "@/components/home/HeroMedia";
 import type { Metadata } from "next";
-import Image from "next/image";
 import { LocalizedRateCard, LocalizedReviews, LocalizedWork } from "@/components/home/LocalizedBlocks";
 
 export const metadata: Metadata = {
@@ -60,7 +60,7 @@ const STATS_AR = [
   { num: "2,400+", label: "مشروع منجز" },
   { num: "7", label: "إمارات نعمل فيها" },
   { num: "2019", label: "سنة التأسيس" },
-  { num: "2 ساعة", label: "وقت الاستجابة" },
+  { num: "ساعتان", label: "وقت الاستجابة" },
 ];
 
 const PROCESS_AR = [
@@ -154,14 +154,14 @@ export default function ArabicHomePage() {
 
       {/* HERO */}
       <section style={{ minHeight: "90vh", display: "flex", alignItems: "center", justifyContent: "center", textAlign: "center", background: "linear-gradient(135deg, #0a0a0a 0%, #1a1a1a 50%, #0a0a0a 100%)", padding: "4rem 2rem", position: "relative", overflow: "hidden" }}>
-        <Image src="/images/work/echoes-b-roll.webp" alt="لقطة من أعمالنا: رجل عند النهر وقت الغروب" fill priority sizes="100vw" quality={70} style={{ objectFit: "cover" }} />
+        <HeroMedia alt="فريق باكيارد ستوديو أثناء التصوير في الإمارات" pauseLabel="إيقاف فيديو الخلفية" playLabel="تشغيل فيديو الخلفية" />
         <div style={{ position: "absolute", inset: 0, background: "linear-gradient(to top, #0a0a0a 0%, rgba(5,5,5,0.62) 60%, rgba(5,5,5,0.5) 100%)" }} />
         <div style={{ position: "relative", maxWidth: "900px" }}>
           <div style={{ display: "inline-block", background: "rgba(212,175,55,0.1)", border: "1px solid rgba(212,175,55,0.3)", borderRadius: "2px", padding: "0.35rem 1rem", marginBottom: "1.5rem" }}>
             <span style={{ color: "var(--gold)", fontSize: "0.8rem", letterSpacing: "0.1em", fontWeight: 500 }}>دبي، الإمارات العربية المتحدة — منذ 2019</span>
           </div>
           <h1 style={{ fontFamily: "Cairo, sans-serif", fontSize: "clamp(2.5rem, 6vw, 4.5rem)", fontWeight: 900, color: "var(--cream)", lineHeight: 1.2, marginBottom: "1.5rem" }}>
-            أفضل شركة{" "}
+            شركة{" "}
             <span style={{ color: "var(--gold)" }}>إنتاج فيديو</span>
             {" "}في دبي
           </h1>

@@ -316,9 +316,9 @@ export default function AboutPage() {
           together. This is the page's strongest E-E-A-T moment. */}
       <VideoProofSection
         videoKey="teamWork"
-        eyebrow="On Set"
-        heading="The crew, working"
-        lead="Reading a team page tells you who we say we are. This is thirty seconds of the same people on a UAE production — camera, lighting and direction moving as one unit on a live shoot day."
+        eyebrow="From our channel"
+        heading="The Team Work"
+        lead="Reading a team page tells you who we say we are. This is thirty seconds from one of our films about people working as a team."
         background="var(--black)"
       />
 
@@ -329,7 +329,7 @@ export default function AboutPage() {
             { num: "2,400+", label: "Projects Delivered" },
             { num: "7",      label: "UAE Emirates Covered" },
             { num: "6+",     label: "Years in Production" },
-            { num: "2hrs",   label: "Response Guarantee" },
+            { num: "2hrs",   label: "Reply Target" },
           ].map(s => (
             <div key={s.label}>
               <p className="font-display text-5xl leading-none" style={{ color: "var(--gold)" }}>{s.num}</p>

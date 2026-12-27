@@ -2,6 +2,9 @@ import type { Metadata } from "next";
 import EmirateContext from "@/components/shared/EmirateContext";
 import Image from "next/image";
 import Link from "next/link";
+import { RateRows } from "@/components/home/RateCard";
+import WorkGrid from "@/components/shared/WorkGrid";
+import { CITY_WORK } from "@/lib/work";
 import { notFound } from "next/navigation";
 import { MapPin, Camera, ArrowRight } from "lucide-react";
 import { breadcrumbSchema } from "@/lib/structuredData";
@@ -396,7 +399,7 @@ export default function CityPage({ params }: { params: { city: string } }) {
 
       <div className="container-xl pt-10">
         <AnswerSummary
-          answer={`Backyard Studio plans video and photography production across ${data.name}, with each brief scoped to its locations, access, crew, deliverables and approval route.`}
+          answer={`Backyard Studio Official films events, corporate videos, commercials, Reels and weddings in ${data.name}, from AED 2,500 for a half-day shoot, excluding VAT.`}
           takeaways={[
             `Coverage includes ${data.areas.slice(0, 4).join(", ")}${data.areas.length > 4 ? " and surrounding areas" : ""}.`,
             "Location access and commercial-filming permissions are confirmed before the production date is locked.",
@@ -404,6 +407,15 @@ export default function CityPage({ params }: { params: { city: string } }) {
           ]}
         />
       </div>
+
+      <section className="pt-14 bg-[#0a0a0a]">
+        <div className="container-xl pb-6"><h2 className="h-section">Prices in {data.name}</h2></div>
+        <RateRows />
+        <div className="container-xl pt-14">
+          <h2 className="h-section mb-8">Our films</h2>
+          <WorkGrid items={CITY_WORK} row />
+        </div>
+      </section>
 
       <section className="section-pad bg-[#0a0a0a]">
         <div className="container-xl grid lg:grid-cols-3 gap-12">
@@ -460,18 +472,13 @@ export default function CityPage({ params }: { params: { city: string } }) {
               {COVERAGE_SERVICE_GROUPS.map((group) => (
                 <div key={group}>
                   <h3 className="text-[#e8c547] text-xs font-semibold uppercase tracking-[0.22em] mb-4">{group}</h3>
-                  <div className="grid sm:grid-cols-2 gap-3">
+                  <ul className="grid gap-x-8 sm:grid-cols-2">
                     {COVERAGE_SERVICES.filter((service) => service.group === group).map((service) => (
-                      <Link
-                        key={service.name}
-                        href={service.href}
-                        className="block p-4 bg-[#1a1a1a] border border-[#2a2a2a] rounded-sm hover:border-[#e8c547]/50 transition-colors"
-                      >
-                        <span className="block text-white text-sm font-semibold mb-1">{service.name} in {data.name}</span>
-                        <span className="block text-[#9a9a9a] text-xs leading-relaxed">{service.description}</span>
-                      </Link>
+                      <li key={service.name}>
+                        <Link prefetch={false} href={service.href} className="block border-b border-[#2a2a2a] py-3 text-base text-[#e8e8e8] hover:text-[#e8c547] transition-colors">{service.name}</Link>
+                      </li>
                     ))}
-                  </div>
+                  </ul>
                 </div>
               ))}
             </div>

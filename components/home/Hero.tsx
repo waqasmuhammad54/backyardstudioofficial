@@ -1,37 +1,45 @@
-import Image from "next/image";
 import Link from "next/link";
 import { ArrowUpRight } from "lucide-react";
+import HeroMedia from "@/components/home/HeroMedia";
 import { PROJECTS_DELIVERED_DISPLAY } from "@/lib/brandStats";
 import { GOOGLE_RATING, GOOGLE_REVIEWS_URL } from "@/lib/googleReviews";
-import { waLink } from "@/lib/whatsapp";
 
-/** Server-rendered and still: one frame from our own footage, no slider script. */
+const SERVICES = [
+  "Events", "Same-day Reels", "Commercials", "Corporate films", "Weddings",
+  "Podcasts", "Food and restaurants", "Property tours", "Live streaming", "Aerial",
+];
+
+/** The studio's original hero lettering and service strip, over its own footage. */
 export default function Hero() {
   return (
     <section id="hero" className="hero">
-      <Image
-        src="/images/work/echoes-b-roll.webp"
-        alt="A man lifting water from a river at sunset, from the Backyard Studio film Echoes of Untold Stories"
-        fill
-        priority
-        className="hero__img"
-        sizes="100vw"
-        quality={70}
-      />
+      <HeroMedia alt="Backyard Studio filming in the UAE" />
       <div className="container-xl">
-        <h1>Dubai video production company</h1>
-        <p className="lead mt-6" style={{ color: "var(--cream)" }}>
-          Commercials, events, weddings and social content, filmed across all seven emirates. Our prices are public, so you know the range before you call.
-        </p>
-        <div className="mt-8 flex flex-wrap gap-4">
-          <Link href="/contact" className="btn-gold"><span>Get a quote</span><ArrowUpRight size={14} aria-hidden="true" /></Link>
-          <a href={waLink("Hi Backyard Studio, I'd like a quote.")} target="_blank" rel="noreferrer" className="btn-outline"><span>Ask on WhatsApp</span></a>
+        <p className="hero__eyebrow">Production company in Dubai</p>
+        <h1 aria-label="Dubai video production company">
+          <span>Dubai video</span>{" "}
+          <span className="gold-text">Production</span>{" "}
+          <span className="text-stroke">Company.</span>
+        </h1>
+        <div className="hero__row">
+          <p className="hero__lead">
+            Commercials, events, weddings and social content across all seven emirates, with prices you can see before you call.
+          </p>
+          <div className="flex flex-wrap gap-4">
+            <Link href="/contact" className="btn-gold"><span>Get a quote</span><ArrowUpRight size={14} aria-hidden="true" /></Link>
+            <Link href="/portfolio" className="btn-outline"><span>Watch our work</span></Link>
+          </div>
         </div>
         <p className="hero__facts">
           <a href={GOOGLE_REVIEWS_URL} target="_blank" rel="noreferrer">Rated {GOOGLE_RATING} on Google</a>
           <span>{PROJECTS_DELIVERED_DISPLAY} projects since 2019</span>
           <span>Reply within 2 hours</span>
         </p>
+      </div>
+      <div className="hero__strip" aria-hidden="true">
+        <div className="marquee-track">
+          {[...SERVICES, ...SERVICES].map((item, index) => <span key={index}>{item}<i>✦</i></span>)}
+        </div>
       </div>
     </section>
   );

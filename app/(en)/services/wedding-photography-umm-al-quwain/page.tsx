@@ -23,14 +23,14 @@ export const metadata: Metadata = {
   alternates: { canonical: PAGE_URL },
   openGraph: {
     title: "Wedding Photographer Umm Al Quwain | From AED 3,500 — Backyard Studio Official",
-    description: "Intimate beach & villa weddings, mangrove lagoon shoots. No travel fees, 48-hour delivery.",
+    description: "Intimate beach & villa weddings, mangrove lagoon shoots. No travel fees, RAW files the same day.",
     url: PAGE_URL,
     siteName: "Backyard Studio Official",
     locale: "en_AE",
     type: "website",
     images: [{ url: "/images/wedding/wedding-18.webp", width: 1200, height: 630, alt: "Wedding Photographer Umm Al Quwain — Backyard Studio Official" }],
   },
-  twitter: { card: "summary_large_image", title: "Wedding Photographer Umm Al Quwain | From AED 3,500", description: "Intimate beach & villa weddings. 48-hour delivery, no travel fees.", images: ["/images/wedding/wedding-18.webp"] },
+  twitter: { card: "summary_large_image", title: "Wedding Photographer Umm Al Quwain | From AED 3,500", description: "Intimate beach & villa weddings. RAW files the same day, no travel fees.", images: ["/images/wedding/wedding-18.webp"] },
 };
 
 const FAQS = [
@@ -52,7 +52,7 @@ const FAQS = [
   },
   {
     q: "How fast is delivery?",
-    a: "Same-day teaser on Gold and Platinum, and the complete edited gallery plus highlight film within 48 hours — guaranteed.",
+    a: "Same-day teaser on Gold and Platinum, and the complete edited gallery plus highlight film in 10–15 working days, with RAW files the same day.",
   },
 ];
 
@@ -111,7 +111,7 @@ export default function WeddingPhotographyUAQPage() {
               Umm Al Quwain is where UAE couples go when they want their wedding quiet — empty beaches, the Khor Al Beidah lagoon, no crowds — and Backyard Studio Official photographs it from AED 3,500 with zero travel fees. Intimate ceremonies and elopements are the emirate&apos;s strength, and our Essential and Silver packages are built for exactly that scale. 2,400+ UAE productions; founders Fahad Iqbal Butt and Syed Mazhar Zaidi.
             </p>
             <p className="text-silver/70 leading-relaxed text-base">
-              Every booking includes professionally edited photos and guaranteed 48-hour delivery; Gold adds a full second crew pair, drone aerials over the lagoon flats, and a same-day teaser. Compare every tier on the <Link href="/wedding-packages" className="underline hover:text-gold">wedding packages page</Link>.
+              Every booking includes professionally edited photos and RAW files the same day, with the final edit in 10–15 working days; Gold adds a full second crew pair, drone aerials over the lagoon flats, and a same-day teaser. Compare every tier on the <Link href="/wedding-packages" className="underline hover:text-gold">wedding packages page</Link>.
             </p>
 
             <div className="mt-12">
