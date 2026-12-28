@@ -42,7 +42,7 @@ const BLOG_POSTS_ZH = [
   {
     slug: "qiye-shipin-zhizuo-dubai-2026",
     title: "迪拜企业视频制作：如何用影片提升品牌价值",
-    excerpt: "一支专业企业影片能带来多大回报？我们分析了迪拜市场上100+企业视频案例，总结出最有效的制作策略。",
+    excerpt: "一支专业企业影片能带来多大回报？本文说明预算、脚本和制作步骤，帮您把钱花在合适的地方。",
     date: "2026年4月",
     readTime: "6分钟",
   },
@@ -56,21 +56,21 @@ const BLOG_POSTS_ZH = [
   {
     slug: "shejiao-meiti-neirong-dubai-2026",
     title: "迪拜社交媒体短视频制作2026：Reels与TikTok拍摄指南",
-    excerpt: "Instagram Reels、TikTok、小红书内容一站式制作——迪拜场景拍摄、专业剪辑、双语字幕。AED 1,800起，支持华人博主与品牌。",
+    excerpt: "Instagram Reels、TikTok、小红书内容一站式制作——迪拜场景拍摄、专业剪辑、双语字幕。2,500 迪拉姆起，支持华人博主与品牌。",
     date: "2026年6月",
     readTime: "7分钟",
   },
   {
     slug: "fangchan-paizhao-dubai-2026",
     title: "迪拜房产摄影2026：价格、套餐与拍摄攻略",
- excerpt: "从Marina公寓到Palm Jumeirah豪宅——专业房产摄影AED 2,500起，无人机航拍，48小时交付，提升房源点击率118%。",
+ excerpt: "从Marina公寓到Palm Jumeirah豪宅——专业房产摄影每套 800 迪拉姆起，另有视频看房和竖版短片。",
     date: "2026年6月",
     readTime: "7分钟",
   },
   {
     slug: "qiye-shipin-dubai-2026",
     title: "迪拜企业视频制作2026：品牌影片、宣传片与客户证言",
-    excerpt: "Backyard Studio为迪拜100+品牌制作企业影片——AED 8,000起，支持中英双语版本，2-4周交付，提升网站转化率80%。",
+    excerpt: "企业宣传片 5,000 迪拉姆起，客户证言 3,500 迪拉姆起，支持中英双语版本。",
     date: "2026年6月",
     readTime: "8分钟",
   },
@@ -84,7 +84,7 @@ const BLOG_POSTS_ZH = [
   {
     slug: "meishi-paizhao-dubai-2026",
     title: "迪拜美食摄影2026：餐厅菜单与外卖平台拍摄指南",
-    excerpt: "符合Talabat、Deliveroo规格的专业美食摄影——AED 1,500起，道具齐全，48小时交付，帮助餐厅提升外卖订单25-40%。",
+    excerpt: "符合Talabat、Deliveroo规格的专业美食摄影——AED 1,500起，适合菜单、外卖平台和小红书。",
     date: "2026年6月",
     readTime: "6分钟",
   },

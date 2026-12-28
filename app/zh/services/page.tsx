@@ -1,8 +1,9 @@
 import type { Metadata } from "next";
+import { LocalizedServiceIndex } from "@/components/shared/LocalizedSections";
 
 export const metadata: Metadata = {
   title: "摄影摄像服务 | 迪拜专业制作 2026",
-  description: "迪拜及阿联酋全套制作服务——社交媒体内容AED 2,500起、活动拍摄AED 2,500起、婚礼摄影AED 7,500起、企业宣传片及DVC AED 15,000起。2小时免费报价。",
+  description: "迪拜摄影与视频制作全部服务及价格：短视频和活动 2,500 迪拉姆起，企业宣传片 5,000 起，产品图每张 150 起，广告片 15,000 起。",
   alternates: {
     canonical: "https://www.backyardstudioofficial.com/zh/services",
     languages: {
@@ -35,12 +36,12 @@ const SERVICES = [
     icon: "🎬",
     title: "企业视频制作",
     desc: "我们为品牌制作企业形象片、数字广告（DVC）、投资人影片及纪录片。专业视频不只是内容——它是您品牌形象的战略投资。",
-    price: "起价 AED 15,000",
+    price: "5,000 迪拉姆起，广告片 15,000 起",
   },
   {
     icon: "💍",
     title: "婚礼摄影摄像",
-    desc: "以电影级美学记录您婚礼最珍贵的瞬间——涵盖阿拉伯式、印度式及国际婚礼。迪拜及全阿联酋服务，精彩集锦48小时内交付。",
+    desc: "以电影级美学记录您婚礼最珍贵的瞬间——涵盖阿拉伯式、印度式及国际婚礼。迪拜及全阿联酋服务。",
     price: "起价 AED 7,500",
   },
   {
@@ -65,24 +66,24 @@ const SERVICES = [
     icon: "📦",
     title: "产品及电商摄影",
     desc: "高端产品棚拍、电商主图、生活方式场景拍摄。亚马逊、Noon、官网及品牌营销全套图片方案。",
-    price: "起价 AED 1,800",
+    price: "每张 150 迪拉姆起",
   },
   {
     icon: "👗",
     title: "时尚与广告摄影",
-    desc: "时装大片、编辑类摄影、品牌广告视觉内容创作。我们与顶级时尚品牌及摄影师长期合作，打造高端视觉体验。",
-    price: "起价 AED 5,000",
+    desc: "时装大片、编辑类摄影、品牌广告视觉内容创作。适合设计师、服装店和电商品牌。",
+    price: "1,950 迪拉姆起",
   },
   {
     icon: "🏨",
     title: "酒店及房地产视觉",
     desc: "酒店宣传片、房地产项目摄影与视频制作。建筑外观、室内空间、配套设施全景展示，提升项目销售吸引力。",
-    price: "房地产 AED 2,000 起 / 酒店 AED 8,000 起",
+    price: "房地产 AED 800 起 / 酒店 AED 8,000 起",
   },
 ];
 
 const SERVICES_FAQS_ZH = [
-  { q: "迪拜视频制作的价格是多少？", a: "迪拜社交媒体内容起价AED 2,500，活动拍摄起价AED 2,500，婚礼摄影摄像起价AED 7,500，企业宣传片及数字广告（DVC）起价AED 15,000。所有项目提供2小时内免费报价。" },
+  { q: "迪拜视频制作的价格是多少？", a: "迪拜社交媒体内容起价AED 2,500，活动拍摄起价AED 2,500，婚礼摄影摄像起价AED 7,500，企业宣传片起价AED 5,000，数字广告（DVC）起价AED 15,000。所有项目提供2小时内免费报价。" },
   { q: "你们的无人机航拍是否获得飞行许可？", a: "是的，航拍可作为制作的一部分提供，依据我们持有的民航局商业飞行执照执行，并在拍摄前为具体地点申请所需许可。" },
   { q: "你们是否覆盖迪拜以外的地区？", a: "我们服务阿联酋全境七个酋长国：迪拜、阿布扎比、沙迦、阿治曼、哈伊马角、富吉拉和乌姆盖万，48小时内可上门服务。" },
   { q: "是否可以用中文沟通？", a: "可以，我们提供全程中文服务，熟悉迪拜华人社区及中资企业的需求。" },
@@ -133,6 +134,8 @@ export default function ZhServicesPage() {
           page. Written as real content for Chinese-speaking clients in the
           UAE — the practical differences they actually ask about — rather than
           translated English marketing copy. */}
+      <LocalizedServiceIndex locale="zh" />
+
       <section style={{ padding: "5rem 2rem", background: "#111" }}>
         <div style={{ maxWidth: "820px", margin: "0 auto", fontFamily: "'Noto Sans SC', sans-serif" }}>
           <h2 style={{ fontSize: "clamp(1.5rem, 3vw, 2rem)", fontWeight: 800, color: "var(--cream)", marginBottom: "2rem" }}>

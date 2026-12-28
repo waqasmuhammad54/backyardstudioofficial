@@ -1,15 +1,16 @@
 import type { Metadata } from "next";
+import { PostExtras } from "@/components/blog/LocalizedPostParts";
 
 export const metadata: Metadata = {
   title: "迪拜产品摄影指南2026",
-  description: "迪拜专业产品摄影服务，起价AED 1,500。白底电商主图、品牌宣传图、棚拍与生活方式场景摄影。适用于亚马逊、Noon及品牌营销。已完成2,400+项目。2小时内报价。",
+  description: "迪拜专业产品摄影服务，150 迪拉姆起。白底电商主图、品牌宣传图、棚拍与生活方式场景摄影。适用于亚马逊、Noon及品牌营销。已完成2,400+项目。2小时内报价。",
   alternates: { canonical: "https://www.backyardstudioofficial.com/zh/blog/chanpin-sheying-dubai-2026" },
 };
 
 export default function ZhBlogChanpinSheyingPage() {
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"Article\",\"headline\":\"迪拜产品摄影指南2026\",\"description\":\"迪拜专业产品摄影服务，起价AED 1,500。白底电商主图、品牌宣传图、棚拍与生活方式场景摄影。适用于亚马逊、Noon及品牌营销。已完成2,400+项目。2小时内报价。\",\"image\":\"https://www.backyardstudioofficial.com/og-image.jpg\",\"inLanguage\":\"zh-Hans\",\"url\":\"https://www.backyardstudioofficial.com/zh/blog/chanpin-sheying-dubai-2026\",\"mainEntityOfPage\":{\"@type\":\"WebPage\",\"@id\":\"https://www.backyardstudioofficial.com/zh/blog/chanpin-sheying-dubai-2026\"},\"author\":{\"@type\":\"Organization\",\"@id\":\"https://www.backyardstudioofficial.com/#organization\",\"name\":\"Backyard Studio Official\",\"url\":\"https://www.backyardstudioofficial.com\"},\"publisher\":{\"@type\":\"Organization\",\"@id\":\"https://www.backyardstudioofficial.com/#organization\",\"name\":\"Backyard Studio Official\",\"url\":\"https://www.backyardstudioofficial.com\",\"logo\":{\"@type\":\"ImageObject\",\"url\":\"https://www.backyardstudioofficial.com/logo-black.png\",\"width\":2475,\"height\":3114}}}" }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"Article\",\"headline\":\"迪拜产品摄影指南2026\",\"description\":\"迪拜专业产品摄影服务，150 迪拉姆起。白底电商主图、品牌宣传图、棚拍与生活方式场景摄影。适用于亚马逊、Noon及品牌营销。已完成2,400+项目。2小时内报价。\",\"image\":\"https://www.backyardstudioofficial.com/og-image.jpg\",\"inLanguage\":\"zh-Hans\",\"url\":\"https://www.backyardstudioofficial.com/zh/blog/chanpin-sheying-dubai-2026\",\"mainEntityOfPage\":{\"@type\":\"WebPage\",\"@id\":\"https://www.backyardstudioofficial.com/zh/blog/chanpin-sheying-dubai-2026\"},\"author\":{\"@type\":\"Organization\",\"@id\":\"https://www.backyardstudioofficial.com/#organization\",\"name\":\"Backyard Studio Official\",\"url\":\"https://www.backyardstudioofficial.com\"},\"publisher\":{\"@type\":\"Organization\",\"@id\":\"https://www.backyardstudioofficial.com/#organization\",\"name\":\"Backyard Studio Official\",\"url\":\"https://www.backyardstudioofficial.com\",\"logo\":{\"@type\":\"ImageObject\",\"url\":\"https://www.backyardstudioofficial.com/logo-black.png\",\"width\":2475,\"height\":3114}}}" }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"首页\",\"item\":\"https://www.backyardstudioofficial.com/zh\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"博客\",\"item\":\"https://www.backyardstudioofficial.com/zh/blog\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"迪拜产品摄影指南2026\",\"item\":\"https://www.backyardstudioofficial.com/zh/blog/chanpin-sheying-dubai-2026\"}]}" }} />
 
       <section style={{ background: "#111", padding: "4rem 2rem 3rem", textAlign: "center" }}>
@@ -28,9 +29,9 @@ export default function ZhBlogChanpinSheyingPage() {
             迪拜产品摄影费用是多少？
           </h2>
           <p style={{ fontFamily: "'Noto Sans SC', sans-serif", color: "rgba(245,240,225,0.75)", lineHeight: 2, fontSize: "0.95rem", marginBottom: "1.5rem" }}>
-            迪拜专业产品摄影起价<strong style={{ color: "var(--cream)" }}>AED 1,500</strong>，包含半天棚拍、基础修图及高分辨率文件交付。
-            电商主图套餐（亚马逊/Noon标准，白底+多角度）通常在<strong style={{ color: "var(--cream)" }}>AED 2,500-5,000</strong>之间（20-30个SKU）。
-            品牌生活方式产品摄影（场景搭建、模特或创意概念）通常在<strong style={{ color: "var(--cream)" }}>AED 5,000-15,000</strong>范围内。
+            迪拜产品摄影每张成片 150 迪拉姆起，含修图。
+            电商主图按 SKU 数量和角度报价，数量越多单价越低。
+            带场景的照片加短视频可选半天拍摄，2,500 迪拉姆起。
           </p>
 
           <h2 style={{ fontFamily: "'Noto Sans SC', sans-serif", color: "var(--cream)", fontWeight: 700, fontSize: "1.375rem", marginBottom: "1rem" }}>
@@ -38,7 +39,7 @@ export default function ZhBlogChanpinSheyingPage() {
           </h2>
 
           {[
-            { title: "电商白底棚拍", desc: "亚马逊、Noon、品牌官网标准格式。纯白或纯色背景，多角度展示，符合各平台上传规范。单品起价AED 150，批量更优惠。" },
+            { title: "电商白底棚拍", desc: "亚马逊、Noon、品牌官网标准格式。纯白或纯色背景，多角度展示，符合各平台上传规范。每张成片 150 迪拉姆起，批量更优惠。" },
             { title: "生活方式场景摄影", desc: "产品在真实或搭建场景中的使用状态展示。适合社交媒体、品牌宣传册和官网首页，视觉冲击力强，转化率更高。" },
             { title: "高端美妆与奢侈品摄影", desc: "针对化妆品、香水、珠宝和高端消费品，使用微距镜头、专业灯光和创意构图，展现产品材质与细节。" },
             { title: "食品与饮料摄影", desc: "餐厅菜单、外卖平台、食品品牌宣传。专业造型师配合，每张图片精确还原食物色泽与质感。" },
@@ -59,27 +60,15 @@ export default function ZhBlogChanpinSheyingPage() {
             以及Noon和Carrefour UAE等本地平台的上传要求，确保您的产品图片在所有主要销售渠道一次通过审核。
           </p>
 
-          <h2 style={{ fontFamily: "'Noto Sans SC', sans-serif", color: "var(--cream)", fontWeight: 700, fontSize: "1.375rem", marginBottom: "1rem" }}>
-            产品摄影常见问题
-          </h2>
 
-          {[
-            { q: "迪拜产品摄影多久能交付？", a: "标准电商棚拍通常1-2个工作日交付修图成品。生活方式摄影因修图工作量较大，通常3-5个工作日交付。急件可加急处理，请提前告知需求时间。" },
-            { q: "你们需要提前收到产品吗？", a: "是的。建议在拍摄日期前2-3天将产品寄送或带到我们位于迪拜的工作室，以便我们提前确认产品状态、清洁产品表面并规划拍摄方案。" },
-            { q: "是否支持微信或中文沟通？", a: "支持。我们团队提供全程中文沟通服务，包括微信咨询、中文报价单及中文项目反馈。在迪拜与中文客户合作多年，完全了解中资企业的沟通习惯。" },
-          ].map((item) => (
-            <div key={item.q} style={{ marginBottom: "1.25rem", background: "#111", border: "1px solid rgba(212,175,55,.15)", borderRadius: "4px", padding: "1.25rem" }}>
-              <h3 style={{ fontFamily: "'Noto Sans SC', sans-serif", color: "var(--cream)", fontWeight: 700, fontSize: "1rem", marginBottom: "0.5rem" }}>{item.q}</h3>
-              <p style={{ fontFamily: "'Noto Sans SC', sans-serif", color: "rgba(245,240,225,0.7)", fontSize: "0.9rem", lineHeight: 1.8, margin: 0 }}>{item.a}</p>
-            </div>
-          ))}
+        <PostExtras locale="zh" slug="chanpin-sheying-dubai-2026" prices kept={[{"q": "迪拜产品摄影多久能交付？", "a": "标准电商棚拍通常1-2个工作日交付修图成品。生活方式摄影因修图工作量较大，通常3-5个工作日交付。急件可加急处理，请提前告知需求时间。"}, {"q": "你们需要提前收到产品吗？", "a": "是的。建议在拍摄日期前2-3天将产品寄送或带到我们位于迪拜的工作室，以便我们提前确认产品状态、清洁产品表面并规划拍摄方案。"}, {"q": "是否支持微信或中文沟通？", "a": "支持。我们团队提供全程中文沟通服务，包括微信咨询、中文报价单及中文项目反馈。在迪拜与中文客户合作多年，完全了解中资企业的沟通习惯。"}]} />
 
           <div style={{ background: "#111", border: "1px solid rgba(212,175,55,.25)", borderRadius: "4px", padding: "1.75rem", textAlign: "center", marginTop: "2rem" }}>
             <h3 style={{ fontFamily: "'Noto Sans SC', sans-serif", color: "var(--cream)", fontWeight: 700, fontSize: "1.1rem", marginBottom: "0.75rem" }}>
               获取产品摄影报价
             </h3>
             <p style={{ fontFamily: "'Noto Sans SC', sans-serif", color: "rgba(245,240,225,0.6)", fontSize: "0.9rem", marginBottom: "1.25rem" }}>
-              起价 AED 1,500 · 中文服务 · 2小时内回复
+              每张 150 迪拉姆起 · 中文服务 · 2小时内回复
             </p>
             <a href="/zh/contact" style={{ background: "var(--gold)", color: "#000", padding: "0.8rem 2rem", borderRadius: "2px", textDecoration: "none", fontFamily: "'Noto Sans SC', sans-serif", fontWeight: 700 }}>
               立即咨询

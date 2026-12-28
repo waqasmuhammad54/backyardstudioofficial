@@ -1,9 +1,10 @@
 import type { Metadata } from "next";
+import { PostExtras, PostHero, PostPrices } from "@/components/blog/LocalizedPostParts";
 
 export const metadata: Metadata = {
   title: "تصوير حفلات الزفاف العربية في دبي",
   description:
-    "تصوير الأعراس العربية في دبي من 7,500 درهم. خبرة في الأعراس اللبنانية والخليجية والمصرية. فريق يتحدث العربية وتصوير جوي مرخّص. استشارة مجانية.",
+    "تصوير الأعراس العربية في دبي من 3,500 درهم. خبرة في الأعراس اللبنانية والخليجية والمصرية. فريق يتحدث العربية وتصوير جوي مرخّص. استشارة مجانية.",
   alternates: {
     canonical: "https://www.backyardstudioofficial.com/ar/blog/taswir-zifaf-arabi-dubai-2026",
     languages: {
@@ -24,7 +25,7 @@ export default function ArabicWeddingArPage() {
   const articleSchema = {
     "@context": "https://schema.org",
     "@type": "Article",
-    image: "https://images.unsplash.com/photo-1519741497674-611481863552?w=1200&q=80",
+    image: "https://www.backyardstudioofficial.com/images/work/wedding-film.webp",
     mainEntityOfPage: { "@type": "WebPage", "@id": "https://www.backyardstudioofficial.com/ar/blog/taswir-zifaf-arabi-dubai-2026" },
     headline: "تصوير حفلات الزفاف العربية في دبي 2026 — دليلك الكامل",
     author: {
@@ -78,7 +79,7 @@ export default function ArabicWeddingArPage() {
         </div>
 
         <div style={{ width: "100%", height: "420px", borderRadius: "4px", marginBottom: "3rem", overflow: "hidden", position: "relative" }}>
-          <img src="https://images.unsplash.com/photo-1519741497674-611481863552?w=1200&q=80" alt="Arabic Wedding Photography Dubai 2026" style={{ width: "100%", height: "100%", objectFit: "cover", display: "block" }} loading="lazy" />
+        <PostHero src="/images/work/wedding-film.webp" alt="تصوير حفلات الزفاف العربية في دبي 2026 لبنانية، خليجية، مصرية — فريق يفهم ثقافتك" />
         </div>
 
         <p style={{ fontSize: "1.1rem", marginBottom: "1.5rem" }}>
@@ -131,38 +132,10 @@ export default function ArabicWeddingArPage() {
         <h2 style={{ fontSize: "1.5rem", fontWeight: 700, color: "var(--gold)", marginBottom: "1.2rem", marginTop: "3rem" }}>
           أسعار تصوير الأعراس العربية في دبي 2026
         </h2>
-        <div style={{ background: "rgba(212,175,55,0.06)", border: "1px solid rgba(212,175,55,0.15)", borderRadius: "4px", padding: "1.5rem 2rem", marginBottom: "2rem" }}>
-          <div style={{ display: "grid", gap: "0.75rem" }}>
-            {[
-              { pkg: "حزمة أساسية", detail: "مصور واحد / 6 ساعات / تسليم رقمي", price: "AED 6,000 – 9,000" },
-              { pkg: "حزمة متوسطة", detail: "تصوير + فيديو / 10 ساعات / فيديو 5 دقائق", price: "AED 12,000 – 18,000" },
-              { pkg: "حزمة شاملة", detail: "فريق كامل + درون + فيديو سينمائي + ألبوم", price: "AED 20,000 – 35,000" },
-            ].map(({ pkg, detail, price }) => (
-              <div key={pkg} style={{ display: "grid", gridTemplateColumns: "1fr 2fr 1fr", gap: "1rem", padding: "0.75rem 0", borderBottom: "1px solid rgba(212,175,55,0.08)" }}>
-                <span style={{ fontWeight: 700, color: "var(--cream)" }}>{pkg}</span>
-                <span style={{ color: "rgba(245,240,225,0.6)", fontSize: "0.875rem" }}>{detail}</span>
-                <span style={{ color: "var(--gold)", fontWeight: 600, textAlign: "left" }}>{price}</span>
-              </div>
-            ))}
-          </div>
-        </div>
+        <PostPrices locale="ar" slug="taswir-zifaf-arabi-dubai-2026" />
 
-        <h2 style={{ fontSize: "1.5rem", fontWeight: 700, color: "var(--gold)", marginBottom: "1.5rem", marginTop: "3rem" }}>أسئلة شائعة</h2>
-        <div style={{ display: "flex", flexDirection: "column", gap: "1.25rem", marginBottom: "3rem" }}>
-          {[
-            { q: "كم تكلفة تصوير الزفاف العربي في دبي؟", a: "تبدأ باقات تصوير الزفاف في دبي من AED 7,500 للباقة الأساسية، وتتراوح الحزم الشاملة مع الفيديو السينمائي بين AED 15,500 وAED 65,000." },
-            { q: "هل تصوّرون الزفة اللبنانية؟", a: "نعم، نحبّ الزفة اللبنانية ونتخصص في توثيقها. نتحرك بحرية وسط الحضور لنلتقط أجواء الفرح الحقيقي." },
-            { q: "هل الفريق يتحدث العربية؟", a: "نعم، فريقنا الأساسي عربي بالكامل ويتواصل بسهولة مع الأسرة والضيوف." },
-            { q: "هل يمكن تصوير حفل الزفاف العربي في الهواء الطلق؟", a: "بالطبع. كريك هاربر والمناطق التراثية في دبي القديمة توفر خلفيات استثنائية للأعراس العربية في الهواء الطلق." },
-          ].map(({ q, a }) => (
-            <details key={q} style={{ borderBottom: "1px solid rgba(212,175,55,0.12)", paddingBottom: "1rem" }}>
-              <summary style={{ fontWeight: 600, cursor: "pointer", color: "var(--cream)", listStyle: "none", display: "flex", justifyContent: "space-between" }}>
-                {q}<span style={{ color: "var(--gold)" }}>+</span>
-              </summary>
-              <p style={{ marginTop: "0.75rem", color: "rgba(245,240,225,0.7)", lineHeight: "1.7" }}>{a}</p>
-            </details>
-          ))}
-        </div>
+
+        <PostExtras locale="ar" slug="taswir-zifaf-arabi-dubai-2026" kept={[{"q": "هل تصوّرون الزفة اللبنانية؟", "a": "نعم، نحبّ الزفة اللبنانية ونتخصص في توثيقها. نتحرك بحرية وسط الحضور لنلتقط أجواء الفرح الحقيقي."}, {"q": "هل الفريق يتحدث العربية؟", "a": "نعم، فريقنا الأساسي عربي بالكامل ويتواصل بسهولة مع الأسرة والضيوف."}, {"q": "هل يمكن تصوير حفل الزفاف العربي في الهواء الطلق؟", "a": "بالطبع. كريك هاربر والمناطق التراثية في دبي القديمة توفر خلفيات استثنائية للأعراس العربية في الهواء الطلق."}]} />
 
         <div style={{ background: "linear-gradient(135deg, rgba(212,175,55,0.1) 0%, rgba(10,10,10,0.5) 100%)", border: "1px solid rgba(212,175,55,0.25)", borderRadius: "4px", padding: "2.5rem", textAlign: "center", marginTop: "3rem" }}>
           <h3 style={{ color: "var(--gold)", fontWeight: 800, fontSize: "1.3rem", marginBottom: "0.75rem" }}>احجز استشارتك المجانية</h3>

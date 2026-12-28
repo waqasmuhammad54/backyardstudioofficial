@@ -1,9 +1,10 @@
 import type { Metadata } from "next";
+import { PostExtras, PostPrices } from "@/components/blog/LocalizedPostParts";
 
 export const metadata: Metadata = {
   title: "مصور حفلات عيد الميلاد في دبي 2026",
   description:
-    "مصور احترافي لحفلات أعياد الميلاد في دبي من AED 800. أطفال وبالغين، حفلات منزلية وقاعات، تسليم خلال 48 ساعة.",
+    "مصور احترافي لحفلات أعياد الميلاد في دبي من 1,500 درهم. أطفال وبالغين، حفلات منزلية وقاعات، تسليم خلال 48 ساعة.",
   alternates: {
     canonical: "https://www.backyardstudioofficial.com/ar/blog/musawir-eid-milad-dubai-2026",
     languages: {
@@ -22,7 +23,7 @@ export const metadata: Metadata = {
 export default function BirthdayPhotographerArPage() {
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"Article\",\"headline\":\"مصور حفلات عيد الميلاد في دبي 2026\",\"description\":\"مصور احترافي لحفلات أعياد الميلاد في دبي من AED 800. أطفال وبالغين، حفلات منزلية وقاعات، تسليم خلال 48 ساعة.\",\"image\":\"https://images.unsplash.com/photo-1530103862676-de8c9debad1d?w=1200&q=80\",\"inLanguage\":\"ar\",\"url\":\"https://www.backyardstudioofficial.com/ar/blog/musawir-eid-milad-dubai-2026\",\"mainEntityOfPage\":{\"@type\":\"WebPage\",\"@id\":\"https://www.backyardstudioofficial.com/ar/blog/musawir-eid-milad-dubai-2026\"},\"datePublished\":\"2026-06-22\",\"dateModified\":\"2026-06-22\",\"author\":{\"@type\":\"Organization\",\"@id\":\"https://www.backyardstudioofficial.com/#organization\",\"name\":\"Backyard Studio Official\",\"url\":\"https://www.backyardstudioofficial.com\"},\"publisher\":{\"@type\":\"Organization\",\"@id\":\"https://www.backyardstudioofficial.com/#organization\",\"name\":\"Backyard Studio Official\",\"url\":\"https://www.backyardstudioofficial.com\",\"logo\":{\"@type\":\"ImageObject\",\"url\":\"https://www.backyardstudioofficial.com/logo-black.png\",\"width\":2475,\"height\":3114}}}" }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"Article\",\"headline\":\"مصور حفلات عيد الميلاد في دبي 2026\",\"description\":\"مصور احترافي لحفلات أعياد الميلاد في دبي من 1,500 درهم. أطفال وبالغين، حفلات منزلية وقاعات، تسليم خلال 48 ساعة.\",\"image\":\"https://www.backyardstudioofficial.com/og-image.jpg\",\"inLanguage\":\"ar\",\"url\":\"https://www.backyardstudioofficial.com/ar/blog/musawir-eid-milad-dubai-2026\",\"mainEntityOfPage\":{\"@type\":\"WebPage\",\"@id\":\"https://www.backyardstudioofficial.com/ar/blog/musawir-eid-milad-dubai-2026\"},\"datePublished\":\"2026-06-22\",\"dateModified\":\"2026-12-28\",\"author\":{\"@type\":\"Organization\",\"@id\":\"https://www.backyardstudioofficial.com/#organization\",\"name\":\"Backyard Studio Official\",\"url\":\"https://www.backyardstudioofficial.com\"},\"publisher\":{\"@type\":\"Organization\",\"@id\":\"https://www.backyardstudioofficial.com/#organization\",\"name\":\"Backyard Studio Official\",\"url\":\"https://www.backyardstudioofficial.com\",\"logo\":{\"@type\":\"ImageObject\",\"url\":\"https://www.backyardstudioofficial.com/logo-black.png\",\"width\":2475,\"height\":3114}}}" }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"الرئيسية\",\"item\":\"https://www.backyardstudioofficial.com/ar\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"المدوّنة\",\"item\":\"https://www.backyardstudioofficial.com/ar/blog\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"مصور حفلات عيد الميلاد في دبي 2026\",\"item\":\"https://www.backyardstudioofficial.com/ar/blog/musawir-eid-milad-dubai-2026\"}]}" }} />
 
 <article dir="rtl" lang="ar" style={{ fontFamily: "Cairo, sans-serif", maxWidth: "860px", margin: "0 auto", padding: "4rem 2rem", color: "var(--cream)", lineHeight: "1.9" }}>
@@ -47,8 +48,6 @@ export default function BirthdayPhotographerArPage() {
           <span>22 يونيو 2026</span>
           <span>6 دقائق للقراءة</span>
         </div>
-
-        <img src="https://images.unsplash.com/photo-1530103862676-de8c9debad1d?w=1200&q=80" alt="مصور عيد الميلاد في دبي 2026" style={{ width: "100%", height: "420px", objectFit: "cover", borderRadius: "4px", marginBottom: "3rem", display: "block" }} loading="lazy" />
 
         <p style={{ fontSize: "1.1rem", marginBottom: "1.5rem" }}>
           حفلة عيد الميلاد تمر في طرفة عين. وسط الضحكات والموسيقى والكيكة وصرخات المفاجأة،
@@ -76,36 +75,10 @@ export default function BirthdayPhotographerArPage() {
         <h2 style={{ fontSize: "1.5rem", fontWeight: 700, color: "var(--gold)", marginBottom: "1.2rem", marginTop: "3rem" }}>
           أسعار تصوير عيد الميلاد في دبي 2026
         </h2>
-        <div style={{ background: "rgba(212,175,55,0.06)", border: "1px solid rgba(212,175,55,0.15)", borderRadius: "4px", padding: "1.5rem 2rem", marginBottom: "2rem" }}>
-          {[
-            { pkg: "تغطية أساسية", detail: "ساعتان / 50 صورة محررة", price: "AED 800" },
-            { pkg: "تغطية موسّعة", detail: "3 ساعات / 80 صورة + ريل", price: "AED 1,300" },
-            { pkg: "تغطية يوم كامل", detail: "6 ساعات / 150+ صورة + فيديو", price: "AED 2,200" },
-          ].map(({ pkg, detail, price }) => (
-            <div key={pkg} style={{ display: "grid", gridTemplateColumns: "1fr 2fr 1fr", gap: "1rem", padding: "0.75rem 0", borderBottom: "1px solid rgba(212,175,55,0.08)" }}>
-              <span style={{ fontWeight: 700, color: "var(--cream)" }}>{pkg}</span>
-              <span style={{ color: "rgba(245,240,225,0.6)", fontSize: "0.875rem" }}>{detail}</span>
-              <span style={{ color: "var(--gold)", fontWeight: 600, textAlign: "left" }}>{price}</span>
-            </div>
-          ))}
-        </div>
+        <PostPrices locale="ar" slug="musawir-eid-milad-dubai-2026" />
 
-        <h2 style={{ fontSize: "1.5rem", fontWeight: 700, color: "var(--gold)", marginBottom: "1.5rem", marginTop: "3rem" }}>أسئلة شائعة</h2>
-        <div style={{ display: "flex", flexDirection: "column", gap: "1.25rem", marginBottom: "3rem" }}>
-          {[
-            { q: "كم تكلفة مصور عيد الميلاد في دبي؟", a: "من AED 800 لتغطية ساعتين. اليوم الكامل من AED 2,200." },
-            { q: "هل تصوّرون أعياد ميلاد الأطفال والبالغين؟", a: "نعم لجميع الأعمار. للأطفال لدينا مصورون متخصصون في التعامل معهم." },
-            { q: "ما الحد الأدنى للوقت في الحفلة؟", a: "ساعتان كحد أدنى للتغطية الشاملة. الحفلات الكبيرة تحتاج 3 ساعات." },
-            { q: "هل يمكن إضافة جلسة بورتريه للمحتفى به؟", a: "نعم، كثير من عملائنا يطلبون جلسة بورتريه قبل بدء الحفلة بساعة." },
-          ].map(({ q, a }) => (
-            <details key={q} style={{ borderBottom: "1px solid rgba(212,175,55,0.12)", paddingBottom: "1rem" }}>
-              <summary style={{ fontWeight: 600, cursor: "pointer", color: "var(--cream)", listStyle: "none", display: "flex", justifyContent: "space-between" }}>
-                {q}<span style={{ color: "var(--gold)" }}>+</span>
-              </summary>
-              <p style={{ marginTop: "0.75rem", color: "rgba(245,240,225,0.7)", lineHeight: "1.7" }}>{a}</p>
-            </details>
-          ))}
-        </div>
+
+        <PostExtras locale="ar" slug="musawir-eid-milad-dubai-2026" kept={[{"q": "هل تصوّرون أعياد ميلاد الأطفال والبالغين؟", "a": "نعم لجميع الأعمار. للأطفال لدينا مصورون متخصصون في التعامل معهم."}, {"q": "ما الحد الأدنى للوقت في الحفلة؟", "a": "ساعتان كحد أدنى للتغطية الشاملة. الحفلات الكبيرة تحتاج 3 ساعات."}, {"q": "هل يمكن إضافة جلسة بورتريه للمحتفى به؟", "a": "نعم، كثير من عملائنا يطلبون جلسة بورتريه قبل بدء الحفلة بساعة."}]} />
 
         <div style={{ background: "linear-gradient(135deg, rgba(212,175,55,0.1) 0%, rgba(10,10,10,0.5) 100%)", border: "1px solid rgba(212,175,55,0.25)", borderRadius: "4px", padding: "2.5rem", textAlign: "center", marginTop: "3rem" }}>
           <h3 style={{ color: "var(--gold)", fontWeight: 800, fontSize: "1.3rem", marginBottom: "0.75rem" }}>احجز مصور عيد الميلاد</h3>

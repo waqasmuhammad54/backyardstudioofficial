@@ -1,8 +1,9 @@
 import type { Metadata } from "next";
+import { PostExtras, PostPrices } from "@/components/blog/LocalizedPostParts";
 
 export const metadata: Metadata = {
   title: "Семейная фотосессия Дубай 2026",
-  description: "Семейная фотосессия в Дубае от AED 1,200. Лучшие локации — Creek Harbour, Jumeirah Beach, Downtown Dubai.",
+  description: "Семейная фотосессия в Дубае от 1 500 AED. Лучшие локации — Creek Harbour, Jumeirah Beach, Downtown Dubai.",
   alternates: {
     canonical: "https://www.backyardstudioofficial.com/ru/blog/semeinaya-fotosessiya-dubai-2026",
     languages: {
@@ -23,7 +24,7 @@ export default function FamilyPhotographyRuPage() {
   const articleSchema = {
     "@context": "https://schema.org",
     "@type": "Article",
-    image: "https://images.unsplash.com/photo-1511895426328-dc8714191011?w=1200&q=80",
+    image: "https://www.backyardstudioofficial.com/og-image.jpg",
     mainEntityOfPage: { "@type": "WebPage", "@id": "https://www.backyardstudioofficial.com/ru/blog/semeinaya-fotosessiya-dubai-2026" },
     headline: "Семейная фотосессия в Дубае 2026 — Где снимать и сколько это стоит",
     author: {
@@ -81,7 +82,6 @@ export default function FamilyPhotographyRuPage() {
         </div>
 
         <div style={{ width: "100%", height: "420px", borderRadius: "4px", marginBottom: "3rem", overflow: "hidden" }}>
-          <img src="https://images.unsplash.com/photo-1511895426328-dc8714191011?w=1200&q=80" alt="Semeinaya Fotosessiya Dubai 2026" style={{ width: "100%", height: "420px", objectFit: "cover", borderRadius: "4px", marginBottom: "3rem", display: "block" }} loading="lazy" />
         </div>
 
         <p style={{ fontSize: "1.1rem", marginBottom: "1.5rem" }}>
@@ -156,38 +156,10 @@ export default function FamilyPhotographyRuPage() {
         <h2 style={{ fontSize: "1.5rem", fontWeight: 700, color: "var(--gold)", marginBottom: "1.2rem", marginTop: "3rem" }}>
           Цены на семейную фотосессию в Дубае 2026
         </h2>
-        <div style={{ background: "rgba(212,175,55,0.06)", border: "1px solid rgba(212,175,55,0.15)", borderRadius: "4px", padding: "1.5rem 2rem", marginBottom: "2rem" }}>
-          <div style={{ display: "grid", gap: "0.75rem" }}>
-            {[
-              { pkg: "Базовая", detail: "1,5 часа / 1 локация / 30 фото", price: "AED 1,200" },
-              { pkg: "Стандартная", detail: "2,5 часа / 2 локации / 60 фото + reels", price: "AED 2,200" },
-              { pkg: "Расширенная", detail: "4 часа / 3 локации / 100 фото + видео", price: "AED 3,800" },
-            ].map(({ pkg, detail, price }) => (
-              <div key={pkg} style={{ display: "grid", gridTemplateColumns: "1fr 2fr 1fr", gap: "1rem", padding: "0.75rem 0", borderBottom: "1px solid rgba(212,175,55,0.08)" }}>
-                <span style={{ fontWeight: 700, color: "var(--cream)" }}>{pkg}</span>
-                <span style={{ color: "rgba(245,240,225,0.6)", fontSize: "0.875rem" }}>{detail}</span>
-                <span style={{ color: "var(--gold)", fontWeight: 600 }}>{price}</span>
-              </div>
-            ))}
-          </div>
-        </div>
+        <PostPrices locale="ru" slug="semeinaya-fotosessiya-dubai-2026" />
 
-        <h2 style={{ fontSize: "1.5rem", fontWeight: 700, color: "var(--gold)", marginBottom: "1.5rem", marginTop: "3rem" }}>Часто задаваемые вопросы</h2>
-        <div style={{ display: "flex", flexDirection: "column", gap: "1.25rem", marginBottom: "3rem" }}>
-          {[
-            { q: "Сколько стоит семейная фотосессия в Дубае?", a: "От AED 1,200 (базовая, 1,5 часа, одна локация). Расширенные пакеты — AED 2,200–3,800." },
-            { q: "Где лучше снимать семью в Дубае?", a: "Dubai Creek Harbour, пляж Джумейра, Даун-таун, старый Дубай, пустыня Al Qudra. Поможем выбрать под ваш стиль." },
-            { q: "Когда лучше делать семейное фото в Дубае?", a: "«Золотой час» — первый час после рассвета или последний перед закатом. С октября по март можно снимать весь день." },
-            { q: "Что надеть на семейную фотосессию?", a: "Координированные нейтральные тона — бежевый, белый, серо-голубой. Не одинаковую одежду, а гармоничное сочетание." },
-          ].map(({ q, a }) => (
-            <details key={q} style={{ borderBottom: "1px solid rgba(212,175,55,0.12)", paddingBottom: "1rem" }}>
-              <summary style={{ fontWeight: 600, cursor: "pointer", color: "var(--cream)", listStyle: "none", display: "flex", justifyContent: "space-between" }}>
-                {q}<span style={{ color: "var(--gold)" }}>+</span>
-              </summary>
-              <p style={{ marginTop: "0.75rem", color: "rgba(245,240,225,0.7)", lineHeight: "1.7" }}>{a}</p>
-            </details>
-          ))}
-        </div>
+
+        <PostExtras locale="ru" slug="semeinaya-fotosessiya-dubai-2026" kept={[{"q": "Где лучше снимать семью в Дубае?", "a": "Dubai Creek Harbour, пляж Джумейра, Даун-таун, старый Дубай, пустыня Al Qudra. Поможем выбрать под ваш стиль."}, {"q": "Когда лучше делать семейное фото в Дубае?", "a": "«Золотой час» — первый час после рассвета или последний перед закатом. С октября по март можно снимать весь день."}, {"q": "Что надеть на семейную фотосессию?", "a": "Координированные нейтральные тона — бежевый, белый, серо-голубой. Не одинаковую одежду, а гармоничное сочетание."}]} />
 
         <div style={{ background: "linear-gradient(135deg, rgba(212,175,55,0.1) 0%, rgba(10,10,10,0.5) 100%)", border: "1px solid rgba(212,175,55,0.25)", borderRadius: "4px", padding: "2.5rem", textAlign: "center", marginTop: "3rem" }}>
           <h3 style={{ color: "var(--gold)", fontWeight: 800, fontSize: "1.3rem", marginBottom: "0.75rem" }}>Забронировать семейную фотосессию</h3>

@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { LocalizedDepth } from "@/components/shared/LocalizedSections";
 import LocalizedContactForm from "@/components/contact/LocalizedContactForm";
 
 export const metadata: Metadata = {
@@ -115,6 +116,8 @@ export default function ZhContactPage() {
           </div>
         </div>
       </section>
+
+      <LocalizedDepth locale="zh" page="contact" />
 
       {/* FAQ */}
       <section style={{ padding: "4rem 2rem", borderTop: "1px solid #2a2a2a", background: "var(--ink)" }}>

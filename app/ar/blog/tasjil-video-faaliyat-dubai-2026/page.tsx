@@ -1,9 +1,10 @@
 import type { Metadata } from "next";
+import { PostExtras, PostHero, PostPrices } from "@/components/blog/LocalizedPostParts";
 
 export const metadata: Metadata = {
   title: "تصوير فيديو الفعاليات في دبي 2026",
   description:
- "تصوير فيديو الفعاليات في دبي من 3,500 درهم. هايلايت في نفس اليوم، تصوير متعدد الكاميرات، لقطات جوية. مؤتمرات، حفلات غالا، فعاليات الماركات.",
+ "تصوير فيديو الفعاليات في دبي من 2,500 درهم. هايلايت في نفس اليوم، تصوير متعدد الكاميرات، لقطات جوية. مؤتمرات، حفلات غالا، فعاليات الماركات.",
   alternates: {
     canonical: "https://www.backyardstudioofficial.com/ar/blog/tasjil-video-faaliyat-dubai-2026",
     languages: {
@@ -14,7 +15,7 @@ export const metadata: Metadata = {
   openGraph: {
     locale: "ar_AE",
     title: "تصوير فيديو الفعاليات في دبي 2026 | باكيارد ستوديو",
-    description: "فيديو احترافي للفعاليات في دبي — هايلايت سوشيال بنفس اليوم، كاميرات متعددة، لقطات جوية. من AED 3,500.",
+    description: "فيديو احترافي للفعاليات في دبي — هايلايت سوشيال بنفس اليوم، كاميرات متعددة، لقطات جوية. من 2,500 درهم.",
     images: [{ url: "/og-image.jpg", width: 1200, height: 630 }],
   },
 };
@@ -23,7 +24,7 @@ export default function EventVideographyArPage() {
   const articleSchema = {
     "@context": "https://schema.org",
     "@type": "Article",
-    image: "https://images.unsplash.com/photo-1485846234645-a62644f84728?w=1200&q=80",
+    image: "https://www.backyardstudioofficial.com/images/work/showreel.webp",
     mainEntityOfPage: { "@type": "WebPage", "@id": "https://www.backyardstudioofficial.com/ar/blog/tasjil-video-faaliyat-dubai-2026" },
     headline: "تصوير فيديو الفعاليات في دبي 2026 — الدليل الكامل",
     author: {
@@ -73,7 +74,7 @@ export default function EventVideographyArPage() {
         </div>
 
         <div style={{ width: "100%", height: "420px", borderRadius: "4px", marginBottom: "3rem", overflow: "hidden", position: "relative" }}>
-          <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?w=1200&q=80" alt="Event Videography Dubai 2026" style={{ width: "100%", height: "100%", objectFit: "cover", display: "block" }} loading="lazy" />
+        <PostHero src="/images/work/showreel.webp" alt="تصوير فيديو الفعاليات في دبي 2026 هايلايت يُنشر قبل نهاية الليلة" />
         </div>
 
         <p style={{ fontSize: "1.1rem", marginBottom: "1.5rem" }}>
@@ -124,39 +125,10 @@ export default function EventVideographyArPage() {
         <h2 style={{ fontSize: "1.5rem", fontWeight: 700, color: "var(--gold)", marginBottom: "1.2rem", marginTop: "3rem" }}>
           أسعار تصوير فيديو الفعاليات في دبي 2026
         </h2>
-        <div style={{ background: "rgba(212,175,55,0.06)", border: "1px solid rgba(212,175,55,0.15)", borderRadius: "4px", padding: "1.5rem 2rem", marginBottom: "2rem" }}>
-          <div style={{ display: "grid", gap: "0.75rem" }}>
-            {[
-              { pkg: "نصف يوم", detail: "مصور فيديو واحد / 4 ساعات / تسليم رقمي", price: "AED 3,500 – 5,000" },
-              { pkg: "يوم + هايلايت", detail: "مصور فيديو / يوم كامل / هايلايت 90 ثانية", price: "AED 7,000 – 11,000" },
-              { pkg: "حزمة متكاملة", detail: "2 كاميرا + هايلايت + فيلم كامل + درون", price: "AED 14,000 – 22,000" },
-              { pkg: "حزمة مجموعة أيام", detail: "فريق كامل / معارض ومؤتمرات متعددة الأيام", price: "AED 6,000/يوم" },
-            ].map(({ pkg, detail, price }) => (
-              <div key={pkg} style={{ display: "grid", gridTemplateColumns: "1fr 2fr 1fr", gap: "1rem", padding: "0.75rem 0", borderBottom: "1px solid rgba(212,175,55,0.08)" }}>
-                <span style={{ fontWeight: 700, color: "var(--cream)" }}>{pkg}</span>
-                <span style={{ color: "rgba(245,240,225,0.6)", fontSize: "0.875rem" }}>{detail}</span>
-                <span style={{ color: "var(--gold)", fontWeight: 600, textAlign: "left" }}>{price}</span>
-              </div>
-            ))}
-          </div>
-        </div>
+        <PostPrices locale="ar" slug="tasjil-video-faaliyat-dubai-2026" />
 
-        <h2 style={{ fontSize: "1.5rem", fontWeight: 700, color: "var(--gold)", marginBottom: "1.5rem", marginTop: "3rem" }}>أسئلة شائعة</h2>
-        <div style={{ display: "flex", flexDirection: "column", gap: "1.25rem", marginBottom: "3rem" }}>
-          {[
-            { q: "كم تكلفة تصوير فيديو الفعاليات في دبي؟", a: "تبدأ من AED 3,500 لنصف يوم. الحزمة المتكاملة مع كاميرات متعددة وهايلايت تتراوح بين AED 14,000 وAED 22,000." },
-            { q: "هل الهايلايت جاهز في نفس اليوم؟", a: "نعم، نقدم هايلايت سريع خلال ساعات من انتهاء الفعالية للنشر الفوري على السوشيال ميديا." },
- { q: "هل تتضمن الخدمة لقطات درون؟", a: "نعم، الدرون خيار إضافي متاح للفعاليات الخارجية مع الترخيص اللازم." },
-            { q: "كم من الوقت يستغرق تسليم الفيلم الكامل؟", a: "14-21 يوماً للفيلم الكامل. الهايلايت السريع متاح في نفس اليوم بسعر إضافي." },
-          ].map(({ q, a }) => (
-            <details key={q} style={{ borderBottom: "1px solid rgba(212,175,55,0.12)", paddingBottom: "1rem" }}>
-              <summary style={{ fontWeight: 600, cursor: "pointer", color: "var(--cream)", listStyle: "none", display: "flex", justifyContent: "space-between" }}>
-                {q}<span style={{ color: "var(--gold)" }}>+</span>
-              </summary>
-              <p style={{ marginTop: "0.75rem", color: "rgba(245,240,225,0.7)", lineHeight: "1.7" }}>{a}</p>
-            </details>
-          ))}
-        </div>
+
+        <PostExtras locale="ar" slug="tasjil-video-faaliyat-dubai-2026" kept={[{"q": "هل الهايلايت جاهز في نفس اليوم؟", "a": "نعم، نقدم هايلايت سريع خلال ساعات من انتهاء الفعالية للنشر الفوري على السوشيال ميديا."}, {"q": "هل تتضمن الخدمة لقطات درون؟", "a": "نعم، الدرون خيار إضافي متاح للفعاليات الخارجية مع الترخيص اللازم."}, {"q": "كم من الوقت يستغرق تسليم الفيلم الكامل؟", "a": "14-21 يوماً للفيلم الكامل. الهايلايت السريع متاح في نفس اليوم بسعر إضافي."}]} />
 
         <div style={{ background: "linear-gradient(135deg, rgba(212,175,55,0.1) 0%, rgba(10,10,10,0.5) 100%)", border: "1px solid rgba(212,175,55,0.25)", borderRadius: "4px", padding: "2.5rem", textAlign: "center", marginTop: "3rem" }}>
           <h3 style={{ color: "var(--gold)", fontWeight: 800, fontSize: "1.3rem", marginBottom: "0.75rem" }}>احجز فريق الفيديو لفعاليتك</h3>

@@ -1,9 +1,10 @@
 import type { Metadata } from "next";
+import { PostExtras, PostHero, PostPrices } from "@/components/blog/LocalizedPostParts";
 
 export const metadata: Metadata = {
   title: "تصوير الأفراح العربية في دبي 2026",
   description:
-    "تصوير احترافي للأفراح العربية في دبي — مجلس العرس، حفلة الحناء، مراسم الزواج التقليدية. خبرة واسعة في التقاليد الإماراتية والخليجية. من 6,000 درهم.",
+    "تصوير احترافي للأفراح العربية في دبي — مجلس العرس، حفلة الحناء، مراسم الزواج التقليدية. خبرة واسعة في التقاليد الإماراتية والخليجية. من 3,500 درهم.",
   alternates: {
     canonical: "https://www.backyardstudioofficial.com/ar/blog/taswir-afraah-arabiya-dubai-2026",
     languages: {
@@ -23,7 +24,7 @@ export default function ArabicWeddingPhotoArPage() {
   const articleSchema = {
     "@context": "https://schema.org",
     "@type": "Article",
-    image: "https://images.unsplash.com/photo-1519741497674-611481863552?w=1200&q=80",
+    image: "https://www.backyardstudioofficial.com/images/work/wedding-film.webp",
     mainEntityOfPage: { "@type": "WebPage", "@id": "https://www.backyardstudioofficial.com/ar/blog/taswir-afraah-arabiya-dubai-2026" },
     headline: "تصوير الأفراح العربية في دبي 2026 — دليل اختيار المصوّر",
     author: { "@type": "Person", name: "Fahad Iqbal Butt", jobTitle: "المدير الإبداعي — باكيارد ستوديو أوفيشيال" },
@@ -66,7 +67,7 @@ export default function ArabicWeddingPhotoArPage() {
         </div>
 
         <div style={{ width: "100%", height: "420px", borderRadius: "4px", marginBottom: "3rem", overflow: "hidden", position: "relative" }}>
-          <img src="https://images.unsplash.com/photo-1519741497674-611481863552?w=1200&q=80" alt="Arabic Wedding Photography Dubai 2026" style={{ width: "100%", height: "100%", objectFit: "cover", display: "block" }} loading="lazy" />
+        <PostHero src="/images/work/wedding-film.webp" alt="تصوير الأفراح العربية في دبي 2026 مجلس العرس، الحناء، الوليمة — توثيق كامل" />
         </div>
 
         <p style={{ fontSize: "1.1rem", marginBottom: "1.5rem" }}>
@@ -98,22 +99,9 @@ export default function ArabicWeddingPhotoArPage() {
         <h2 style={{ fontSize: "1.5rem", fontWeight: 700, color: "var(--gold)", marginBottom: "1.5rem", marginTop: "3rem" }}>
           باقات تصوير الأفراح العربية في دبي
         </h2>
-        <div style={{ background: "rgba(212,175,55,0.06)", border: "1px solid rgba(212,175,55,0.15)", borderRadius: "4px", padding: "1.5rem 2rem", marginBottom: "2rem" }}>
-          {[
-            { pkg: "حفل واحد", detail: "مصوّر / مصوّرة واحدة / 6 ساعات", price: "من AED 6,000" },
-            { pkg: "حفلا الرجال والنساء", detail: "مصوّر + مصوّرة / 10 ساعات", price: "من AED 12,000" },
-            { pkg: "الباقة الشاملة (حناء + زفاف)", detail: "تصوير + فيديو", price: "من AED 20,000" },
-            { pkg: "الباقة الفاخرة", detail: "طائرة مسيّرة + فيديو سينمائي + ألبوم", price: "من AED 35,000" },
-          ].map(({ pkg, detail, price }) => (
-            <div key={pkg} style={{ display: "flex", justifyContent: "space-between", alignItems: "flex-start", padding: "0.75rem 0", borderBottom: "1px solid rgba(212,175,55,0.08)" }}>
-              <div>
-                <div style={{ fontWeight: 700, color: "var(--cream)", fontSize: "0.95rem" }}>{pkg}</div>
-                <div style={{ fontSize: "0.8rem", color: "rgba(245,240,225,0.68)", marginTop: "0.2rem" }}>{detail}</div>
-              </div>
-              <div style={{ color: "var(--gold)", fontWeight: 700, whiteSpace: "nowrap", marginLeft: "1rem" }}>{price}</div>
-            </div>
-          ))}
-        </div>
+        <PostPrices locale="ar" slug="taswir-afraah-arabiya-dubai-2026" />
+
+        <PostExtras locale="ar" slug="taswir-afraah-arabiya-dubai-2026" />
 
         <div style={{ background: "rgba(212,175,55,0.08)", border: "1px solid rgba(212,175,55,0.2)", borderRadius: "4px", padding: "2rem", marginTop: "3rem", textAlign: "center" }}>
           <p style={{ color: "var(--gold)", fontWeight: 700, fontSize: "1.1rem", marginBottom: "0.5rem" }}>احجز مصوّر فرحك العربي في دبي</p>

@@ -1,9 +1,10 @@
 import type { Metadata } from "next";
+import { PostExtras, PostHero, PostPrices } from "@/components/blog/LocalizedPostParts";
 
 export const metadata: Metadata = {
   title: "Арабская свадьба фотосъёмка в Дубае 2026",
   description:
-    "Профессиональная фотосъёмка арабских свадеб в Дубае — вечер хны, мужской маджлис, женский зал. Культурная экспертиза и деликатный подход. От AED 6 000.",
+    "Профессиональная фотосъёмка арабских свадеб в Дубае — вечер хны, мужской маджлис, женский зал. Культурная экспертиза и деликатный подход. От 3 500 AED.",
   alternates: {
     canonical: "https://www.backyardstudioofficial.com/ru/blog/arabskaya-svadba-fotografiya-dubai-2026",
     languages: {
@@ -23,7 +24,7 @@ export default function ArabicWeddingPhotoRuPage() {
   const articleSchema = {
     "@context": "https://schema.org",
     "@type": "Article",
-    image: "https://images.unsplash.com/photo-1519741497674-611481863552?w=1200&q=80",
+    image: "https://www.backyardstudioofficial.com/images/work/wedding-film.webp",
     mainEntityOfPage: { "@type": "WebPage", "@id": "https://www.backyardstudioofficial.com/ru/blog/arabskaya-svadba-fotografiya-dubai-2026" },
     headline: "Арабская свадьба фотосъёмка в Дубае 2026",
     author: { "@type": "Person", name: "Fahad Iqbal Butt", jobTitle: "Творческий директор — Backyard Studio Official" },
@@ -66,7 +67,7 @@ export default function ArabicWeddingPhotoRuPage() {
         </div>
 
         <div style={{ width: "100%", height: "420px", borderRadius: "4px", marginBottom: "3rem", overflow: "hidden", position: "relative" }}>
-          <img src="https://images.unsplash.com/photo-1519741497674-611481863552?w=1200&q=80" alt="Arabic Wedding Photography Dubai 2026" style={{ width: "100%", height: "100%", objectFit: "cover", display: "block" }} loading="lazy" />
+        <PostHero src="/images/work/wedding-film.webp" alt="Арабская свадьба: фотосъёмка в Дубае 2026 Культурная деликатность и профессиональное качес" />
         </div>
 
         <p style={{ fontSize: "1.1rem", marginBottom: "1.5rem" }}>
@@ -99,22 +100,9 @@ export default function ArabicWeddingPhotoRuPage() {
         <h2 style={{ fontSize: "1.5rem", fontWeight: 700, color: "var(--gold)", marginBottom: "1.5rem", marginTop: "3rem" }}>
           Пакеты фотосъёмки арабской свадьбы в Дубае
         </h2>
-        <div style={{ background: "rgba(212,175,55,0.06)", border: "1px solid rgba(212,175,55,0.15)", borderRadius: "4px", padding: "1.5rem 2rem", marginBottom: "2rem" }}>
-          {[
-            { pkg: "Один зал", detail: "1 фотограф / 6 часов", price: "от AED 6 000" },
-            { pkg: "Оба зала (муж. + жен.)", detail: "Фотограф + Фотограф-женщина / 10 часов", price: "от AED 12 000" },
-            { pkg: "Хна + Свадьба", detail: "Полное покрытие / 2 дня", price: "от AED 20 000" },
-            { pkg: "Премиум с видео и дроном", detail: "Фото + видео + дрон + фотокнига", price: "от AED 35 000" },
-          ].map(({ pkg, detail, price }) => (
-            <div key={pkg} style={{ display: "flex", justifyContent: "space-between", alignItems: "flex-start", padding: "0.75rem 0", borderBottom: "1px solid rgba(212,175,55,0.08)" }}>
-              <div>
-                <div style={{ fontWeight: 700, color: "var(--cream)", fontSize: "0.95rem" }}>{pkg}</div>
-                <div style={{ fontSize: "0.8rem", color: "rgba(245,240,225,0.68)", marginTop: "0.2rem" }}>{detail}</div>
-              </div>
-              <div style={{ color: "var(--gold)", fontWeight: 700, whiteSpace: "nowrap", marginLeft: "1rem" }}>{price}</div>
-            </div>
-          ))}
-        </div>
+        <PostPrices locale="ru" slug="arabskaya-svadba-fotografiya-dubai-2026" />
+
+        <PostExtras locale="ru" slug="arabskaya-svadba-fotografiya-dubai-2026" />
 
         <div style={{ background: "rgba(212,175,55,0.08)", border: "1px solid rgba(212,175,55,0.2)", borderRadius: "4px", padding: "2rem", marginTop: "3rem", textAlign: "center" }}>
           <p style={{ color: "var(--gold)", fontWeight: 700, fontSize: "1.1rem", marginBottom: "0.5rem" }}>Забронировать фотографа на арабскую свадьбу в Дубае</p>

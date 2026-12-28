@@ -1,9 +1,10 @@
 import type { Metadata } from "next";
+import { PostExtras, PostPrices } from "@/components/blog/LocalizedPostParts";
 
 export const metadata: Metadata = {
   title: "Хедшот фотография в Дубае 2026",
   description:
-    "Профессиональная хедшот фотосессия в Дубае от AED 900. Снимки для LinkedIn, актёрского портфолио, корпоративного профиля. Сдача за 48 часов.",
+    "Профессиональная хедшот фотосессия в Дубае от 500 AED. Снимки для LinkedIn, актёрского портфолио, корпоративного профиля. Сдача за 48 часов.",
   alternates: {
     canonical: "https://www.backyardstudioofficial.com/ru/blog/headshot-fotografiya-dubai-2026",
     languages: {
@@ -14,7 +15,7 @@ export const metadata: Metadata = {
   openGraph: {
     locale: "ru_RU",
     title: "Хедшот фотография в Дубае 2026 | Backyard Studio",
-    description: "Профессиональный хедшот для LinkedIn и бизнес-профиля в Дубае. От AED 900, быстрая сдача.",
+    description: "Профессиональный хедшот для LinkedIn и бизнес-профиля в Дубае. От 500 AED, быстрая сдача.",
     images: [{ url: "/og-image.jpg", width: 1200, height: 630 }],
   },
 };
@@ -22,7 +23,7 @@ export const metadata: Metadata = {
 export default function HeadshotRuPage() {
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"Article\",\"headline\":\"Хедшот фотография в Дубае 2026\",\"description\":\"Профессиональная хедшот фотосессия в Дубае от AED 900. Снимки для LinkedIn, актёрского портфолио, корпоративного профиля. Сдача за 48 часов.\",\"image\":\"https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=1200&q=80\",\"inLanguage\":\"ru\",\"url\":\"https://www.backyardstudioofficial.com/ru/blog/headshot-fotografiya-dubai-2026\",\"mainEntityOfPage\":{\"@type\":\"WebPage\",\"@id\":\"https://www.backyardstudioofficial.com/ru/blog/headshot-fotografiya-dubai-2026\"},\"datePublished\":\"2026-06-22\",\"dateModified\":\"2026-06-22\",\"author\":{\"@type\":\"Organization\",\"@id\":\"https://www.backyardstudioofficial.com/#organization\",\"name\":\"Backyard Studio Official\",\"url\":\"https://www.backyardstudioofficial.com\"},\"publisher\":{\"@type\":\"Organization\",\"@id\":\"https://www.backyardstudioofficial.com/#organization\",\"name\":\"Backyard Studio Official\",\"url\":\"https://www.backyardstudioofficial.com\",\"logo\":{\"@type\":\"ImageObject\",\"url\":\"https://www.backyardstudioofficial.com/logo-black.png\",\"width\":2475,\"height\":3114}}}" }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"Article\",\"headline\":\"Хедшот фотография в Дубае 2026\",\"description\":\"Профессиональная хедшот фотосессия в Дубае от 500 AED. Снимки для LinkedIn, актёрского портфолио, корпоративного профиля. Сдача за 48 часов.\",\"image\":\"https://www.backyardstudioofficial.com/og-image.jpg\",\"inLanguage\":\"ru\",\"url\":\"https://www.backyardstudioofficial.com/ru/blog/headshot-fotografiya-dubai-2026\",\"mainEntityOfPage\":{\"@type\":\"WebPage\",\"@id\":\"https://www.backyardstudioofficial.com/ru/blog/headshot-fotografiya-dubai-2026\"},\"datePublished\":\"2026-06-22\",\"dateModified\":\"2026-12-28\",\"author\":{\"@type\":\"Organization\",\"@id\":\"https://www.backyardstudioofficial.com/#organization\",\"name\":\"Backyard Studio Official\",\"url\":\"https://www.backyardstudioofficial.com\"},\"publisher\":{\"@type\":\"Organization\",\"@id\":\"https://www.backyardstudioofficial.com/#organization\",\"name\":\"Backyard Studio Official\",\"url\":\"https://www.backyardstudioofficial.com\",\"logo\":{\"@type\":\"ImageObject\",\"url\":\"https://www.backyardstudioofficial.com/logo-black.png\",\"width\":2475,\"height\":3114}}}" }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Главная\",\"item\":\"https://www.backyardstudioofficial.com/ru\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Блог\",\"item\":\"https://www.backyardstudioofficial.com/ru/blog\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Хедшот фотография в Дубае 2026\",\"item\":\"https://www.backyardstudioofficial.com/ru/blog/headshot-fotografiya-dubai-2026\"}]}" }} />
 
 <article style={{ fontFamily: "Inter, sans-serif", maxWidth: "860px", margin: "0 auto", padding: "4rem 2rem", color: "var(--cream)", lineHeight: "1.85" }}>
@@ -47,8 +48,6 @@ export default function HeadshotRuPage() {
           <span>22 июня 2026</span>
           <span>6 минут чтения</span>
         </div>
-
-        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=1200&q=80" alt="Headshot Photography Dubai 2026" style={{ width: "100%", height: "420px", objectFit: "cover", borderRadius: "4px", marginBottom: "3rem", display: "block" }} loading="lazy" />
 
         <p style={{ fontSize: "1.1rem", marginBottom: "1.5rem" }}>
           В Дубае — городе возможностей и деловых контактов — ваш профессиональный снимок делает
@@ -85,40 +84,10 @@ export default function HeadshotRuPage() {
         <h2 style={{ fontSize: "1.5rem", fontWeight: 700, color: "var(--gold)", marginBottom: "1.5rem", marginTop: "3rem" }}>
           Пакеты хедшот-фотосессии в Дубае
         </h2>
-        <div style={{ background: "rgba(212,175,55,0.06)", border: "1px solid rgba(212,175,55,0.15)", borderRadius: "4px", padding: "1.5rem 2rem", marginBottom: "2rem" }}>
-          {[
-            { pkg: "Индивидуальная", detail: "30 мин / 5 снимков / 2 фона", price: "от AED 900" },
-            { pkg: "Профессиональная", detail: "60 мин / 10 снимков / 3 фона + смена одежды", price: "от AED 1 500" },
-            { pkg: "Корпоративная", detail: "за человека (от 5 чел.)", price: "от AED 500" },
-          ].map(({ pkg, detail, price }) => (
-            <div key={pkg} style={{ display: "flex", justifyContent: "space-between", alignItems: "flex-start", padding: "0.75rem 0", borderBottom: "1px solid rgba(212,175,55,0.08)" }}>
-              <div>
-                <div style={{ fontWeight: 700, color: "var(--cream)", fontSize: "0.95rem" }}>{pkg}</div>
-                <div style={{ fontSize: "0.8rem", color: "rgba(245,240,225,0.68)", marginTop: "0.2rem" }}>{detail}</div>
-              </div>
-              <div style={{ color: "var(--gold)", fontWeight: 700, whiteSpace: "nowrap", marginLeft: "1rem" }}>{price}</div>
-            </div>
-          ))}
-        </div>
+        <PostPrices locale="ru" slug="headshot-fotografiya-dubai-2026" />
 
-        <h2 style={{ fontSize: "1.5rem", fontWeight: 700, color: "var(--gold)", marginBottom: "1.5rem", marginTop: "3rem" }}>
-          Частые вопросы
-        </h2>
-        <div style={{ display: "flex", flexDirection: "column", gap: "1.25rem", marginBottom: "3rem" }}>
-          {[
-            { q: "Сколько стоит хедшот в Дубае?", a: "От AED 900 за индивидуальную сессию (5 снимков). Профессиональная — AED 1 500. Корпоративная от AED 500 за человека." },
-            { q: "Чем хедшот отличается от портрета?", a: "Хедшот — лицо и плечи для профессионального использования. Портрет — шире и художественнее. Делаем оба формата." },
-            { q: "Подойдёт для LinkedIn и актёрского портфолио?", a: "Да, при заранее спланированной съёмке делаем несколько серий в разных стилях за одну сессию." },
-            { q: "Что нужно подготовить?", a: "Одежда в деловом стиле без крупных принтов. Свежая стрижка. Остальное — наша работа." },
-          ].map(({ q, a }) => (
-            <details key={q} style={{ borderBottom: "1px solid rgba(212,175,55,0.12)", paddingBottom: "1rem" }}>
-              <summary style={{ fontWeight: 600, cursor: "pointer", color: "var(--cream)", listStyle: "none", display: "flex", justifyContent: "space-between" }}>
-                {q}<span style={{ color: "var(--gold)" }}>+</span>
-              </summary>
-              <p style={{ marginTop: "0.75rem", color: "rgba(245,240,225,0.7)", lineHeight: "1.7" }}>{a}</p>
-            </details>
-          ))}
-        </div>
+
+        <PostExtras locale="ru" slug="headshot-fotografiya-dubai-2026" kept={[{"q": "Чем хедшот отличается от портрета?", "a": "Хедшот — лицо и плечи для профессионального использования. Портрет — шире и художественнее. Делаем оба формата."}, {"q": "Подойдёт для LinkedIn и актёрского портфолио?", "a": "Да, при заранее спланированной съёмке делаем несколько серий в разных стилях за одну сессию."}, {"q": "Что нужно подготовить?", "a": "Одежда в деловом стиле без крупных принтов. Свежая стрижка. Остальное — наша работа."}]} />
 
         <div style={{ background: "rgba(212,175,55,0.08)", border: "1px solid rgba(212,175,55,0.2)", borderRadius: "4px", padding: "2rem", marginTop: "3rem", textAlign: "center" }}>
           <p style={{ color: "var(--gold)", fontWeight: 700, fontSize: "1.1rem", marginBottom: "0.5rem" }}>Записаться на хедшот в Дубае</p>

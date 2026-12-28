@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { PostExtras } from "@/components/blog/LocalizedPostParts";
 
 export const metadata: Metadata = {
   title: "باقات تصوير الأعراس في دبي 2026 — الأسعار",
@@ -112,7 +113,7 @@ export default function WeddingPackagesPricingArPage() {
 
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"Article\",\"headline\":\"باقات تصوير الأعراس في دبي 2026 — الأسعار\",\"description\":\"باقات تصوير الأعراس في دبي 2026 من 7,500 إلى 65,000 درهم. مقارنة كاملة لباقات Essential وSilver وGold وPlatinum مع تسليم الـRAW في نفس اليوم.\",\"image\":\"https://www.backyardstudioofficial.com/og-image.jpg\",\"inLanguage\":\"ar\",\"url\":\"https://www.backyardstudioofficial.com/ar/blog/baqat-taswir-zifaf-dubai-asaar-2026\",\"mainEntityOfPage\":{\"@type\":\"WebPage\",\"@id\":\"https://www.backyardstudioofficial.com/ar/blog/baqat-taswir-zifaf-dubai-asaar-2026\"},\"datePublished\":\"2026-07-30\",\"dateModified\":\"2026-07-30\",\"author\":{\"@type\":\"Organization\",\"@id\":\"https://www.backyardstudioofficial.com/#organization\",\"name\":\"Backyard Studio Official\",\"url\":\"https://www.backyardstudioofficial.com\"},\"publisher\":{\"@type\":\"Organization\",\"@id\":\"https://www.backyardstudioofficial.com/#organization\",\"name\":\"Backyard Studio Official\",\"url\":\"https://www.backyardstudioofficial.com\",\"logo\":{\"@type\":\"ImageObject\",\"url\":\"https://www.backyardstudioofficial.com/logo-black.png\",\"width\":2475,\"height\":3114}}}" }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"Article\",\"headline\":\"باقات تصوير الأعراس في دبي 2026 — الأسعار\",\"description\":\"باقات تصوير الأعراس في دبي 2026 من 7,500 إلى 65,000 درهم. مقارنة كاملة لباقات Essential وSilver وGold وPlatinum مع تسليم الـRAW في نفس اليوم.\",\"image\":\"https://www.backyardstudioofficial.com/og-image.jpg\",\"inLanguage\":\"ar\",\"url\":\"https://www.backyardstudioofficial.com/ar/blog/baqat-taswir-zifaf-dubai-asaar-2026\",\"mainEntityOfPage\":{\"@type\":\"WebPage\",\"@id\":\"https://www.backyardstudioofficial.com/ar/blog/baqat-taswir-zifaf-dubai-asaar-2026\"},\"datePublished\":\"2026-07-30\",\"dateModified\":\"2026-12-28\",\"author\":{\"@type\":\"Organization\",\"@id\":\"https://www.backyardstudioofficial.com/#organization\",\"name\":\"Backyard Studio Official\",\"url\":\"https://www.backyardstudioofficial.com\"},\"publisher\":{\"@type\":\"Organization\",\"@id\":\"https://www.backyardstudioofficial.com/#organization\",\"name\":\"Backyard Studio Official\",\"url\":\"https://www.backyardstudioofficial.com\",\"logo\":{\"@type\":\"ImageObject\",\"url\":\"https://www.backyardstudioofficial.com/logo-black.png\",\"width\":2475,\"height\":3114}}}" }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"الرئيسية\",\"item\":\"https://www.backyardstudioofficial.com/ar\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"المدوّنة\",\"item\":\"https://www.backyardstudioofficial.com/ar/blog\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"باقات تصوير الأعراس في دبي 2026 — الأسعار\",\"item\":\"https://www.backyardstudioofficial.com/ar/blog/baqat-taswir-zifaf-dubai-asaar-2026\"}]}" }} />
 
       <script
@@ -309,6 +310,8 @@ export default function WeddingPackagesPricingArPage() {
           <a href="/ar/blog/asear-tasswirvideo-dubai-2026" style={{ color: gold, textDecoration: "none", marginLeft: "1.2rem" }}>أسعار تصوير الفيديو في دبي</a>
           <a href="/ar/pricing" style={{ color: gold, textDecoration: "none" }}>جميع الأسعار</a>
         </div>
+        <PostExtras locale="ar" slug="baqat-taswir-zifaf-dubai-asaar-2026" prices />
+
       </article>
     </>
   );

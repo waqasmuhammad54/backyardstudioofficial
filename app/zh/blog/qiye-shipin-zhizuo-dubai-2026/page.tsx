@@ -1,15 +1,16 @@
 import type { Metadata } from "next";
+import { PostExtras } from "@/components/blog/LocalizedPostParts";
 
 export const metadata: Metadata = {
   title: "迪拜企业视频制作指南2026",
-  description: "迪拜专业企业视频制作，起价AED 15,000。品牌影片、企业宣传片、数字广告制作。已完成2,400+项目，Fahad Iqbal Butt导演。2小时内免费报价。",
+  description: "迪拜专业企业视频制作，5,000 迪拉姆起。品牌影片、企业宣传片、数字广告制作。已完成2,400+项目，Fahad Iqbal Butt导演。2小时内免费报价。",
   alternates: { canonical: "https://www.backyardstudioofficial.com/zh/blog/qiye-shipin-zhizuo-dubai-2026" },
 };
 
 export default function ZhBlogQiyeShipinPage() {
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"Article\",\"headline\":\"迪拜企业视频制作指南2026\",\"description\":\"迪拜专业企业视频制作，起价AED 15,000。品牌影片、企业宣传片、数字广告制作。已完成2,400+项目，Fahad Iqbal Butt导演。2小时内免费报价。\",\"image\":\"https://www.backyardstudioofficial.com/og-image.jpg\",\"inLanguage\":\"zh-Hans\",\"url\":\"https://www.backyardstudioofficial.com/zh/blog/qiye-shipin-zhizuo-dubai-2026\",\"mainEntityOfPage\":{\"@type\":\"WebPage\",\"@id\":\"https://www.backyardstudioofficial.com/zh/blog/qiye-shipin-zhizuo-dubai-2026\"},\"author\":{\"@type\":\"Organization\",\"@id\":\"https://www.backyardstudioofficial.com/#organization\",\"name\":\"Backyard Studio Official\",\"url\":\"https://www.backyardstudioofficial.com\"},\"publisher\":{\"@type\":\"Organization\",\"@id\":\"https://www.backyardstudioofficial.com/#organization\",\"name\":\"Backyard Studio Official\",\"url\":\"https://www.backyardstudioofficial.com\",\"logo\":{\"@type\":\"ImageObject\",\"url\":\"https://www.backyardstudioofficial.com/logo-black.png\",\"width\":2475,\"height\":3114}}}" }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"Article\",\"headline\":\"迪拜企业视频制作指南2026\",\"description\":\"迪拜专业企业视频制作，5,000 迪拉姆起。品牌影片、企业宣传片、数字广告制作。已完成2,400+项目，Fahad Iqbal Butt导演。2小时内免费报价。\",\"image\":\"https://www.backyardstudioofficial.com/og-image.jpg\",\"inLanguage\":\"zh-Hans\",\"url\":\"https://www.backyardstudioofficial.com/zh/blog/qiye-shipin-zhizuo-dubai-2026\",\"mainEntityOfPage\":{\"@type\":\"WebPage\",\"@id\":\"https://www.backyardstudioofficial.com/zh/blog/qiye-shipin-zhizuo-dubai-2026\"},\"author\":{\"@type\":\"Organization\",\"@id\":\"https://www.backyardstudioofficial.com/#organization\",\"name\":\"Backyard Studio Official\",\"url\":\"https://www.backyardstudioofficial.com\"},\"publisher\":{\"@type\":\"Organization\",\"@id\":\"https://www.backyardstudioofficial.com/#organization\",\"name\":\"Backyard Studio Official\",\"url\":\"https://www.backyardstudioofficial.com\",\"logo\":{\"@type\":\"ImageObject\",\"url\":\"https://www.backyardstudioofficial.com/logo-black.png\",\"width\":2475,\"height\":3114}}}" }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"首页\",\"item\":\"https://www.backyardstudioofficial.com/zh\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"博客\",\"item\":\"https://www.backyardstudioofficial.com/zh/blog\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"迪拜企业视频制作指南2026\",\"item\":\"https://www.backyardstudioofficial.com/zh/blog/qiye-shipin-zhizuo-dubai-2026\"}]}" }} />
 
       <section style={{ background: "#111", padding: "4rem 2rem 3rem", textAlign: "center" }}>
@@ -28,9 +29,9 @@ export default function ZhBlogQiyeShipinPage() {
             迪拜企业视频制作费用是多少？
           </h2>
           <p style={{ fontFamily: "'Noto Sans SC', sans-serif", color: "rgba(245,240,225,0.75)", lineHeight: 2, fontSize: "0.95rem", marginBottom: "1.5rem" }}>
-            迪拜专业企业视频制作起价<strong style={{ color: "var(--cream)" }}>AED 15,000</strong>，包含一天拍摄、完整剪辑调色、2-3分钟品牌影片及配乐授权。
-            面向中大型企业的完整品牌片制作（多场景拍摄、专业演员、无人机航拍）通常在<strong style={{ color: "var(--cream)" }}>AED 35,000-80,000</strong>范围内。
-            针对融资路演或上市前的高端企业影片，制作预算通常在<strong style={{ color: "var(--cream)" }}>AED 100,000以上</strong>。
+            迪拜企业宣传片单一地点 5,000 迪拉姆起。
+            由导演统筹的品牌形象片 15,000 迪拉姆起。
+            电视广告 45,000 迪拉姆起，大型品牌活动 150,000 迪拉姆起。
           </p>
 
           <h2 style={{ fontFamily: "'Noto Sans SC', sans-serif", color: "var(--cream)", fontWeight: 700, fontSize: "1.375rem", marginBottom: "1rem" }}>
@@ -65,27 +66,15 @@ export default function ZhBlogQiyeShipinPage() {
             深度了解华人企业在海外市场的品牌传播需求。
           </p>
 
-          <h2 style={{ fontFamily: "'Noto Sans SC', sans-serif", color: "var(--cream)", fontWeight: 700, fontSize: "1.375rem", marginBottom: "1rem" }}>
-            企业视频制作常见问题
-          </h2>
 
-          {[
-            { q: "迪拜企业视频制作需要多长时间？", a: "标准企业影片（一天拍摄，2-3分钟成片）的制作周期通常为2-3周：前期策划1周，拍摄1天，后期制作1-2周。时间紧急的项目可加急处理，最快7个工作日交付。" },
-            { q: "迪拜企业视频可以在中国社交媒体上使用吗？", a: "可以。我们可以为您的企业影片制作专门针对微信、抖音、微博、小红书的版本，包括中文字幕、竖屏格式和符合中国平台审核标准的内容版本。" },
-            { q: "如何开始？", a: "通过我们的网站联系页面或WhatsApp (+971 58 588 2685) 发送询价信息，我们将在2小时内回复并安排免费策划沟通。" },
-          ].map((item) => (
-            <div key={item.q} style={{ marginBottom: "1.25rem", background: "#111", border: "1px solid rgba(212,175,55,.15)", borderRadius: "4px", padding: "1.25rem" }}>
-              <h3 style={{ fontFamily: "'Noto Sans SC', sans-serif", color: "var(--cream)", fontWeight: 700, fontSize: "1rem", marginBottom: "0.5rem" }}>{item.q}</h3>
-              <p style={{ fontFamily: "'Noto Sans SC', sans-serif", color: "rgba(245,240,225,0.7)", fontSize: "0.9rem", lineHeight: 1.8, margin: 0 }}>{item.a}</p>
-            </div>
-          ))}
+        <PostExtras locale="zh" slug="qiye-shipin-zhizuo-dubai-2026" prices kept={[{"q": "迪拜企业视频制作需要多长时间？", "a": "标准企业影片（一天拍摄，2-3分钟成片）的制作周期通常为2-3周：前期策划1周，拍摄1天，后期制作1-2周。时间紧急的项目可加急处理，最快7个工作日交付。"}, {"q": "迪拜企业视频可以在中国社交媒体上使用吗？", "a": "可以。我们可以为您的企业影片制作专门针对微信、抖音、微博、小红书的版本，包括中文字幕、竖屏格式和符合中国平台审核标准的内容版本。"}, {"q": "如何开始？", "a": "通过我们的网站联系页面或WhatsApp (+971 58 588 2685) 发送询价信息，我们将在2小时内回复并安排免费策划沟通。"}]} />
 
           <div style={{ background: "#111", border: "1px solid rgba(212,175,55,.25)", borderRadius: "4px", padding: "1.75rem", textAlign: "center", marginTop: "2rem" }}>
             <h3 style={{ fontFamily: "'Noto Sans SC', sans-serif", color: "var(--cream)", fontWeight: 700, fontSize: "1.1rem", marginBottom: "0.75rem" }}>
               获取企业视频报价
             </h3>
             <p style={{ fontFamily: "'Noto Sans SC', sans-serif", color: "rgba(245,240,225,0.6)", fontSize: "0.9rem", marginBottom: "1.25rem" }}>
-              起价 AED 15,000 · 2小时内回复 · 中文服务
+              5,000 迪拉姆起 · 2小时内回复 · 中文服务
             </p>
             <a href="/zh/contact" style={{ background: "var(--gold)", color: "#000", padding: "0.8rem 2rem", borderRadius: "2px", textDecoration: "none", fontFamily: "'Noto Sans SC', sans-serif", fontWeight: 700 }}>
               立即咨询

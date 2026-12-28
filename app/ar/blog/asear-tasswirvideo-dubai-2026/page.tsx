@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { PostExtras, PostHero } from "@/components/blog/LocalizedPostParts";
 
 export const metadata: Metadata = {
   title: "أسعار تصوير الفيديو في دبي 2026",
@@ -22,7 +23,7 @@ export const metadata: Metadata = {
 export default function VideoPricingArPage() {
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"Article\",\"headline\":\"أسعار تصوير الفيديو في دبي 2026\",\"description\":\"أسعار تصوير الفيديو الاحترافي في دبي 2026 — فيديو الشركات، المحتوى الرقمي، الإعلانات، التصوير الجوي. أرقام واقعية ومقارنة للحزم من باكيارد ستوديو.\",\"image\":\"https://images.unsplash.com/photo-1485846234645-a62644f84728?w=1200&q=80\",\"inLanguage\":\"ar\",\"url\":\"https://www.backyardstudioofficial.com/ar/blog/asear-tasswirvideo-dubai-2026\",\"mainEntityOfPage\":{\"@type\":\"WebPage\",\"@id\":\"https://www.backyardstudioofficial.com/ar/blog/asear-tasswirvideo-dubai-2026\"},\"datePublished\":\"2026-05-15\",\"dateModified\":\"2026-05-15\",\"author\":{\"@type\":\"Organization\",\"@id\":\"https://www.backyardstudioofficial.com/#organization\",\"name\":\"Backyard Studio Official\",\"url\":\"https://www.backyardstudioofficial.com\"},\"publisher\":{\"@type\":\"Organization\",\"@id\":\"https://www.backyardstudioofficial.com/#organization\",\"name\":\"Backyard Studio Official\",\"url\":\"https://www.backyardstudioofficial.com\",\"logo\":{\"@type\":\"ImageObject\",\"url\":\"https://www.backyardstudioofficial.com/logo-black.png\",\"width\":2475,\"height\":3114}}}" }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"Article\",\"headline\":\"أسعار تصوير الفيديو في دبي 2026\",\"description\":\"أسعار تصوير الفيديو الاحترافي في دبي 2026 — فيديو الشركات، المحتوى الرقمي، الإعلانات، التصوير الجوي. أرقام واقعية ومقارنة للحزم من باكيارد ستوديو.\",\"image\":\"https://www.backyardstudioofficial.com/images/work/on-location.webp\",\"inLanguage\":\"ar\",\"url\":\"https://www.backyardstudioofficial.com/ar/blog/asear-tasswirvideo-dubai-2026\",\"mainEntityOfPage\":{\"@type\":\"WebPage\",\"@id\":\"https://www.backyardstudioofficial.com/ar/blog/asear-tasswirvideo-dubai-2026\"},\"datePublished\":\"2026-05-15\",\"dateModified\":\"2026-12-28\",\"author\":{\"@type\":\"Organization\",\"@id\":\"https://www.backyardstudioofficial.com/#organization\",\"name\":\"Backyard Studio Official\",\"url\":\"https://www.backyardstudioofficial.com\"},\"publisher\":{\"@type\":\"Organization\",\"@id\":\"https://www.backyardstudioofficial.com/#organization\",\"name\":\"Backyard Studio Official\",\"url\":\"https://www.backyardstudioofficial.com\",\"logo\":{\"@type\":\"ImageObject\",\"url\":\"https://www.backyardstudioofficial.com/logo-black.png\",\"width\":2475,\"height\":3114}}}" }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"الرئيسية\",\"item\":\"https://www.backyardstudioofficial.com/ar\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"المدوّنة\",\"item\":\"https://www.backyardstudioofficial.com/ar/blog\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"أسعار تصوير الفيديو في دبي 2026\",\"item\":\"https://www.backyardstudioofficial.com/ar/blog/asear-tasswirvideo-dubai-2026\"}]}" }} />
 
 <article
@@ -83,10 +84,10 @@ export default function VideoPricingArPage() {
         </h3>
         <div style={{ background: "rgba(212,175,55,0.06)", border: "1px solid rgba(212,175,55,0.12)", borderRadius: "4px", padding: "1.25rem 1.5rem", marginBottom: "2rem" }}>
           {[
-            { type: "فيديو ريلز أو تيك توك (30-60 ثانية)", price: "AED 2,500 – 5,000" },
-            { type: "باقة 4 فيديوهات قصيرة شهرياً", price: "AED 8,000 – 15,000" },
-            { type: "فيديو يوتيوب احترافي (5-15 دقيقة)", price: "AED 6,000 – 18,000" },
-            { type: "مجموعة إعلانية (10+ محتوى متنوع)", price: "AED 20,000 – 40,000" },
+            { type: "ريلز أو تيك توك: 3 إلى 4 مقاطع في نصف يوم", price: "من 2,500 درهم" },
+            { type: "باقة شهرية: يوما تصوير و12 إلى 16 مقطعاً", price: "من 8,000 درهم" },
+            { type: "فيديو يوتيوب مع المونتاج", price: "من 3,500 درهم" },
+            { type: "يوم تصوير كامل: 6 إلى 8 مقاطع و50 إلى 80 صورة", price: "من 5,500 درهم" },
           ].map(({ type, price }) => (
             <div key={type} style={{ display: "flex", justifyContent: "space-between", padding: "0.6rem 0", borderBottom: "1px solid rgba(212,175,55,0.08)" }}>
               <span style={{ color: "rgba(245,240,225,0.85)" }}>{type}</span>
@@ -101,10 +102,10 @@ export default function VideoPricingArPage() {
         </h3>
         <div style={{ background: "rgba(212,175,55,0.06)", border: "1px solid rgba(212,175,55,0.12)", borderRadius: "4px", padding: "1.25rem 1.5rem", marginBottom: "2rem" }}>
           {[
-            { type: "فيديو تعريفي للشركة (2-3 دقائق)", price: "AED 8,000 – 20,000" },
-            { type: "فيديو تدريبي أو تثقيفي", price: "AED 6,000 – 15,000" },
-            { type: "فيديو مؤتمر أو فعالية شركات", price: "AED 5,000 – 25,000" },
-            { type: "فيلم علامة تجارية كامل (Brand Film)", price: "AED 25,000 – 80,000" },
+            { type: "فيلم تعريفي للشركة في موقع واحد", price: "من 5,000 درهم" },
+            { type: "شهادة عميل", price: "من 3,500 درهم" },
+            { type: "مؤتمر أو فعالية لنصف يوم", price: "من 2,500 درهم" },
+            { type: "فيلم علامة تجارية بإخراج فني", price: "من 15,000 درهم" },
           ].map(({ type, price }) => (
             <div key={type} style={{ display: "flex", justifyContent: "space-between", padding: "0.6rem 0", borderBottom: "1px solid rgba(212,175,55,0.08)" }}>
               <span style={{ color: "rgba(245,240,225,0.85)" }}>{type}</span>
@@ -119,10 +120,10 @@ export default function VideoPricingArPage() {
         </h3>
         <div style={{ background: "rgba(212,175,55,0.06)", border: "1px solid rgba(212,175,55,0.12)", borderRadius: "4px", padding: "1.25rem 1.5rem", marginBottom: "2.5rem" }}>
           {[
-            { type: "إعلان رقمي (15-30 ثانية)", price: "AED 12,000 – 35,000" },
-            { type: "إعلان تلفزيوني كامل (30-60 ثانية)", price: "AED 45,000 – 150,000" },
-            { type: "إعلان سيارة (Car Commercial)", price: "AED 35,000 – 90,000" },
-            { type: "إعلان عقاري أو فندقي", price: "AED 25,000 – 70,000" },
+            { type: "إعلان رقمي بيوم تصوير واحد", price: "من 15,000 درهم" },
+            { type: "إعلان تلفزيوني، 2 إلى 3 أيام تصوير", price: "من 45,000 درهم" },
+            { type: "فيلم معرض سيارات (الإعلان المتكامل من 25,000 درهم)", price: "من 8,000 درهم" },
+            { type: "إعلان عقاري أو فندقي بسيناريو", price: "من 15,000 درهم" },
           ].map(({ type, price }) => (
             <div key={type} style={{ display: "flex", justifyContent: "space-between", padding: "0.6rem 0", borderBottom: "1px solid rgba(212,175,55,0.08)" }}>
               <span style={{ color: "rgba(245,240,225,0.85)" }}>{type}</span>
@@ -136,7 +137,7 @@ export default function VideoPricingArPage() {
           لماذا تختلف الأسعار هذا الاختلاف؟
         </h2>
         <p style={{ marginBottom: "1.2rem" }}>
-          حين يسمع أحدهم أن فيديو الشركة يتراوح بين AED 8,000 وAED 80,000، يتساءل: ما الفرق؟
+          حين يسمع أحدهم أن فيديو الشركة يبدأ من 5,000 درهم وقد يتجاوز 150,000 درهم، يتساءل: ما الفرق؟
           الإجابة في ثلاثة عناصر رئيسية:
         </p>
 
@@ -156,7 +157,7 @@ export default function VideoPricingArPage() {
         <h3 style={{ fontSize: "1.1rem", fontWeight: 700, color: "var(--cream)", marginBottom: "0.5rem", marginTop: "1.5rem" }}>3. الموقع والتصاريح</h3>
         <p style={{ marginBottom: "2.5rem", color: "rgba(245,240,225,0.8)" }}>
           التصوير في مكان خاص مجاني. التصوير في وسط دبي أو على الشاطئ أو بجوار ناطحات السحاب قد يتطلب
-          تصاريح من بلدية دبي أو هيئة إمارات للسياحة تبدأ من AED 1,500. الطائرات المسيّرة تحتاج رخصة
+          رسوم التصاريح والمواقع تحددها الجهة المالكة وتُحسب منفصلة. الطائرات المسيّرة تحتاج رخصة
  فريقنا مرخّص بالكامل.
         </p>
 
@@ -184,39 +185,11 @@ export default function VideoPricingArPage() {
         </ol>
 
         {/* FAQ */}
-        <h2 style={{ fontSize: "1.5rem", fontWeight: 700, color: "var(--gold)", marginBottom: "1.5rem", marginTop: "3rem" }}>
-          أسئلة شائعة
-        </h2>
-        <div style={{ display: "flex", flexDirection: "column", gap: "1.25rem", marginBottom: "3rem" }}>
-          {[
-            {
-              q: "كم تكلفة إنتاج فيديو احترافي في دبي؟",
-              a: "تبدأ من AED 2,500 لفيديو سوشيال ميديا بسيط وتصل إلى AED 150,000+ للإعلانات التلفزيونية الكاملة.",
-            },
-            {
-              q: "ما العوامل التي تحدد السعر؟",
-              a: "حجم الفريق، عدد أيام التصوير، مستوى التحرير والتأثيرات، الموقع وتصاريحه، والحاجة إلى ممثلين أو موسيقى مرخّصة.",
-            },
-            {
-              q: "هل يمكن إنتاج محتوى سوشيال ميديا بميزانية محدودة؟",
-              a: "نعم. نقدّم حزم ريلز وتيك توك تبدأ من AED 2,500 بإنتاج خفيف وجودة عالية.",
-            },
-            {
-              q: "كم يستغرق إنتاج فيديو الشركات؟",
-              a: "من أسبوع إلى ثلاثة أسابيع حسب تعقيد المشروع. الإعلانات الكبرى قد تحتاج 4-6 أسابيع.",
-            },
-          ].map(({ q, a }) => (
-            <details key={q} style={{ borderBottom: "1px solid rgba(212,175,55,0.12)", paddingBottom: "1rem" }}>
-              <summary style={{ fontWeight: 600, cursor: "pointer", color: "var(--cream)", listStyle: "none", display: "flex", justifyContent: "space-between" }}>
-                {q}<span style={{ color: "var(--gold)" }}>+</span>
-              </summary>
-              <p style={{ marginTop: "0.75rem", color: "rgba(245,240,225,0.7)", lineHeight: "1.7" }}>{a}</p>
-            </details>
-          ))}
-        </div>
 
         {/* CTA */}
-        <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?w=1200&q=80" alt="أسعار تصوير الفيديو الاحترافي في دبي" style={{ width: "100%", height: "420px", objectFit: "cover", borderRadius: "4px", marginBottom: "3rem", display: "block" }} loading="lazy" />
+        <PostHero src="/images/work/on-location.webp" alt="أسعار تصوير الفيديو في دبي 2026 دليل شامل للميزانية والتوقعات" />
+        <PostExtras locale="ar" slug="asear-tasswirvideo-dubai-2026" prices kept={[{"q": "ما العوامل التي تحدد السعر؟", "a": "حجم الفريق، عدد أيام التصوير، مستوى التحرير والتأثيرات، الموقع وتصاريحه، والحاجة إلى ممثلين أو موسيقى مرخّصة."}, {"q": "كم يستغرق إنتاج فيديو الشركات؟", "a": "من أسبوع إلى ثلاثة أسابيع حسب تعقيد المشروع. الإعلانات الكبرى قد تحتاج 4-6 أسابيع."}]} />
+
       </article>
     </>
   );

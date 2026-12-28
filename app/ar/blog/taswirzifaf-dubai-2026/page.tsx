@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { PostExtras, PostHero, PostPrices } from "@/components/blog/LocalizedPostParts";
 
 export const metadata: Metadata = {
   title: "تصوير الزفاف في دبي 2026",
@@ -24,7 +25,7 @@ export default function WeddingPhotographyArPage() {
   const articleSchema = {
     "@context": "https://schema.org",
     "@type": "Article",
-    image: "https://images.unsplash.com/photo-1519741497674-611481863552?w=1200&q=80",
+    image: "https://www.backyardstudioofficial.com/images/work/wedding-film.webp",
     mainEntityOfPage: { "@type": "WebPage", "@id": "https://www.backyardstudioofficial.com/ar/blog/taswirzifaf-dubai-2026" },
     headline: "تصوير حفلات الزفاف في دبي 2026 — دليلك الكامل",
     author: {
@@ -115,7 +116,7 @@ export default function WeddingPhotographyArPage() {
 
         {/* Hero Image placeholder */}
         <div style={{ width: "100%", height: "420px", borderRadius: "4px", marginBottom: "3rem", overflow: "hidden" }}>
-          <img src="https://images.unsplash.com/photo-1519741497674-611481863552?w=1200&q=80" alt="Taswirzifaf Dubai 2026" style={{ width: "100%", height: "420px", objectFit: "cover", borderRadius: "4px", marginBottom: "3rem", display: "block" }} loading="lazy" />
+        <PostHero src="/images/work/wedding-film.webp" alt="تصوير حفلات الزفاف في دبي 2026 دليلك الكامل لاختيار المصور المثالي" />
         </div>
 
         {/* Intro */}
@@ -168,8 +169,7 @@ export default function WeddingPhotographyArPage() {
         <p style={{ marginBottom: "2.5rem" }}>
  التصوير الجوي يُنفَّذ(الهيئة العامة للطيران المدني) لتشغيل الطائرات المسيّرة في جميع أنحاء
           الإمارات. اللقطات الجوية تُضيف بُعداً يستحيل الحصول عليه بأي طريقة أخرى — خاصة في حفلات
-          الفيلل الخاصة والشواطئ وقصور الأفراح الكبرى. أسعار إضافة الدرون تبدأ من AED 1,500 كخدمة
-          مستقلة.
+          الفيلل الخاصة والشواطئ وقصور الأفراح الكبرى. أما التصوير الجوي فيُسعّر منفصلاً بعد فحص الموقع والتصاريح.
         </p>
 
         {/* Section 3 — Pricing */}
@@ -185,20 +185,7 @@ export default function WeddingPhotographyArPage() {
           <h3 style={{ color: "var(--gold)", fontWeight: 700, marginBottom: "1rem", fontSize: "1rem" }}>
             📋 جدول أسعار تصوير الزفاف في دبي
           </h3>
-          <div style={{ display: "grid", gap: "0.75rem" }}>
-            {[
-              { pkg: "حزمة أساسية", detail: "مصور واحد / 4 ساعات / تسليم رقمي", price: "AED 3,500 – 5,500" },
-              { pkg: "حزمة متوسطة", detail: "مصور + مصور فيديو / 8 ساعات / فيديو 5 دقائق", price: "AED 8,000 – 14,000" },
-              { pkg: "حزمة شاملة", detail: "فريق كامل / يوم كامل / فيديو سينمائي + ألبوم طباعة", price: "AED 16,000 – 28,000" },
-              { pkg: "حزمة بريميوم", detail: "جلسة قبل الزفاف + طيران مسيّر + بكرة تسليط الضوء", price: "AED 28,000 – 45,000" },
-            ].map(({ pkg, detail, price }) => (
-              <div key={pkg} style={{ display: "grid", gridTemplateColumns: "1fr 2fr 1fr", gap: "1rem", padding: "0.75rem 0", borderBottom: "1px solid rgba(212,175,55,0.08)" }}>
-                <span style={{ fontWeight: 700, color: "var(--cream)" }}>{pkg}</span>
-                <span style={{ color: "rgba(245,240,225,0.6)", fontSize: "0.875rem" }}>{detail}</span>
-                <span style={{ color: "var(--gold)", fontWeight: 600, textAlign: "left" }}>{price}</span>
-              </div>
-            ))}
-          </div>
+        <PostPrices locale="ar" slug="taswirzifaf-dubai-2026" />
         </div>
 
         <p style={{ marginBottom: "2.5rem", fontSize: "0.875rem", color: "rgba(245,240,225,0.6)" }}>
@@ -249,39 +236,10 @@ export default function WeddingPhotographyArPage() {
         </p>
 
         {/* FAQ Section */}
-        <h2 style={{ fontSize: "1.5rem", fontWeight: 700, color: "var(--gold)", marginBottom: "1.5rem", marginTop: "3rem" }}>
-          أسئلة شائعة
-        </h2>
-        <div style={{ display: "flex", flexDirection: "column", gap: "1.25rem", marginBottom: "3rem" }}>
-          {[
-            {
-              q: "كم تكلفة تصوير حفل الزفاف في دبي؟",
-              a: "تبدأ الأسعار من AED 3,500 للحزم الأساسية. الحزم الشاملة مع الفيديو السينمائي وألبوم الطباعة تتراوح بين AED 16,000 وAED 45,000 أو أكثر حسب احتياجاتكم.",
-            },
-            {
-              q: "ما الفرق بين فيديو الزفاف السينمائي والتقليدي؟",
-              a: "الفيديو التوثيقي يسجّل الحفل كاملاً بالترتيب. الفيديو السينمائي يُنتَج كفيلم قصير مؤثر مع موسيقى وتحرير إبداعي — وهو ما يُشاهَد ويُشارَك مرات ومرات.",
-            },
-            {
-              q: "هل تتوفر خدمة التصوير الجوي بالطائرات المسيّرة؟",
- a: "نعم، فريقنا مرخّص ويمكنه تصوير حفلكم جوياً في أي مكان ضمن الإمارات.",
-            },
-            {
-              q: "متى يجب حجز مصور الأعراس في دبي؟",
-              a: "ينصح بالحجز قبل 6 أشهر على الأقل، وقبل سنة في موسم الأعراس (أكتوبر – مارس).",
-            },
-          ].map(({ q, a }) => (
-            <details key={q} style={{ borderBottom: "1px solid rgba(212,175,55,0.12)", paddingBottom: "1rem" }}>
-              <summary style={{ fontWeight: 600, cursor: "pointer", color: "var(--cream)", listStyle: "none", display: "flex", justifyContent: "space-between" }}>
-                {q}
-                <span style={{ color: "var(--gold)" }}>+</span>
-              </summary>
-              <p style={{ marginTop: "0.75rem", color: "rgba(245,240,225,0.7)", lineHeight: "1.7" }}>{a}</p>
-            </details>
-          ))}
-        </div>
 
         {/* CTA */}
+        <PostExtras locale="ar" slug="taswirzifaf-dubai-2026" kept={[{"q": "ما الفرق بين فيديو الزفاف السينمائي والتقليدي؟", "a": "الفيديو التوثيقي يسجّل الحفل كاملاً بالترتيب. الفيديو السينمائي يُنتَج كفيلم قصير مؤثر مع موسيقى وتحرير إبداعي — وهو ما يُشاهَد ويُشارَك مرات ومرات."}, {"q": "هل تتوفر خدمة التصوير الجوي بالطائرات المسيّرة؟", "a": "نعم، فريقنا مرخّص ويمكنه تصوير حفلكم جوياً في أي مكان ضمن الإمارات."}, {"q": "متى يجب حجز مصور الأعراس في دبي؟", "a": "ينصح بالحجز قبل 6 أشهر على الأقل، وقبل سنة في موسم الأعراس (أكتوبر – مارس)."}]} />
+
         <div
           style={{
             background: "linear-gradient(135deg, rgba(212,175,55,0.1) 0%, rgba(10,10,10,0.5) 100%)",

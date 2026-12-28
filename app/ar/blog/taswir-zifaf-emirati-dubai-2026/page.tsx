@@ -1,9 +1,10 @@
 import type { Metadata } from "next";
+import { PostExtras, PostHero, PostPrices } from "@/components/blog/LocalizedPostParts";
 
 export const metadata: Metadata = {
   title: "تصوير حفلات الزفاف الإماراتية في دبي",
   description:
-    "تصوير حفلات الزفاف الإماراتية من 8,000 درهم. فريق يتحدث العربية، رخصة طيران مسيّر من هيئة الطيران المدني، خبرة في الأعراس الخليجية والإماراتية. استشارة مجانية.",
+    "تصوير حفلات الزفاف الإماراتية من 3,500 درهم. فريق يتحدث العربية، رخصة طيران مسيّر من هيئة الطيران المدني، خبرة في الأعراس الخليجية والإماراتية. استشارة مجانية.",
   alternates: {
     canonical: "https://www.backyardstudioofficial.com/ar/blog/taswir-zifaf-emirati-dubai-2026",
     languages: {
@@ -24,7 +25,7 @@ export default function EmiratiWeddingArPage() {
   const articleSchema = {
     "@context": "https://schema.org",
     "@type": "Article",
-    image: "https://images.unsplash.com/photo-1519741497674-611481863552?w=1200&q=80",
+    image: "https://www.backyardstudioofficial.com/images/work/wedding-film.webp",
     mainEntityOfPage: { "@type": "WebPage", "@id": "https://www.backyardstudioofficial.com/ar/blog/taswir-zifaf-emirati-dubai-2026" },
     headline: "تصوير حفلات الزفاف الإماراتية في دبي 2026 — دليلك الكامل",
     author: {
@@ -112,7 +113,7 @@ export default function EmiratiWeddingArPage() {
         </div>
 
         <div style={{ width: "100%", height: "420px", borderRadius: "4px", marginBottom: "3rem", overflow: "hidden" }}>
-          <img src="https://images.unsplash.com/photo-1519741497674-611481863552?w=1200&q=80" alt="Taswir Zifaf Emirati Dubai 2026" style={{ width: "100%", height: "420px", objectFit: "cover", borderRadius: "4px", marginBottom: "3rem", display: "block" }} loading="lazy" />
+        <PostHero src="/images/work/wedding-film.webp" alt="تصوير حفلات الزفاف الإماراتية في دبي 2026 خبرة خليجية أصيلة، فريق عربي متخصص" />
         </div>
 
         <p style={{ fontSize: "1.1rem", marginBottom: "1.5rem" }}>
@@ -189,53 +190,11 @@ export default function EmiratiWeddingArPage() {
           <h3 style={{ color: "var(--gold)", fontWeight: 700, marginBottom: "1rem", fontSize: "1rem" }}>
             📋 حزم تصوير الأعراس الإماراتية
           </h3>
-          <div style={{ display: "grid", gap: "0.75rem" }}>
-            {[
-              { pkg: "حزمة اليوم الواحد", detail: "تصوير + فيديو / 10 ساعات / تسليم رقمي كامل", price: "AED 8,000 – 12,000" },
-              { pkg: "حزمة المراحل المتعددة", detail: "الحناء + الصبحة + الزفاف / فريق مختلط", price: "AED 16,000 – 24,000" },
-              { pkg: "الحزمة الشاملة", detail: "3 مراحل + فيديو سينمائي + درون + ألبوم طباعة", price: "AED 28,000 – 45,000" },
-              { pkg: "حزمة Pre-Wedding", detail: "جلسة قبل الزفاف في مواقع دبي الأيقونية", price: "AED 3,500 – 6,000" },
-            ].map(({ pkg, detail, price }) => (
-              <div key={pkg} style={{ display: "grid", gridTemplateColumns: "1fr 2fr 1fr", gap: "1rem", padding: "0.75rem 0", borderBottom: "1px solid rgba(212,175,55,0.08)" }}>
-                <span style={{ fontWeight: 700, color: "var(--cream)" }}>{pkg}</span>
-                <span style={{ color: "rgba(245,240,225,0.6)", fontSize: "0.875rem" }}>{detail}</span>
-                <span style={{ color: "var(--gold)", fontWeight: 600, textAlign: "left" }}>{price}</span>
-              </div>
-            ))}
-          </div>
+        <PostPrices locale="ar" slug="taswir-zifaf-emirati-dubai-2026" />
         </div>
 
-        <h2 style={{ fontSize: "1.5rem", fontWeight: 700, color: "var(--gold)", marginBottom: "1.5rem", marginTop: "3rem" }}>
-          أسئلة شائعة
-        </h2>
-        <div style={{ display: "flex", flexDirection: "column", gap: "1.25rem", marginBottom: "3rem" }}>
-          {[
-            {
-              q: "كم تكلفة تصوير حفل الزفاف الإماراتي في دبي؟",
-              a: "تبدأ من AED 8,000 للتغطية الأساسية. الحزم الشاملة للمراحل المتعددة (حناء + صبحة + زفاف) تتراوح بين AED 16,000 وAED 45,000.",
-            },
-            {
-              q: "هل فريقكم متمرس في تصوير الأعراس الخليجية الإماراتية؟",
-              a: "نعم، صوّرنا أكثر من 600 حفل إماراتي وخليجي. فريقنا يفهم كل مرحلة من مراحل العرس ويحترم الخصوصية الثقافية تماماً.",
-            },
-            {
-              q: "هل تتوفر مصوّرات نساء لأقسام السيدات؟",
-              a: "نعم، لدينا مصوّرات متخصصات يغطين مناطق النساء بالكامل مع الحفاظ على الخصوصية الكاملة.",
-            },
-            {
-              q: "متى يجب حجز فريق تصوير الزفاف الإماراتي؟",
-              a: "يُنصح بالحجز قبل 6-12 شهراً، خاصة في موسم الأعراس من أكتوبر إلى مارس حيث تمتلئ مواعيدنا بسرعة.",
-            },
-          ].map(({ q, a }) => (
-            <details key={q} style={{ borderBottom: "1px solid rgba(212,175,55,0.12)", paddingBottom: "1rem" }}>
-              <summary style={{ fontWeight: 600, cursor: "pointer", color: "var(--cream)", listStyle: "none", display: "flex", justifyContent: "space-between" }}>
-                {q}
-                <span style={{ color: "var(--gold)" }}>+</span>
-              </summary>
-              <p style={{ marginTop: "0.75rem", color: "rgba(245,240,225,0.7)", lineHeight: "1.7" }}>{a}</p>
-            </details>
-          ))}
-        </div>
+
+        <PostExtras locale="ar" slug="taswir-zifaf-emirati-dubai-2026" kept={[{"q": "هل فريقكم متمرس في تصوير الأعراس الخليجية الإماراتية؟", "a": "نعم، صوّرنا أكثر من 600 حفل إماراتي وخليجي. فريقنا يفهم كل مرحلة من مراحل العرس ويحترم الخصوصية الثقافية تماماً."}, {"q": "هل تتوفر مصوّرات نساء لأقسام السيدات؟", "a": "نعم، لدينا مصوّرات متخصصات يغطين مناطق النساء بالكامل مع الحفاظ على الخصوصية الكاملة."}, {"q": "متى يجب حجز فريق تصوير الزفاف الإماراتي؟", "a": "يُنصح بالحجز قبل 6-12 شهراً، خاصة في موسم الأعراس من أكتوبر إلى مارس حيث تمتلئ مواعيدنا بسرعة."}]} />
 
         <div
           style={{

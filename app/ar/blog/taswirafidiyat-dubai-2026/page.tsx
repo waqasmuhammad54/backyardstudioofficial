@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { PostExtras, PostHero } from "@/components/blog/LocalizedPostParts";
 
 export const metadata: Metadata = {
   title: "تصوير الفعاليات في دبي 2026",
@@ -33,7 +34,7 @@ export default function EventPhotographyArPage() {
 
   return (
     <div className="min-h-screen" dir="rtl" lang="ar" style={{ background: "var(--black)", color: "var(--cream)" }}>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"Article\",\"headline\":\"تصوير الفعاليات في دبي 2026\",\"description\":\"احجز أفضل مصور فعاليات في دبي. تغطية احترافية للمؤتمرات والحفلات والمعارض في الإمارات. باكيارد ستوديو — 2,400+ مشروع، رد في ساعتين.\",\"image\":\"https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=1200&q=80\",\"inLanguage\":\"ar\",\"url\":\"https://www.backyardstudioofficial.com/ar/blog/taswirafidiyat-dubai-2026\",\"mainEntityOfPage\":{\"@type\":\"WebPage\",\"@id\":\"https://www.backyardstudioofficial.com/ar/blog/taswirafidiyat-dubai-2026\"},\"author\":{\"@type\":\"Organization\",\"@id\":\"https://www.backyardstudioofficial.com/#organization\",\"name\":\"Backyard Studio Official\",\"url\":\"https://www.backyardstudioofficial.com\"},\"publisher\":{\"@type\":\"Organization\",\"@id\":\"https://www.backyardstudioofficial.com/#organization\",\"name\":\"Backyard Studio Official\",\"url\":\"https://www.backyardstudioofficial.com\",\"logo\":{\"@type\":\"ImageObject\",\"url\":\"https://www.backyardstudioofficial.com/logo-black.png\",\"width\":2475,\"height\":3114}}}" }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"Article\",\"headline\":\"تصوير الفعاليات في دبي 2026\",\"description\":\"احجز أفضل مصور فعاليات في دبي. تغطية احترافية للمؤتمرات والحفلات والمعارض في الإمارات. باكيارد ستوديو — 2,400+ مشروع، رد في ساعتين.\",\"image\":\"https://www.backyardstudioofficial.com/images/work/showreel.webp\",\"inLanguage\":\"ar\",\"url\":\"https://www.backyardstudioofficial.com/ar/blog/taswirafidiyat-dubai-2026\",\"mainEntityOfPage\":{\"@type\":\"WebPage\",\"@id\":\"https://www.backyardstudioofficial.com/ar/blog/taswirafidiyat-dubai-2026\"},\"author\":{\"@type\":\"Organization\",\"@id\":\"https://www.backyardstudioofficial.com/#organization\",\"name\":\"Backyard Studio Official\",\"url\":\"https://www.backyardstudioofficial.com\"},\"publisher\":{\"@type\":\"Organization\",\"@id\":\"https://www.backyardstudioofficial.com/#organization\",\"name\":\"Backyard Studio Official\",\"url\":\"https://www.backyardstudioofficial.com\",\"logo\":{\"@type\":\"ImageObject\",\"url\":\"https://www.backyardstudioofficial.com/logo-black.png\",\"width\":2475,\"height\":3114}}}" }} />
 
 <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
 
@@ -56,7 +57,7 @@ export default function EventPhotographyArPage() {
       <article className="max-w-4xl mx-auto px-6 py-16 space-y-12">
 
         <div style={{ width: "100%", height: "420px", borderRadius: "4px", marginBottom: "2rem", overflow: "hidden" }}>
-          <img src="https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=1200&q=80" alt="Taswirafidiyat Dubai 2026" style={{ width: "100%", height: "420px", objectFit: "cover", borderRadius: "4px", marginBottom: "3rem", display: "block" }} loading="lazy" />
+        <PostHero src="/images/work/showreel.webp" alt="تصوير الفعاليات في دبي 2026" />
         </div>
 
         <section>
@@ -67,7 +68,7 @@ export default function EventPhotographyArPage() {
             دبي من أكثر مدن العالم حيوية في مجال الفعاليات — من المؤتمرات الدولية الكبرى في مركز دبي التجاري العالمي، إلى حفلات الغالا الفاخرة في برج العرب وفنادق النخلة، وصولاً إلى إطلاقات المنتجات والمعارض التجارية. هذا المستوى من الأحداث يستوجب فريق تصوير يفهم المعايير البصرية المطلوبة ويعمل بكفاءة تحت الضغط.
           </p>
           <p className="text-base leading-relaxed" style={{ color: "var(--silver)" }}>
-            في باكيارد ستوديو، غطينا أكثر من 500 فعالية في الإمارات منذ تأسيسنا عام 2016 — من اجتماعات مجالس الإدارة الحصرية إلى مؤتمرات بحضور 5,000 مشارك. الخبرة العملية في المواقع، وفهم إيقاع يوم الفعالية، والقدرة على التقاط اللحظات العفوية التي تجعل الصورة حية — هذا ما يفرق بين التوثيق المهني والتصوير العادي.
+            في باكيارد ستوديو، غطينا أكثر من 500 فعالية في الإمارات منذ تأسيسنا عام 2019 — من اجتماعات مجالس الإدارة الحصرية إلى مؤتمرات بحضور 5,000 مشارك. الخبرة العملية في المواقع، وفهم إيقاع يوم الفعالية، والقدرة على التقاط اللحظات العفوية التي تجعل الصورة حية — هذا ما يفرق بين التوثيق المهني والتصوير العادي.
           </p>
         </section>
 
@@ -127,10 +128,9 @@ export default function EventPhotographyArPage() {
           </p>
           <div className="space-y-4">
             {[
-              { range: "AED 2,000 – 2,800", label: "نصف يوم (4 ساعات، مصور واحد)", desc: "مناسب للفعاليات الصغيرة، اجتماعات الأعمال، وإطلاقات المنتجات المحدودة." },
-              { range: "AED 3,500 – 5,000", label: "يوم كامل (8 ساعات، مصور واحد)", desc: "التغطية الأكثر طلباً — تناسب معظم الفعاليات الشركاتية والحفلات الاحتفالية." },
-              { range: "AED 5,000 – 8,000", label: "فريق متكامل (مصور + كاميرا + طاقم دعم)", desc: "للفعاليات الكبيرة ذات القاعات المتعددة أو التي تتطلب تغطية متزامنة من زوايا مختلفة." },
-              { range: "AED 500 إضافية", label: "خدمة التسليم السريع (خلال 4 ساعات)", desc: "50 صورة جاهزة للنشر على وسائل التواصل خلال 4 ساعات من انتهاء الفعالية." },
+              { range: "من 2,500 درهم", label: "نصف يوم (4 ساعات، مصور واحد)", desc: "مناسب للفعاليات الصغيرة، اجتماعات الأعمال، وإطلاقات المنتجات المحدودة." },
+              { range: "من 7,500 درهم", label: "يوم كامل (8 ساعات، مصور صور ومصور فيديو)", desc: "أكثر من 300 صورة وفيديو من خمس دقائق ومقطع في اليوم نفسه." },
+              { range: "من 20,000 درهم", label: "فريق متكامل (مصور + كاميرا + طاقم دعم)", desc: "للفعاليات الكبيرة ذات القاعات المتعددة أو التي تتطلب تغطية متزامنة من زوايا مختلفة." },
             ].map((item, i) => (
               <div key={i} className="flex gap-4 p-4 rounded-lg" style={{ background: "rgba(255,255,255,0.03)", border: "1px solid rgba(212,175,55,0.15)" }}>
                 <div className="flex-shrink-0 text-right" style={{ minWidth: "160px" }}>
@@ -162,20 +162,6 @@ export default function EventPhotographyArPage() {
 
         {/* FAQ */}
         <section>
-          <h2 className="font-display text-3xl mb-8" style={{ color: "var(--gold)" }}>أسئلة شائعة</h2>
-          <div className="space-y-6">
-            {[
-              { q: "كم تكلفة تصوير الفعاليات في دبي؟", a: "تبدأ من AED 2,000 لجلسة 4 ساعات بمصور واحد، وترتفع إلى AED 5,000+ للفعاليات الكبيرة التي تتطلب فريقاً متكاملاً. نوفر عرض سعر تفصيلي خلال ساعتين من استلام طلبك." },
-              { q: "متى نستلم الصور بعد الفعالية؟", a: "نسلم مجموعة مختارة من 50-100 صورة جاهزة للنشر على وسائل التواصل خلال 6 ساعات من انتهاء الفعالية لمن يطلب هذه الخدمة. المجموعة الكاملة المعدلة تُسلَّم خلال 48 ساعة للفعاليات العادية." },
-              { q: "هل تغطون الفعاليات في جميع إمارات الدولة؟", a: "نعم، نغطي الفعاليات في جميع الإمارات السبع ولدينا تجربة في أبرز المواقع الإماراتية كـ ADNEC وفندق الإمارات بالاس في أبوظبي، ومركز الشارقة للمعارض، والفنادق الكبرى في رأس الخيمة." },
-              { q: "كيف نضمن عدم تفويت أي لحظة مهمة؟", a: "من خلال المكالمة التحضيرية التفصيلية قبل الفعالية، والوصول المبكر لتقييم المكان، والعمل بفريق يضم مصورين اثنين على الأقل للفعاليات الكبيرة — مما يضمن تغطية متزامنة لجميع اللحظات المهمة." },
-            ].map((faq, i) => (
-              <div key={i} className="p-6 rounded-lg" style={{ background: "rgba(255,255,255,0.03)", border: "1px solid rgba(212,175,55,0.15)" }}>
-                <h3 className="font-semibold text-lg mb-3" style={{ color: "var(--cream)" }}>{faq.q}</h3>
-                <p className="text-base leading-relaxed" style={{ color: "var(--silver)" }}>{faq.a}</p>
-              </div>
-            ))}
-          </div>
         </section>
 
         {/* CTA */}
@@ -184,6 +170,8 @@ export default function EventPhotographyArPage() {
           <p className="mb-8 text-lg" style={{ color: "var(--silver)" }}>
             تواصل معنا اليوم للحصول على عرض سعر مخصص لفعاليتك. نرد خلال ساعتين، 7 أيام في الأسبوع.
           </p>
+        <PostExtras locale="ar" slug="taswirafidiyat-dubai-2026" prices kept={[{"q": "متى نستلم الصور بعد الفعالية؟", "a": "نسلم مجموعة مختارة من 50-100 صورة جاهزة للنشر على وسائل التواصل خلال 6 ساعات من انتهاء الفعالية لمن يطلب هذه الخدمة. المجموعة الكاملة المعدلة تُسلَّم خلال 48 ساعة للفعاليات العادية."}, {"q": "هل تغطون الفعاليات في جميع إمارات الدولة؟", "a": "نعم، نغطي الفعاليات في جميع الإمارات السبع ولدينا تجربة في أبرز المواقع الإماراتية كـ ADNEC وفندق الإمارات بالاس في أبوظبي، ومركز الشارقة للمعارض، والفنادق الكبرى في رأس الخيمة."}, {"q": "كيف نضمن عدم تفويت أي لحظة مهمة؟", "a": "من خلال المكالمة التحضيرية التفصيلية قبل الفعالية، والوصول المبكر لتقييم المكان، والعمل بفريق يضم مصورين اثنين على الأقل للفعاليات الكبيرة — مما يضمن تغطية متزامنة لجميع اللحظات المهمة."}]} />
+
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <a href="/ar/contact" className="inline-block px-8 py-4 rounded font-semibold transition-all" style={{ background: "var(--gold)", color: "#000" }}>
               احصل على عرض سعر مجاني

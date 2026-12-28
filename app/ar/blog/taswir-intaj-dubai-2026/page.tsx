@@ -1,9 +1,10 @@
 import type { Metadata } from "next";
+import { PostExtras, PostPrices } from "@/components/blog/LocalizedPostParts";
 
 export const metadata: Metadata = {
   title: "تصوير منتجات في دبي 2026",
   description:
-    "تصوير منتجات احترافي في دبي للتجارة الإلكترونية، الكتالوجات وحملات العلامات التجارية. مجوهرات، عطور، مستحضرات تجميل، منتجات غذائية. من AED 75/صورة.",
+    "تصوير منتجات احترافي في دبي للتجارة الإلكترونية، الكتالوجات وحملات العلامات التجارية. مجوهرات، عطور، مستحضرات تجميل، منتجات غذائية. من 150 درهم/صورة.",
   alternates: {
     canonical: "https://www.backyardstudioofficial.com/ar/blog/taswir-intaj-dubai-2026",
     languages: {
@@ -23,7 +24,7 @@ export default function ProductPhotographyArPage() {
   const articleSchema = {
     "@context": "https://schema.org",
     "@type": "Article",
-    image: "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=1200&q=80",
+    image: "https://www.backyardstudioofficial.com/og-image.jpg",
     mainEntityOfPage: { "@type": "WebPage", "@id": "https://www.backyardstudioofficial.com/ar/blog/taswir-intaj-dubai-2026" },
     headline: "تصوير منتجات في دبي 2026 — دليلك الشامل",
     author: { "@type": "Person", name: "Fahad Iqbal Butt", jobTitle: "المدير الإبداعي — باكيارد ستوديو أوفيشيال" },
@@ -64,7 +65,6 @@ export default function ProductPhotographyArPage() {
         </div>
 
         <div style={{ width: "100%", height: "420px", borderRadius: "4px", marginBottom: "3rem", overflow: "hidden", position: "relative" }}>
-          <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=1200&q=80" alt="Product Photography Dubai 2026" style={{ width: "100%", height: "100%", objectFit: "cover", display: "block" }} loading="lazy" />
         </div>
 
         <p style={{ fontSize: "1.1rem", marginBottom: "1.5rem" }}>
@@ -97,22 +97,9 @@ export default function ProductPhotographyArPage() {
         <h2 style={{ fontSize: "1.5rem", fontWeight: 700, color: "var(--gold)", marginBottom: "1.5rem", marginTop: "3rem" }}>
           باقات تصوير المنتجات في دبي
         </h2>
-        <div style={{ background: "rgba(212,175,55,0.06)", border: "1px solid rgba(212,175,55,0.15)", borderRadius: "4px", padding: "1.5rem 2rem", marginBottom: "2rem" }}>
-          {[
-            { pkg: "منتج واحد (أمازون)", detail: "7 صور / خلفية بيضاء / معدّلة", price: "من AED 500" },
-            { pkg: "تجارة إلكترونية (للصورة)", detail: "خلفية بيضاء / 3 زوايا / الحد الأدنى 5 منتجات", price: "من AED 75/صورة" },
-            { pkg: "يوم كتالوج", detail: "15–25 منتجاً / استوديو يوم كامل", price: "من AED 2,500" },
-            { pkg: "حملة إعلانية", detail: "توجيه إبداعي / 10–15 صورة / حقوق استخدام", price: "من AED 4,000" },
-          ].map(({ pkg, detail, price }) => (
-            <div key={pkg} style={{ display: "flex", justifyContent: "space-between", alignItems: "flex-start", padding: "0.75rem 0", borderBottom: "1px solid rgba(212,175,55,0.08)" }}>
-              <div>
-                <div style={{ fontWeight: 700, color: "var(--cream)", fontSize: "0.95rem" }}>{pkg}</div>
-                <div style={{ fontSize: "0.8rem", color: "rgba(245,240,225,0.68)", marginTop: "0.2rem" }}>{detail}</div>
-              </div>
-              <div style={{ color: "var(--gold)", fontWeight: 700, whiteSpace: "nowrap", marginLeft: "1rem" }}>{price}</div>
-            </div>
-          ))}
-        </div>
+        <PostPrices locale="ar" slug="taswir-intaj-dubai-2026" />
+
+        <PostExtras locale="ar" slug="taswir-intaj-dubai-2026" />
 
         <div style={{ background: "rgba(212,175,55,0.08)", border: "1px solid rgba(212,175,55,0.2)", borderRadius: "4px", padding: "2rem", marginTop: "3rem", textAlign: "center" }}>
           <p style={{ color: "var(--gold)", fontWeight: 700, fontSize: "1.1rem", marginBottom: "0.5rem" }}>احجز جلسة تصوير منتجاتك في دبي</p>

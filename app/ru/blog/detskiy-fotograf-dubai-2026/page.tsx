@@ -1,9 +1,10 @@
 import type { Metadata } from "next";
+import { PostExtras, PostPrices } from "@/components/blog/LocalizedPostParts";
 
 export const metadata: Metadata = {
   title: "Детский фотограф в Дубае 2026",
   description:
-    "Профессиональный детский фотограф в Дубае. Фотосессии новорождённых, малышей, дошкольников и школьников — в студии и на природе. От AED 800.",
+    "Профессиональный детский фотограф в Дубае. Фотосессии новорождённых, малышей, дошкольников и школьников — в студии и на природе. От 1 500 AED.",
   alternates: {
     canonical: "https://www.backyardstudioofficial.com/ru/blog/detskiy-fotograf-dubai-2026",
     languages: {
@@ -23,7 +24,7 @@ export default function KidsPhotographerRuPage() {
   const articleSchema = {
     "@context": "https://schema.org",
     "@type": "Article",
-    image: "https://images.unsplash.com/photo-1471286174890-9c112ac6476d?w=1200&q=80",
+    image: "https://www.backyardstudioofficial.com/og-image.jpg",
     mainEntityOfPage: { "@type": "WebPage", "@id": "https://www.backyardstudioofficial.com/ru/blog/detskiy-fotograf-dubai-2026" },
     headline: "Детский фотограф в Дубае 2026 — как выбрать и что подготовить",
     author: { "@type": "Person", name: "Fahad Iqbal Butt", jobTitle: "Творческий директор — Backyard Studio Official" },
@@ -64,7 +65,6 @@ export default function KidsPhotographerRuPage() {
         </div>
 
         <div style={{ width: "100%", height: "420px", borderRadius: "4px", marginBottom: "3rem", overflow: "hidden", position: "relative" }}>
-          <img src="https://images.unsplash.com/photo-1471286174890-9c112ac6476d?w=1200&q=80" alt="Kids Photographer Dubai 2026" style={{ width: "100%", height: "100%", objectFit: "cover", display: "block" }} loading="lazy" />
         </div>
 
         <p style={{ fontSize: "1.1rem", marginBottom: "1.5rem" }}>
@@ -99,22 +99,9 @@ export default function KidsPhotographerRuPage() {
         <h2 style={{ fontSize: "1.5rem", fontWeight: 700, color: "var(--gold)", marginBottom: "1.5rem", marginTop: "3rem" }}>
           Пакеты детской фотосессии в Дубае
         </h2>
-        <div style={{ background: "rgba(212,175,55,0.06)", border: "1px solid rgba(212,175,55,0.15)", borderRadius: "4px", padding: "1.5rem 2rem", marginBottom: "2rem" }}>
-          {[
-            { pkg: "Студийная мини-сессия", detail: "45 мин / 15–20 фото", price: "от AED 800" },
-            { pkg: "Студийная полная", detail: "90 мин / 25–35 фото", price: "от AED 1 200" },
-            { pkg: "Выездная (парк / пляж)", detail: "90 мин / 30–40 фото", price: "от AED 1 400" },
-            { pkg: "Семейная с детьми", detail: "2 часа / 40–50 фото", price: "от AED 1 800" },
-          ].map(({ pkg, detail, price }) => (
-            <div key={pkg} style={{ display: "flex", justifyContent: "space-between", alignItems: "flex-start", padding: "0.75rem 0", borderBottom: "1px solid rgba(212,175,55,0.08)" }}>
-              <div>
-                <div style={{ fontWeight: 700, color: "var(--cream)", fontSize: "0.95rem" }}>{pkg}</div>
-                <div style={{ fontSize: "0.8rem", color: "rgba(245,240,225,0.68)", marginTop: "0.2rem" }}>{detail}</div>
-              </div>
-              <div style={{ color: "var(--gold)", fontWeight: 700, whiteSpace: "nowrap", marginLeft: "1rem" }}>{price}</div>
-            </div>
-          ))}
-        </div>
+        <PostPrices locale="ru" slug="detskiy-fotograf-dubai-2026" />
+
+        <PostExtras locale="ru" slug="detskiy-fotograf-dubai-2026" />
 
         <div style={{ background: "rgba(212,175,55,0.08)", border: "1px solid rgba(212,175,55,0.2)", borderRadius: "4px", padding: "2rem", marginTop: "3rem", textAlign: "center" }}>
           <p style={{ color: "var(--gold)", fontWeight: 700, fontSize: "1.1rem", marginBottom: "0.5rem" }}>Записаться на детскую фотосессию в Дубае</p>

@@ -1,9 +1,10 @@
 import type { Metadata } from "next";
+import { PostExtras, PostHero, PostPrices } from "@/components/blog/LocalizedPostParts";
 
 export const metadata: Metadata = {
   title: "Фэшн фотография в Дубае 2026",
   description:
-    "Профессиональная фэшн фотосессия в Дубае для брендов, дизайнеров и инфлюенсеров. От AED 1 500. Студийная и выездная съёмка, сдача за 72 часа.",
+    "Профессиональная фэшн фотосессия в Дубае для брендов, дизайнеров и инфлюенсеров. От 1 950 AED. Студийная и выездная съёмка, сдача за 72 часа.",
   alternates: {
     canonical: "https://www.backyardstudioofficial.com/ru/blog/fashion-fotografiya-dubai-2026",
     languages: {
@@ -22,7 +23,7 @@ export const metadata: Metadata = {
 export default function FashionPhotographyRuPage() {
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"Article\",\"headline\":\"Фэшн фотография в Дубае 2026\",\"description\":\"Профессиональная фэшн фотосессия в Дубае для брендов, дизайнеров и инфлюенсеров. От AED 1 500. Студийная и выездная съёмка, сдача за 72 часа.\",\"image\":\"https://images.unsplash.com/photo-1469334031218-e382a71b716b?w=1200&q=80\",\"inLanguage\":\"ru\",\"url\":\"https://www.backyardstudioofficial.com/ru/blog/fashion-fotografiya-dubai-2026\",\"mainEntityOfPage\":{\"@type\":\"WebPage\",\"@id\":\"https://www.backyardstudioofficial.com/ru/blog/fashion-fotografiya-dubai-2026\"},\"datePublished\":\"2026-06-22\",\"dateModified\":\"2026-06-22\",\"author\":{\"@type\":\"Organization\",\"@id\":\"https://www.backyardstudioofficial.com/#organization\",\"name\":\"Backyard Studio Official\",\"url\":\"https://www.backyardstudioofficial.com\"},\"publisher\":{\"@type\":\"Organization\",\"@id\":\"https://www.backyardstudioofficial.com/#organization\",\"name\":\"Backyard Studio Official\",\"url\":\"https://www.backyardstudioofficial.com\",\"logo\":{\"@type\":\"ImageObject\",\"url\":\"https://www.backyardstudioofficial.com/logo-black.png\",\"width\":2475,\"height\":3114}}}" }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"Article\",\"headline\":\"Фэшн фотография в Дубае 2026\",\"description\":\"Профессиональная фэшн фотосессия в Дубае для брендов, дизайнеров и инфлюенсеров. От 1 950 AED. Студийная и выездная съёмка, сдача за 72 часа.\",\"image\":\"https://www.backyardstudioofficial.com/images/work/fashion-film.webp\",\"inLanguage\":\"ru\",\"url\":\"https://www.backyardstudioofficial.com/ru/blog/fashion-fotografiya-dubai-2026\",\"mainEntityOfPage\":{\"@type\":\"WebPage\",\"@id\":\"https://www.backyardstudioofficial.com/ru/blog/fashion-fotografiya-dubai-2026\"},\"datePublished\":\"2026-06-22\",\"dateModified\":\"2026-12-28\",\"author\":{\"@type\":\"Organization\",\"@id\":\"https://www.backyardstudioofficial.com/#organization\",\"name\":\"Backyard Studio Official\",\"url\":\"https://www.backyardstudioofficial.com\"},\"publisher\":{\"@type\":\"Organization\",\"@id\":\"https://www.backyardstudioofficial.com/#organization\",\"name\":\"Backyard Studio Official\",\"url\":\"https://www.backyardstudioofficial.com\",\"logo\":{\"@type\":\"ImageObject\",\"url\":\"https://www.backyardstudioofficial.com/logo-black.png\",\"width\":2475,\"height\":3114}}}" }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Главная\",\"item\":\"https://www.backyardstudioofficial.com/ru\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Блог\",\"item\":\"https://www.backyardstudioofficial.com/ru/blog\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Фэшн фотография в Дубае 2026\",\"item\":\"https://www.backyardstudioofficial.com/ru/blog/fashion-fotografiya-dubai-2026\"}]}" }} />
 
 <article style={{ fontFamily: "Inter, sans-serif", maxWidth: "860px", margin: "0 auto", padding: "4rem 2rem", color: "var(--cream)", lineHeight: "1.85" }}>
@@ -47,8 +48,7 @@ export default function FashionPhotographyRuPage() {
           <span>22 июня 2026</span>
           <span>7 минут чтения</span>
         </div>
-
-        <img src="https://images.unsplash.com/photo-1469334031218-e382a71b716b?w=1200&q=80" alt="Fashion Photography Dubai 2026" style={{ width: "100%", height: "420px", objectFit: "cover", borderRadius: "4px", marginBottom: "3rem", display: "block" }} loading="lazy" />
+        <PostHero src="/images/work/fashion-film.webp" alt="Фэшн фотография в Дубае 2026 Снимки, которые продают образ" />
 
         <p style={{ fontSize: "1.1rem", marginBottom: "1.5rem" }}>
           Дубай давно стал региональным центром моды. Недели высокой моды, международные
@@ -76,21 +76,9 @@ export default function FashionPhotographyRuPage() {
           Лучшие результаты часто получаются из сочетания обоих форматов за один день.
         </p>
 
-        <div style={{ background: "rgba(212,175,55,0.06)", border: "1px solid rgba(212,175,55,0.15)", borderRadius: "4px", padding: "1.5rem 2rem", marginBottom: "2rem" }}>
-          {[
-            { pkg: "Студия полдня", detail: "4 часа / 30 снимков", price: "от AED 1 500" },
-            { pkg: "Выездная съёмка", detail: "4 часа / 25 снимков / 1 локация", price: "от AED 2 200" },
-            { pkg: "Полный день", detail: "8 часов / 60+ снимков / 2 локации", price: "от AED 4 500" },
-          ].map(({ pkg, detail, price }) => (
-            <div key={pkg} style={{ display: "flex", justifyContent: "space-between", alignItems: "flex-start", padding: "0.75rem 0", borderBottom: "1px solid rgba(212,175,55,0.08)" }}>
-              <div>
-                <div style={{ fontWeight: 700, color: "var(--cream)", fontSize: "0.95rem" }}>{pkg}</div>
-                <div style={{ fontSize: "0.8rem", color: "rgba(245,240,225,0.68)", marginTop: "0.2rem" }}>{detail}</div>
-              </div>
-              <div style={{ color: "var(--gold)", fontWeight: 700, whiteSpace: "nowrap", marginLeft: "1rem" }}>{price}</div>
-            </div>
-          ))}
-        </div>
+        <PostPrices locale="ru" slug="fashion-fotografiya-dubai-2026" />
+
+        <PostExtras locale="ru" slug="fashion-fotografiya-dubai-2026" />
 
         <div style={{ background: "rgba(212,175,55,0.08)", border: "1px solid rgba(212,175,55,0.2)", borderRadius: "4px", padding: "2rem", marginTop: "3rem", textAlign: "center" }}>
           <p style={{ color: "var(--gold)", fontWeight: 700, fontSize: "1.1rem", marginBottom: "0.5rem" }}>Обсудить фэшн съёмку</p>

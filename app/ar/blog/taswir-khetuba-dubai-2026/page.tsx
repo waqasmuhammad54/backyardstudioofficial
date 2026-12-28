@@ -1,9 +1,10 @@
 import type { Metadata } from "next";
+import { PostExtras, PostHero, PostPrices } from "@/components/blog/LocalizedPostParts";
 
 export const metadata: Metadata = {
   title: "تصوير الخطوبة في دبي 2026",
   description:
-    "تصوير جلسة الخطوبة في دبي من AED 1,500. مواقع مميزة، مصور متخصص بالمناسبات العاطفية، تسليم الصور خلال 48 ساعة. استشارة مجانية.",
+    "تصوير جلسة الخطوبة في دبي من 1,500 درهم. مواقع مميزة، مصور متخصص بالمناسبات العاطفية، تسليم الصور خلال 48 ساعة. استشارة مجانية.",
   alternates: {
     canonical: "https://www.backyardstudioofficial.com/ar/blog/taswir-khetuba-dubai-2026",
     languages: {
@@ -15,7 +16,7 @@ export const metadata: Metadata = {
     locale: "ar_AE",
     title: "تصوير الخطوبة في دبي 2026 | باكيارد ستوديو",
     description:
-      "جلسة خطوبة لا تُنسى في أجمل مواقع دبي. مصور متخصص، أسعار من AED 1,500، تسليم سريع.",
+      "جلسة خطوبة لا تُنسى في أجمل مواقع دبي. مصور متخصص، أسعار من 1,500 درهم، تسليم سريع.",
     images: [{ url: "/og-image.jpg", width: 1200, height: 630 }],
   },
 };
@@ -24,7 +25,7 @@ export default function EngagementPhotographyArPage() {
   const articleSchema = {
     "@context": "https://schema.org",
     "@type": "Article",
-    image: "https://images.unsplash.com/photo-1515934751635-c81c6bc9a2d8?w=1200&q=80",
+    image: "https://www.backyardstudioofficial.com/images/work/couple-film.webp",
     mainEntityOfPage: { "@type": "WebPage", "@id": "https://www.backyardstudioofficial.com/ar/blog/taswir-khetuba-dubai-2026" },
     headline: "تصوير الخطوبة في دبي 2026 — دليلك الكامل للجلسة المثالية",
     author: {
@@ -88,7 +89,7 @@ export default function EngagementPhotographyArPage() {
         </div>
 
         <div style={{ width: "100%", height: "420px", borderRadius: "4px", marginBottom: "3rem", overflow: "hidden" }}>
-          <img src="https://images.unsplash.com/photo-1515934751635-c81c6bc9a2d8?w=1200&q=80" alt="Taswir Khetuba Dubai 2026" style={{ width: "100%", height: "420px", objectFit: "cover", borderRadius: "4px", marginBottom: "3rem", display: "block" }} loading="lazy" />
+        <PostHero src="/images/work/couple-film.webp" alt="تصوير الخطوبة في دبي 2026 جلسة لا تُنسى في أجمل مواقع المدينة" />
         </div>
 
         <p style={{ fontSize: "1.1rem", marginBottom: "1.5rem" }}>
@@ -144,41 +145,10 @@ export default function EngagementPhotographyArPage() {
         <h2 style={{ fontSize: "1.5rem", fontWeight: 700, color: "var(--gold)", marginBottom: "1.2rem", marginTop: "3rem" }}>
           أسعار جلسة الخطوبة في دبي 2026
         </h2>
-        <div style={{ background: "rgba(212,175,55,0.06)", border: "1px solid rgba(212,175,55,0.15)", borderRadius: "4px", padding: "1.5rem 2rem", marginBottom: "2rem" }}>
-          <div style={{ display: "grid", gap: "0.75rem" }}>
-            {[
-              { pkg: "جلسة أساسية", detail: "ساعتان / موقع واحد / 30 صورة محررة", price: "AED 1,500" },
-              { pkg: "جلسة موسّعة", detail: "3 ساعات / موقعان / 60 صورة + ريلز", price: "AED 2,800" },
-              { pkg: "جلسة غروب مميزة", detail: "4 ساعات / 3 مواقع / 100 صورة + فيديو", price: "AED 4,500" },
-            ].map(({ pkg, detail, price }) => (
-              <div key={pkg} style={{ display: "grid", gridTemplateColumns: "1fr 2fr 1fr", gap: "1rem", padding: "0.75rem 0", borderBottom: "1px solid rgba(212,175,55,0.08)" }}>
-                <span style={{ fontWeight: 700, color: "var(--cream)" }}>{pkg}</span>
-                <span style={{ color: "rgba(245,240,225,0.6)", fontSize: "0.875rem" }}>{detail}</span>
-                <span style={{ color: "var(--gold)", fontWeight: 600, textAlign: "left" }}>{price}</span>
-              </div>
-            ))}
-          </div>
-          <p style={{ marginTop: "1rem", fontSize: "0.85rem", color: "rgba(245,240,225,0.68)" }}>
-            * عملاء حزمة الزفاف يحصلون على جلسة الخطوبة الأساسية مجاناً.
-          </p>
-        </div>
+        <PostPrices locale="ar" slug="taswir-khetuba-dubai-2026" />
 
-        <h2 style={{ fontSize: "1.5rem", fontWeight: 700, color: "var(--gold)", marginBottom: "1.5rem", marginTop: "3rem" }}>أسئلة شائعة</h2>
-        <div style={{ display: "flex", flexDirection: "column", gap: "1.25rem", marginBottom: "3rem" }}>
-          {[
-            { q: "كم تكلفة تصوير جلسة الخطوبة في دبي؟", a: "تبدأ من AED 1,500 للجلسة الأساسية. الجلسات الممتدة مع أكثر من موقع تتراوح بين AED 2,800 وAED 4,500." },
-            { q: "ما أفضل مواقع تصوير الخطوبة في دبي؟", a: "دبي كريك هاربر، البستكية، شاطئ جميرا، والداون تاون مع برج خليفة. نساعدكم في اختيار ما يناسب شخصيتكم." },
-            { q: "متى يُنصح بجلسة تصوير الخطوبة؟", a: "الساعة الأولى بعد الشروق أو الساعة الأخيرة قبل الغروب — الضوء الذهبي يصنع الفارق. أكتوبر إلى مارس هو الموسم المثالي." },
-            { q: "هل يمكن تصوير الخطوبة داخل الفندق أو الاستديو؟", a: "بالتأكيد. لدينا إمكانية التصوير في مواقع داخلية فاخرة أو بإضاءة الاستديو إذا كانت الطبيعة لا تناسب ذوقكم." },
-          ].map(({ q, a }) => (
-            <details key={q} style={{ borderBottom: "1px solid rgba(212,175,55,0.12)", paddingBottom: "1rem" }}>
-              <summary style={{ fontWeight: 600, cursor: "pointer", color: "var(--cream)", listStyle: "none", display: "flex", justifyContent: "space-between" }}>
-                {q}<span style={{ color: "var(--gold)" }}>+</span>
-              </summary>
-              <p style={{ marginTop: "0.75rem", color: "rgba(245,240,225,0.7)", lineHeight: "1.7" }}>{a}</p>
-            </details>
-          ))}
-        </div>
+
+        <PostExtras locale="ar" slug="taswir-khetuba-dubai-2026" kept={[{"q": "ما أفضل مواقع تصوير الخطوبة في دبي؟", "a": "دبي كريك هاربر، البستكية، شاطئ جميرا، والداون تاون مع برج خليفة. نساعدكم في اختيار ما يناسب شخصيتكم."}, {"q": "متى يُنصح بجلسة تصوير الخطوبة؟", "a": "الساعة الأولى بعد الشروق أو الساعة الأخيرة قبل الغروب — الضوء الذهبي يصنع الفارق. أكتوبر إلى مارس هو الموسم المثالي."}, {"q": "هل يمكن تصوير الخطوبة داخل الفندق أو الاستديو؟", "a": "بالتأكيد. لدينا إمكانية التصوير في مواقع داخلية فاخرة أو بإضاءة الاستديو إذا كانت الطبيعة لا تناسب ذوقكم."}]} />
 
         <div style={{ background: "linear-gradient(135deg, rgba(212,175,55,0.1) 0%, rgba(10,10,10,0.5) 100%)", border: "1px solid rgba(212,175,55,0.25)", borderRadius: "4px", padding: "2.5rem", textAlign: "center", marginTop: "3rem" }}>
           <h3 style={{ color: "var(--gold)", fontWeight: 800, fontSize: "1.3rem", marginBottom: "0.75rem" }}>احجز جلسة الخطوبة</h3>

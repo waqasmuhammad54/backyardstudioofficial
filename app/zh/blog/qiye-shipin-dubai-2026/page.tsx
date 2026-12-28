@@ -1,9 +1,10 @@
 import type { Metadata } from "next";
+import { PostExtras, PostHero, PostPrices } from "@/components/blog/LocalizedPostParts";
 
 export const metadata: Metadata = {
   title: "迪拜企业宣传片与客户证言2026",
   description:
-    "迪拜专业企业视频制作AED 8,000起——企业品牌片、产品宣传视频、客户证言、招募影片。Backyard Studio为迪拜100+品牌提供服务。",
+    "迪拜专业企业视频制作5,000 迪拉姆起——企业品牌片、产品宣传视频、客户证言、招募影片。Backyard Studio为迪拜100+品牌提供服务。",
   alternates: {
     canonical: "https://www.backyardstudioofficial.com/zh/blog/qiye-shipin-dubai-2026",
     languages: {
@@ -14,7 +15,7 @@ export const metadata: Metadata = {
   openGraph: {
     locale: "zh_CN",
     title: "迪拜企业视频制作2026 | Backyard Studio",
-    description: "品牌片、客户证言、产品视频——迪拜企业级制作AED 8,000起。",
+    description: "品牌片、客户证言、产品视频——迪拜企业级制作5,000 迪拉姆起。",
     images: [{ url: "/og-image.jpg", width: 1200, height: 630 }],
   },
 };
@@ -23,7 +24,7 @@ export default function CorporateVideoZhPage() {
   const articleSchema = {
     "@context": "https://schema.org",
     "@type": "Article",
-    image: "https://images.unsplash.com/photo-1556761175-5973dc0f32e7?w=1400&q=80",
+    image: "https://www.backyardstudioofficial.com/images/work/corporate-training.webp",
     mainEntityOfPage: { "@type": "WebPage", "@id": "https://www.backyardstudioofficial.com/zh/blog/qiye-shipin-dubai-2026" },
     headline: "迪拜企业视频制作2026：品牌影片、宣传片与客户证言",
     author: { "@type": "Person", name: "Syed Mazhar Zaidi", jobTitle: "Director — Backyard Studio Official" },
@@ -51,7 +52,7 @@ export default function CorporateVideoZhPage() {
         <div style={{ display: "flex", gap: "1.5rem", fontSize: "0.85rem", color: "rgba(245,240,225,0.68)", marginBottom: "3rem", flexWrap: "wrap" }}>
           <span>Syed Mazhar Zaidi</span><span>2026年6月</span><span>8分钟阅读</span>
         </div>
-        <img src="https://images.unsplash.com/photo-1556761175-5973dc0f32e7?w=1400&q=80" alt="迪拜企业视频拍摄制作现场" style={{ width: "100%", height: "360px", objectFit: "cover", borderRadius: "4px", marginBottom: "3rem" }} />
+        <PostHero src="/images/work/corporate-training.webp" alt="迪拜企业视频制作2026 品牌影片 · 客户证言 · 产品宣传视频" />
         <p style={{ fontSize: "1.05rem", marginBottom: "1.5rem" }}>研究显示，企业官网首页放置品牌影片后，平均停留时间延长88%，转化率提升80%。在迪拜这个国际化商业中心，一支高质量企业视频不仅是品牌资产，更是赢得客户信任的第一步。</p>
         <p style={{ marginBottom: "2.5rem" }}>Backyard Studio已为迪拜100+企业提供视频制作服务，涵盖科技公司、房地产开发商、零售品牌、医疗机构和教育机构。导演Syed Mazhar Zaidi带领全职团队，从脚本到精修全程负责，确保每个项目准时交付。</p>
 
@@ -76,36 +77,10 @@ export default function CorporateVideoZhPage() {
         <p style={{ marginBottom: "2.5rem" }}>我们为需要覆盖中文和英文受众的企业提供双语版本，包括双语字幕、独立版本剪辑和配音服务。适合希望进入内地市场或服务迪拜华人商业社区的企业。</p>
 
         <h2 style={{ fontSize: "1.4rem", fontWeight: 700, color: "var(--gold)", marginBottom: "1.2rem", marginTop: "3rem" }}>2026年企业视频制作收费参考</h2>
-        <div style={{ background: "rgba(212,175,55,0.06)", border: "1px solid rgba(212,175,55,0.15)", borderRadius: "4px", padding: "1.5rem 2rem", marginBottom: "2rem" }}>
-          {[
-            { pkg: "基础企业介绍片", detail: "2-3分钟 / 1天拍摄 / 字幕 / 背景音乐", price: "AED 8,000 – 12,000" },
-            { pkg: "标准品牌影片", detail: "3-5分钟 / 2天拍摄 / 访谈+B-Roll / 动效", price: "AED 15,000 – 25,000" },
-            { pkg: "客户证言系列", detail: "3-5条证言视频 / 统一风格 / 剪辑套餐", price: "AED 12,000 – 20,000" },
-            { pkg: "旗舰品牌影片", detail: "5+分钟 / 多天拍摄 / 动画 / 导演级制作", price: "AED 35,000+" },
-          ].map(({ pkg, detail, price }) => (
-            <div key={pkg} style={{ display: "grid", gridTemplateColumns: "1fr 2fr 1fr", gap: "1rem", padding: "0.75rem 0", borderBottom: "1px solid rgba(212,175,55,0.08)" }}>
-              <span style={{ fontWeight: 700, color: "var(--cream)" }}>{pkg}</span>
-              <span style={{ color: "rgba(245,240,225,0.6)", fontSize: "0.875rem" }}>{detail}</span>
-              <span style={{ color: "var(--gold)", fontWeight: 600, textAlign: "right" }}>{price}</span>
-            </div>
-          ))}
-        </div>
+        <PostPrices locale="zh" slug="qiye-shipin-dubai-2026" />
 
-        <h2 style={{ fontSize: "1.4rem", fontWeight: 700, color: "var(--gold)", marginBottom: "1.5rem", marginTop: "3rem" }}>常见问题</h2>
-        <div style={{ display: "flex", flexDirection: "column", gap: "1.25rem", marginBottom: "3rem" }}>
-          {[
-            { q: "迪拜企业宣传片制作费用多少？", a: "从AED 8,000起（基础企业介绍片）。完整品牌影片通常在AED 15,000至AED 35,000之间。" },
-            { q: "制作周期多长？", a: "标准企业影片2-4周完成。急件最快10天交付。" },
-            { q: "可以做中英双语版本吗？", a: "可以。我们提供双语字幕、独立版本剪辑和配音服务。" },
-          ].map(({ q, a }) => (
-            <details key={q} style={{ borderBottom: "1px solid rgba(212,175,55,0.12)", paddingBottom: "1rem" }}>
-              <summary style={{ fontWeight: 600, cursor: "pointer", color: "var(--cream)", listStyle: "none", display: "flex", justifyContent: "space-between" }}>
-                {q}<span style={{ color: "var(--gold)" }}>+</span>
-              </summary>
-              <p style={{ marginTop: "0.75rem", color: "rgba(245,240,225,0.7)", lineHeight: "1.8" }}>{a}</p>
-            </details>
-          ))}
-        </div>
+
+        <PostExtras locale="zh" slug="qiye-shipin-dubai-2026" kept={[{"q": "制作周期多长？", "a": "标准企业影片2-4周完成。急件最快10天交付。"}, {"q": "可以做中英双语版本吗？", "a": "可以。我们提供双语字幕、独立版本剪辑和配音服务。"}]} />
 
         <div style={{ background: "linear-gradient(135deg, rgba(212,175,55,0.1) 0%, rgba(10,10,10,0.5) 100%)", border: "1px solid rgba(212,175,55,0.25)", borderRadius: "4px", padding: "2.5rem", textAlign: "center" }}>
           <h3 style={{ color: "var(--gold)", fontWeight: 800, fontSize: "1.3rem", marginBottom: "0.75rem" }}>开始您的企业影片项目</h3>

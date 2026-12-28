@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { LocalizedDepth } from "@/components/shared/LocalizedSections";
 import LocalizedContactForm from "@/components/contact/LocalizedContactForm";
 
 export const metadata: Metadata = {
@@ -99,7 +100,7 @@ export default function RuContactPage() {
             <div style={{ padding: "1.5rem", border: "1px solid var(--gold)", background: "#111", borderRadius: "4px" }}>
               <p style={{ fontFamily: "Inter, sans-serif", color: "rgba(212,175,55,0.7)", fontSize: "0.7rem", letterSpacing: "0.15em", textTransform: "uppercase" as const, marginBottom: "0.5rem" }}>Время ответа</p>
               <p style={{ fontFamily: "Inter, sans-serif", fontSize: "2rem", fontWeight: 900, color: "var(--cream)", marginBottom: "0.25rem" }}>2 ЧАСА</p>
-              <p style={{ fontFamily: "Inter, sans-serif", color: "rgba(245,240,225,0.62)", fontSize: "0.8rem", margin: 0 }}>Гарантируем ответ на все запросы 7 дней в неделю</p>
+              <p style={{ fontFamily: "Inter, sans-serif", color: "rgba(245,240,225,0.62)", fontSize: "0.8rem", margin: 0 }}>Отвечаем семь дней в неделю</p>
             </div>
             <div style={{ padding: "1.5rem", border: "1px solid rgba(255,255,255,0.08)", background: "#111", borderRadius: "4px" }}>
               <p style={{ fontFamily: "Inter, sans-serif", color: "rgba(212,175,55,0.7)", fontSize: "0.7rem", letterSpacing: "0.15em", textTransform: "uppercase" as const, marginBottom: "0.75rem" }}>Работаем во всех эмиратах</p>
@@ -115,6 +116,8 @@ export default function RuContactPage() {
           </div>
         </div>
       </section>
+
+      <LocalizedDepth locale="ru" page="contact" />
 
       {/* FAQ */}
       <section style={{ padding: "4rem 2rem", borderTop: "1px solid #2a2a2a", background: "var(--ink)" }}>

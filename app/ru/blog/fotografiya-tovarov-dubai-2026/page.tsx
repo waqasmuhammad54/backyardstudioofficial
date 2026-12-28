@@ -1,9 +1,10 @@
 import type { Metadata } from "next";
+import { PostExtras, PostPrices } from "@/components/blog/LocalizedPostParts";
 
 export const metadata: Metadata = {
   title: "Фотосъёмка товаров в Дубае 2026",
   description:
-    "Профессиональная предметная и коммерческая фотосъёмка товаров в Дубае — для маркетплейсов, интернет-магазинов, Amazon, Noon, рекламных кампаний. От AED 800.",
+    "Профессиональная предметная и коммерческая фотосъёмка товаров в Дубае — для маркетплейсов, интернет-магазинов, Amazon, Noon, рекламных кампаний. От 150 AED.",
   alternates: {
     canonical: "https://www.backyardstudioofficial.com/ru/blog/fotografiya-tovarov-dubai-2026",
     languages: {
@@ -23,7 +24,7 @@ export default function ProductPhotoRuPage() {
   const articleSchema = {
     "@context": "https://schema.org",
     "@type": "Article",
-    image: "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=1200&q=80",
+    image: "https://www.backyardstudioofficial.com/og-image.jpg",
     mainEntityOfPage: { "@type": "WebPage", "@id": "https://www.backyardstudioofficial.com/ru/blog/fotografiya-tovarov-dubai-2026" },
     headline: "Фотосъёмка товаров в Дубае 2026",
     author: { "@type": "Person", name: "Fahad Iqbal Butt", jobTitle: "Творческий директор — Backyard Studio Official" },
@@ -66,7 +67,6 @@ export default function ProductPhotoRuPage() {
         </div>
 
         <div style={{ width: "100%", height: "420px", borderRadius: "4px", marginBottom: "3rem", overflow: "hidden", position: "relative" }}>
-          <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=1200&q=80" alt="Product Photography Dubai 2026" style={{ width: "100%", height: "100%", objectFit: "cover", display: "block" }} loading="lazy" />
         </div>
 
         <p style={{ fontSize: "1.1rem", marginBottom: "1.5rem" }}>
@@ -99,22 +99,9 @@ export default function ProductPhotoRuPage() {
         <h2 style={{ fontSize: "1.5rem", fontWeight: 700, color: "var(--gold)", marginBottom: "1.5rem", marginTop: "3rem" }}>
           Пакеты предметной съёмки в Дубае
         </h2>
-        <div style={{ background: "rgba(212,175,55,0.06)", border: "1px solid rgba(212,175,55,0.15)", borderRadius: "4px", padding: "1.5rem 2rem", marginBottom: "2rem" }}>
-          {[
-            { pkg: "Стартер (10 SKU)", detail: "Белый фон / 3 угла на товар / обработка 2 дня", price: "от AED 800" },
-            { pkg: "Малый бизнес (30 SKU)", detail: "Белый + 1 фон / 3–5 углов / 2 рабочих дня", price: "от AED 2 200" },
-            { pkg: "Lifestyle-пакет (20 SKU)", detail: "Контекстная съёмка / соцсети + маркетплейс", price: "от AED 3 500" },
-            { pkg: "Крупный каталог (100+ SKU)", detail: "По договорённости / приоритетная обработка", price: "По запросу" },
-          ].map(({ pkg, detail, price }) => (
-            <div key={pkg} style={{ display: "flex", justifyContent: "space-between", alignItems: "flex-start", padding: "0.75rem 0", borderBottom: "1px solid rgba(212,175,55,0.08)" }}>
-              <div>
-                <div style={{ fontWeight: 700, color: "var(--cream)", fontSize: "0.95rem" }}>{pkg}</div>
-                <div style={{ fontSize: "0.8rem", color: "rgba(245,240,225,0.68)", marginTop: "0.2rem" }}>{detail}</div>
-              </div>
-              <div style={{ color: "var(--gold)", fontWeight: 700, whiteSpace: "nowrap", marginLeft: "1rem" }}>{price}</div>
-            </div>
-          ))}
-        </div>
+        <PostPrices locale="ru" slug="fotografiya-tovarov-dubai-2026" />
+
+        <PostExtras locale="ru" slug="fotografiya-tovarov-dubai-2026" />
 
         <div style={{ background: "rgba(212,175,55,0.08)", border: "1px solid rgba(212,175,55,0.2)", borderRadius: "4px", padding: "2rem", marginTop: "3rem", textAlign: "center" }}>
           <p style={{ color: "var(--gold)", fontWeight: 700, fontSize: "1.1rem", marginBottom: "0.5rem" }}>Заказать предметную съёмку в Дубае</p>

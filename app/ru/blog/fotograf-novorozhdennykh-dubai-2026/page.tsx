@@ -1,9 +1,10 @@
 import type { Metadata } from "next";
+import { PostExtras, PostPrices } from "@/components/blog/LocalizedPostParts";
 
 export const metadata: Metadata = {
   title: "Фотограф новорождённых Дубай 2026",
   description:
-    "Профессиональная съёмка новорождённых в Дубае от AED 900. Тёплая студия, безопасные позы, нежные кадры. Бронируйте за 4 недели до родов.",
+    "Профессиональная съёмка новорождённых в Дубае от 1 500 AED. Тёплая студия, безопасные позы, нежные кадры. Бронируйте за 4 недели до родов.",
   alternates: {
     canonical: "https://www.backyardstudioofficial.com/ru/blog/fotograf-novorozhdennykh-dubai-2026",
     languages: {
@@ -24,7 +25,7 @@ export default function NewbornPhotographerRuPage() {
   const articleSchema = {
     "@context": "https://schema.org",
     "@type": "Article",
-    image: "https://images.unsplash.com/photo-1555252333-9f8e92e65df9?w=1200&q=80",
+    image: "https://www.backyardstudioofficial.com/og-image.jpg",
     mainEntityOfPage: { "@type": "WebPage", "@id": "https://www.backyardstudioofficial.com/ru/blog/fotograf-novorozhdennykh-dubai-2026" },
     headline: "Фотограф новорождённых в Дубае 2026 — Безопасно, Нежно, Профессионально",
     author: {
@@ -82,7 +83,6 @@ export default function NewbornPhotographerRuPage() {
         </div>
 
         <div style={{ width: "100%", height: "420px", borderRadius: "4px", marginBottom: "3rem", overflow: "hidden" }}>
-          <img src="https://images.unsplash.com/photo-1555252333-9f8e92e65df9?w=1200&q=80" alt="Fotograf Novorozhdennykh Dubai 2026" style={{ width: "100%", height: "420px", objectFit: "cover", borderRadius: "4px", marginBottom: "3rem", display: "block" }} loading="lazy" />
         </div>
 
         <p style={{ fontSize: "1.1rem", marginBottom: "1.5rem" }}>
@@ -141,38 +141,10 @@ export default function NewbornPhotographerRuPage() {
         <h2 style={{ fontSize: "1.5rem", fontWeight: 700, color: "var(--gold)", marginBottom: "1.2rem", marginTop: "3rem" }}>
           Цены на съёмку новорождённых в Дубае 2026
         </h2>
-        <div style={{ background: "rgba(212,175,55,0.06)", border: "1px solid rgba(212,175,55,0.15)", borderRadius: "4px", padding: "1.5rem 2rem", marginBottom: "2rem" }}>
-          <div style={{ display: "grid", gap: "0.75rem" }}>
-            {[
-              { pkg: "Базовая", detail: "3 часа / 3 позы / 20 фото", price: "AED 900" },
-              { pkg: "Стандартная", detail: "4 часа / малыш + семья / 40 фото", price: "AED 1,800" },
-              { pkg: "Полная", detail: "5 часов / все позы + фотокнига", price: "AED 3,200" },
-            ].map(({ pkg, detail, price }) => (
-              <div key={pkg} style={{ display: "grid", gridTemplateColumns: "1fr 2fr 1fr", gap: "1rem", padding: "0.75rem 0", borderBottom: "1px solid rgba(212,175,55,0.08)" }}>
-                <span style={{ fontWeight: 700, color: "var(--cream)" }}>{pkg}</span>
-                <span style={{ color: "rgba(245,240,225,0.6)", fontSize: "0.875rem" }}>{detail}</span>
-                <span style={{ color: "var(--gold)", fontWeight: 600 }}>{price}</span>
-              </div>
-            ))}
-          </div>
-        </div>
+        <PostPrices locale="ru" slug="fotograf-novorozhdennykh-dubai-2026" />
 
-        <h2 style={{ fontSize: "1.5rem", fontWeight: 700, color: "var(--gold)", marginBottom: "1.5rem", marginTop: "3rem" }}>Часто задаваемые вопросы</h2>
-        <div style={{ display: "flex", flexDirection: "column", gap: "1.25rem", marginBottom: "3rem" }}>
-          {[
-            { q: "Сколько стоит съёмка новорождённого в Дубае?", a: "От AED 900 (базовая сессия, 3 часа). Полный пакет с семейными кадрами и фотокнигой — AED 3,200." },
-            { q: "Когда снимать новорождённого?", a: "С 5-го по 14-й день жизни — оптимальное окно для newborn-съёмки. Бронируйте заранее, мы сами свяжемся после родов." },
-            { q: "Безопасны ли специальные позы?", a: "Да, при правильном выполнении. Наш специалист делает каждое движение медленно и с поддержкой. В «составных» позах всегда снимаются несколько кадров, которые потом объединяются — малыш никогда не находится в потенциально опасном положении самостоятельно." },
-            { q: "Что взять на съёмку?", a: "Только малыша и его привычные вещи. Реквизит, ткани, корзинки — всё наше." },
-          ].map(({ q, a }) => (
-            <details key={q} style={{ borderBottom: "1px solid rgba(212,175,55,0.12)", paddingBottom: "1rem" }}>
-              <summary style={{ fontWeight: 600, cursor: "pointer", color: "var(--cream)", listStyle: "none", display: "flex", justifyContent: "space-between" }}>
-                {q}<span style={{ color: "var(--gold)" }}>+</span>
-              </summary>
-              <p style={{ marginTop: "0.75rem", color: "rgba(245,240,225,0.7)", lineHeight: "1.7" }}>{a}</p>
-            </details>
-          ))}
-        </div>
+
+        <PostExtras locale="ru" slug="fotograf-novorozhdennykh-dubai-2026" kept={[{"q": "Когда снимать новорождённого?", "a": "С 5-го по 14-й день жизни — оптимальное окно для newborn-съёмки. Бронируйте заранее, мы сами свяжемся после родов."}, {"q": "Безопасны ли специальные позы?", "a": "Да, при правильном выполнении. Наш специалист делает каждое движение медленно и с поддержкой. В «составных» позах всегда снимаются несколько кадров, которые потом объединяются — малыш никогда не находится в потенциально опасном положении самостоятельно."}, {"q": "Что взять на съёмку?", "a": "Только малыша и его привычные вещи. Реквизит, ткани, корзинки — всё наше."}]} />
 
         <div style={{ background: "linear-gradient(135deg, rgba(212,175,55,0.1) 0%, rgba(10,10,10,0.5) 100%)", border: "1px solid rgba(212,175,55,0.25)", borderRadius: "4px", padding: "2.5rem", textAlign: "center", marginTop: "3rem" }}>
           <h3 style={{ color: "var(--gold)", fontWeight: 800, fontSize: "1.3rem", marginBottom: "0.75rem" }}>Забронировать newborn-сессию</h3>

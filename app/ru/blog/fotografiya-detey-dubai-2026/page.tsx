@@ -1,9 +1,10 @@
 import type { Metadata } from "next";
+import { PostExtras, PostPrices } from "@/components/blog/LocalizedPostParts";
 
 export const metadata: Metadata = {
   title: "Фотография детей в Дубае 2026",
   description:
-    "Профессиональная детская фотография в Дубае — студия и натура. Живые, настоящие кадры. Фотограф, умеющий работать с детьми. От AED 800.",
+    "Профессиональная детская фотография в Дубае — студия и натура. Живые, настоящие кадры. Фотограф, умеющий работать с детьми. От 1 500 AED.",
   alternates: {
     canonical: "https://www.backyardstudioofficial.com/ru/blog/fotografiya-detey-dubai-2026",
     languages: {
@@ -22,7 +23,7 @@ export const metadata: Metadata = {
 export default function KidsPhotographyRuPage() {
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"Article\",\"headline\":\"Фотография детей в Дубае 2026\",\"description\":\"Профессиональная детская фотография в Дубае — студия и натура. Живые, настоящие кадры. Фотограф, умеющий работать с детьми. От AED 800.\",\"image\":\"https://images.unsplash.com/photo-1516627145497-ae6968895b74?w=1200&q=80\",\"inLanguage\":\"ru\",\"url\":\"https://www.backyardstudioofficial.com/ru/blog/fotografiya-detey-dubai-2026\",\"mainEntityOfPage\":{\"@type\":\"WebPage\",\"@id\":\"https://www.backyardstudioofficial.com/ru/blog/fotografiya-detey-dubai-2026\"},\"datePublished\":\"2026-06-22\",\"dateModified\":\"2026-06-22\",\"author\":{\"@type\":\"Organization\",\"@id\":\"https://www.backyardstudioofficial.com/#organization\",\"name\":\"Backyard Studio Official\",\"url\":\"https://www.backyardstudioofficial.com\"},\"publisher\":{\"@type\":\"Organization\",\"@id\":\"https://www.backyardstudioofficial.com/#organization\",\"name\":\"Backyard Studio Official\",\"url\":\"https://www.backyardstudioofficial.com\",\"logo\":{\"@type\":\"ImageObject\",\"url\":\"https://www.backyardstudioofficial.com/logo-black.png\",\"width\":2475,\"height\":3114}}}" }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"Article\",\"headline\":\"Фотография детей в Дубае 2026\",\"description\":\"Профессиональная детская фотография в Дубае — студия и натура. Живые, настоящие кадры. Фотограф, умеющий работать с детьми. От 1 500 AED.\",\"image\":\"https://www.backyardstudioofficial.com/og-image.jpg\",\"inLanguage\":\"ru\",\"url\":\"https://www.backyardstudioofficial.com/ru/blog/fotografiya-detey-dubai-2026\",\"mainEntityOfPage\":{\"@type\":\"WebPage\",\"@id\":\"https://www.backyardstudioofficial.com/ru/blog/fotografiya-detey-dubai-2026\"},\"datePublished\":\"2026-06-22\",\"dateModified\":\"2026-12-28\",\"author\":{\"@type\":\"Organization\",\"@id\":\"https://www.backyardstudioofficial.com/#organization\",\"name\":\"Backyard Studio Official\",\"url\":\"https://www.backyardstudioofficial.com\"},\"publisher\":{\"@type\":\"Organization\",\"@id\":\"https://www.backyardstudioofficial.com/#organization\",\"name\":\"Backyard Studio Official\",\"url\":\"https://www.backyardstudioofficial.com\",\"logo\":{\"@type\":\"ImageObject\",\"url\":\"https://www.backyardstudioofficial.com/logo-black.png\",\"width\":2475,\"height\":3114}}}" }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Главная\",\"item\":\"https://www.backyardstudioofficial.com/ru\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Блог\",\"item\":\"https://www.backyardstudioofficial.com/ru/blog\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Фотография детей в Дубае 2026\",\"item\":\"https://www.backyardstudioofficial.com/ru/blog/fotografiya-detey-dubai-2026\"}]}" }} />
 
 <article style={{ fontFamily: "Inter, sans-serif", maxWidth: "860px", margin: "0 auto", padding: "4rem 2rem", color: "var(--cream)", lineHeight: "1.85" }}>
@@ -47,8 +48,6 @@ export default function KidsPhotographyRuPage() {
           <span>22 июня 2026</span>
           <span>6 минут чтения</span>
         </div>
-
-        <img src="https://images.unsplash.com/photo-1516627145497-ae6968895b74?w=1200&q=80" alt="Kids Photography Dubai 2026" style={{ width: "100%", height: "420px", objectFit: "cover", borderRadius: "4px", marginBottom: "3rem", display: "block" }} loading="lazy" />
 
         <p style={{ fontSize: "1.1rem", marginBottom: "1.5rem" }}>
           Дети растут быстро. Тот смешной характер, который есть у вашего ребёнка сейчас —
@@ -80,21 +79,9 @@ export default function KidsPhotographyRuPage() {
           можно до 90 минут. Никакого давления, никакой спешки.
         </p>
 
-        <div style={{ background: "rgba(212,175,55,0.06)", border: "1px solid rgba(212,175,55,0.15)", borderRadius: "4px", padding: "1.5rem 2rem", marginBottom: "2rem" }}>
-          {[
-            { pkg: "Студийная мини", detail: "45 мин / 15–20 снимков", price: "от AED 800" },
-            { pkg: "Студийная полная", detail: "90 мин / 30 снимков", price: "от AED 1 200" },
-            { pkg: "Выездная (парк/пляж)", detail: "90 мин / 30–40 снимков", price: "от AED 1 200" },
-          ].map(({ pkg, detail, price }) => (
-            <div key={pkg} style={{ display: "flex", justifyContent: "space-between", alignItems: "flex-start", padding: "0.75rem 0", borderBottom: "1px solid rgba(212,175,55,0.08)" }}>
-              <div>
-                <div style={{ fontWeight: 700, color: "var(--cream)", fontSize: "0.95rem" }}>{pkg}</div>
-                <div style={{ fontSize: "0.8rem", color: "rgba(245,240,225,0.68)", marginTop: "0.2rem" }}>{detail}</div>
-              </div>
-              <div style={{ color: "var(--gold)", fontWeight: 700, whiteSpace: "nowrap", marginLeft: "1rem" }}>{price}</div>
-            </div>
-          ))}
-        </div>
+        <PostPrices locale="ru" slug="fotografiya-detey-dubai-2026" />
+
+        <PostExtras locale="ru" slug="fotografiya-detey-dubai-2026" />
 
         <div style={{ background: "rgba(212,175,55,0.08)", border: "1px solid rgba(212,175,55,0.2)", borderRadius: "4px", padding: "2rem", marginTop: "3rem", textAlign: "center" }}>
           <p style={{ color: "var(--gold)", fontWeight: 700, fontSize: "1.1rem", marginBottom: "0.5rem" }}>Записаться на детскую фотосессию</p>

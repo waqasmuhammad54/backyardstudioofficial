@@ -1,9 +1,10 @@
 import type { Metadata } from "next";
+import { PostExtras, PostHero, PostPrices } from "@/components/blog/LocalizedPostParts";
 
 export const metadata: Metadata = {
   title: "Лайфстайл фотосъёмка в Дубае 2026",
   description:
-    "Профессиональная лайфстайл-фотосессия в Дубае — для личного бренда, соцсетей, блогеров и влогеров. Естественные снимки в лучших локациях города. От AED 1 200.",
+    "Профессиональная лайфстайл-фотосессия в Дубае — для личного бренда, соцсетей, блогеров и влогеров. Естественные снимки в лучших локациях города. От 1 500 AED.",
   alternates: {
     canonical: "https://www.backyardstudioofficial.com/ru/blog/layfstayl-fotografiya-dubai-2026",
     languages: {
@@ -23,7 +24,7 @@ export default function LifestylePhotoRuPage() {
   const articleSchema = {
     "@context": "https://schema.org",
     "@type": "Article",
-    image: "https://images.unsplash.com/photo-1529156069898-49953e39b3ac?w=1200&q=80",
+    image: "https://www.backyardstudioofficial.com/images/work/dubai-destination.webp",
     mainEntityOfPage: { "@type": "WebPage", "@id": "https://www.backyardstudioofficial.com/ru/blog/layfstayl-fotografiya-dubai-2026" },
     headline: "Лайфстайл фотосъёмка в Дубае 2026",
     author: { "@type": "Person", name: "Fahad Iqbal Butt", jobTitle: "Творческий директор — Backyard Studio Official" },
@@ -66,7 +67,7 @@ export default function LifestylePhotoRuPage() {
         </div>
 
         <div style={{ width: "100%", height: "420px", borderRadius: "4px", marginBottom: "3rem", overflow: "hidden", position: "relative" }}>
-          <img src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?w=1200&q=80" alt="Lifestyle Photography Dubai 2026" style={{ width: "100%", height: "100%", objectFit: "cover", display: "block" }} loading="lazy" />
+        <PostHero src="/images/work/dubai-destination.webp" alt="Лайфстайл фотосъёмка в Дубае 2026 Живые кадры, которые строят вашу аудиторию" />
         </div>
 
         <p style={{ fontSize: "1.1rem", marginBottom: "1.5rem" }}>
@@ -101,22 +102,9 @@ export default function LifestylePhotoRuPage() {
         <h2 style={{ fontSize: "1.5rem", fontWeight: 700, color: "var(--gold)", marginBottom: "1.5rem", marginTop: "3rem" }}>
           Пакеты лайфстайл-съёмки в Дубае
         </h2>
-        <div style={{ background: "rgba(212,175,55,0.06)", border: "1px solid rgba(212,175,55,0.15)", borderRadius: "4px", padding: "1.5rem 2rem", marginBottom: "2rem" }}>
-          {[
-            { pkg: "Мини-сессия", detail: "2 часа / 1 локация / 25 обработанных фото", price: "от AED 1 200" },
-            { pkg: "Стандарт", detail: "4 часа / 2 локации / 50 фото + 1 Reel", price: "от AED 2 200" },
-            { pkg: "Полный день", detail: "8 часов / 3–4 локации / 100 фото + 3 Reels", price: "от AED 3 800" },
-            { pkg: "Контент-план на месяц", detail: "2 сессии в месяц / банк контента / публикации", price: "от AED 5 500 / мес" },
-          ].map(({ pkg, detail, price }) => (
-            <div key={pkg} style={{ display: "flex", justifyContent: "space-between", alignItems: "flex-start", padding: "0.75rem 0", borderBottom: "1px solid rgba(212,175,55,0.08)" }}>
-              <div>
-                <div style={{ fontWeight: 700, color: "var(--cream)", fontSize: "0.95rem" }}>{pkg}</div>
-                <div style={{ fontSize: "0.8rem", color: "rgba(245,240,225,0.68)", marginTop: "0.2rem" }}>{detail}</div>
-              </div>
-              <div style={{ color: "var(--gold)", fontWeight: 700, whiteSpace: "nowrap", marginLeft: "1rem" }}>{price}</div>
-            </div>
-          ))}
-        </div>
+        <PostPrices locale="ru" slug="layfstayl-fotografiya-dubai-2026" />
+
+        <PostExtras locale="ru" slug="layfstayl-fotografiya-dubai-2026" />
 
         <div style={{ background: "rgba(212,175,55,0.08)", border: "1px solid rgba(212,175,55,0.2)", borderRadius: "4px", padding: "2rem", marginTop: "3rem", textAlign: "center" }}>
           <p style={{ color: "var(--gold)", fontWeight: 700, fontSize: "1.1rem", marginBottom: "0.5rem" }}>Записаться на лайфстайл-фотосессию в Дубае</p>

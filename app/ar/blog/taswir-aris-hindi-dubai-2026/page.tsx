@@ -1,9 +1,10 @@
 import type { Metadata } from "next";
+import { PostExtras, PostHero, PostPrices } from "@/components/blog/LocalizedPostParts";
 
 export const metadata: Metadata = {
   title: "تصوير أعراس هندية في دبي 2026",
   description:
-    "مصور متخصص في الأعراس الهندية بدبي. تصوير المهندي، السانغيت، البارات والاحتفالات متعددة الأيام. خبرة 300+ زفاف هندي. من 5,000 درهم.",
+    "مصور متخصص في الأعراس الهندية بدبي. تصوير المهندي، السانغيت، البارات والاحتفالات متعددة الأيام. من 3,500 درهم.",
   alternates: {
     canonical: "https://www.backyardstudioofficial.com/ar/blog/taswir-aris-hindi-dubai-2026",
     languages: {
@@ -23,7 +24,7 @@ export default function IndianWeddingArPage() {
   const articleSchema = {
     "@context": "https://schema.org",
     "@type": "Article",
-    image: "https://images.unsplash.com/photo-1519741347686-c1e0aadf4611?w=1200&q=80",
+    image: "https://www.backyardstudioofficial.com/images/work/wedding-film.webp",
     mainEntityOfPage: { "@type": "WebPage", "@id": "https://www.backyardstudioofficial.com/ar/blog/taswir-aris-hindi-dubai-2026" },
     headline: "تصوير أعراس هندية في دبي 2026 — دليلك الكامل",
     author: { "@type": "Person", name: "Fahad Iqbal Butt", jobTitle: "المدير الإبداعي — باكيارد ستوديو أوفيشيال" },
@@ -66,7 +67,7 @@ export default function IndianWeddingArPage() {
         </div>
 
         <div style={{ width: "100%", height: "420px", borderRadius: "4px", marginBottom: "3rem", overflow: "hidden", position: "relative" }}>
-          <img src="https://images.unsplash.com/photo-1519741347686-c1e0aadf4611?w=1200&q=80" alt="Indian Wedding Photographer Dubai 2026" style={{ width: "100%", height: "100%", objectFit: "cover", display: "block" }} loading="lazy" />
+        <PostHero src="/images/work/wedding-film.webp" alt="تصوير أعراس هندية في دبي 2026 مهندي، بارات، ريسبشن — توثيق كامل" />
         </div>
 
         <p style={{ fontSize: "1.1rem", marginBottom: "1.5rem" }}>
@@ -100,22 +101,9 @@ export default function IndianWeddingArPage() {
         <h2 style={{ fontSize: "1.5rem", fontWeight: 700, color: "var(--gold)", marginBottom: "1.5rem", marginTop: "3rem" }}>
           باقات تصوير الأعراس الهندية في دبي 2026
         </h2>
-        <div style={{ background: "rgba(212,175,55,0.06)", border: "1px solid rgba(212,175,55,0.15)", borderRadius: "4px", padding: "1.5rem 2rem", marginBottom: "2rem" }}>
-          {[
-            { pkg: "يوم واحد (مهندي / سانغيت)", detail: "مصوّر واحد / 6 ساعات", price: "من AED 5,000" },
-            { pkg: "يوم الزفاف (بارات + حفل)", detail: "مصوّران / 10 ساعات", price: "من AED 9,000" },
-            { pkg: "الباقة الشاملة (3 أيام)", detail: "تصوير + فيديو / مصوّران + فيديوغراف", price: "من AED 18,000" },
-            { pkg: "الباقة الفاخرة (3–4 أيام)", detail: "طائرة مسيّرة + فيديو سينمائي + ألبوم", price: "من AED 30,000" },
-          ].map(({ pkg, detail, price }) => (
-            <div key={pkg} style={{ display: "flex", justifyContent: "space-between", alignItems: "flex-start", padding: "0.75rem 0", borderBottom: "1px solid rgba(212,175,55,0.08)" }}>
-              <div>
-                <div style={{ fontWeight: 700, color: "var(--cream)", fontSize: "0.95rem" }}>{pkg}</div>
-                <div style={{ fontSize: "0.8rem", color: "rgba(245,240,225,0.68)", marginTop: "0.2rem" }}>{detail}</div>
-              </div>
-              <div style={{ color: "var(--gold)", fontWeight: 700, whiteSpace: "nowrap", marginLeft: "1rem" }}>{price}</div>
-            </div>
-          ))}
-        </div>
+        <PostPrices locale="ar" slug="taswir-aris-hindi-dubai-2026" />
+
+        <PostExtras locale="ar" slug="taswir-aris-hindi-dubai-2026" />
 
         <div style={{ background: "rgba(212,175,55,0.08)", border: "1px solid rgba(212,175,55,0.2)", borderRadius: "4px", padding: "2rem", marginTop: "3rem", textAlign: "center" }}>
           <p style={{ color: "var(--gold)", fontWeight: 700, fontSize: "1.1rem", marginBottom: "0.5rem" }}>احجز مصوّر زفافك الهندي في دبي</p>

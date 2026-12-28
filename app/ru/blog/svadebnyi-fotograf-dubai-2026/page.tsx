@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { PostExtras, PostHero, PostPrices } from "@/components/blog/LocalizedPostParts";
 
 export const metadata: Metadata = {
   title: "Свадебный фотограф Дубай 2026",
@@ -23,7 +24,7 @@ export default function WeddingPhotographerRuPage() {
   const articleSchema = {
     "@context": "https://schema.org",
     "@type": "Article",
-    image: "https://images.unsplash.com/photo-1519741497674-611481863552?w=1200&q=80",
+    image: "https://www.backyardstudioofficial.com/images/work/wedding-film.webp",
     mainEntityOfPage: { "@type": "WebPage", "@id": "https://www.backyardstudioofficial.com/ru/blog/svadebnyi-fotograf-dubai-2026" },
     headline: "Свадебный фотограф и видеограф в Дубае 2026 — как выбрать и сколько стоит",
     author: {
@@ -84,7 +85,7 @@ export default function WeddingPhotographerRuPage() {
         </div>
 
         <div style={{ width: "100%", height: "420px", borderRadius: "4px", marginBottom: "3rem", overflow: "hidden" }}>
-          <img src="https://images.unsplash.com/photo-1519741497674-611481863552?w=1200&q=80" alt="Svadebnyi Fotograf Dubai 2026" style={{ width: "100%", height: "420px", objectFit: "cover", borderRadius: "4px", marginBottom: "3rem", display: "block" }} loading="lazy" />
+        <PostHero src="/images/work/wedding-film.webp" alt="Свадебный фотограф и видеограф в Дубае 2026 Как выбрать и сколько это стоит" />
         </div>
 
         <p style={{ fontSize: "1.1rem", marginBottom: "1.5rem" }}>
@@ -147,7 +148,7 @@ export default function WeddingPhotographerRuPage() {
           когда у вас красивый внешний вид площадки — вилла с бассейном, ресторан на крыше,
           пляжная церемония или большой парк. В зале отеля снимать дроном нет смысла. Наша команда
  лицензирована и знает, в каких зонах Дубая полёты разрешены без дополнительных
-          согласований." Стоимость аэросъёмки — от AED 1 500 как дополнение к любому пакету.
+          согласований." Аэросъёмку считаем отдельно после проверки места и разрешений.
         </p>
 
         {/* Pricing */}
@@ -158,18 +159,7 @@ export default function WeddingPhotographerRuPage() {
           <h3 style={{ color: "var(--gold)", fontWeight: 700, marginBottom: "1rem", fontSize: "1rem" }}>
             Сравнение пакетов
           </h3>
-          {[
-            { pkg: "Базовый", detail: "1 фотограф / 4 часа / цифровые фото", price: "AED 3 500 – 5 500" },
-            { pkg: "Стандарт", detail: "Фото + видео / 8 часов / видео 5 мин", price: "AED 8 000 – 14 000" },
-            { pkg: "Комплексный", detail: "Полный день / кинофильм + фотокнига", price: "AED 16 000 – 28 000" },
-            { pkg: "Премиум", detail: "Предсвадебная съёмка + дрон + highlight reel", price: "AED 28 000 – 45 000" },
-          ].map(({ pkg, detail, price }) => (
-            <div key={pkg} style={{ display: "grid", gridTemplateColumns: "1fr 2fr 1fr", gap: "1rem", padding: "0.75rem 0", borderBottom: "1px solid rgba(212,175,55,0.08)", alignItems: "center" }}>
-              <span style={{ fontWeight: 700, color: "var(--cream)" }}>{pkg}</span>
-              <span style={{ color: "rgba(245,240,225,0.6)", fontSize: "0.875rem" }}>{detail}</span>
-              <span style={{ color: "var(--gold)", fontWeight: 600 }}>{price}</span>
-            </div>
-          ))}
+        <PostPrices locale="ru" slug="svadebnyi-fotograf-dubai-2026" />
         </div>
         <p style={{ fontSize: "0.875rem", color: "rgba(245,240,225,0.68)", marginBottom: "2.5rem" }}>
           * Цены ориентировочные. Точный расчёт — по запросу в WhatsApp, ответим в течение двух часов.
@@ -216,26 +206,10 @@ export default function WeddingPhotographerRuPage() {
         </ul>
 
         {/* FAQ */}
-        <h2 style={{ fontSize: "1.5rem", fontWeight: 700, color: "var(--gold)", marginBottom: "1.5rem", marginTop: "3rem" }}>
-          Часто задаваемые вопросы
-        </h2>
-        <div style={{ display: "flex", flexDirection: "column", gap: "1.25rem", marginBottom: "3rem" }}>
-          {[
-            { q: "Сколько стоит свадебная съёмка в Дубае?", a: "От AED 3 500 за базовый пакет до AED 45 000+ за премиум с дроном, предсвадебной сессией и кинофильмом." },
-            { q: "Чем отличается кинематографическое видео от репортажного?", a: "Репортаж снимает всё подряд. Кинофильм — монтируется как короткое кино с музыкой и лучшими моментами. Оба формата в нашей студии можно заказать вместе." },
-            { q: "Есть ли в Backyard Studio русскоговорящие сотрудники?", a: "Да, мы работаем с клиентами на русском, арабском и английском языках." },
-            { q: "За сколько нужно бронировать?", a: "Минимум за 6 месяцев, в высокий сезон (октябрь–март) — желательно за год." },
-          ].map(({ q, a }) => (
-            <details key={q} style={{ borderBottom: "1px solid rgba(212,175,55,0.12)", paddingBottom: "1rem" }}>
-              <summary style={{ fontWeight: 600, cursor: "pointer", color: "var(--cream)", listStyle: "none", display: "flex", justifyContent: "space-between" }}>
-                {q}<span style={{ color: "var(--gold)" }}>+</span>
-              </summary>
-              <p style={{ marginTop: "0.75rem", color: "rgba(245,240,225,0.7)", lineHeight: "1.7" }}>{a}</p>
-            </details>
-          ))}
-        </div>
 
         {/* CTA */}
+        <PostExtras locale="ru" slug="svadebnyi-fotograf-dubai-2026" kept={[{"q": "Чем отличается кинематографическое видео от репортажного?", "a": "Репортаж снимает всё подряд. Кинофильм — монтируется как короткое кино с музыкой и лучшими моментами. Оба формата в нашей студии можно заказать вместе."}, {"q": "Есть ли в Backyard Studio русскоговорящие сотрудники?", "a": "Да, мы работаем с клиентами на русском, арабском и английском языках."}, {"q": "За сколько нужно бронировать?", "a": "Минимум за 6 месяцев, в высокий сезон (октябрь–март) — желательно за год."}]} />
+
         <div style={{ background: "linear-gradient(135deg, rgba(212,175,55,0.1) 0%, rgba(10,10,10,0.5) 100%)", border: "1px solid rgba(212,175,55,0.25)", borderRadius: "4px", padding: "2.5rem", textAlign: "center", marginTop: "3rem" }}>
           <h3 style={{ color: "var(--gold)", fontWeight: 800, fontSize: "1.3rem", marginBottom: "0.75rem" }}>
             Нужна бесплатная консультация?

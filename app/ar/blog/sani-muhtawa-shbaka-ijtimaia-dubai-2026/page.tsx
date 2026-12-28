@@ -1,9 +1,10 @@
 import type { Metadata } from "next";
+import { PostExtras, PostHero, PostPrices } from "@/components/blog/LocalizedPostParts";
 
 export const metadata: Metadata = {
   title: "صانع محتوى اجتماعي في دبي 2026",
   description:
-    "إنتاج محتوى احترافي لإنستغرام وتيك توك ويوتيوب في دبي. صور وريلز وفيديوهات تسويقية من AED 1,200. نساعدك تنمو رقمياً.",
+    "إنتاج محتوى احترافي لإنستغرام وتيك توك ويوتيوب في دبي. صور وريلز وفيديوهات تسويقية من 2,500 درهم. نساعدك تنمو رقمياً.",
   alternates: {
     canonical: "https://www.backyardstudioofficial.com/ar/blog/sani-muhtawa-shbaka-ijtimaia-dubai-2026",
     languages: {
@@ -22,7 +23,7 @@ export const metadata: Metadata = {
 export default function SocialMediaContentArPage() {
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"Article\",\"headline\":\"صانع محتوى اجتماعي في دبي 2026\",\"description\":\"إنتاج محتوى احترافي لإنستغرام وتيك توك ويوتيوب في دبي. صور وريلز وفيديوهات تسويقية من AED 1,200. نساعدك تنمو رقمياً.\",\"image\":\"https://images.unsplash.com/photo-1611162616305-c69b3fa7fbe0?w=1200&q=80\",\"inLanguage\":\"ar\",\"url\":\"https://www.backyardstudioofficial.com/ar/blog/sani-muhtawa-shbaka-ijtimaia-dubai-2026\",\"mainEntityOfPage\":{\"@type\":\"WebPage\",\"@id\":\"https://www.backyardstudioofficial.com/ar/blog/sani-muhtawa-shbaka-ijtimaia-dubai-2026\"},\"datePublished\":\"2026-06-22\",\"dateModified\":\"2026-06-22\",\"author\":{\"@type\":\"Organization\",\"@id\":\"https://www.backyardstudioofficial.com/#organization\",\"name\":\"Backyard Studio Official\",\"url\":\"https://www.backyardstudioofficial.com\"},\"publisher\":{\"@type\":\"Organization\",\"@id\":\"https://www.backyardstudioofficial.com/#organization\",\"name\":\"Backyard Studio Official\",\"url\":\"https://www.backyardstudioofficial.com\",\"logo\":{\"@type\":\"ImageObject\",\"url\":\"https://www.backyardstudioofficial.com/logo-black.png\",\"width\":2475,\"height\":3114}}}" }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"Article\",\"headline\":\"صانع محتوى اجتماعي في دبي 2026\",\"description\":\"إنتاج محتوى احترافي لإنستغرام وتيك توك ويوتيوب في دبي. صور وريلز وفيديوهات تسويقية من 2,500 درهم. نساعدك تنمو رقمياً.\",\"image\":\"https://www.backyardstudioofficial.com/images/work/restaurant-bts.webp\",\"inLanguage\":\"ar\",\"url\":\"https://www.backyardstudioofficial.com/ar/blog/sani-muhtawa-shbaka-ijtimaia-dubai-2026\",\"mainEntityOfPage\":{\"@type\":\"WebPage\",\"@id\":\"https://www.backyardstudioofficial.com/ar/blog/sani-muhtawa-shbaka-ijtimaia-dubai-2026\"},\"datePublished\":\"2026-06-22\",\"dateModified\":\"2026-12-28\",\"author\":{\"@type\":\"Organization\",\"@id\":\"https://www.backyardstudioofficial.com/#organization\",\"name\":\"Backyard Studio Official\",\"url\":\"https://www.backyardstudioofficial.com\"},\"publisher\":{\"@type\":\"Organization\",\"@id\":\"https://www.backyardstudioofficial.com/#organization\",\"name\":\"Backyard Studio Official\",\"url\":\"https://www.backyardstudioofficial.com\",\"logo\":{\"@type\":\"ImageObject\",\"url\":\"https://www.backyardstudioofficial.com/logo-black.png\",\"width\":2475,\"height\":3114}}}" }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"الرئيسية\",\"item\":\"https://www.backyardstudioofficial.com/ar\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"المدوّنة\",\"item\":\"https://www.backyardstudioofficial.com/ar/blog\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"صانع محتوى اجتماعي في دبي 2026\",\"item\":\"https://www.backyardstudioofficial.com/ar/blog/sani-muhtawa-shbaka-ijtimaia-dubai-2026\"}]}" }} />
 
 <article dir="rtl" lang="ar" style={{ fontFamily: "Cairo, sans-serif", maxWidth: "860px", margin: "0 auto", padding: "4rem 2rem", color: "var(--cream)", lineHeight: "1.9" }}>
@@ -47,8 +48,7 @@ export default function SocialMediaContentArPage() {
           <span>22 يونيو 2026</span>
           <span>7 دقائق للقراءة</span>
         </div>
-
-        <img src="https://images.unsplash.com/photo-1611162616305-c69b3fa7fbe0?w=1200&q=80" alt="صانع محتوى السوشيال ميديا في دبي 2026" style={{ width: "100%", height: "420px", objectFit: "cover", borderRadius: "4px", marginBottom: "3rem", display: "block" }} loading="lazy" />
+        <PostHero src="/images/work/restaurant-bts.webp" alt="صانع محتوى السوشيال ميديا في دبي 2026 محتوى يبني جمهوراً حقيقياً" />
 
         <p style={{ fontSize: "1.1rem", marginBottom: "1.5rem" }}>
           في عالم تزداد فيه المنافسة على الشاشة كل يوم، المحتوى العشوائي لم يعد يكفي.
@@ -80,36 +80,10 @@ export default function SocialMediaContentArPage() {
         <h2 style={{ fontSize: "1.5rem", fontWeight: 700, color: "var(--gold)", marginBottom: "1.2rem", marginTop: "3rem" }}>
           أسعار إنتاج محتوى السوشيال ميديا في دبي 2026
         </h2>
-        <div style={{ background: "rgba(212,175,55,0.06)", border: "1px solid rgba(212,175,55,0.15)", borderRadius: "4px", padding: "1.5rem 2rem", marginBottom: "2rem" }}>
-          {[
-            { pkg: "جلسة واحدة", detail: "نصف يوم / 20 صورة / 3 ريلز", price: "AED 1,200" },
-            { pkg: "حزمة شهرية أساسية", detail: "4 جلسات / 60 قطعة محتوى", price: "AED 3,500" },
-            { pkg: "حزمة شهرية متكاملة", detail: "8 جلسات + إدارة المحتوى", price: "AED 6,000" },
-          ].map(({ pkg, detail, price }) => (
-            <div key={pkg} style={{ display: "grid", gridTemplateColumns: "1fr 2fr 1fr", gap: "1rem", padding: "0.75rem 0", borderBottom: "1px solid rgba(212,175,55,0.08)" }}>
-              <span style={{ fontWeight: 700, color: "var(--cream)" }}>{pkg}</span>
-              <span style={{ color: "rgba(245,240,225,0.6)", fontSize: "0.875rem" }}>{detail}</span>
-              <span style={{ color: "var(--gold)", fontWeight: 600, textAlign: "left" }}>{price}</span>
-            </div>
-          ))}
-        </div>
+        <PostPrices locale="ar" slug="sani-muhtawa-shbaka-ijtimaia-dubai-2026" />
 
-        <h2 style={{ fontSize: "1.5rem", fontWeight: 700, color: "var(--gold)", marginBottom: "1.5rem", marginTop: "3rem" }}>أسئلة شائعة</h2>
-        <div style={{ display: "flex", flexDirection: "column", gap: "1.25rem", marginBottom: "3rem" }}>
-          {[
-            { q: "كم تكلفة إنتاج محتوى السوشيال ميديا في دبي؟", a: "من AED 1,200 لجلسة واحدة. الحزم الشهرية من AED 3,500 تشمل 4 جلسات وإدارة المحتوى." },
-            { q: "هل تساعدون في الاستراتيجية أم التصوير فقط؟", a: "نقدم الاثنين — تحليل الحساب وخطة المحتوى والتصوير والمونتاج. أو التصوير فقط إذا كان لديك فريق داخلي." },
-            { q: "هل تعملون مع المؤثرين في دبي؟", a: "نعم، من النانو إنفلونسر الناشئ إلى المؤثر الكبير الذي يحتاج محتوى احترافياً لشراكاته." },
-            { q: "ما المنصات التي تخصصون فيها؟", a: "إنستغرام، تيك توك، يوتيوب، ولينكد إن. كل منصة لها متطلباتها الخاصة ونفهمها جيداً." },
-          ].map(({ q, a }) => (
-            <details key={q} style={{ borderBottom: "1px solid rgba(212,175,55,0.12)", paddingBottom: "1rem" }}>
-              <summary style={{ fontWeight: 600, cursor: "pointer", color: "var(--cream)", listStyle: "none", display: "flex", justifyContent: "space-between" }}>
-                {q}<span style={{ color: "var(--gold)" }}>+</span>
-              </summary>
-              <p style={{ marginTop: "0.75rem", color: "rgba(245,240,225,0.7)", lineHeight: "1.7" }}>{a}</p>
-            </details>
-          ))}
-        </div>
+
+        <PostExtras locale="ar" slug="sani-muhtawa-shbaka-ijtimaia-dubai-2026" kept={[{"q": "هل تساعدون في الاستراتيجية أم التصوير فقط؟", "a": "نقدم الاثنين — تحليل الحساب وخطة المحتوى والتصوير والمونتاج. أو التصوير فقط إذا كان لديك فريق داخلي."}, {"q": "هل تعملون مع المؤثرين في دبي؟", "a": "نعم، من النانو إنفلونسر الناشئ إلى المؤثر الكبير الذي يحتاج محتوى احترافياً لشراكاته."}, {"q": "ما المنصات التي تخصصون فيها؟", "a": "إنستغرام، تيك توك، يوتيوب، ولينكد إن. كل منصة لها متطلباتها الخاصة ونفهمها جيداً."}]} />
 
         <div style={{ background: "linear-gradient(135deg, rgba(212,175,55,0.1) 0%, rgba(10,10,10,0.5) 100%)", border: "1px solid rgba(212,175,55,0.25)", borderRadius: "4px", padding: "2.5rem", textAlign: "center", marginTop: "3rem" }}>
           <h3 style={{ color: "var(--gold)", fontWeight: 800, fontSize: "1.3rem", marginBottom: "0.75rem" }}>ابدأ رحلة المحتوى الاحترافي</h3>

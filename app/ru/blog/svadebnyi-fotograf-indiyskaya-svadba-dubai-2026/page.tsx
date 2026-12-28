@@ -1,9 +1,10 @@
 import type { Metadata } from "next";
+import { PostExtras, PostHero, PostPrices } from "@/components/blog/LocalizedPostParts";
 
 export const metadata: Metadata = {
   title: "Фотограф на индийскую свадьбу в Дубае 2026",
   description:
-    "Фотограф и видеограф на индийскую свадьбу в Дубае. Мехенди, сангит, бараат, никах, рецепшн — полное сопровождение многодневного торжества. От AED 5 000.",
+    "Фотограф и видеограф на индийскую свадьбу в Дубае. Мехенди, сангит, бараат, никах, рецепшн — полное сопровождение многодневного торжества. От 3 500 AED.",
   alternates: {
     canonical: "https://www.backyardstudioofficial.com/ru/blog/svadebnyi-fotograf-indiyskaya-svadba-dubai-2026",
     languages: {
@@ -24,7 +25,7 @@ export default function IndianWeddingRuPage() {
   const articleSchema = {
     "@context": "https://schema.org",
     "@type": "Article",
-    image: "https://images.unsplash.com/photo-1519741347686-c1e0aadf4611?w=1200&q=80",
+    image: "https://www.backyardstudioofficial.com/images/work/wedding-film.webp",
     mainEntityOfPage: { "@type": "WebPage", "@id": "https://www.backyardstudioofficial.com/ru/blog/svadebnyi-fotograf-indiyskaya-svadba-dubai-2026" },
     headline: "Фотограф на индийскую свадьбу в Дубае 2026",
     author: { "@type": "Person", name: "Fahad Iqbal Butt", jobTitle: "Творческий директор — Backyard Studio Official" },
@@ -67,7 +68,7 @@ export default function IndianWeddingRuPage() {
         </div>
 
         <div style={{ width: "100%", height: "420px", borderRadius: "4px", marginBottom: "3rem", overflow: "hidden", position: "relative" }}>
-          <img src="https://images.unsplash.com/photo-1519741347686-c1e0aadf4611?w=1200&q=80" alt="Indian Wedding Photographer Dubai 2026" style={{ width: "100%", height: "100%", objectFit: "cover", display: "block" }} loading="lazy" />
+        <PostHero src="/images/work/wedding-film.webp" alt="Фотограф на индийскую свадьбу в Дубае 2026 Мехенди, бараат, рецепшн — полное сопровождение" />
         </div>
 
         <p style={{ fontSize: "1.1rem", marginBottom: "1.5rem" }}>
@@ -134,22 +135,9 @@ export default function IndianWeddingRuPage() {
         <h2 style={{ fontSize: "1.5rem", fontWeight: 700, color: "var(--gold)", marginBottom: "1.5rem", marginTop: "3rem" }}>
           Пакеты на индийскую свадьбу в Дубае 2026
         </h2>
-        <div style={{ background: "rgba(212,175,55,0.06)", border: "1px solid rgba(212,175,55,0.15)", borderRadius: "4px", padding: "1.5rem 2rem", marginBottom: "2rem" }}>
-          {[
-            { pkg: "День 1 (Мехенди / Сангит)", detail: "1 фотограф / 6 часов", price: "от AED 5 000" },
-            { pkg: "День 2 (Бараат + Никах)", detail: "2 фотографа / 10 часов", price: "от AED 9 000" },
-            { pkg: "Полный пакет (3 дня)", detail: "Фото + видео / 2 фотографа + видеограф", price: "от AED 18 000" },
-            { pkg: "Премиум (3–4 дня)", detail: "Дрон + синемавидео + фотокнига", price: "от AED 30 000" },
-          ].map(({ pkg, detail, price }) => (
-            <div key={pkg} style={{ display: "flex", justifyContent: "space-between", alignItems: "flex-start", padding: "0.75rem 0", borderBottom: "1px solid rgba(212,175,55,0.08)" }}>
-              <div>
-                <div style={{ fontWeight: 700, color: "var(--cream)", fontSize: "0.95rem" }}>{pkg}</div>
-                <div style={{ fontSize: "0.8rem", color: "rgba(245,240,225,0.68)", marginTop: "0.2rem" }}>{detail}</div>
-              </div>
-              <div style={{ color: "var(--gold)", fontWeight: 700, whiteSpace: "nowrap", marginLeft: "1rem" }}>{price}</div>
-            </div>
-          ))}
-        </div>
+        <PostPrices locale="ru" slug="svadebnyi-fotograf-indiyskaya-svadba-dubai-2026" />
+
+        <PostExtras locale="ru" slug="svadebnyi-fotograf-indiyskaya-svadba-dubai-2026" />
 
         <div style={{ background: "rgba(212,175,55,0.08)", border: "1px solid rgba(212,175,55,0.2)", borderRadius: "4px", padding: "2rem", marginTop: "3rem", textAlign: "center" }}>
           <p style={{ color: "var(--gold)", fontWeight: 700, fontSize: "1.1rem", marginBottom: "0.5rem" }}>Забронировать фотографа на индийскую свадьбу в Дубае</p>

@@ -1,9 +1,10 @@
 import type { Metadata } from "next";
+import { PostExtras, PostHero, PostPrices } from "@/components/blog/LocalizedPostParts";
 
 export const metadata: Metadata = {
   title: "تصوير المؤتمرات والفعاليات في دبي",
   description:
-    "تصوير المؤتمرات والفعاليات في دبي من 3,500 درهم. تغطية DWTC وMadinat وAtlantis. هايلايت سوشيال في نفس اليوم. معارض، إطلاق منتجات، حفلات شركات.",
+    "تصوير المؤتمرات والفعاليات في دبي من 2,500 درهم. تغطية DWTC وMadinat وAtlantis. هايلايت سوشيال في نفس اليوم. معارض، إطلاق منتجات، حفلات شركات.",
   alternates: {
     canonical: "https://www.backyardstudioofficial.com/ar/blog/taswir-muatamart-dubai-2026",
     languages: {
@@ -14,7 +15,7 @@ export const metadata: Metadata = {
   openGraph: {
     locale: "ar_AE",
     title: "تصوير المؤتمرات في دبي 2026 | باكيارد ستوديو",
-    description: "تصوير احترافي للمؤتمرات والفعاليات التجارية في دبي — DWTC، Madinat، Atlantis. أسعار تبدأ من AED 3,500.",
+    description: "تصوير احترافي للمؤتمرات والفعاليات التجارية في دبي — DWTC، Madinat، Atlantis. أسعار تبدأ من 2,500 درهم.",
     images: [{ url: "/og-image.jpg", width: 1200, height: 630 }],
   },
 };
@@ -23,7 +24,7 @@ export default function ConferencePhotographyArPage() {
   const articleSchema = {
     "@context": "https://schema.org",
     "@type": "Article",
-    image: "https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=1200&q=80",
+    image: "https://www.backyardstudioofficial.com/images/work/showreel.webp",
     mainEntityOfPage: { "@type": "WebPage", "@id": "https://www.backyardstudioofficial.com/ar/blog/taswir-muatamart-dubai-2026" },
     headline: "تصوير المؤتمرات والفعاليات في دبي 2026 — الدليل الكامل للشركات",
     author: {
@@ -73,7 +74,7 @@ export default function ConferencePhotographyArPage() {
         </div>
 
         <div style={{ width: "100%", height: "420px", borderRadius: "4px", marginBottom: "3rem", overflow: "hidden", position: "relative" }}>
-          <img src="https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=1200&q=80" alt="Conference Photographer Dubai 2026" style={{ width: "100%", height: "100%", objectFit: "cover", display: "block" }} loading="lazy" />
+        <PostHero src="/images/work/showreel.webp" alt="تصوير المؤتمرات والفعاليات في دبي 2026 هايلايت سريع، جودة احترافية، حضور كامل" />
         </div>
 
         <p style={{ fontSize: "1.1rem", marginBottom: "1.5rem" }}>
@@ -123,39 +124,10 @@ export default function ConferencePhotographyArPage() {
         <h2 style={{ fontSize: "1.5rem", fontWeight: 700, color: "var(--gold)", marginBottom: "1.2rem", marginTop: "3rem" }}>
           أسعار تصوير المؤتمرات في دبي 2026
         </h2>
-        <div style={{ background: "rgba(212,175,55,0.06)", border: "1px solid rgba(212,175,55,0.15)", borderRadius: "4px", padding: "1.5rem 2rem", marginBottom: "2rem" }}>
-          <div style={{ display: "grid", gap: "0.75rem" }}>
-            {[
-              { pkg: "نصف يوم", detail: "مصور واحد / 4 ساعات / تسليم رقمي", price: "AED 3,500 – 5,000" },
-              { pkg: "يوم كامل", detail: "مصور واحد / 8 ساعات / 150+ صورة معدّلة", price: "AED 6,000 – 9,000" },
-              { pkg: "حزمة تصوير + فيديو", detail: "مصور + مصور فيديو / يوم كامل / هايلايت 90 ثانية", price: "AED 10,000 – 16,000" },
-              { pkg: "تغطية متعددة الأيام", detail: "فريق متكامل / معارض وقمم كبرى", price: "AED 5,500/يوم" },
-            ].map(({ pkg, detail, price }) => (
-              <div key={pkg} style={{ display: "grid", gridTemplateColumns: "1fr 2fr 1fr", gap: "1rem", padding: "0.75rem 0", borderBottom: "1px solid rgba(212,175,55,0.08)" }}>
-                <span style={{ fontWeight: 700, color: "var(--cream)" }}>{pkg}</span>
-                <span style={{ color: "rgba(245,240,225,0.6)", fontSize: "0.875rem" }}>{detail}</span>
-                <span style={{ color: "var(--gold)", fontWeight: 600, textAlign: "left" }}>{price}</span>
-              </div>
-            ))}
-          </div>
-        </div>
+        <PostPrices locale="ar" slug="taswir-muatamart-dubai-2026" />
 
-        <h2 style={{ fontSize: "1.5rem", fontWeight: 700, color: "var(--gold)", marginBottom: "1.5rem", marginTop: "3rem" }}>أسئلة شائعة</h2>
-        <div style={{ display: "flex", flexDirection: "column", gap: "1.25rem", marginBottom: "3rem" }}>
-          {[
-            { q: "كم تكلفة تصوير المؤتمرات في دبي؟", a: "تبدأ من AED 3,500 لنصف يوم. الفعاليات الكاملة مع فيديو تتراوح بين AED 10,000 وAED 20,000." },
-            { q: "هل توفرون هايلايت سوشيال بنفس اليوم؟", a: "نعم، نقدم مقطع هايلايت جاهز للنشر خلال ساعات من انتهاء الفعالية كجزء من الحزمة المتكاملة." },
-            { q: "هل تصوّرون في DWTC وأتلانتيس ومدينة جميرا؟", a: "نعم، هذه من مواقعنا الأكثر تكراراً ونعرف تفاصيلها التقنية جيداً." },
-            { q: "كم من الوقت مسبقاً يجب الحجز؟", a: "نوصي بالحجز قبل أسبوعين لمؤتمرات العملاء الجدد. للعملاء المتكررين نقبل حجوزات يومين مسبقاً." },
-          ].map(({ q, a }) => (
-            <details key={q} style={{ borderBottom: "1px solid rgba(212,175,55,0.12)", paddingBottom: "1rem" }}>
-              <summary style={{ fontWeight: 600, cursor: "pointer", color: "var(--cream)", listStyle: "none", display: "flex", justifyContent: "space-between" }}>
-                {q}<span style={{ color: "var(--gold)" }}>+</span>
-              </summary>
-              <p style={{ marginTop: "0.75rem", color: "rgba(245,240,225,0.7)", lineHeight: "1.7" }}>{a}</p>
-            </details>
-          ))}
-        </div>
+
+        <PostExtras locale="ar" slug="taswir-muatamart-dubai-2026" kept={[{"q": "هل توفرون هايلايت سوشيال بنفس اليوم؟", "a": "نعم، نقدم مقطع هايلايت جاهز للنشر خلال ساعات من انتهاء الفعالية كجزء من الحزمة المتكاملة."}, {"q": "هل تصوّرون في DWTC وأتلانتيس ومدينة جميرا؟", "a": "نعم، هذه من مواقعنا الأكثر تكراراً ونعرف تفاصيلها التقنية جيداً."}, {"q": "كم من الوقت مسبقاً يجب الحجز؟", "a": "نوصي بالحجز قبل أسبوعين لمؤتمرات العملاء الجدد. للعملاء المتكررين نقبل حجوزات يومين مسبقاً."}]} />
 
         <div style={{ background: "linear-gradient(135deg, rgba(212,175,55,0.1) 0%, rgba(10,10,10,0.5) 100%)", border: "1px solid rgba(212,175,55,0.25)", borderRadius: "4px", padding: "2.5rem", textAlign: "center", marginTop: "3rem" }}>
           <h3 style={{ color: "var(--gold)", fontWeight: 800, fontSize: "1.3rem", marginBottom: "0.75rem" }}>احجز فريق التصوير لفعاليتك</h3>

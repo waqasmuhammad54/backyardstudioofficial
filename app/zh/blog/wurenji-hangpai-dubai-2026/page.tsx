@@ -1,15 +1,16 @@
 import type { Metadata } from "next";
+import { PostExtras } from "@/components/blog/LocalizedPostParts";
 
 export const metadata: Metadata = {
   title: "迪拜无人机航拍法规与价格2026",
- description: "在阿联酋拍摄无人机必须了解法规。本文详解迪拜合法航拍许可要求、费用（AED 2,000起）、禁飞区及最佳航拍地点。航拍作业均在商业许可下执行证。",
+ description: "在阿联酋拍摄无人机必须了解法规。本文详解迪拜合法航拍许可要求、费用、禁飞区及最佳航拍地点。航拍作业均在商业许可下执行证。",
   alternates: { canonical: "https://www.backyardstudioofficial.com/zh/blog/wurenji-hangpai-dubai-2026" },
 };
 
 export default function ZhBlogDronePage() {
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"Article\",\"headline\":\"迪拜无人机航拍法规与价格2026\",\"description\":\"在阿联酋拍摄无人机必须了解法规。本文详解迪拜合法航拍许可要求、费用（AED 2,000起）、禁飞区及最佳航拍地点。航拍作业均在商业许可下执行证。\",\"image\":\"https://www.backyardstudioofficial.com/og-image.jpg\",\"inLanguage\":\"zh-Hans\",\"url\":\"https://www.backyardstudioofficial.com/zh/blog/wurenji-hangpai-dubai-2026\",\"mainEntityOfPage\":{\"@type\":\"WebPage\",\"@id\":\"https://www.backyardstudioofficial.com/zh/blog/wurenji-hangpai-dubai-2026\"},\"author\":{\"@type\":\"Organization\",\"@id\":\"https://www.backyardstudioofficial.com/#organization\",\"name\":\"Backyard Studio Official\",\"url\":\"https://www.backyardstudioofficial.com\"},\"publisher\":{\"@type\":\"Organization\",\"@id\":\"https://www.backyardstudioofficial.com/#organization\",\"name\":\"Backyard Studio Official\",\"url\":\"https://www.backyardstudioofficial.com\",\"logo\":{\"@type\":\"ImageObject\",\"url\":\"https://www.backyardstudioofficial.com/logo-black.png\",\"width\":2475,\"height\":3114}}}" }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"Article\",\"headline\":\"迪拜无人机航拍法规与价格2026\",\"description\":\"在阿联酋拍摄无人机必须了解法规。本文详解迪拜合法航拍许可要求、费用、禁飞区及最佳航拍地点。航拍作业均在商业许可下执行证。\",\"image\":\"https://www.backyardstudioofficial.com/og-image.jpg\",\"inLanguage\":\"zh-Hans\",\"url\":\"https://www.backyardstudioofficial.com/zh/blog/wurenji-hangpai-dubai-2026\",\"mainEntityOfPage\":{\"@type\":\"WebPage\",\"@id\":\"https://www.backyardstudioofficial.com/zh/blog/wurenji-hangpai-dubai-2026\"},\"author\":{\"@type\":\"Organization\",\"@id\":\"https://www.backyardstudioofficial.com/#organization\",\"name\":\"Backyard Studio Official\",\"url\":\"https://www.backyardstudioofficial.com\"},\"publisher\":{\"@type\":\"Organization\",\"@id\":\"https://www.backyardstudioofficial.com/#organization\",\"name\":\"Backyard Studio Official\",\"url\":\"https://www.backyardstudioofficial.com\",\"logo\":{\"@type\":\"ImageObject\",\"url\":\"https://www.backyardstudioofficial.com/logo-black.png\",\"width\":2475,\"height\":3114}}}" }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"首页\",\"item\":\"https://www.backyardstudioofficial.com/zh\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"博客\",\"item\":\"https://www.backyardstudioofficial.com/zh/blog\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"迪拜无人机航拍法规与价格2026\",\"item\":\"https://www.backyardstudioofficial.com/zh/blog/wurenji-hangpai-dubai-2026\"}]}" }} />
 
       <section style={{ background: "#111", padding: "4rem 2rem 3rem", textAlign: "center" }}>
@@ -53,7 +54,7 @@ export default function ZhBlogDronePage() {
             迪拜航拍服务费用是多少？
           </h2>
           <p style={{ fontFamily: "'Noto Sans SC', sans-serif", color: "rgba(245,240,225,0.75)", lineHeight: 2, fontSize: "0.95rem", marginBottom: "1.5rem" }}>
-            独立航拍任务起价<strong style={{ color: "var(--cream)" }}>AED 2,000</strong>，包含2小时飞行、4K素材交付及基础剪辑。
+            航拍按项目报价，取决于地点、审批、飞行时间和是否与地面拍摄同日完成。
             我们使用DJI M30T旗舰级无人机，支持热成像与变焦双摄，适用于建筑、活动、婚礼及商业地产项目。
             航拍亦可作为婚礼或活动套餐的附加项目，捆绑价更优惠。
           </p>
@@ -69,12 +70,14 @@ export default function ZhBlogDronePage() {
             <li><strong style={{ color: "var(--cream)" }}>迪拜沙漠</strong>——金色沙丘日落，最受欢迎的婚礼航拍场景</li>
           </ul>
 
+        <PostExtras locale="zh" slug="wurenji-hangpai-dubai-2026" prices />
+
           <div style={{ background: "#111", border: "1px solid rgba(212,175,55,0.25)", borderRadius: "4px", padding: "1.75rem", textAlign: "center" }}>
             <h3 style={{ fontFamily: "'Noto Sans SC', sans-serif", color: "var(--cream)", fontWeight: 700, fontSize: "1.1rem", marginBottom: "0.75rem" }}>
               预约迪拜无人机航拍
             </h3>
             <p style={{ fontFamily: "'Noto Sans SC', sans-serif", color: "rgba(245,240,225,0.6)", fontSize: "0.9rem", marginBottom: "1.25rem" }}>
- 起价 AED 2,000 · 合规 · 4K超清
+ 按项目报价 · 合规 · 4K超清
             </p>
             <a href="/zh/contact" style={{ background: "var(--gold)", color: "#000", padding: "0.8rem 2rem", borderRadius: "2px", textDecoration: "none", fontFamily: "'Noto Sans SC', sans-serif", fontWeight: 700 }}>
               立即咨询

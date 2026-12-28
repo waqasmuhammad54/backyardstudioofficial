@@ -1,9 +1,10 @@
 import type { Metadata } from "next";
+import { PostExtras, PostPrices } from "@/components/blog/LocalizedPostParts";
 
 export const metadata: Metadata = {
   title: "تصوير الهيد شوت الاحترافي في دبي 2026",
   description:
-    "تصوير البورتريه والهيد شوت الاحترافي في دبي من AED 900. صور لينكد إن، جواز سفر المهني، ملف الممثل. تسليم خلال 48 ساعة.",
+    "تصوير البورتريه والهيد شوت الاحترافي في دبي من 500 درهم. صور لينكد إن، جواز سفر المهني، ملف الممثل. تسليم خلال 48 ساعة.",
   alternates: {
     canonical: "https://www.backyardstudioofficial.com/ar/blog/taswir-headshot-mihni-dubai-2026",
     languages: {
@@ -14,7 +15,7 @@ export const metadata: Metadata = {
   openGraph: {
     locale: "ar_AE",
     title: "تصوير الهيد شوت الاحترافي في دبي 2026 | باكيارد ستوديو",
-    description: "صور بورتريه احترافية للشركات والممثلين والمهنيين في دبي. من AED 900، تسليم سريع.",
+    description: "صور بورتريه احترافية للشركات والممثلين والمهنيين في دبي. من 500 درهم، تسليم سريع.",
     images: [{ url: "/og-image.jpg", width: 1200, height: 630 }],
   },
 };
@@ -23,7 +24,7 @@ export default function HeadshotArPage() {
   const articleSchema = {
     "@context": "https://schema.org",
     "@type": "Article",
-    image: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=1200&q=80",
+    image: "https://www.backyardstudioofficial.com/og-image.jpg",
     mainEntityOfPage: { "@type": "WebPage", "@id": "https://www.backyardstudioofficial.com/ar/blog/taswir-headshot-mihni-dubai-2026" },
     headline: "تصوير الهيد شوت الاحترافي في دبي 2026 — كل ما تحتاج معرفته",
     author: { "@type": "Person", name: "Fahad Iqbal Butt", jobTitle: "المدير الإبداعي — باكيارد ستوديو أوفيشيال" },
@@ -66,8 +67,6 @@ export default function HeadshotArPage() {
           <span>22 يونيو 2026</span>
           <span>6 دقائق للقراءة</span>
         </div>
-
-        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=1200&q=80" alt="تصوير الهيد شوت الاحترافي في دبي 2026" style={{ width: "100%", height: "420px", objectFit: "cover", borderRadius: "4px", marginBottom: "3rem", display: "block" }} loading="lazy" />
 
         <p style={{ fontSize: "1.1rem", marginBottom: "1.5rem" }}>
           في دبي — مدينة الأعمال والفرص — صورتك المهنية هي أول انطباع يتركه اسمك قبل أن
@@ -116,38 +115,10 @@ export default function HeadshotArPage() {
         <h2 style={{ fontSize: "1.5rem", fontWeight: 700, color: "var(--gold)", marginBottom: "1.2rem", marginTop: "3rem" }}>
           أسعار تصوير الهيد شوت في دبي 2026
         </h2>
-        <div style={{ background: "rgba(212,175,55,0.06)", border: "1px solid rgba(212,175,55,0.15)", borderRadius: "4px", padding: "1.5rem 2rem", marginBottom: "2rem" }}>
-          <div style={{ display: "grid", gap: "0.75rem" }}>
-            {[
-              { pkg: "جلسة فردية", detail: "30 دقيقة / 5 صور محررة / خلفيتان", price: "AED 900" },
-              { pkg: "جلسة مهنية", detail: "60 دقيقة / 10 صور / 3 خلفيات + تعديل ملابس", price: "AED 1,500" },
-              { pkg: "جلسة شركات", detail: "للشخص الواحد (5+ أشخاص)", price: "AED 500/شخص" },
-            ].map(({ pkg, detail, price }) => (
-              <div key={pkg} style={{ display: "grid", gridTemplateColumns: "1fr 2fr 1fr", gap: "1rem", padding: "0.75rem 0", borderBottom: "1px solid rgba(212,175,55,0.08)" }}>
-                <span style={{ fontWeight: 700, color: "var(--cream)" }}>{pkg}</span>
-                <span style={{ color: "rgba(245,240,225,0.6)", fontSize: "0.875rem" }}>{detail}</span>
-                <span style={{ color: "var(--gold)", fontWeight: 600, textAlign: "left" }}>{price}</span>
-              </div>
-            ))}
-          </div>
-        </div>
+        <PostPrices locale="ar" slug="taswir-headshot-mihni-dubai-2026" />
 
-        <h2 style={{ fontSize: "1.5rem", fontWeight: 700, color: "var(--gold)", marginBottom: "1.5rem", marginTop: "3rem" }}>أسئلة شائعة</h2>
-        <div style={{ display: "flex", flexDirection: "column", gap: "1.25rem", marginBottom: "3rem" }}>
-          {[
-            { q: "كم تكلفة تصوير الهيد شوت الاحترافي في دبي؟", a: "تبدأ من AED 900 للجلسة الفردية مع 5 صور محررة. جلسات الشركات من AED 500 للشخص عند الحجز الجماعي." },
-            { q: "ما الفرق بين الهيد شوت والبورتريه؟", a: "الهيد شوت يركز على الوجه والكتفين للاستخدام المهني. البورتريه أوسع وأكثر تعبيراً. نقدم النوعين." },
-            { q: "هل تصلح للينكد إن وملف الممثل معاً؟", a: "نعم عند التخطيط المسبق نأخذ مجموعة صور بأوضاع وخلفيات مختلفة لتغطية الاستخدامين." },
-            { q: "كم من الوقت تستغرق الجلسة؟", a: "الجلسة الأساسية 30 دقيقة. الجلسة المهنية 60 دقيقة. جلسات الشركات تُحسب بحسب حجم الفريق." },
-          ].map(({ q, a }) => (
-            <details key={q} style={{ borderBottom: "1px solid rgba(212,175,55,0.12)", paddingBottom: "1rem" }}>
-              <summary style={{ fontWeight: 600, cursor: "pointer", color: "var(--cream)", listStyle: "none", display: "flex", justifyContent: "space-between" }}>
-                {q}<span style={{ color: "var(--gold)" }}>+</span>
-              </summary>
-              <p style={{ marginTop: "0.75rem", color: "rgba(245,240,225,0.7)", lineHeight: "1.7" }}>{a}</p>
-            </details>
-          ))}
-        </div>
+
+        <PostExtras locale="ar" slug="taswir-headshot-mihni-dubai-2026" kept={[{"q": "ما الفرق بين الهيد شوت والبورتريه؟", "a": "الهيد شوت يركز على الوجه والكتفين للاستخدام المهني. البورتريه أوسع وأكثر تعبيراً. نقدم النوعين."}, {"q": "هل تصلح للينكد إن وملف الممثل معاً؟", "a": "نعم عند التخطيط المسبق نأخذ مجموعة صور بأوضاع وخلفيات مختلفة لتغطية الاستخدامين."}, {"q": "كم من الوقت تستغرق الجلسة؟", "a": "الجلسة الأساسية 30 دقيقة. الجلسة المهنية 60 دقيقة. جلسات الشركات تُحسب بحسب حجم الفريق."}]} />
 
         <div style={{ background: "linear-gradient(135deg, rgba(212,175,55,0.1) 0%, rgba(10,10,10,0.5) 100%)", border: "1px solid rgba(212,175,55,0.25)", borderRadius: "4px", padding: "2.5rem", textAlign: "center", marginTop: "3rem" }}>
           <h3 style={{ color: "var(--gold)", fontWeight: 800, fontSize: "1.3rem", marginBottom: "0.75rem" }}>احجز جلسة الهيد شوت</h3>

@@ -1,9 +1,10 @@
 import type { Metadata } from "next";
+import { PostExtras, PostPrices } from "@/components/blog/LocalizedPostParts";
 
 export const metadata: Metadata = {
   title: "Фотографирование беременности в Дубае 2026",
   description:
-    "Профессиональная фотосессия беременности в Дубае от AED 1 000. Студийная и выездная съёмка, 7–8 месяц беременности. Нежная, женственная, запоминающаяся.",
+    "Профессиональная фотосессия беременности в Дубае от 1 500 AED. Студийная и выездная съёмка, 7–8 месяц беременности. Нежная, женственная, запоминающаяся.",
   alternates: {
     canonical: "https://www.backyardstudioofficial.com/ru/blog/fotografiya-beremennosti-dubai-2026",
     languages: {
@@ -14,7 +15,7 @@ export const metadata: Metadata = {
   openGraph: {
     locale: "ru_RU",
     title: "Фотосессия беременности в Дубае 2026 | Backyard Studio",
-    description: "Матернити-фотосессия в Дубае — нежная, женственная, без постановки. От AED 1 000.",
+    description: "Матернити-фотосессия в Дубае — нежная, женственная, без постановки. От 1 500 AED.",
     images: [{ url: "/og-image.jpg", width: 1200, height: 630 }],
   },
 };
@@ -22,7 +23,7 @@ export const metadata: Metadata = {
 export default function MaternityRuPage() {
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"Article\",\"headline\":\"Фотографирование беременности в Дубае 2026\",\"description\":\"Профессиональная фотосессия беременности в Дубае от AED 1 000. Студийная и выездная съёмка, 7–8 месяц беременности. Нежная, женственная, запоминающаяся.\",\"image\":\"https://images.unsplash.com/photo-1519689680058-324335c77eba?w=1200&q=80\",\"inLanguage\":\"ru\",\"url\":\"https://www.backyardstudioofficial.com/ru/blog/fotografiya-beremennosti-dubai-2026\",\"mainEntityOfPage\":{\"@type\":\"WebPage\",\"@id\":\"https://www.backyardstudioofficial.com/ru/blog/fotografiya-beremennosti-dubai-2026\"},\"datePublished\":\"2026-06-22\",\"dateModified\":\"2026-06-22\",\"author\":{\"@type\":\"Organization\",\"@id\":\"https://www.backyardstudioofficial.com/#organization\",\"name\":\"Backyard Studio Official\",\"url\":\"https://www.backyardstudioofficial.com\"},\"publisher\":{\"@type\":\"Organization\",\"@id\":\"https://www.backyardstudioofficial.com/#organization\",\"name\":\"Backyard Studio Official\",\"url\":\"https://www.backyardstudioofficial.com\",\"logo\":{\"@type\":\"ImageObject\",\"url\":\"https://www.backyardstudioofficial.com/logo-black.png\",\"width\":2475,\"height\":3114}}}" }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"Article\",\"headline\":\"Фотографирование беременности в Дубае 2026\",\"description\":\"Профессиональная фотосессия беременности в Дубае от 1 500 AED. Студийная и выездная съёмка, 7–8 месяц беременности. Нежная, женственная, запоминающаяся.\",\"image\":\"https://www.backyardstudioofficial.com/og-image.jpg\",\"inLanguage\":\"ru\",\"url\":\"https://www.backyardstudioofficial.com/ru/blog/fotografiya-beremennosti-dubai-2026\",\"mainEntityOfPage\":{\"@type\":\"WebPage\",\"@id\":\"https://www.backyardstudioofficial.com/ru/blog/fotografiya-beremennosti-dubai-2026\"},\"datePublished\":\"2026-06-22\",\"dateModified\":\"2026-12-28\",\"author\":{\"@type\":\"Organization\",\"@id\":\"https://www.backyardstudioofficial.com/#organization\",\"name\":\"Backyard Studio Official\",\"url\":\"https://www.backyardstudioofficial.com\"},\"publisher\":{\"@type\":\"Organization\",\"@id\":\"https://www.backyardstudioofficial.com/#organization\",\"name\":\"Backyard Studio Official\",\"url\":\"https://www.backyardstudioofficial.com\",\"logo\":{\"@type\":\"ImageObject\",\"url\":\"https://www.backyardstudioofficial.com/logo-black.png\",\"width\":2475,\"height\":3114}}}" }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Главная\",\"item\":\"https://www.backyardstudioofficial.com/ru\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Блог\",\"item\":\"https://www.backyardstudioofficial.com/ru/blog\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Фотографирование беременности в Дубае 2026\",\"item\":\"https://www.backyardstudioofficial.com/ru/blog/fotografiya-beremennosti-dubai-2026\"}]}" }} />
 
 <article style={{ fontFamily: "Inter, sans-serif", maxWidth: "860px", margin: "0 auto", padding: "4rem 2rem", color: "var(--cream)", lineHeight: "1.85" }}>
@@ -47,8 +48,6 @@ export default function MaternityRuPage() {
           <span>22 июня 2026</span>
           <span>6 минут чтения</span>
         </div>
-
-        <img src="https://images.unsplash.com/photo-1519689680058-324335c77eba?w=1200&q=80" alt="Maternity Photography Dubai 2026" style={{ width: "100%", height: "420px", objectFit: "cover", borderRadius: "4px", marginBottom: "3rem", display: "block" }} loading="lazy" />
 
         <p style={{ fontSize: "1.1rem", marginBottom: "1.5rem" }}>
           Беременность — это особое время, которое переживается очень интенсивно, но быстро
@@ -76,21 +75,9 @@ export default function MaternityRuPage() {
           работаем только в студии или крытых пространствах.
         </p>
 
-        <div style={{ background: "rgba(212,175,55,0.06)", border: "1px solid rgba(212,175,55,0.15)", borderRadius: "4px", padding: "1.5rem 2rem", marginBottom: "2rem" }}>
-          {[
-            { pkg: "Студийная базовая", detail: "60 мин / 15 снимков / платье включено", price: "от AED 1 000" },
-            { pkg: "Студийная расширенная", detail: "90 мин / 25 снимков / семейные снимки", price: "от AED 1 500" },
-            { pkg: "Выездная", detail: "90 мин / 20 снимков / ваша локация", price: "от AED 1 400" },
-          ].map(({ pkg, detail, price }) => (
-            <div key={pkg} style={{ display: "flex", justifyContent: "space-between", alignItems: "flex-start", padding: "0.75rem 0", borderBottom: "1px solid rgba(212,175,55,0.08)" }}>
-              <div>
-                <div style={{ fontWeight: 700, color: "var(--cream)", fontSize: "0.95rem" }}>{pkg}</div>
-                <div style={{ fontSize: "0.8rem", color: "rgba(245,240,225,0.68)", marginTop: "0.2rem" }}>{detail}</div>
-              </div>
-              <div style={{ color: "var(--gold)", fontWeight: 700, whiteSpace: "nowrap", marginLeft: "1rem" }}>{price}</div>
-            </div>
-          ))}
-        </div>
+        <PostPrices locale="ru" slug="fotografiya-beremennosti-dubai-2026" />
+
+        <PostExtras locale="ru" slug="fotografiya-beremennosti-dubai-2026" />
 
         <div style={{ background: "rgba(212,175,55,0.08)", border: "1px solid rgba(212,175,55,0.2)", borderRadius: "4px", padding: "2rem", marginTop: "3rem", textAlign: "center" }}>
           <p style={{ color: "var(--gold)", fontWeight: 700, fontSize: "1.1rem", marginBottom: "0.5rem" }}>Записаться на матернити-фотосессию в Дубае</p>

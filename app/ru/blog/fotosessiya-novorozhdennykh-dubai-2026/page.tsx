@@ -1,9 +1,10 @@
 import type { Metadata } from "next";
+import { PostExtras, PostPrices } from "@/components/blog/LocalizedPostParts";
 
 export const metadata: Metadata = {
   title: "Фотосессия новорождённых в Дубае 2026",
   description:
-    "Профессиональная фотосессия новорождённого в Дубае от AED 1 200. Первые 14 дней жизни, безопасная студия, тёплая атмосфера. Бронируйте заранее.",
+    "Профессиональная фотосессия новорождённого в Дубае от 1 500 AED. Первые 14 дней жизни, безопасная студия, тёплая атмосфера. Бронируйте заранее.",
   alternates: {
     canonical: "https://www.backyardstudioofficial.com/ru/blog/fotosessiya-novorozhdennykh-dubai-2026",
     languages: {
@@ -22,7 +23,7 @@ export const metadata: Metadata = {
 export default function NewbornSessionRuPage() {
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"Article\",\"headline\":\"Фотосессия новорождённых в Дубае 2026\",\"description\":\"Профессиональная фотосессия новорождённого в Дубае от AED 1 200. Первые 14 дней жизни, безопасная студия, тёплая атмосфера. Бронируйте заранее.\",\"image\":\"https://images.unsplash.com/photo-1542826438-bd32f43d626f?w=1200&q=80\",\"inLanguage\":\"ru\",\"url\":\"https://www.backyardstudioofficial.com/ru/blog/fotosessiya-novorozhdennykh-dubai-2026\",\"mainEntityOfPage\":{\"@type\":\"WebPage\",\"@id\":\"https://www.backyardstudioofficial.com/ru/blog/fotosessiya-novorozhdennykh-dubai-2026\"},\"datePublished\":\"2026-06-22\",\"dateModified\":\"2026-06-22\",\"author\":{\"@type\":\"Organization\",\"@id\":\"https://www.backyardstudioofficial.com/#organization\",\"name\":\"Backyard Studio Official\",\"url\":\"https://www.backyardstudioofficial.com\"},\"publisher\":{\"@type\":\"Organization\",\"@id\":\"https://www.backyardstudioofficial.com/#organization\",\"name\":\"Backyard Studio Official\",\"url\":\"https://www.backyardstudioofficial.com\",\"logo\":{\"@type\":\"ImageObject\",\"url\":\"https://www.backyardstudioofficial.com/logo-black.png\",\"width\":2475,\"height\":3114}}}" }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"Article\",\"headline\":\"Фотосессия новорождённых в Дубае 2026\",\"description\":\"Профессиональная фотосессия новорождённого в Дубае от 1 500 AED. Первые 14 дней жизни, безопасная студия, тёплая атмосфера. Бронируйте заранее.\",\"image\":\"https://www.backyardstudioofficial.com/og-image.jpg\",\"inLanguage\":\"ru\",\"url\":\"https://www.backyardstudioofficial.com/ru/blog/fotosessiya-novorozhdennykh-dubai-2026\",\"mainEntityOfPage\":{\"@type\":\"WebPage\",\"@id\":\"https://www.backyardstudioofficial.com/ru/blog/fotosessiya-novorozhdennykh-dubai-2026\"},\"datePublished\":\"2026-06-22\",\"dateModified\":\"2026-12-28\",\"author\":{\"@type\":\"Organization\",\"@id\":\"https://www.backyardstudioofficial.com/#organization\",\"name\":\"Backyard Studio Official\",\"url\":\"https://www.backyardstudioofficial.com\"},\"publisher\":{\"@type\":\"Organization\",\"@id\":\"https://www.backyardstudioofficial.com/#organization\",\"name\":\"Backyard Studio Official\",\"url\":\"https://www.backyardstudioofficial.com\",\"logo\":{\"@type\":\"ImageObject\",\"url\":\"https://www.backyardstudioofficial.com/logo-black.png\",\"width\":2475,\"height\":3114}}}" }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Главная\",\"item\":\"https://www.backyardstudioofficial.com/ru\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Блог\",\"item\":\"https://www.backyardstudioofficial.com/ru/blog\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Фотосессия новорождённых в Дубае 2026\",\"item\":\"https://www.backyardstudioofficial.com/ru/blog/fotosessiya-novorozhdennykh-dubai-2026\"}]}" }} />
 
 <article style={{ fontFamily: "Inter, sans-serif", maxWidth: "860px", margin: "0 auto", padding: "4rem 2rem", color: "var(--cream)", lineHeight: "1.85" }}>
@@ -47,8 +48,6 @@ export default function NewbornSessionRuPage() {
           <span>22 июня 2026</span>
           <span>7 минут чтения</span>
         </div>
-
-        <img src="https://images.unsplash.com/photo-1542826438-bd32f43d626f?w=1200&q=80" alt="Newborn Photography Dubai 2026" style={{ width: "100%", height: "420px", objectFit: "cover", borderRadius: "4px", marginBottom: "3rem", display: "block" }} loading="lazy" />
 
         <p style={{ fontSize: "1.1rem", marginBottom: "1.5rem" }}>
           Пальчики размером с ноготь. Носик, который ещё не знает Дубая. Способность сворачиваться
@@ -88,21 +87,9 @@ export default function NewbornSessionRuPage() {
           Всё продезинфицировано и стирается перед каждой сессией.
         </p>
 
-        <div style={{ background: "rgba(212,175,55,0.06)", border: "1px solid rgba(212,175,55,0.15)", borderRadius: "4px", padding: "1.5rem 2rem", marginBottom: "2rem" }}>
-          {[
-            { pkg: "Базовая сессия", detail: "2 часа / 15 снимков / реквизит студии", price: "от AED 1 200" },
-            { pkg: "Полная сессия", detail: "3 часа / 25 снимков / семейные снимки", price: "от AED 1 800" },
-            { pkg: "Беременность + малыш", detail: "матернити + новорождённый со скидкой", price: "от AED 2 500" },
-          ].map(({ pkg, detail, price }) => (
-            <div key={pkg} style={{ display: "flex", justifyContent: "space-between", alignItems: "flex-start", padding: "0.75rem 0", borderBottom: "1px solid rgba(212,175,55,0.08)" }}>
-              <div>
-                <div style={{ fontWeight: 700, color: "var(--cream)", fontSize: "0.95rem" }}>{pkg}</div>
-                <div style={{ fontSize: "0.8rem", color: "rgba(245,240,225,0.68)", marginTop: "0.2rem" }}>{detail}</div>
-              </div>
-              <div style={{ color: "var(--gold)", fontWeight: 700, whiteSpace: "nowrap", marginLeft: "1rem" }}>{price}</div>
-            </div>
-          ))}
-        </div>
+        <PostPrices locale="ru" slug="fotosessiya-novorozhdennykh-dubai-2026" />
+
+        <PostExtras locale="ru" slug="fotosessiya-novorozhdennykh-dubai-2026" />
 
         <div style={{ background: "rgba(212,175,55,0.08)", border: "1px solid rgba(212,175,55,0.2)", borderRadius: "4px", padding: "2rem", marginTop: "3rem", textAlign: "center" }}>
           <p style={{ color: "var(--gold)", fontWeight: 700, fontSize: "1.1rem", marginBottom: "0.5rem" }}>Забронировать съёмку новорождённого</p>

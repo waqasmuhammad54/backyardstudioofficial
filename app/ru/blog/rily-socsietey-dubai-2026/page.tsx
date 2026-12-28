@@ -1,9 +1,10 @@
 import type { Metadata } from "next";
+import { PostExtras, PostHero, PostPrices } from "@/components/blog/LocalizedPostParts";
 
 export const metadata: Metadata = {
   title: "Рилсы и контент для соцсетей в Дубае 2026",
   description:
-    "Съёмка Reels и TikTok в Дубае от AED 1 800. Контент для Instagram, TikTok и YouTube Shorts — монтаж, цветокоррекция и публикация. Для брендов и блогеров.",
+    "Съёмка Reels и TikTok в Дубае от 2 500 AED. Контент для Instagram, TikTok и YouTube Shorts — монтаж, цветокоррекция и публикация. Для брендов и блогеров.",
   alternates: {
     canonical: "https://www.backyardstudioofficial.com/ru/blog/rily-socsietey-dubai-2026",
     languages: {
@@ -14,7 +15,7 @@ export const metadata: Metadata = {
   openGraph: {
     locale: "ru_RU",
     title: "Рилсы и контент для соцсетей в Дубае 2026 | Backyard Studio",
-    description: "Профессиональная съёмка Reels и TikTok в Дубае — контент, который смотрят и которым делятся. От AED 1 800.",
+    description: "Профессиональная съёмка Reels и TikTok в Дубае — контент, который смотрят и которым делятся. От 2 500 AED.",
     images: [{ url: "/og-image.jpg", width: 1200, height: 630 }],
   },
 };
@@ -23,7 +24,7 @@ export default function SocialMediaRuPage() {
   const articleSchema = {
     "@context": "https://schema.org",
     "@type": "Article",
-    image: "https://images.unsplash.com/photo-1611162617474-5b21e879e113?w=1400&q=80",
+    image: "https://www.backyardstudioofficial.com/images/work/restaurant-bts.webp",
     mainEntityOfPage: { "@type": "WebPage", "@id": "https://www.backyardstudioofficial.com/ru/blog/rily-socsietey-dubai-2026" },
     headline: "Рилсы и контент для соцсетей в Дубае 2026",
     author: { "@type": "Person", name: "Syed Mazhar Zaidi", jobTitle: "Режиссёр — Backyard Studio Official" },
@@ -57,8 +58,7 @@ export default function SocialMediaRuPage() {
         <div style={{ display: "flex", gap: "1.5rem", fontSize: "0.85rem", color: "rgba(245,240,225,0.68)", marginBottom: "3rem", flexWrap: "wrap" }}>
           <span>Syed Mazhar Zaidi</span><span>Июнь 2026</span><span>8 мин. чтения</span>
         </div>
-
-        <img src="https://images.unsplash.com/photo-1611162617474-5b21e879e113?w=1400&q=80" alt="Съёмка Reels и TikTok в Дубае" style={{ width: "100%", height: "380px", objectFit: "cover", borderRadius: "4px", marginBottom: "3rem" }} />
+        <PostHero src="/images/work/restaurant-bts.webp" alt="Рилсы и контент для соцсетей в Дубае 2026 Снимаем то, что смотрят и которым делятся" />
 
         <p style={{ fontSize: "1.1rem", marginBottom: "1.5rem" }}>
           Дубай — один из самых фотогеничных городов планеты. Это не просто красивые слова — это конкурентное преимущество для любого бренда или блогера, который здесь живёт и работает. Небоскрёбы Downtown, пляжи Джумейры, пустыня в 30 минутах езды, Gold Souk с его вечным золотым светом — всё это у вас под рукой. Вопрос только в том, умеет ли ваш контент использовать это богатство.
@@ -108,39 +108,10 @@ export default function SocialMediaRuPage() {
         <h2 style={{ fontSize: "1.5rem", fontWeight: 700, color: "var(--gold)", marginBottom: "1.2rem", marginTop: "3rem" }}>
           Цены на съёмку контента для соцсетей в Дубае 2026
         </h2>
-        <div style={{ background: "rgba(212,175,55,0.06)", border: "1px solid rgba(212,175,55,0.15)", borderRadius: "4px", padding: "1.5rem 2rem", marginBottom: "2rem" }}>
-          <div style={{ display: "grid", gap: "0.75rem" }}>
-            {[
-              { pkg: "Разовая сессия", detail: "Полдня / 3–5 готовых роликов / монтаж + субтитры", price: "AED 1 800 – 3 000" },
-              { pkg: "Дневной пакет", detail: "Полный день / 6–10 роликов / разные локации", price: "AED 4 500 – 7 000" },
-              { pkg: "Ежемесячный пакет", detail: "2 съёмочных дня / 12–16 роликов / контент-план", price: "AED 7 500 – 12 000/мес" },
-              { pkg: "Рекламный UGC-пакет", detail: "Ролики под таргет / A/B-форматы / без водяного знака", price: "AED 2 500 – 5 000" },
-            ].map(({ pkg, detail, price }) => (
-              <div key={pkg} style={{ display: "grid", gridTemplateColumns: "1fr 2fr 1fr", gap: "1rem", padding: "0.75rem 0", borderBottom: "1px solid rgba(212,175,55,0.08)" }}>
-                <span style={{ fontWeight: 700, color: "var(--cream)" }}>{pkg}</span>
-                <span style={{ color: "rgba(245,240,225,0.6)", fontSize: "0.875rem" }}>{detail}</span>
-                <span style={{ color: "var(--gold)", fontWeight: 600, textAlign: "right" }}>{price}</span>
-              </div>
-            ))}
-          </div>
-        </div>
+        <PostPrices locale="ru" slug="rily-socsietey-dubai-2026" />
 
-        <h2 style={{ fontSize: "1.5rem", fontWeight: 700, color: "var(--gold)", marginBottom: "1.5rem", marginTop: "3rem" }}>Частые вопросы</h2>
-        <div style={{ display: "flex", flexDirection: "column", gap: "1.25rem", marginBottom: "3rem" }}>
-          {[
-            { q: "Сколько стоит съёмка Reels в Дубае?", a: "От AED 1 800 за разовую сессию (3–5 роликов). Ежемесячные пакеты от AED 7 500 за 12–16 роликов в месяц." },
-            { q: "Вы работаете с русскоязычными блогерами?", a: "Да. Мы регулярно сотрудничаем с русскоязычными инфлюенсерами и понимаем специфику контента для этой аудитории." },
-            { q: "Сколько роликов за съёмочный день?", a: "6–10 готовых роликов за полный день, в зависимости от формата и количества смен локаций." },
-            { q: "Помогаете ли вы с контент-планом?", a: "Да. В ежемесячные пакеты входит разработка контент-плана, брифинг перед съёмкой и опционально — публикация по расписанию." },
-          ].map(({ q, a }) => (
-            <details key={q} style={{ borderBottom: "1px solid rgba(212,175,55,0.12)", paddingBottom: "1rem" }}>
-              <summary style={{ fontWeight: 600, cursor: "pointer", color: "var(--cream)", listStyle: "none", display: "flex", justifyContent: "space-between" }}>
-                {q}<span style={{ color: "var(--gold)" }}>+</span>
-              </summary>
-              <p style={{ marginTop: "0.75rem", color: "rgba(245,240,225,0.7)", lineHeight: "1.7" }}>{a}</p>
-            </details>
-          ))}
-        </div>
+
+        <PostExtras locale="ru" slug="rily-socsietey-dubai-2026" kept={[{"q": "Вы работаете с русскоязычными блогерами?", "a": "Да. Мы регулярно сотрудничаем с русскоязычными инфлюенсерами и понимаем специфику контента для этой аудитории."}, {"q": "Сколько роликов за съёмочный день?", "a": "6–10 готовых роликов за полный день, в зависимости от формата и количества смен локаций."}, {"q": "Помогаете ли вы с контент-планом?", "a": "Да. В ежемесячные пакеты входит разработка контент-плана, брифинг перед съёмкой и опционально — публикация по расписанию."}]} />
 
         <div style={{ background: "linear-gradient(135deg, rgba(212,175,55,0.1) 0%, rgba(10,10,10,0.5) 100%)", border: "1px solid rgba(212,175,55,0.25)", borderRadius: "4px", padding: "2.5rem", textAlign: "center", marginTop: "3rem" }}>
           <h3 style={{ color: "var(--gold)", fontWeight: 800, fontSize: "1.3rem", marginBottom: "0.75rem" }}>Готовы начать снимать?</h3>

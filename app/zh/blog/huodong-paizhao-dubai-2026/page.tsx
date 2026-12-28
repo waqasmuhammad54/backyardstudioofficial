@@ -1,9 +1,10 @@
 import type { Metadata } from "next";
+import { PostExtras, PostHero, PostPrices } from "@/components/blog/LocalizedPostParts";
 
 export const metadata: Metadata = {
   title: "迪拜企业活动摄影指南2026",
   description:
-    "迪拜专业活动摄影AED 2,500起——企业年会、展会、产品发布、颁奖典礼。DWTC、Madinat、Atlantis常驻拍摄团队，当天交付精选集锦。",
+    "迪拜专业活动摄影2,500 迪拉姆起——企业年会、展会、产品发布、颁奖典礼。DWTC、Madinat、Atlantis常驻拍摄团队，当天交付精选集锦。",
   alternates: {
     canonical: "https://www.backyardstudioofficial.com/zh/blog/huodong-paizhao-dubai-2026",
     languages: {
@@ -14,7 +15,7 @@ export const metadata: Metadata = {
   openGraph: {
     locale: "zh_CN",
     title: "迪拜活动摄影2026 | Backyard Studio",
-    description: "企业年会、展会、发布会——迪拜活动摄影AED 2,500起，当天交付。",
+    description: "企业年会、展会、发布会——迪拜活动摄影2,500 迪拉姆起，当天交付。",
     images: [{ url: "/og-image.jpg", width: 1200, height: 630 }],
   },
 };
@@ -23,7 +24,7 @@ export default function EventsZhPage() {
   const articleSchema = {
     "@context": "https://schema.org",
     "@type": "Article",
-    image: "https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=1400&q=80",
+    image: "https://www.backyardstudioofficial.com/images/work/showreel.webp",
     mainEntityOfPage: { "@type": "WebPage", "@id": "https://www.backyardstudioofficial.com/zh/blog/huodong-paizhao-dubai-2026" },
     headline: "迪拜活动摄影2026：企业年会、展会与发布会拍摄",
     author: { "@type": "Person", name: "Fahad Iqbal Butt", jobTitle: "Lead Photographer — Backyard Studio Official" },
@@ -51,7 +52,7 @@ export default function EventsZhPage() {
         <div style={{ display: "flex", gap: "1.5rem", fontSize: "0.85rem", color: "rgba(245,240,225,0.68)", marginBottom: "3rem", flexWrap: "wrap" }}>
           <span>Fahad Iqbal Butt</span><span>2026年6月</span><span>6分钟阅读</span>
         </div>
-        <img src="https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=1400&q=80" alt="迪拜企业活动摄影展会现场" style={{ width: "100%", height: "360px", objectFit: "cover", borderRadius: "4px", marginBottom: "3rem" }} />
+        <PostHero src="/images/work/showreel.webp" alt="迪拜活动摄影2026 展会 · 年会 · 发布会 · 颁奖典礼" />
         <p style={{ fontSize: "1.05rem", marginBottom: "1.5rem" }}>每一场企业活动都是一笔投资。场地租赁、餐饮、布置、嘉宾——这一切的价值，最终体现在活动结束后能否留下有力的视觉记录。发布到领英的精选图、发给媒体的新闻稿配图、存入企业档案的历史影像——这些都从专业摄影师的镜头开始。</p>
         <p style={{ marginBottom: "2.5rem" }}>Backyard Studio的摄影团队长期服务迪拜企业活动市场，熟悉DWTC、Madinat Jumeirah、Atlantis等主要场馆的拍摄条件与工作流程。我们提供当天精选集锦交付，让您的内容在活动热度最高峰时即刻上线。</p>
 
@@ -65,36 +66,10 @@ export default function EventsZhPage() {
         </div>
 
         <h2 style={{ fontSize: "1.4rem", fontWeight: 700, color: "var(--gold)", marginBottom: "1.2rem", marginTop: "3rem" }}>2026年活动摄影收费参考</h2>
-        <div style={{ background: "rgba(212,175,55,0.06)", border: "1px solid rgba(212,175,55,0.15)", borderRadius: "4px", padding: "1.5rem 2rem", marginBottom: "2rem" }}>
-          {[
-            { pkg: "半天拍摄", detail: "4小时 / 1摄影师 / 100-150张精修图", price: "AED 2,500" },
-            { pkg: "全天拍摄", detail: "8小时 / 1摄影师 / 250+张 / 当天集锦", price: "AED 4,500 – 6,000" },
-            { pkg: "双摄影师套餐", detail: "多场馆 / 2摄影师 / 400+张 / 全程覆盖", price: "AED 8,000 – 11,000" },
-            { pkg: "摄影+摄像组合", detail: "1摄影师+1摄像师 / 集锦视频2-3分钟", price: "AED 7,500 – 12,000" },
-          ].map(({ pkg, detail, price }) => (
-            <div key={pkg} style={{ display: "grid", gridTemplateColumns: "1fr 2fr 1fr", gap: "1rem", padding: "0.75rem 0", borderBottom: "1px solid rgba(212,175,55,0.08)" }}>
-              <span style={{ fontWeight: 700, color: "var(--cream)" }}>{pkg}</span>
-              <span style={{ color: "rgba(245,240,225,0.6)", fontSize: "0.875rem" }}>{detail}</span>
-              <span style={{ color: "var(--gold)", fontWeight: 600, textAlign: "right" }}>{price}</span>
-            </div>
-          ))}
-        </div>
+        <PostPrices locale="zh" slug="huodong-paizhao-dubai-2026" />
 
-        <h2 style={{ fontSize: "1.4rem", fontWeight: 700, color: "var(--gold)", marginBottom: "1.5rem", marginTop: "3rem" }}>常见问题</h2>
-        <div style={{ display: "flex", flexDirection: "column", gap: "1.25rem", marginBottom: "3rem" }}>
-          {[
-            { q: "迪拜活动摄影费用多少？", a: "从AED 2,500起（半天）。全天4,500-7,500 AED。双摄影师套餐8,000-11,000 AED。" },
-            { q: "多久交付照片？", a: "当天精选集锦4-6小时内交付。完整图库3-5个工作日。" },
-            { q: "在GITEX等大型展会拍摄有经验吗？", a: "是的，我们在DWTC的GITEX、Arab Health等大型行业展会积累了丰富经验。" },
-          ].map(({ q, a }) => (
-            <details key={q} style={{ borderBottom: "1px solid rgba(212,175,55,0.12)", paddingBottom: "1rem" }}>
-              <summary style={{ fontWeight: 600, cursor: "pointer", color: "var(--cream)", listStyle: "none", display: "flex", justifyContent: "space-between" }}>
-                {q}<span style={{ color: "var(--gold)" }}>+</span>
-              </summary>
-              <p style={{ marginTop: "0.75rem", color: "rgba(245,240,225,0.7)", lineHeight: "1.8" }}>{a}</p>
-            </details>
-          ))}
-        </div>
+
+        <PostExtras locale="zh" slug="huodong-paizhao-dubai-2026" kept={[{"q": "多久交付照片？", "a": "当天精选集锦4-6小时内交付。完整图库3-5个工作日。"}, {"q": "在GITEX等大型展会拍摄有经验吗？", "a": "是的，我们在DWTC的GITEX、Arab Health等大型行业展会积累了丰富经验。"}]} />
 
         <div style={{ background: "linear-gradient(135deg, rgba(212,175,55,0.1) 0%, rgba(10,10,10,0.5) 100%)", border: "1px solid rgba(212,175,55,0.25)", borderRadius: "4px", padding: "2.5rem", textAlign: "center" }}>
           <h3 style={{ color: "var(--gold)", fontWeight: 800, fontSize: "1.3rem", marginBottom: "0.75rem" }}>有即将举办的活动？</h3>

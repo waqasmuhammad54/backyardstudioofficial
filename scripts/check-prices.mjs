@@ -12,6 +12,14 @@ const problems = prices.filter(({ amount }) => {
   const shown = new RegExp(`(?<![\\d,])${amount}(?![\\d,])`);
   return !shown.test(pricing) && !shown.test(service);
 });
+// Package amounts quoted in the translated articles.
+const packages = readFileSync("content/postExtras/prices.ts", "utf8").match(/PACKAGE_AMOUNTS[^{]*\{([^}]*)\}/)?.[1] ?? "";
+for (const [, slug, value] of packages.matchAll(/(\w+): (\d+)/g)) {
+  const amount = Number(value).toLocaleString("en-US");
+  const shown = new RegExp(`(?<![\\d,])${amount}(?![\\d,])`);
+  if (!shown.test(pricing) && !shown.test(service) && !prices.some((entry) => entry.amount === amount)) problems.push({ slug: `package ${slug}`, amount });
+}
+if (!packages) problems.push({ slug: "content/postExtras/prices.ts", amount: "no package prices could be read" });
 if (prices.length < 20) problems.push({ slug: "lib/prices.ts", amount: `only ${prices.length} prices could be read` });
 
 if (problems.length) {

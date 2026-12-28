@@ -1,9 +1,10 @@
 import type { Metadata } from "next";
+import { PostExtras, PostHero, PostPrices } from "@/components/blog/LocalizedPostParts";
 
 export const metadata: Metadata = {
   title: "Фудфотография для ресторанов в Дубае",
   description:
-    "Съёмка еды в Дубае от AED 1 500. Меню для ресторанов, Talabat/Deliveroo, Instagram, рекламные кампании. Доставка за 48 часов. Реквизит включён.",
+    "Съёмка еды в Дубае от 1 500 AED. Меню для ресторанов, Talabat/Deliveroo, Instagram, рекламные кампании. Доставка за 48 часов. Реквизит включён.",
   alternates: {
     canonical: "https://www.backyardstudioofficial.com/ru/blog/fotografiya-edy-dubai-2026",
     languages: {
@@ -14,7 +15,7 @@ export const metadata: Metadata = {
   openGraph: {
     locale: "ru_RU",
     title: "Фудфотография в Дубае 2026 | Backyard Studio",
-    description: "Меню, Talabat, Instagram — профессиональная съёмка еды в Дубае от AED 1 500.",
+    description: "Меню, Talabat, Instagram — профессиональная съёмка еды в Дубае от 1 500 AED.",
     images: [{ url: "/og-image.jpg", width: 1200, height: 630 }],
   },
 };
@@ -23,7 +24,7 @@ export default function FoodPhotoRuPage() {
   const articleSchema = {
     "@context": "https://schema.org",
     "@type": "Article",
-    image: "https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=1400&q=80",
+    image: "https://www.backyardstudioofficial.com/images/work/restaurant-bts.webp",
     mainEntityOfPage: { "@type": "WebPage", "@id": "https://www.backyardstudioofficial.com/ru/blog/fotografiya-edy-dubai-2026" },
     headline: "Фудфотография в Дубае 2026 — для ресторанов и брендов",
     author: { "@type": "Person", name: "Fahad Iqbal Butt", jobTitle: "Ведущий фотограф — Backyard Studio Official" },
@@ -57,14 +58,13 @@ export default function FoodPhotoRuPage() {
         <div style={{ display: "flex", gap: "1.5rem", fontSize: "0.85rem", color: "rgba(245,240,225,0.68)", marginBottom: "3rem", flexWrap: "wrap" }}>
           <span>Fahad Iqbal Butt</span><span>Июнь 2026</span><span>7 мин. чтения</span>
         </div>
-
-        <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=1400&q=80" alt="Фудфотография для ресторанов в Дубае" style={{ width: "100%", height: "380px", objectFit: "cover", borderRadius: "4px", marginBottom: "3rem" }} />
+        <PostHero src="/images/work/restaurant-bts.webp" alt="Фудфотография в Дубае 2026 Снимаем еду, которую хочется заказать" />
 
         <p style={{ fontSize: "1.1rem", marginBottom: "1.5rem" }}>
           Дубай — город, где ресторанный рынок один из самых конкурентных в мире. Только на Talabat представлены тысячи заведений. Разница между рестораном, который стоит в очереди, и тем, который пустует, часто начинается с одного: как выглядит еда на фотографии.
         </p>
         <p style={{ marginBottom: "2.5rem" }}>
-          Плохая фотография еды — это не просто эстетическая проблема. Это прямые потери конверсии. По данным платформ доставки, рестораны с профессиональными фотографиями блюд получают на 25–40% больше заказов, чем заведения с любительскими снимками или без фото вовсе. В Backyard Studio мы снимаем еду так, чтобы зритель уже на этапе просмотра чувствовал запах и вкус.
+          Плохая фотография еды — это не просто эстетическая проблема. Это прямые потери конверсии. Аккуратное фото помогает гостю быстрее выбрать блюдо, поэтому ресторанам важно показывать еду такой, какой её подают. В Backyard Studio мы снимаем еду так, чтобы зритель уже на этапе просмотра чувствовал запах и вкус.
         </p>
 
         <h2 style={{ fontSize: "1.5rem", fontWeight: 700, color: "var(--gold)", marginBottom: "1rem", marginTop: "3rem" }}>
@@ -105,39 +105,10 @@ export default function FoodPhotoRuPage() {
         <h2 style={{ fontSize: "1.5rem", fontWeight: 700, color: "var(--gold)", marginBottom: "1.2rem", marginTop: "3rem" }}>
           Цены на фудфотографию в Дубае 2026
         </h2>
-        <div style={{ background: "rgba(212,175,55,0.06)", border: "1px solid rgba(212,175,55,0.15)", borderRadius: "4px", padding: "1.5rem 2rem", marginBottom: "2rem" }}>
-          <div style={{ display: "grid", gap: "0.75rem" }}>
-            {[
-              { pkg: "Стартовый", detail: "Полдня / 15–25 блюд / 1 стиль съёмки", price: "AED 1 500 – 2 500" },
-              { pkg: "Меню", detail: "Полный день / 40–60 блюд / 2 стиля / реквизит", price: "AED 3 500 – 6 000" },
-              { pkg: "Ежемесячный", detail: "2 сессии/мес / сезонные обновления / соцсети", price: "AED 4 500/мес" },
-              { pkg: "Бренд-кампания", detail: "Съёмка для рекламы / несколько сетапов / видео + фото", price: "AED 8 000+" },
-            ].map(({ pkg, detail, price }) => (
-              <div key={pkg} style={{ display: "grid", gridTemplateColumns: "1fr 2fr 1fr", gap: "1rem", padding: "0.75rem 0", borderBottom: "1px solid rgba(212,175,55,0.08)" }}>
-                <span style={{ fontWeight: 700, color: "var(--cream)" }}>{pkg}</span>
-                <span style={{ color: "rgba(245,240,225,0.6)", fontSize: "0.875rem" }}>{detail}</span>
-                <span style={{ color: "var(--gold)", fontWeight: 600, textAlign: "right" }}>{price}</span>
-              </div>
-            ))}
-          </div>
-        </div>
+        <PostPrices locale="ru" slug="fotografiya-edy-dubai-2026" />
 
-        <h2 style={{ fontSize: "1.5rem", fontWeight: 700, color: "var(--gold)", marginBottom: "1.5rem", marginTop: "3rem" }}>Частые вопросы</h2>
-        <div style={{ display: "flex", flexDirection: "column", gap: "1.25rem", marginBottom: "3rem" }}>
-          {[
-            { q: "Сколько стоит съёмка меню ресторана в Дубае?", a: "От AED 1 500 за полдня (15–25 блюд). Полное меню из 40–60 позиций — от AED 3 500." },
-            { q: "Нужно ли привозить реквизит?", a: "Нет, у нас есть собственный реквизит. Вы приносите только блюда." },
-            { q: "Снимаете ли для Talabat и Deliveroo?", a: "Да, наши фото соответствуют техническим требованиям всех крупных платформ доставки в Дубае." },
-            { q: "Сроки доставки?", a: "48 часов для пакетов до 30 изображений. Экспресс — 24 часа за доп. плату." },
-          ].map(({ q, a }) => (
-            <details key={q} style={{ borderBottom: "1px solid rgba(212,175,55,0.12)", paddingBottom: "1rem" }}>
-              <summary style={{ fontWeight: 600, cursor: "pointer", color: "var(--cream)", listStyle: "none", display: "flex", justifyContent: "space-between" }}>
-                {q}<span style={{ color: "var(--gold)" }}>+</span>
-              </summary>
-              <p style={{ marginTop: "0.75rem", color: "rgba(245,240,225,0.7)", lineHeight: "1.7" }}>{a}</p>
-            </details>
-          ))}
-        </div>
+
+        <PostExtras locale="ru" slug="fotografiya-edy-dubai-2026" kept={[{"q": "Нужно ли привозить реквизит?", "a": "Нет, у нас есть собственный реквизит. Вы приносите только блюда."}, {"q": "Снимаете ли для Talabat и Deliveroo?", "a": "Да, наши фото соответствуют техническим требованиям всех крупных платформ доставки в Дубае."}, {"q": "Сроки доставки?", "a": "48 часов для пакетов до 30 изображений. Экспресс — 24 часа за доп. плату."}]} />
 
         <div style={{ background: "linear-gradient(135deg, rgba(212,175,55,0.1) 0%, rgba(10,10,10,0.5) 100%)", border: "1px solid rgba(212,175,55,0.25)", borderRadius: "4px", padding: "2.5rem", textAlign: "center", marginTop: "3rem" }}>
           <h3 style={{ color: "var(--gold)", fontWeight: 800, fontSize: "1.3rem", marginBottom: "0.75rem" }}>Нужна съёмка еды в Дубае?</h3>

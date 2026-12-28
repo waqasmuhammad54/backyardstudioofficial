@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { PostExtras, PostHero, PostPrices } from "@/components/blog/LocalizedPostParts";
 
 export const metadata: Metadata = {
   title: "أسعار الفيديو الشركاتي في دبي 2026",
@@ -32,7 +33,7 @@ export default function CorporateVideoPricingArPage() {
 
   return (
     <div className="min-h-screen" dir="rtl" lang="ar" style={{ background: "var(--black)", color: "var(--cream)" }}>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"Article\",\"headline\":\"أسعار الفيديو الشركاتي في دبي 2026\",\"description\":\"تكلفة إنتاج الفيديو الشركاتي في دبي — أفلام العلامات التجارية، DVCs والمحتوى المؤسسي في الإمارات. باكيارد ستوديو — عرض سعر مجاني خلال ساعتين.\",\"image\":\"https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=1200&q=80\",\"inLanguage\":\"ar\",\"url\":\"https://www.backyardstudioofficial.com/ar/blog/asear-video-sharkati-dubai-2026\",\"mainEntityOfPage\":{\"@type\":\"WebPage\",\"@id\":\"https://www.backyardstudioofficial.com/ar/blog/asear-video-sharkati-dubai-2026\"},\"author\":{\"@type\":\"Organization\",\"@id\":\"https://www.backyardstudioofficial.com/#organization\",\"name\":\"Backyard Studio Official\",\"url\":\"https://www.backyardstudioofficial.com\"},\"publisher\":{\"@type\":\"Organization\",\"@id\":\"https://www.backyardstudioofficial.com/#organization\",\"name\":\"Backyard Studio Official\",\"url\":\"https://www.backyardstudioofficial.com\",\"logo\":{\"@type\":\"ImageObject\",\"url\":\"https://www.backyardstudioofficial.com/logo-black.png\",\"width\":2475,\"height\":3114}}}" }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"Article\",\"headline\":\"أسعار الفيديو الشركاتي في دبي 2026\",\"description\":\"تكلفة إنتاج الفيديو الشركاتي في دبي — أفلام العلامات التجارية، DVCs والمحتوى المؤسسي في الإمارات. باكيارد ستوديو — عرض سعر مجاني خلال ساعتين.\",\"image\":\"https://www.backyardstudioofficial.com/images/work/corporate-training.webp\",\"inLanguage\":\"ar\",\"url\":\"https://www.backyardstudioofficial.com/ar/blog/asear-video-sharkati-dubai-2026\",\"mainEntityOfPage\":{\"@type\":\"WebPage\",\"@id\":\"https://www.backyardstudioofficial.com/ar/blog/asear-video-sharkati-dubai-2026\"},\"author\":{\"@type\":\"Organization\",\"@id\":\"https://www.backyardstudioofficial.com/#organization\",\"name\":\"Backyard Studio Official\",\"url\":\"https://www.backyardstudioofficial.com\"},\"publisher\":{\"@type\":\"Organization\",\"@id\":\"https://www.backyardstudioofficial.com/#organization\",\"name\":\"Backyard Studio Official\",\"url\":\"https://www.backyardstudioofficial.com\",\"logo\":{\"@type\":\"ImageObject\",\"url\":\"https://www.backyardstudioofficial.com/logo-black.png\",\"width\":2475,\"height\":3114}}}" }} />
 
 <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
 
@@ -53,7 +54,7 @@ export default function CorporateVideoPricingArPage() {
       <article className="max-w-4xl mx-auto px-6 py-16 space-y-12">
 
         <div style={{ width: "100%", height: "420px", borderRadius: "4px", marginBottom: "2rem", overflow: "hidden" }}>
-          <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=1200&q=80" alt="Asear Video Sharkati Dubai 2026" style={{ width: "100%", height: "420px", objectFit: "cover", borderRadius: "4px", marginBottom: "3rem", display: "block" }} loading="lazy" />
+        <PostHero src="/images/work/corporate-training.webp" alt="أسعار إنتاج الفيديو الشركاتي في دبي 2026" />
         </div>
 
         <section>
@@ -64,7 +65,7 @@ export default function CorporateVideoPricingArPage() {
             عندما تبحث عن إنتاج فيديو شركاتي في دبي، ستجد أسعاراً تتراوح بين AED 3,000 وAED 300,000 لما يُوصف بأنه "فيديو شركاتي قصير". هذا التفاوت الهائل ليس مجرد فارق في الأسعار — بل هو فارق حقيقي في النطاق، والجودة، والنتائج.
           </p>
           <p className="text-base leading-relaxed" style={{ color: "var(--silver)" }}>
-            في باكيارد ستوديو، أنتجنا أكثر من 2,400 مشروع للشركات في الإمارات منذ 2016، بدءاً من الفيديوهات البسيطة لوسائل التواصل وصولاً إلى أفلام الشركات الكبرى متعددة الأيام. نفهم بالضبط أين تذهب كل درهم من ميزانيتك — وهذا ما سنشاركه معك هنا.
+            في باكيارد ستوديو، أنتجنا أكثر من 2,400 مشروع للشركات في الإمارات منذ 2019، بدءاً من الفيديوهات البسيطة لوسائل التواصل وصولاً إلى أفلام الشركات الكبرى متعددة الأيام. نفهم بالضبط أين تذهب كل درهم من ميزانيتك — وهذا ما سنشاركه معك هنا.
           </p>
         </section>
 
@@ -75,22 +76,22 @@ export default function CorporateVideoPricingArPage() {
           <div className="space-y-4">
             {[
               {
-                range: "AED 5,000 – 15,000",
+                range: "من 5,000 درهم",
                 label: "فيديو شركاتي أساسي",
                 items: ["يوم تصوير واحد، فريق صغير", "موقع واحد أو موقعان", "مونتاج احترافي بسيط", "مناسب لفيديوهات التواصل الداخلي وشهادات العملاء"],
               },
               {
-                range: "AED 15,000 – 40,000",
+                range: "من 15,000 درهم",
                 label: "فيديو شركاتي احترافي (الأكثر طلباً)",
                 items: ["يومان تصوير مع فريق كامل", "مواقع متعددة وإضاءة احترافية", "تدرج لوني + ميكساج صوتي + موشن جرافيك", "نسخ متعددة للمنصات المختلفة"],
               },
               {
-                range: "AED 45,000 – 150,000",
+                range: "من 45,000 درهم",
                 label: "فيلم علامة تجارية عالي الإنتاج",
                 items: ["أيام تصوير متعددة + ممثلون محترفون", "مؤثرات بصرية + رسوم متحركة", "موسيقى مرخصة أو مؤلفة خصيصاً", "مخرجة سينمائية وفريق ما بعد إنتاج متكامل"],
               },
               {
-                range: "AED 150,000+",
+                range: "من 150,000 درهم",
                 label: "إنتاج حملة إعلانية تلفزيونية",
                 items: ["إعلانات تلفزيونية + مواد الحملة الكاملة", "ممثلون مشهورون أو وجوه معروفة", "إنتاج ما بعد يشمل VFX والمعالجة المتقدمة", "عدة نسخ للأسواق والمنصات المختلفة"],
               },
@@ -116,22 +117,7 @@ export default function CorporateVideoPricingArPage() {
           <h2 className="font-display text-3xl mb-4" style={{ color: "var(--gold)" }}>
             أنواع الفيديو الشركاتي وأسعاره في دبي
           </h2>
-          <div className="grid md:grid-cols-2 gap-4">
-            {[
-              { type: "DVC (إعلان فيديو رقمي)", price: "من AED 8,000", desc: "للحملات الإعلانية على ميتا وتيك توك ويوتيوب" },
-              { type: "فيلم العلامة التجارية", price: "من AED 15,000", desc: "لموقع الشركة وقنوات التواصل والعروض التقديمية" },
-              { type: "فيديو شهادات العملاء", price: "من AED 1,800 / شهادة", desc: "تصوير احترافي لآراء العملاء بأسلوب موثوق" },
-              { type: "الفيلم التوثيقي الشركاتي", price: "من AED 25,000", desc: "لقصة الشركة والثقافة المؤسسية والمستثمرين" },
-              { type: "فيديو إطلاق المنتج", price: "من AED 10,000", desc: "للكشف عن المنتجات الجديدة بأسلوب سينمائي" },
-              { type: "المحتوى الشركاتي لوسائل التواصل", price: "من AED 3,500 / شهر", desc: "باقات شهرية للمحتوى المنتظم على المنصات" },
-            ].map((item, i) => (
-              <div key={i} className="p-4 rounded-lg" style={{ background: "rgba(255,255,255,0.02)", border: "1px solid rgba(212,175,55,0.12)" }}>
-                <h3 className="font-semibold mb-1" style={{ color: "var(--cream)" }}>{item.type}</h3>
-                <p className="text-lg font-bold mb-2" style={{ color: "var(--gold)" }}>{item.price}</p>
-                <p className="text-sm" style={{ color: "var(--silver)" }}>{item.desc}</p>
-              </div>
-            ))}
-          </div>
+        <PostPrices locale="ar" slug="asear-video-sharkati-dubai-2026" />
         </section>
 
         <section>
@@ -145,7 +131,7 @@ export default function CorporateVideoPricingArPage() {
             {[
               { factor: "حجم الفريق وتخصصاته", detail: "الفرق بين مصور واحد يحمل كاميرا وفريق يضم مخرجاً ومصوراً وتقني صوت ومسؤول إضاءة ومنسق إنتاج — يظهر في كل لقطة." },
               { factor: "ما بعد الإنتاج (Post-Production)", detail: "المونتاج الأساسي يختلف جذرياً عن التدرج اللوني الاحترافي + المعالجة الصوتية + الموشن جرافيك + ترخيص الموسيقى. هذه المرحلة وحدها قد تمثل 40-50% من تكلفة الإنتاج." },
- { factor: "التصوير الجوي بالطائرات المسيّرة", detail: "يتطلب الترخيص اللازم — وليس مجرد تصريح ترفيهي. التصوير الجوي غير المرخص يعرضك لغرامات تصل إلى AED 50,000." },
+ { factor: "التصوير الجوي بالطائرات المسيّرة", detail: "يتطلب الترخيص اللازم — وليس مجرد تصريح ترفيهي. والتصوير الجوي دون ترخيص مخالفة قد تعرّضك للغرامة." },
               { factor: "عدد النسخ النهائية", detail: "كل منصة لها مواصفات مختلفة — 16:9 لليوتيوب، 9:16 للريلز وتيك توك، 1:1 للفيد. كل نسخة إضافية تضيف وقتاً في المونتاج." },
               { factor: "الموقع وتصاريح التصوير", detail: "بعض مواقع دبي تتطلب تصاريح من هيئة دبي للسياحة أو جهات أخرى. نتولى هذه الإجراءات بالكامل كجزء من خدمتنا." },
             ].map((item, i) => (
@@ -161,20 +147,6 @@ export default function CorporateVideoPricingArPage() {
         </section>
 
         <section>
-          <h2 className="font-display text-3xl mb-8" style={{ color: "var(--gold)" }}>أسئلة شائعة</h2>
-          <div className="space-y-6">
-            {[
-              { q: "كم تكلفة إنتاج فيديو شركاتي في دبي؟", a: "تبدأ من AED 5,000 للفيديوهات البسيطة وترتفع إلى AED 200,000+ للأفلام الاحترافية الكبيرة. النطاق الأكثر شيوعاً للشركات الإماراتية هو AED 15,000 – AED 40,000 للفيديو الشركاتي الاحترافي." },
-              { q: "كم من الوقت يستغرق إنتاج فيديو شركاتي؟", a: "الفيديو الشركاتي القياسي (2-5 دقائق) يستغرق عادة 3-5 أسابيع من البداية حتى التسليم: أسبوع لما قبل الإنتاج، 1-2 يوم تصوير، و2-3 أسابيع لما بعد الإنتاج. المشاريع العاجلة متاحة بتكلفة إضافية." },
-              { q: "هل تنتجون فيديوهات للجهات الحكومية والقطاع العام في الإمارات؟", a: "نعم، لدينا خبرة واسعة مع الجهات الحكومية الإماراتية والمناطق الحرة والمؤسسات العامة، بما في ذلك الالتزام بدلائل الهوية البصرية الرسمية وبروتوكولات التصوير في المواقع الحساسة." },
-              { q: "ماذا لو احتجنا فيديو باللغة العربية؟", a: "نقدم خدمة إنتاج متكاملة باللغة العربية — كتابة إبداعية، مذيعون ومقدمون ناطقون بالعربية، تعليق صوتي، ترجمة، وعناوين بخط عربي احترافي. نخدم أيضاً الأسواق ثنائية اللغة (عربي + إنجليزي) في إطار مشروع واحد." },
-            ].map((faq, i) => (
-              <div key={i} className="p-6 rounded-lg" style={{ background: "rgba(255,255,255,0.03)", border: "1px solid rgba(212,175,55,0.15)" }}>
-                <h3 className="font-semibold text-lg mb-3" style={{ color: "var(--cream)" }}>{faq.q}</h3>
-                <p className="text-base leading-relaxed" style={{ color: "var(--silver)" }}>{faq.a}</p>
-              </div>
-            ))}
-          </div>
         </section>
 
         <section className="text-center p-10 rounded-2xl" style={{ background: "rgba(212,175,55,0.06)", border: "1px solid rgba(212,175,55,0.25)" }}>
@@ -182,6 +154,8 @@ export default function CorporateVideoPricingArPage() {
           <p className="mb-8 text-lg" style={{ color: "var(--silver)" }}>
             شاركنا تفاصيل مشروعك وسنرسل لك عرض سعر تفصيلياً خلال ساعتين — شفافاً وبدون رسوم خفية.
           </p>
+        <PostExtras locale="ar" slug="asear-video-sharkati-dubai-2026" kept={[{"q": "كم من الوقت يستغرق إنتاج فيديو شركاتي؟", "a": "الفيديو الشركاتي القياسي (2-5 دقائق) يستغرق عادة 3-5 أسابيع من البداية حتى التسليم: أسبوع لما قبل الإنتاج، 1-2 يوم تصوير، و2-3 أسابيع لما بعد الإنتاج. المشاريع العاجلة متاحة بتكلفة إضافية."}, {"q": "هل تنتجون فيديوهات للجهات الحكومية والقطاع العام في الإمارات؟", "a": "نعم، لدينا خبرة واسعة مع الجهات الحكومية الإماراتية والمناطق الحرة والمؤسسات العامة، بما في ذلك الالتزام بدلائل الهوية البصرية الرسمية وبروتوكولات التصوير في المواقع الحساسة."}, {"q": "ماذا لو احتجنا فيديو باللغة العربية؟", "a": "نقدم خدمة إنتاج متكاملة باللغة العربية — كتابة إبداعية، مذيعون ومقدمون ناطقون بالعربية، تعليق صوتي، ترجمة، وعناوين بخط عربي احترافي. نخدم أيضاً الأسواق ثنائية اللغة (عربي + إنجليزي) في إطار مشروع واحد."}]} />
+
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <a href="/ar/contact" className="inline-block px-8 py-4 rounded font-semibold" style={{ background: "var(--gold)", color: "#000" }}>
               عرض سعر مجاني

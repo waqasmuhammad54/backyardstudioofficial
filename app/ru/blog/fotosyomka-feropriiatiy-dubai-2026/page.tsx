@@ -1,9 +1,10 @@
 import type { Metadata } from "next";
+import { PostExtras, PostHero, PostPrices } from "@/components/blog/LocalizedPostParts";
 
 export const metadata: Metadata = {
   title: "Фотосъёмка мероприятий в Дубае 2026",
   description:
-    "Фотограф на мероприятие в Дубае от AED 2 500. Корпоративы, конференции, выставки — DWTC, Madinat, Atlantis. Хайлайт-пакет в тот же день.",
+    "Фотограф на мероприятие в Дубае от 2 500 AED. Корпоративы, конференции, выставки — DWTC, Madinat, Atlantis. Хайлайт-пакет в тот же день.",
   alternates: {
     canonical: "https://www.backyardstudioofficial.com/ru/blog/fotosyomka-feropriiatiy-dubai-2026",
     languages: {
@@ -14,7 +15,7 @@ export const metadata: Metadata = {
   openGraph: {
     locale: "ru_RU",
     title: "Фотосъёмка мероприятий в Дубае 2026 | Backyard Studio",
-    description: "Корпоративы, конференции, выставки в Дубае — профессиональный фотограф от AED 2 500. Хайлайт в тот же день.",
+    description: "Корпоративы, конференции, выставки в Дубае — профессиональный фотограф от 2 500 AED. Хайлайт в тот же день.",
     images: [{ url: "/og-image.jpg", width: 1200, height: 630 }],
   },
 };
@@ -23,7 +24,7 @@ export default function EventsPhotoRuPage() {
   const articleSchema = {
     "@context": "https://schema.org",
     "@type": "Article",
-    image: "https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=1400&q=80",
+    image: "https://www.backyardstudioofficial.com/images/work/showreel.webp",
     mainEntityOfPage: { "@type": "WebPage", "@id": "https://www.backyardstudioofficial.com/ru/blog/fotosyomka-feropriiatiy-dubai-2026" },
     headline: "Фотосъёмка мероприятий в Дубае 2026",
     author: { "@type": "Person", name: "Fahad Iqbal Butt", jobTitle: "Ведущий фотограф — Backyard Studio Official" },
@@ -57,8 +58,7 @@ export default function EventsPhotoRuPage() {
         <div style={{ display: "flex", gap: "1.5rem", fontSize: "0.85rem", color: "rgba(245,240,225,0.68)", marginBottom: "3rem", flexWrap: "wrap" }}>
           <span>Fahad Iqbal Butt</span><span>Июнь 2026</span><span>7 мин. чтения</span>
         </div>
-
-        <img src="https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=1400&q=80" alt="Фотосъёмка корпоративных мероприятий в Дубае" style={{ width: "100%", height: "380px", objectFit: "cover", borderRadius: "4px", marginBottom: "3rem" }} />
+        <PostHero src="/images/work/showreel.webp" alt="Фотосъёмка мероприятий в Дубае 2026 Корпоративы, конференции, запуски продуктов" />
 
         <p style={{ fontSize: "1.1rem", marginBottom: "1.5rem" }}>
           Каждое мероприятие — это инвестиция. Аренда площадки, кейтеринг, décor, спикеры — всё это стоит денег и времени. Но если фотографии после события выглядят посредственно, вся работа теряет половину своей ценности: нет материала для пресс-релиза, нет контента для соцсетей, нет портфолио для следующего события.
@@ -114,39 +114,10 @@ export default function EventsPhotoRuPage() {
         <h2 style={{ fontSize: "1.5rem", fontWeight: 700, color: "var(--gold)", marginBottom: "1.2rem", marginTop: "3rem" }}>
           Цены на фотосъёмку мероприятий в Дубае 2026
         </h2>
-        <div style={{ background: "rgba(212,175,55,0.06)", border: "1px solid rgba(212,175,55,0.15)", borderRadius: "4px", padding: "1.5rem 2rem", marginBottom: "2rem" }}>
-          <div style={{ display: "grid", gap: "0.75rem" }}>
-            {[
-              { pkg: "Полдня", detail: "До 4 часов / 1 фотограф / 100–150 фото / доставка 24 ч", price: "AED 2 500" },
-              { pkg: "Полный день", detail: "До 8 часов / 1 фотограф / 250+ фото / хайлайт в тот же день", price: "AED 4 500 – 6 000" },
-              { pkg: "2 фотографа", detail: "Полный день / многозальные мероприятия / 400+ фото", price: "AED 8 000 – 11 000" },
-              { pkg: "Фото + Видео", detail: "1 фотограф + 1 видеограф / хайлайт-ролик 2–3 мин", price: "AED 7 500 – 12 000" },
-            ].map(({ pkg, detail, price }) => (
-              <div key={pkg} style={{ display: "grid", gridTemplateColumns: "1fr 2fr 1fr", gap: "1rem", padding: "0.75rem 0", borderBottom: "1px solid rgba(212,175,55,0.08)" }}>
-                <span style={{ fontWeight: 700, color: "var(--cream)" }}>{pkg}</span>
-                <span style={{ color: "rgba(245,240,225,0.6)", fontSize: "0.875rem" }}>{detail}</span>
-                <span style={{ color: "var(--gold)", fontWeight: 600, textAlign: "right" }}>{price}</span>
-              </div>
-            ))}
-          </div>
-        </div>
+        <PostPrices locale="ru" slug="fotosyomka-feropriiatiy-dubai-2026" />
 
-        <h2 style={{ fontSize: "1.5rem", fontWeight: 700, color: "var(--gold)", marginBottom: "1.5rem", marginTop: "3rem" }}>Частые вопросы</h2>
-        <div style={{ display: "flex", flexDirection: "column", gap: "1.25rem", marginBottom: "3rem" }}>
-          {[
-            { q: "Сколько стоит фотограф на корпоратив в Дубае?", a: "От AED 2 500 за полдня. Полный день — от AED 4 500. Комбо-пакет фото+видео от AED 7 500." },
-            { q: "Как быстро доставляются фотографии?", a: "Хайлайт-пакет (20–30 фото) — в тот же день. Полная галерея — в течение 3–5 рабочих дней." },
-            { q: "Работаете ли вы в DWTC и других крупных площадках?", a: "Да. У нас есть опыт работы во всех ведущих event-площадках Дубая, включая DWTC, Madinat Jumeirah, Atlantis и Expo City." },
-            { q: "Можно ли заказать фото и видео вместе?", a: "Да. Комбо-пакеты экономически выгоднее и гарантируют единый визуальный стиль." },
-          ].map(({ q, a }) => (
-            <details key={q} style={{ borderBottom: "1px solid rgba(212,175,55,0.12)", paddingBottom: "1rem" }}>
-              <summary style={{ fontWeight: 600, cursor: "pointer", color: "var(--cream)", listStyle: "none", display: "flex", justifyContent: "space-between" }}>
-                {q}<span style={{ color: "var(--gold)" }}>+</span>
-              </summary>
-              <p style={{ marginTop: "0.75rem", color: "rgba(245,240,225,0.7)", lineHeight: "1.7" }}>{a}</p>
-            </details>
-          ))}
-        </div>
+
+        <PostExtras locale="ru" slug="fotosyomka-feropriiatiy-dubai-2026" kept={[{"q": "Как быстро доставляются фотографии?", "a": "Хайлайт-пакет (20–30 фото) — в тот же день. Полная галерея — в течение 3–5 рабочих дней."}, {"q": "Работаете ли вы в DWTC и других крупных площадках?", "a": "Да. У нас есть опыт работы во всех ведущих event-площадках Дубая, включая DWTC, Madinat Jumeirah, Atlantis и Expo City."}, {"q": "Можно ли заказать фото и видео вместе?", "a": "Да. Комбо-пакеты экономически выгоднее и гарантируют единый визуальный стиль."}]} />
 
         <div style={{ background: "linear-gradient(135deg, rgba(212,175,55,0.1) 0%, rgba(10,10,10,0.5) 100%)", border: "1px solid rgba(212,175,55,0.25)", borderRadius: "4px", padding: "2.5rem", textAlign: "center", marginTop: "3rem" }}>
           <h3 style={{ color: "var(--gold)", fontWeight: 800, fontSize: "1.3rem", marginBottom: "0.75rem" }}>Планируете мероприятие в Дубае?</h3>

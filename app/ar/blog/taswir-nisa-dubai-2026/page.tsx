@@ -1,9 +1,10 @@
 import type { Metadata } from "next";
+import { PostExtras, PostPrices } from "@/components/blog/LocalizedPostParts";
 
 export const metadata: Metadata = {
   title: "تصوير نساء في دبي 2026",
   description:
-    "جلسات تصوير نسائية احترافية في دبي — بورتريه، برسونال براندينج، حمل، مناسبات. بيئة آمنة ومريحة. من AED 900.",
+    "جلسات تصوير نسائية احترافية في دبي — بورتريه، برسونال براندينج، حمل، مناسبات. بيئة آمنة ومريحة. من 1,500 درهم.",
   alternates: {
     canonical: "https://www.backyardstudioofficial.com/ar/blog/taswir-nisa-dubai-2026",
     languages: {
@@ -23,7 +24,7 @@ export default function WomenPhotographerArPage() {
   const articleSchema = {
     "@context": "https://schema.org",
     "@type": "Article",
-    image: "https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?w=1200&q=80",
+    image: "https://www.backyardstudioofficial.com/og-image.jpg",
     mainEntityOfPage: { "@type": "WebPage", "@id": "https://www.backyardstudioofficial.com/ar/blog/taswir-nisa-dubai-2026" },
     headline: "تصوير نساء في دبي 2026 — جمالك، قصتك، بيئة تحترمك",
     author: { "@type": "Person", name: "Fahad Iqbal Butt", jobTitle: "المدير الإبداعي — باكيارد ستوديو أوفيشيال" },
@@ -64,7 +65,6 @@ export default function WomenPhotographerArPage() {
         </div>
 
         <div style={{ width: "100%", height: "420px", borderRadius: "4px", marginBottom: "3rem", overflow: "hidden", position: "relative" }}>
-          <img src="https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?w=1200&q=80" alt="Portrait Photographer Dubai 2026" style={{ width: "100%", height: "100%", objectFit: "cover", display: "block" }} loading="lazy" />
         </div>
 
         <p style={{ fontSize: "1.1rem", marginBottom: "1.5rem" }}>
@@ -96,22 +96,9 @@ export default function WomenPhotographerArPage() {
         <h2 style={{ fontSize: "1.5rem", fontWeight: 700, color: "var(--gold)", marginBottom: "1.5rem", marginTop: "3rem" }}>
           الباقات
         </h2>
-        <div style={{ background: "rgba(212,175,55,0.06)", border: "1px solid rgba(212,175,55,0.15)", borderRadius: "4px", padding: "1.5rem 2rem", marginBottom: "2rem" }}>
-          {[
-            { pkg: "بورتريه مصغّر", detail: "60 دقيقة / 15–20 صورة", price: "من AED 900" },
-            { pkg: "بورتريه كامل", detail: "90 دقيقة / 25–35 صورة / إطلالتان", price: "من AED 1,400" },
-            { pkg: "برسونال براندينج", detail: "3 ساعات / 3 إطلالات + موقعان / 50+ صورة", price: "من AED 1,800" },
-            { pkg: "تصوير الحمل", detail: "90 دقيقة / استوديو أو خارجي / 25–30 صورة", price: "من AED 1,200" },
-          ].map(({ pkg, detail, price }) => (
-            <div key={pkg} style={{ display: "flex", justifyContent: "space-between", alignItems: "flex-start", padding: "0.75rem 0", borderBottom: "1px solid rgba(212,175,55,0.08)" }}>
-              <div>
-                <div style={{ fontWeight: 700, color: "var(--cream)", fontSize: "0.95rem" }}>{pkg}</div>
-                <div style={{ fontSize: "0.8rem", color: "rgba(245,240,225,0.68)", marginTop: "0.2rem" }}>{detail}</div>
-              </div>
-              <div style={{ color: "var(--gold)", fontWeight: 700, whiteSpace: "nowrap", marginLeft: "1rem" }}>{price}</div>
-            </div>
-          ))}
-        </div>
+        <PostPrices locale="ar" slug="taswir-nisa-dubai-2026" />
+
+        <PostExtras locale="ar" slug="taswir-nisa-dubai-2026" />
 
         <div style={{ background: "rgba(212,175,55,0.08)", border: "1px solid rgba(212,175,55,0.2)", borderRadius: "4px", padding: "2rem", marginTop: "3rem", textAlign: "center" }}>
           <p style={{ color: "var(--gold)", fontWeight: 700, fontSize: "1.1rem", marginBottom: "0.5rem" }}>احجزي جلسة تصويرك في دبي</p>

@@ -1,9 +1,10 @@
 import type { Metadata } from "next";
+import { PostExtras, PostHero, PostPrices } from "@/components/blog/LocalizedPostParts";
 
 export const metadata: Metadata = {
   title: "Свадебный фотограф Абу-Даби 2026",
   description:
- "Свадебная съёмка в Абу-Даби от AED 4,000. Emirates Palace, Yas Island, Saadiyat. дрон. Backyard Studio — ответ за 2 часа, съёмка по всем 7 эмиратам.",
+ "Свадебная съёмка в Абу-Даби от 3 500 AED. Emirates Palace, Yas Island, Saadiyat. дрон. Backyard Studio — ответ за 2 часа, съёмка по всем 7 эмиратам.",
   alternates: {
     canonical: "https://www.backyardstudioofficial.com/ru/blog/svadebnyi-fotograf-abu-dhabi-2026",
     languages: {
@@ -32,7 +33,7 @@ export default function WeddingPhotographerAbuDhabiRuPage() {
 
   return (
     <div className="min-h-screen" style={{ background: "var(--black)", color: "var(--cream)" }}>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"Article\",\"headline\":\"Свадебный фотограф Абу-Даби 2026\",\"description\":\"Свадебная съёмка в Абу-Даби от AED 4,000. Emirates Palace, Yas Island, Saadiyat. дрон. Backyard Studio — ответ за 2 часа, съёмка по всем 7 эмиратам.\",\"image\":\"https://images.unsplash.com/photo-1511285560929-80b456fea0bc?w=1200&q=80\",\"inLanguage\":\"ru\",\"url\":\"https://www.backyardstudioofficial.com/ru/blog/svadebnyi-fotograf-abu-dhabi-2026\",\"mainEntityOfPage\":{\"@type\":\"WebPage\",\"@id\":\"https://www.backyardstudioofficial.com/ru/blog/svadebnyi-fotograf-abu-dhabi-2026\"},\"author\":{\"@type\":\"Organization\",\"@id\":\"https://www.backyardstudioofficial.com/#organization\",\"name\":\"Backyard Studio Official\",\"url\":\"https://www.backyardstudioofficial.com\"},\"publisher\":{\"@type\":\"Organization\",\"@id\":\"https://www.backyardstudioofficial.com/#organization\",\"name\":\"Backyard Studio Official\",\"url\":\"https://www.backyardstudioofficial.com\",\"logo\":{\"@type\":\"ImageObject\",\"url\":\"https://www.backyardstudioofficial.com/logo-black.png\",\"width\":2475,\"height\":3114}}}" }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"Article\",\"headline\":\"Свадебный фотограф Абу-Даби 2026\",\"description\":\"Свадебная съёмка в Абу-Даби от 3 500 AED. Emirates Palace, Yas Island, Saadiyat. дрон. Backyard Studio — ответ за 2 часа, съёмка по всем 7 эмиратам.\",\"image\":\"https://www.backyardstudioofficial.com/images/work/wedding-film.webp\",\"inLanguage\":\"ru\",\"url\":\"https://www.backyardstudioofficial.com/ru/blog/svadebnyi-fotograf-abu-dhabi-2026\",\"mainEntityOfPage\":{\"@type\":\"WebPage\",\"@id\":\"https://www.backyardstudioofficial.com/ru/blog/svadebnyi-fotograf-abu-dhabi-2026\"},\"author\":{\"@type\":\"Organization\",\"@id\":\"https://www.backyardstudioofficial.com/#organization\",\"name\":\"Backyard Studio Official\",\"url\":\"https://www.backyardstudioofficial.com\"},\"publisher\":{\"@type\":\"Organization\",\"@id\":\"https://www.backyardstudioofficial.com/#organization\",\"name\":\"Backyard Studio Official\",\"url\":\"https://www.backyardstudioofficial.com\",\"logo\":{\"@type\":\"ImageObject\",\"url\":\"https://www.backyardstudioofficial.com/logo-black.png\",\"width\":2475,\"height\":3114}}}" }} />
 
 <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
 
@@ -53,7 +54,7 @@ export default function WeddingPhotographerAbuDhabiRuPage() {
       <article className="max-w-4xl mx-auto px-6 py-16 space-y-12">
 
         <div style={{ width: "100%", height: "420px", borderRadius: "4px", marginBottom: "2rem", overflow: "hidden" }}>
-          <img src="https://images.unsplash.com/photo-1511285560929-80b456fea0bc?w=1200&q=80" alt="Svadebnyi Fotograf Abu Dhabi 2026" style={{ width: "100%", height: "420px", objectFit: "cover", borderRadius: "4px", marginBottom: "3rem", display: "block" }} loading="lazy" />
+        <PostHero src="/images/work/wedding-film.webp" alt="Свадебный фотограф в Абу-Даби 2026" />
         </div>
 
         <section>
@@ -92,44 +93,10 @@ export default function WeddingPhotographerAbuDhabiRuPage() {
           <h2 className="font-display text-3xl mb-6" style={{ color: "var(--gold)" }}>
             Пакеты и цены — свадебная съёмка в Абу-Даби 2026
           </h2>
-          <div className="space-y-4">
-            {[
-              { name: "Базовый пакет", price: "от AED 4,000", includes: ["1 видеограф, полный день (10–12 ч)", "Кинематографический клип 3–5 минут", "Доставка материала в течение 5 рабочих дней", "Дорога Дубай–Абу-Даби включена"] },
- { name: "Популярный пакет", price: "от AED 9,000 – 12,000", includes: ["2 видеографа, полный день", " дрон (аэросъёмка)", "Клип 6–8 минут + запись церемонии", "Тизер в течение 48 часов", "USB-бокс в подарок"] },
-              { name: "Премиум (Emirates Palace и аналоги)", price: "от AED 15,000", includes: ["3 оператора + режиссёр", "Аэросъёмка + студийная техника Cinema grade", "Полнометражный фильм + highlight + соцсети-версии", "Профессиональный цветокор и саунд-дизайн"] },
-            ].map((pkg, i) => (
-              <div key={i} className="p-6 rounded-xl" style={{ background: "rgba(212,175,55,0.04)", border: "1px solid rgba(212,175,55,0.2)" }}>
-                <div className="flex justify-between items-start flex-wrap gap-2 mb-4">
-                  <h3 className="font-semibold text-xl" style={{ color: "var(--cream)" }}>{pkg.name}</h3>
-                  <span className="font-bold text-xl" style={{ color: "var(--gold)" }}>{pkg.price}</span>
-                </div>
-                <ul className="space-y-2">
-                  {pkg.includes.map((item, j) => (
-                    <li key={j} className="flex items-start gap-2 text-sm" style={{ color: "var(--silver)" }}>
-                      <span style={{ color: "var(--gold)" }}>✓</span> {item}
-                    </li>
-                  ))}
-                </ul>
-              </div>
-            ))}
-          </div>
+        <PostPrices locale="ru" slug="svadebnyi-fotograf-abu-dhabi-2026" />
         </section>
 
         <section>
-          <h2 className="font-display text-3xl mb-8" style={{ color: "var(--gold)" }}>Часто задаваемые вопросы</h2>
-          <div className="space-y-6">
-            {[
-              { q: "Сколько стоит свадебная съёмка в Абу-Даби?", a: "От AED 4,000 за базовый пакет до AED 18,000+ за полный премиум с дроном, двумя операторами и полнометражным фильмом. Съёмка на Emirates Palace — от AED 15,000." },
-              { q: "Вы работаете за пределами Дубая — в Абу-Даби и других эмиратах?", a: "Да, мы снимаем по всем 7 эмиратам ОАЭ. Дорога до Абу-Даби, Шарджи, Рас-эль-Хаймы и других эмиратов включена в стоимость большинства наших пакетов." },
-              { q: "Когда лучше бронировать фотографа на свадьбу в Абу-Даби?", a: "На свадебный сезон (октябрь–март) рекомендуем бронировать за 6–12 месяцев, особенно на выходные дни. Для будних дней и несезонных месяцев обычно достаточно 2–3 месяцев." },
- { q: "Можно ли снимать дрон в Emirates Palace?", a: "Да, с действующей лицензия на полёт и предварительным согласованием с менеджментом площадки. Мы берём на себя всю координацию с отелем — вам не нужно этим заниматься самостоятельно." },
-            ].map((faq, i) => (
-              <div key={i} className="p-6 rounded-lg" style={{ background: "rgba(255,255,255,0.03)", border: "1px solid rgba(212,175,55,0.15)" }}>
-                <h3 className="font-semibold text-lg mb-3" style={{ color: "var(--cream)" }}>{faq.q}</h3>
-                <p className="text-base leading-relaxed" style={{ color: "var(--silver)" }}>{faq.a}</p>
-              </div>
-            ))}
-          </div>
         </section>
 
         <section className="text-center p-10 rounded-2xl" style={{ background: "rgba(212,175,55,0.06)", border: "1px solid rgba(212,175,55,0.25)" }}>
@@ -137,6 +104,8 @@ export default function WeddingPhotographerAbuDhabiRuPage() {
           <p className="mb-8 text-lg" style={{ color: "var(--silver)" }}>
             Свяжитесь с нами сегодня — укажите дату, площадку и примерное количество гостей, и мы вышлем персональное предложение в течение 2 часов.
           </p>
+        <PostExtras locale="ru" slug="svadebnyi-fotograf-abu-dhabi-2026" kept={[{"q": "Вы работаете за пределами Дубая — в Абу-Даби и других эмиратах?", "a": "Да, мы снимаем по всем 7 эмиратам ОАЭ. Дорога до Абу-Даби, Шарджи, Рас-эль-Хаймы и других эмиратов включена в стоимость большинства наших пакетов."}, {"q": "Когда лучше бронировать фотографа на свадьбу в Абу-Даби?", "a": "На свадебный сезон (октябрь–март) рекомендуем бронировать за 6–12 месяцев, особенно на выходные дни. Для будних дней и несезонных месяцев обычно достаточно 2–3 месяцев."}, {"q": "Можно ли снимать дрон в Emirates Palace?", "a": "Да, с действующей лицензия на полёт и предварительным согласованием с менеджментом площадки. Мы берём на себя всю координацию с отелем — вам не нужно этим заниматься самостоятельно."}]} />
+
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <a href="/ru/contact" className="inline-block px-8 py-4 rounded font-semibold" style={{ background: "var(--gold)", color: "#000" }}>
               Получить бесплатную консультацию

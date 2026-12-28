@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { PostExtras, PostHero, PostPrices } from "@/components/blog/LocalizedPostParts";
 
 export const metadata: Metadata = {
   title: "تصوير الطعام في دبي 2026 | F&B الإمارات",
@@ -14,7 +15,7 @@ export const metadata: Metadata = {
   openGraph: {
     locale: "ar_AE",
     title: "تصوير الطعام في دبي 2026 | باكيارد ستوديو",
-    description: "تصوير احترافي للطعام والمشروبات في دبي — مطاعم، فنادق، ماركات F&B. أسعار تبدأ من AED 1,500.",
+    description: "تصوير احترافي للطعام والمشروبات في دبي — مطاعم، فنادق، ماركات F&B. أسعار تبدأ من 1,500 درهم.",
     images: [{ url: "/og-image.jpg", width: 1200, height: 630 }],
   },
 };
@@ -23,7 +24,7 @@ export default function FoodPhotographyArPage() {
   const articleSchema = {
     "@context": "https://schema.org",
     "@type": "Article",
-    image: "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=1200&q=80",
+    image: "https://www.backyardstudioofficial.com/images/work/restaurant-bts.webp",
     mainEntityOfPage: { "@type": "WebPage", "@id": "https://www.backyardstudioofficial.com/ar/blog/taswir-taaam-dubai-2026" },
     headline: "تصوير الطعام في دبي 2026 — دليل المطاعم والعلامات التجارية",
     author: {
@@ -73,7 +74,7 @@ export default function FoodPhotographyArPage() {
         </div>
 
         <div style={{ width: "100%", height: "420px", borderRadius: "4px", marginBottom: "3rem", overflow: "hidden", position: "relative" }}>
-          <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=1200&q=80" alt="Food Photography Dubai 2026" style={{ width: "100%", height: "100%", objectFit: "cover", display: "block" }} loading="lazy" />
+        <PostHero src="/images/work/restaurant-bts.webp" alt="تصوير الطعام في دبي 2026 صور تُباع وتُقنع قبل أول قضمة" />
         </div>
 
         <p style={{ fontSize: "1.1rem", marginBottom: "1.5rem" }}>
@@ -129,39 +130,10 @@ export default function FoodPhotographyArPage() {
         <h2 style={{ fontSize: "1.5rem", fontWeight: 700, color: "var(--gold)", marginBottom: "1.2rem", marginTop: "3rem" }}>
           أسعار تصوير الطعام في دبي 2026
         </h2>
-        <div style={{ background: "rgba(212,175,55,0.06)", border: "1px solid rgba(212,175,55,0.15)", borderRadius: "4px", padding: "1.5rem 2rem", marginBottom: "2rem" }}>
-          <div style={{ display: "grid", gap: "0.75rem" }}>
-            {[
-              { pkg: "جلسة أساسية", detail: "حتى 10 أطباق / نصف يوم / تسليم رقمي", price: "AED 1,500 – 3,000" },
-              { pkg: "منيو متوسط", detail: "20-30 طبق / يوم كامل / تحرير كامل", price: "AED 3,500 – 7,000" },
-              { pkg: "منيو شامل", detail: "+40 طبق / يومان / صور + ريلز", price: "AED 7,000 – 14,000" },
-              { pkg: "حزمة سوشيال شهرية", detail: "30 صورة + 8 ريلز شهرياً بالاشتراك", price: "AED 3,500 / شهر" },
-            ].map(({ pkg, detail, price }) => (
-              <div key={pkg} style={{ display: "grid", gridTemplateColumns: "1fr 2fr 1fr", gap: "1rem", padding: "0.75rem 0", borderBottom: "1px solid rgba(212,175,55,0.08)" }}>
-                <span style={{ fontWeight: 700, color: "var(--cream)" }}>{pkg}</span>
-                <span style={{ color: "rgba(245,240,225,0.6)", fontSize: "0.875rem" }}>{detail}</span>
-                <span style={{ color: "var(--gold)", fontWeight: 600, textAlign: "left" }}>{price}</span>
-              </div>
-            ))}
-          </div>
-        </div>
+        <PostPrices locale="ar" slug="taswir-taaam-dubai-2026" />
 
-        <h2 style={{ fontSize: "1.5rem", fontWeight: 700, color: "var(--gold)", marginBottom: "1.5rem", marginTop: "3rem" }}>أسئلة شائعة</h2>
-        <div style={{ display: "flex", flexDirection: "column", gap: "1.25rem", marginBottom: "3rem" }}>
-          {[
-            { q: "كم تكلفة تصوير الطعام في دبي؟", a: "تبدأ من AED 1,500 لجلسة أساسية. تصوير المنيو الكامل يتراوح بين AED 3,500 وAED 14,000 حسب الحجم." },
-            { q: "هل تصوّرون في موقع المطعم؟", a: "نعم، نصوّر في الموقع أو في الاستوديو. الموقع يعطي أجواء حقيقية، الاستوديو يُتيح تحكماً أكبر." },
-            { q: "هل تصوّرون محتوى Talabat وDeliveroo؟", a: "نعم، نحن متخصصون في تصوير محتوى منصات التوصيل وفق المعايير المطلوبة من كل منصة." },
-            { q: "كم وقت يستغرق تسليم الصور؟", a: "7 أيام للتسليم الاعتيادي. نوفر تسليماً سريعاً خلال 48 ساعة عند الحاجة بتكلفة إضافية بسيطة." },
-          ].map(({ q, a }) => (
-            <details key={q} style={{ borderBottom: "1px solid rgba(212,175,55,0.12)", paddingBottom: "1rem" }}>
-              <summary style={{ fontWeight: 600, cursor: "pointer", color: "var(--cream)", listStyle: "none", display: "flex", justifyContent: "space-between" }}>
-                {q}<span style={{ color: "var(--gold)" }}>+</span>
-              </summary>
-              <p style={{ marginTop: "0.75rem", color: "rgba(245,240,225,0.7)", lineHeight: "1.7" }}>{a}</p>
-            </details>
-          ))}
-        </div>
+
+        <PostExtras locale="ar" slug="taswir-taaam-dubai-2026" kept={[{"q": "هل تصوّرون في موقع المطعم؟", "a": "نعم، نصوّر في الموقع أو في الاستوديو. الموقع يعطي أجواء حقيقية، الاستوديو يُتيح تحكماً أكبر."}, {"q": "هل تصوّرون محتوى Talabat وDeliveroo؟", "a": "نعم، نحن متخصصون في تصوير محتوى منصات التوصيل وفق المعايير المطلوبة من كل منصة."}, {"q": "كم وقت يستغرق تسليم الصور؟", "a": "7 أيام للتسليم الاعتيادي. نوفر تسليماً سريعاً خلال 48 ساعة عند الحاجة بتكلفة إضافية بسيطة."}]} />
 
         <div style={{ background: "linear-gradient(135deg, rgba(212,175,55,0.1) 0%, rgba(10,10,10,0.5) 100%)", border: "1px solid rgba(212,175,55,0.25)", borderRadius: "4px", padding: "2.5rem", textAlign: "center", marginTop: "3rem" }}>
           <h3 style={{ color: "var(--gold)", fontWeight: 800, fontSize: "1.3rem", marginBottom: "0.75rem" }}>احصل على عرض سعر مجاني</h3>

@@ -1,9 +1,10 @@
 import type { Metadata } from "next";
+import { PostExtras, PostHero, PostPrices } from "@/components/blog/LocalizedPostParts";
 
 export const metadata: Metadata = {
   title: "迪拜餐厅与菜单摄影指南2026",
   description:
-    "迪拜专业美食摄影AED 1,500起——菜单拍摄、Talabat/Deliveroo外卖图、社交媒体内容。48小时交付。Backyard Studio为200+餐厅服务。",
+    "迪拜专业美食摄影1,500 迪拉姆起——菜单拍摄、Talabat/Deliveroo外卖图、社交媒体内容。48小时交付。Backyard Studio为200+餐厅服务。",
   alternates: {
     canonical: "https://www.backyardstudioofficial.com/zh/blog/meishi-paizhao-dubai-2026",
     languages: {
@@ -14,7 +15,7 @@ export const metadata: Metadata = {
   openGraph: {
     locale: "zh_CN",
     title: "迪拜美食摄影2026 | Backyard Studio",
-    description: "菜单、Talabat、Instagram——迪拜美食摄影AED 1,500起，48小时交付。",
+    description: "菜单、Talabat、Instagram——迪拜美食摄影1,500 迪拉姆起，48小时交付。",
     images: [{ url: "/og-image.jpg", width: 1200, height: 630 }],
   },
 };
@@ -23,7 +24,7 @@ export default function FoodPhotoZhPage() {
   const articleSchema = {
     "@context": "https://schema.org",
     "@type": "Article",
-    image: "https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=1400&q=80",
+    image: "https://www.backyardstudioofficial.com/images/work/restaurant-bts.webp",
     mainEntityOfPage: { "@type": "WebPage", "@id": "https://www.backyardstudioofficial.com/zh/blog/meishi-paizhao-dubai-2026" },
     headline: "迪拜美食摄影2026：餐厅菜单与外卖平台拍摄指南",
     author: { "@type": "Person", name: "Fahad Iqbal Butt", jobTitle: "Lead Photographer — Backyard Studio Official" },
@@ -51,7 +52,7 @@ export default function FoodPhotoZhPage() {
         <div style={{ display: "flex", gap: "1.5rem", fontSize: "0.85rem", color: "rgba(245,240,225,0.68)", marginBottom: "3rem", flexWrap: "wrap" }}>
           <span>Fahad Iqbal Butt</span><span>2026年6月</span><span>6分钟阅读</span>
         </div>
-        <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=1400&q=80" alt="迪拜餐厅美食摄影专业布光" style={{ width: "100%", height: "360px", objectFit: "cover", borderRadius: "4px", marginBottom: "3rem" }} />
+        <PostHero src="/images/work/restaurant-bts.webp" alt="迪拜美食摄影2026 让每道菜都像它最美味的那一刻" />
         <p style={{ fontSize: "1.05rem", marginBottom: "1.5rem" }}>迪拜是全球餐饮竞争最激烈的城市之一。仅Talabat平台就有数千家餐厅，顾客的选择就在0.5秒内完成。外卖平台数据显示：拥有专业菜品照片的餐厅，订单量比无图或低质图片的同类餐厅高出25-40%。</p>
         <p style={{ marginBottom: "2.5rem" }}>Backyard Studio为迪拜200+餐厅、咖啡厅和食品品牌提供美食摄影服务，涵盖从快餐连锁到米其林级别的高端餐厅。我们理解不同风格的美食呈现逻辑——暗调高端感、清爽极简风、生活化场景感——并根据您的品牌定位量身打造视觉语言。</p>
 
@@ -72,36 +73,10 @@ export default function FoodPhotoZhPage() {
         </div>
 
         <h2 style={{ fontSize: "1.4rem", fontWeight: 700, color: "var(--gold)", marginBottom: "1.2rem", marginTop: "3rem" }}>2026年美食摄影收费参考</h2>
-        <div style={{ background: "rgba(212,175,55,0.06)", border: "1px solid rgba(212,175,55,0.15)", borderRadius: "4px", padding: "1.5rem 2rem", marginBottom: "2rem" }}>
-          {[
-            { pkg: "入门套餐", detail: "半天 / 15-25道菜品 / 1种拍摄风格", price: "AED 1,500 – 2,500" },
-            { pkg: "菜单套餐", detail: "全天 / 40-60道 / 2种风格 / 道具included", price: "AED 3,500 – 6,000" },
-            { pkg: "月度套餐", detail: "2次拍摄/月 / 季节性更新 / 社交媒体图", price: "AED 4,500/月" },
-            { pkg: "品牌广告套餐", detail: "广告级拍摄 / 多场景 / 视频+图片组合", price: "AED 8,000+" },
-          ].map(({ pkg, detail, price }) => (
-            <div key={pkg} style={{ display: "grid", gridTemplateColumns: "1fr 2fr 1fr", gap: "1rem", padding: "0.75rem 0", borderBottom: "1px solid rgba(212,175,55,0.08)" }}>
-              <span style={{ fontWeight: 700, color: "var(--cream)" }}>{pkg}</span>
-              <span style={{ color: "rgba(245,240,225,0.6)", fontSize: "0.875rem" }}>{detail}</span>
-              <span style={{ color: "var(--gold)", fontWeight: 600, textAlign: "right" }}>{price}</span>
-            </div>
-          ))}
-        </div>
+        <PostPrices locale="zh" slug="meishi-paizhao-dubai-2026" />
 
-        <h2 style={{ fontSize: "1.4rem", fontWeight: 700, color: "var(--gold)", marginBottom: "1.5rem", marginTop: "3rem" }}>常见问题</h2>
-        <div style={{ display: "flex", flexDirection: "column", gap: "1.25rem", marginBottom: "3rem" }}>
-          {[
-            { q: "迪拜餐厅菜单摄影费用多少？", a: "从AED 1,500起（半天，15-25道菜）。完整菜单40-60道在AED 3,500-6,000之间。" },
-            { q: "照片符合Talabat规格要求吗？", a: "是的，我们熟悉Talabat、Deliveroo、Noon Food的技术规格，专门优化移动端转化效果。" },
-            { q: "需要自带道具吗？", a: "不需要。我们配备完整道具库，您只需带来菜品即可。" },
-          ].map(({ q, a }) => (
-            <details key={q} style={{ borderBottom: "1px solid rgba(212,175,55,0.12)", paddingBottom: "1rem" }}>
-              <summary style={{ fontWeight: 600, cursor: "pointer", color: "var(--cream)", listStyle: "none", display: "flex", justifyContent: "space-between" }}>
-                {q}<span style={{ color: "var(--gold)" }}>+</span>
-              </summary>
-              <p style={{ marginTop: "0.75rem", color: "rgba(245,240,225,0.7)", lineHeight: "1.8" }}>{a}</p>
-            </details>
-          ))}
-        </div>
+
+        <PostExtras locale="zh" slug="meishi-paizhao-dubai-2026" kept={[{"q": "照片符合Talabat规格要求吗？", "a": "是的，我们熟悉Talabat、Deliveroo、Noon Food的技术规格，专门优化移动端转化效果。"}, {"q": "需要自带道具吗？", "a": "不需要。我们配备完整道具库，您只需带来菜品即可。"}]} />
 
         <div style={{ background: "linear-gradient(135deg, rgba(212,175,55,0.1) 0%, rgba(10,10,10,0.5) 100%)", border: "1px solid rgba(212,175,55,0.25)", borderRadius: "4px", padding: "2.5rem", textAlign: "center" }}>
           <h3 style={{ color: "var(--gold)", fontWeight: 800, fontSize: "1.3rem", marginBottom: "0.75rem" }}>升级您的菜单视觉</h3>

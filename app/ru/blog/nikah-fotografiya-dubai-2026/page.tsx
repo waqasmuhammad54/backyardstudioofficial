@@ -1,9 +1,10 @@
 import type { Metadata } from "next";
+import { PostExtras, PostHero, PostPrices } from "@/components/blog/LocalizedPostParts";
 
 export const metadata: Metadata = {
   title: "Никах фотосъёмка в Дубае 2026",
   description:
-    "Деликатная профессиональная фотосъёмка никаха в Дубае — в мечети, дома, в зале. Уважение к традициям, естественные снимки самого важного момента. От AED 2 500.",
+    "Деликатная профессиональная фотосъёмка никаха в Дубае — в мечети, дома, в зале. Уважение к традициям, естественные снимки самого важного момента. От 3 500 AED.",
   alternates: {
     canonical: "https://www.backyardstudioofficial.com/ru/blog/nikah-fotografiya-dubai-2026",
     languages: {
@@ -23,7 +24,7 @@ export default function NikahPhotoRuPage() {
   const articleSchema = {
     "@context": "https://schema.org",
     "@type": "Article",
-    image: "https://images.unsplash.com/photo-1591604466107-ec97de577aff?w=1200&q=80",
+    image: "https://www.backyardstudioofficial.com/images/work/wedding-film.webp",
     mainEntityOfPage: { "@type": "WebPage", "@id": "https://www.backyardstudioofficial.com/ru/blog/nikah-fotografiya-dubai-2026" },
     headline: "Никах фотосъёмка в Дубае 2026",
     author: { "@type": "Person", name: "Fahad Iqbal Butt", jobTitle: "Творческий директор — Backyard Studio Official" },
@@ -66,7 +67,7 @@ export default function NikahPhotoRuPage() {
         </div>
 
         <div style={{ width: "100%", height: "420px", borderRadius: "4px", marginBottom: "3rem", overflow: "hidden", position: "relative" }}>
-          <img src="https://images.unsplash.com/photo-1591604466107-ec97de577aff?w=1200&q=80" alt="Nikah Photography Dubai 2026" style={{ width: "100%", height: "100%", objectFit: "cover", display: "block" }} loading="lazy" />
+        <PostHero src="/images/work/wedding-film.webp" alt="Никах фотосъёмка в Дубае 2026 Деликатная документация священного момента" />
         </div>
 
         <p style={{ fontSize: "1.1rem", marginBottom: "1.5rem" }}>
@@ -99,22 +100,9 @@ export default function NikahPhotoRuPage() {
         <h2 style={{ fontSize: "1.5rem", fontWeight: 700, color: "var(--gold)", marginBottom: "1.5rem", marginTop: "3rem" }}>
           Пакеты фотосъёмки никаха в Дубае
         </h2>
-        <div style={{ background: "rgba(212,175,55,0.06)", border: "1px solid rgba(212,175,55,0.15)", borderRadius: "4px", padding: "1.5rem 2rem", marginBottom: "2rem" }}>
-          {[
-            { pkg: "Базовый никах", detail: "1 фотограф / 3 часа / цифровой альбом", price: "от AED 2 500" },
-            { pkg: "Расширенный никах", detail: "1 фотограф / 6 часов / 100 обработанных фото", price: "от AED 4 500" },
-            { pkg: "Никах + видео", detail: "Фотограф + видеограф / полный день", price: "от AED 7 000" },
-            { pkg: "Никах + рецепшн", detail: "Полное покрытие / 2 фотографа + видео", price: "от AED 12 000" },
-          ].map(({ pkg, detail, price }) => (
-            <div key={pkg} style={{ display: "flex", justifyContent: "space-between", alignItems: "flex-start", padding: "0.75rem 0", borderBottom: "1px solid rgba(212,175,55,0.08)" }}>
-              <div>
-                <div style={{ fontWeight: 700, color: "var(--cream)", fontSize: "0.95rem" }}>{pkg}</div>
-                <div style={{ fontSize: "0.8rem", color: "rgba(245,240,225,0.68)", marginTop: "0.2rem" }}>{detail}</div>
-              </div>
-              <div style={{ color: "var(--gold)", fontWeight: 700, whiteSpace: "nowrap", marginLeft: "1rem" }}>{price}</div>
-            </div>
-          ))}
-        </div>
+        <PostPrices locale="ru" slug="nikah-fotografiya-dubai-2026" />
+
+        <PostExtras locale="ru" slug="nikah-fotografiya-dubai-2026" />
 
         <div style={{ background: "rgba(212,175,55,0.08)", border: "1px solid rgba(212,175,55,0.2)", borderRadius: "4px", padding: "2rem", marginTop: "3rem", textAlign: "center" }}>
           <p style={{ color: "var(--gold)", fontWeight: 700, fontSize: "1.1rem", marginBottom: "0.5rem" }}>Забронировать фотографа на никах в Дубае</p>

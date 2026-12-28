@@ -1,6 +1,6 @@
 import WorkGrid from "@/components/shared/WorkGrid";
 import { ENTRY_PRICES } from "@/lib/prices";
-import { HOME_WORK, WORK } from "@/lib/work";
+import { HOME_WORK, WORK, type WorkItem } from "@/lib/work";
 import { GOOGLE_RATING, GOOGLE_REVIEW_COUNT, GOOGLE_REVIEW_EXTRACTS, GOOGLE_REVIEWS_URL } from "@/lib/googleReviews";
 import { waLink } from "@/lib/whatsapp";
 
@@ -129,15 +129,24 @@ const WORK_COPY: Record<Locale, { heading: string; intro: string; play: string; 
   },
 };
 
-export function LocalizedWork({ locale, heading = true }: { locale: Locale; heading?: boolean }) {
+/** Film tiles with their titles and labels in the visitor's language. */
+export function localizeWork(items: WorkItem[], locale: Locale) {
   const copy = WORK_COPY[locale];
-  const items = (heading ? HOME_WORK : WORK).map((item) => ({
+  return items.map((item) => ({
     ...item,
     title: copy.titles[item.id] ?? item.title,
     kind: copy.kinds[item.id] ?? item.kind,
     note: copy.notes[item.id] ?? copy.kinds[item.id] ?? "",
     length: item.length === "Short" ? "Shorts" : item.length,
+    play: copy.play,
+    close: copy.close,
+    sound: copy.sound,
   }));
+}
+
+export function LocalizedWork({ locale, heading = true }: { locale: Locale; heading?: boolean }) {
+  const copy = WORK_COPY[locale];
+  const items = localizeWork(heading ? HOME_WORK : WORK, locale);
   return (
     <section id="work" className="section-pad" style={{ background: "#111" }}>
       <div className="container-xl">

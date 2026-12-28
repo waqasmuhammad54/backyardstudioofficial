@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { PostExtras, PostHero } from "@/components/blog/LocalizedPostParts";
 
 export const metadata: Metadata = {
   title: "Стоимость видеосъёмки Дубай 2026",
@@ -22,7 +23,7 @@ export const metadata: Metadata = {
 export default function VideoCostRuPage() {
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"Article\",\"headline\":\"Стоимость видеосъёмки Дубай 2026\",\"description\":\"Цены на видеосъёмку в Дубае 2026: корпоративное видео, реклама, соцсети, мероприятия. Честные цены в дирхамах, факторы бюджета от Backyard Studio.\",\"image\":\"https://images.unsplash.com/photo-1485846234645-a62644f84728?w=1200&q=80\",\"inLanguage\":\"ru\",\"url\":\"https://www.backyardstudioofficial.com/ru/blog/stoimost-videosemki-dubai-2026\",\"mainEntityOfPage\":{\"@type\":\"WebPage\",\"@id\":\"https://www.backyardstudioofficial.com/ru/blog/stoimost-videosemki-dubai-2026\"},\"datePublished\":\"2026-05-15\",\"dateModified\":\"2026-05-15\",\"author\":{\"@type\":\"Organization\",\"@id\":\"https://www.backyardstudioofficial.com/#organization\",\"name\":\"Backyard Studio Official\",\"url\":\"https://www.backyardstudioofficial.com\"},\"publisher\":{\"@type\":\"Organization\",\"@id\":\"https://www.backyardstudioofficial.com/#organization\",\"name\":\"Backyard Studio Official\",\"url\":\"https://www.backyardstudioofficial.com\",\"logo\":{\"@type\":\"ImageObject\",\"url\":\"https://www.backyardstudioofficial.com/logo-black.png\",\"width\":2475,\"height\":3114}}}" }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"Article\",\"headline\":\"Стоимость видеосъёмки Дубай 2026\",\"description\":\"Цены на видеосъёмку в Дубае 2026: корпоративное видео, реклама, соцсети, мероприятия. Честные цены в дирхамах, факторы бюджета от Backyard Studio.\",\"image\":\"https://www.backyardstudioofficial.com/images/work/on-location.webp\",\"inLanguage\":\"ru\",\"url\":\"https://www.backyardstudioofficial.com/ru/blog/stoimost-videosemki-dubai-2026\",\"mainEntityOfPage\":{\"@type\":\"WebPage\",\"@id\":\"https://www.backyardstudioofficial.com/ru/blog/stoimost-videosemki-dubai-2026\"},\"datePublished\":\"2026-05-15\",\"dateModified\":\"2026-12-28\",\"author\":{\"@type\":\"Organization\",\"@id\":\"https://www.backyardstudioofficial.com/#organization\",\"name\":\"Backyard Studio Official\",\"url\":\"https://www.backyardstudioofficial.com\"},\"publisher\":{\"@type\":\"Organization\",\"@id\":\"https://www.backyardstudioofficial.com/#organization\",\"name\":\"Backyard Studio Official\",\"url\":\"https://www.backyardstudioofficial.com\",\"logo\":{\"@type\":\"ImageObject\",\"url\":\"https://www.backyardstudioofficial.com/logo-black.png\",\"width\":2475,\"height\":3114}}}" }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Главная\",\"item\":\"https://www.backyardstudioofficial.com/ru\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Блог\",\"item\":\"https://www.backyardstudioofficial.com/ru/blog\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Стоимость видеосъёмки Дубай 2026\",\"item\":\"https://www.backyardstudioofficial.com/ru/blog/stoimost-videosemki-dubai-2026\"}]}" }} />
 
 <article
@@ -81,10 +82,10 @@ export default function VideoCostRuPage() {
         </p>
         <div style={{ background: "rgba(212,175,55,0.06)", border: "1px solid rgba(212,175,55,0.12)", borderRadius: "4px", padding: "1.25rem 1.5rem", marginBottom: "2rem" }}>
           {[
-            { type: "Один Reels / TikTok (30-60 сек)", price: "AED 2 500 – 5 000" },
-            { type: "Пакет 4 видео в месяц", price: "AED 8 000 – 15 000" },
-            { type: "YouTube-ролик (5-15 мин, full production)", price: "AED 6 000 – 18 000" },
-            { type: "Контент-план на месяц (10+ видео)", price: "AED 20 000 – 40 000" },
+            { type: "Reels / TikTok: 3–4 ролика за полдня", price: "от 2 500 AED" },
+            { type: "Месячный пакет: 2 съёмочных дня, 12–16 роликов", price: "от 8 000 AED" },
+            { type: "YouTube-ролик с монтажом", price: "от 3 500 AED" },
+            { type: "Полный съёмочный день: 6–8 роликов и 50–80 фото", price: "от 5 500 AED" },
           ].map(({ type, price }) => (
             <div key={type} style={{ display: "flex", justifyContent: "space-between", padding: "0.6rem 0", borderBottom: "1px solid rgba(212,175,55,0.08)", gap: "1rem" }}>
               <span style={{ color: "rgba(245,240,225,0.85)" }}>{type}</span>
@@ -104,10 +105,10 @@ export default function VideoCostRuPage() {
         </p>
         <div style={{ background: "rgba(212,175,55,0.06)", border: "1px solid rgba(212,175,55,0.12)", borderRadius: "4px", padding: "1.25rem 1.5rem", marginBottom: "2rem" }}>
           {[
-            { type: "Имиджевое видео компании (2-3 мин)", price: "AED 8 000 – 20 000" },
-            { type: "Обучающее или презентационное видео", price: "AED 6 000 – 15 000" },
-            { type: "Съёмка мероприятия или конференции", price: "AED 5 000 – 25 000" },
-            { type: "Бренд-фильм (Brand Film, полный цикл)", price: "AED 25 000 – 80 000" },
+            { type: "Фильм о компании, одна локация", price: "от 5 000 AED" },
+            { type: "Видеоотзыв клиента", price: "от 3 500 AED" },
+            { type: "Мероприятие или конференция, полдня", price: "от 2 500 AED" },
+            { type: "Имиджевый фильм с режиссурой", price: "от 15 000 AED" },
           ].map(({ type, price }) => (
             <div key={type} style={{ display: "flex", justifyContent: "space-between", padding: "0.6rem 0", borderBottom: "1px solid rgba(212,175,55,0.08)", gap: "1rem" }}>
               <span style={{ color: "rgba(245,240,225,0.85)" }}>{type}</span>
@@ -122,10 +123,10 @@ export default function VideoCostRuPage() {
         </h2>
         <div style={{ background: "rgba(212,175,55,0.06)", border: "1px solid rgba(212,175,55,0.12)", borderRadius: "4px", padding: "1.25rem 1.5rem", marginBottom: "2.5rem" }}>
           {[
-            { type: "Digital-реклама (15-30 сек)", price: "AED 12 000 – 35 000" },
-            { type: "ТВ-рекламный ролик (30-60 сек)", price: "AED 40 000 – 120 000" },
-            { type: "Автомобильная реклама (Car Commercial)", price: "AED 35 000 – 90 000" },
-            { type: "Реклама недвижимости или отеля", price: "AED 25 000 – 70 000" },
+            { type: "Цифровая реклама, один съёмочный день", price: "от 15 000 AED" },
+            { type: "ТВ-реклама, 2–3 съёмочных дня", price: "от 45 000 AED" },
+            { type: "Фильм для автосалона (реклама автомобиля от 25 000 AED)", price: "от 8 000 AED" },
+            { type: "Реклама недвижимости или отеля по сценарию", price: "от 15 000 AED" },
           ].map(({ type, price }) => (
             <div key={type} style={{ display: "flex", justifyContent: "space-between", padding: "0.6rem 0", borderBottom: "1px solid rgba(212,175,55,0.08)", gap: "1rem" }}>
               <span style={{ color: "rgba(245,240,225,0.85)" }}>{type}</span>
@@ -181,27 +182,11 @@ export default function VideoCostRuPage() {
         </ol>
 
         {/* FAQ */}
-        <h2 style={{ fontSize: "1.5rem", fontWeight: 700, color: "var(--gold)", marginBottom: "1.5rem", marginTop: "3rem" }}>
-          Часто задаваемые вопросы
-        </h2>
-        <div style={{ display: "flex", flexDirection: "column", gap: "1.25rem", marginBottom: "3rem" }}>
-          {[
-            { q: "Сколько стоит корпоративное видео в Дубае?", a: "От AED 8 000 за имиджевый ролик до AED 80 000 за бренд-фильм с полным постпродакшном." },
-            { q: "Сколько стоит контент для Instagram и TikTok?", a: "От AED 2 500 за один ролик или от AED 8 000 за ежемесячный пакет из 4 видео." },
-            { q: "Что входит в стоимость?", a: "Съёмочный день, монтаж и цветокоррекция входят в базовую цену. Разрешения, дрон, актёры и лицензионная музыка — дополнительно." },
-            { q: "Можно ли снять рекламу за AED 10 000?", a: "Да — digital-ролик для соцсетей (15-30 сек) реализуем за AED 10 000–15 000. ТВ-реклама потребует от AED 40 000." },
-          ].map(({ q, a }) => (
-            <details key={q} style={{ borderBottom: "1px solid rgba(212,175,55,0.12)", paddingBottom: "1rem" }}>
-              <summary style={{ fontWeight: 600, cursor: "pointer", color: "var(--cream)", listStyle: "none", display: "flex", justifyContent: "space-between" }}>
-                {q}<span style={{ color: "var(--gold)" }}>+</span>
-              </summary>
-              <p style={{ marginTop: "0.75rem", color: "rgba(245,240,225,0.7)", lineHeight: "1.7" }}>{a}</p>
-            </details>
-          ))}
-        </div>
 
         {/* CTA */}
-        <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?w=1200&q=80" alt="Стоимость видеосъёмки в Дубае 2026" style={{ width: "100%", height: "420px", objectFit: "cover", borderRadius: "4px", marginBottom: "3rem", display: "block" }} loading="lazy" />
+        <PostHero src="/images/work/on-location.webp" alt="Стоимость видеосъёмки в Дубае 2026 Реальные цены без воды" />
+        <PostExtras locale="ru" slug="stoimost-videosemki-dubai-2026" prices kept={[{"q": "Что входит в стоимость?", "a": "Съёмочный день, монтаж и цветокоррекция входят в базовую цену. Разрешения, дрон, актёры и лицензионная музыка — дополнительно."}]} />
+
       </article>
     </>
   );

@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { LocalizedDepth } from "@/components/shared/LocalizedSections";
 import { LocalizedReviews, LocalizedWork } from "@/components/home/LocalizedBlocks";
 
 export const metadata: Metadata = {
@@ -29,6 +30,7 @@ export default function ZhTestimonialsPage() {
     <>
       <LocalizedReviews locale="zh" as="h1" />
       <LocalizedWork locale="zh" />
+      <LocalizedDepth locale="zh" page="testimonials" />
     </>
   );
 }

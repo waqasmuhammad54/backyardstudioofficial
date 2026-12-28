@@ -1,9 +1,10 @@
 import type { Metadata } from "next";
+import { PostExtras, PostHero, PostPrices } from "@/components/blog/LocalizedPostParts";
 
 export const metadata: Metadata = {
   title: "Фотограф на помолвку в Дубае 2026",
   description:
-    "Профессиональный фотограф на помолвку в Дубае. Романтичные фотосессии в лучших локациях города. От AED 1 500. Естественный стиль, живые эмоции.",
+    "Профессиональный фотограф на помолвку в Дубае. Романтичные фотосессии в лучших локациях города. От 1 500 AED. Естественный стиль, живые эмоции.",
   alternates: {
     canonical: "https://www.backyardstudioofficial.com/ru/blog/fotograf-na-pomolvku-dubai-2026",
     languages: {
@@ -14,7 +15,7 @@ export const metadata: Metadata = {
   openGraph: {
     locale: "ru_RU",
     title: "Фотограф на помолвку в Дубае 2026 | Backyard Studio",
-    description: "Фотосессия помолвки в Дубае — живые эмоции, иконические локации, от AED 1 500.",
+    description: "Фотосессия помолвки в Дубае — живые эмоции, иконические локации, от 1 500 AED.",
     images: [{ url: "/og-image.jpg", width: 1200, height: 630 }],
   },
 };
@@ -22,7 +23,7 @@ export const metadata: Metadata = {
 export default function EngagementPhotographerRuPage() {
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"Article\",\"headline\":\"Фотограф на помолвку в Дубае 2026\",\"description\":\"Профессиональный фотограф на помолвку в Дубае. Романтичные фотосессии в лучших локациях города. От AED 1 500. Естественный стиль, живые эмоции.\",\"image\":\"https://images.unsplash.com/photo-1523438885200-e635ba2c371e?w=1200&q=80\",\"inLanguage\":\"ru\",\"url\":\"https://www.backyardstudioofficial.com/ru/blog/fotograf-na-pomolvku-dubai-2026\",\"mainEntityOfPage\":{\"@type\":\"WebPage\",\"@id\":\"https://www.backyardstudioofficial.com/ru/blog/fotograf-na-pomolvku-dubai-2026\"},\"datePublished\":\"2026-06-22\",\"dateModified\":\"2026-06-22\",\"author\":{\"@type\":\"Organization\",\"@id\":\"https://www.backyardstudioofficial.com/#organization\",\"name\":\"Backyard Studio Official\",\"url\":\"https://www.backyardstudioofficial.com\"},\"publisher\":{\"@type\":\"Organization\",\"@id\":\"https://www.backyardstudioofficial.com/#organization\",\"name\":\"Backyard Studio Official\",\"url\":\"https://www.backyardstudioofficial.com\",\"logo\":{\"@type\":\"ImageObject\",\"url\":\"https://www.backyardstudioofficial.com/logo-black.png\",\"width\":2475,\"height\":3114}}}" }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"Article\",\"headline\":\"Фотограф на помолвку в Дубае 2026\",\"description\":\"Профессиональный фотограф на помолвку в Дубае. Романтичные фотосессии в лучших локациях города. От 1 500 AED. Естественный стиль, живые эмоции.\",\"image\":\"https://www.backyardstudioofficial.com/images/work/couple-film.webp\",\"inLanguage\":\"ru\",\"url\":\"https://www.backyardstudioofficial.com/ru/blog/fotograf-na-pomolvku-dubai-2026\",\"mainEntityOfPage\":{\"@type\":\"WebPage\",\"@id\":\"https://www.backyardstudioofficial.com/ru/blog/fotograf-na-pomolvku-dubai-2026\"},\"datePublished\":\"2026-06-22\",\"dateModified\":\"2026-12-28\",\"author\":{\"@type\":\"Organization\",\"@id\":\"https://www.backyardstudioofficial.com/#organization\",\"name\":\"Backyard Studio Official\",\"url\":\"https://www.backyardstudioofficial.com\"},\"publisher\":{\"@type\":\"Organization\",\"@id\":\"https://www.backyardstudioofficial.com/#organization\",\"name\":\"Backyard Studio Official\",\"url\":\"https://www.backyardstudioofficial.com\",\"logo\":{\"@type\":\"ImageObject\",\"url\":\"https://www.backyardstudioofficial.com/logo-black.png\",\"width\":2475,\"height\":3114}}}" }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Главная\",\"item\":\"https://www.backyardstudioofficial.com/ru\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Блог\",\"item\":\"https://www.backyardstudioofficial.com/ru/blog\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Фотограф на помолвку в Дубае 2026\",\"item\":\"https://www.backyardstudioofficial.com/ru/blog/fotograf-na-pomolvku-dubai-2026\"}]}" }} />
 
 <article style={{ fontFamily: "Inter, sans-serif", maxWidth: "860px", margin: "0 auto", padding: "4rem 2rem", color: "var(--cream)", lineHeight: "1.85" }}>
@@ -47,8 +48,7 @@ export default function EngagementPhotographerRuPage() {
           <span>22 июня 2026</span>
           <span>7 минут чтения</span>
         </div>
-
-        <img src="https://images.unsplash.com/photo-1523438885200-e635ba2c371e?w=1200&q=80" alt="Engagement Photographer Dubai 2026" style={{ width: "100%", height: "420px", objectFit: "cover", borderRadius: "4px", marginBottom: "3rem", display: "block" }} loading="lazy" />
+        <PostHero src="/images/work/couple-film.webp" alt="Фотограф на помолвку в Дубае 2026 Ваша история — в каждом кадре" />
 
         <p style={{ fontSize: "1.1rem", marginBottom: "1.5rem" }}>
           Сессия помолвки — это первые совместные снимки как пары. Они появятся в анонсе
@@ -80,21 +80,9 @@ export default function EngagementPhotographerRuPage() {
           поймает вас в моменте, не в позиции.
         </p>
 
-        <div style={{ background: "rgba(212,175,55,0.06)", border: "1px solid rgba(212,175,55,0.15)", borderRadius: "4px", padding: "1.5rem 2rem", marginBottom: "2rem" }}>
-          {[
-            { pkg: "Классическая", detail: "2 часа / 1 локация / 30 снимков", price: "от AED 1 500" },
-            { pkg: "Расширенная", detail: "3 часа / 2 локации / 50 снимков + Reel", price: "от AED 2 500" },
-            { pkg: "Закатная VIP", detail: "4 часа / 3 локации / 80 снимков + видео", price: "от AED 4 000" },
-          ].map(({ pkg, detail, price }) => (
-            <div key={pkg} style={{ display: "flex", justifyContent: "space-between", alignItems: "flex-start", padding: "0.75rem 0", borderBottom: "1px solid rgba(212,175,55,0.08)" }}>
-              <div>
-                <div style={{ fontWeight: 700, color: "var(--cream)", fontSize: "0.95rem" }}>{pkg}</div>
-                <div style={{ fontSize: "0.8rem", color: "rgba(245,240,225,0.68)", marginTop: "0.2rem" }}>{detail}</div>
-              </div>
-              <div style={{ color: "var(--gold)", fontWeight: 700, whiteSpace: "nowrap", marginLeft: "1rem" }}>{price}</div>
-            </div>
-          ))}
-        </div>
+        <PostPrices locale="ru" slug="fotograf-na-pomolvku-dubai-2026" />
+
+        <PostExtras locale="ru" slug="fotograf-na-pomolvku-dubai-2026" />
 
         <div style={{ background: "rgba(212,175,55,0.08)", border: "1px solid rgba(212,175,55,0.2)", borderRadius: "4px", padding: "2rem", marginTop: "3rem", textAlign: "center" }}>
           <p style={{ color: "var(--gold)", fontWeight: 700, fontSize: "1.1rem", marginBottom: "0.5rem" }}>Забронировать сессию помолвки в Дубае</p>

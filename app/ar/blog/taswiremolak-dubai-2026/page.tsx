@@ -1,8 +1,9 @@
 import type { Metadata } from "next";
+import { PostExtras, PostHero, PostPrices } from "@/components/blog/LocalizedPostParts";
 
 export const metadata: Metadata = {
   title: "تصوير العقارات في دبي 2026",
-  description: "تصوير العقارات في دبي من 2,500 درهم. فيديو جولات العقارات، تصوير جوي مرخص من هيئة الطيران المدني، مشاريع فاخرة ومطورين. أسعار 2026.",
+  description: "تصوير العقارات في دبي من 800 درهم. فيديو جولات العقارات، تصوير جوي مرخص من هيئة الطيران المدني، مشاريع فاخرة ومطورين. أسعار 2026.",
   alternates: { canonical: "https://www.backyardstudioofficial.com/ar/blog/taswiremolak-dubai-2026" },
   openGraph: {
     title: "تصوير العقارات في دبي 2026 | باكيارد ستوديو",
@@ -12,44 +13,6 @@ export const metadata: Metadata = {
   },
 };
 
-const faqSchema = {
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "mainEntity": [
-    {
-      "@type": "Question",
-      "name": "كم تكلفة تصوير العقارات في دبي؟",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "تصوير العقارات الاحترافي في دبي يبدأ من 2,500 درهم لجلسة تصوير الشقق الاحترافية مع تحرير كامل. جولات الفيديو العقاري تبدأ من 3,500 درهم. إنتاج الفيلم العقاري الكامل مع طائرة مسيّرة وتصوير غروب الشمس للفلل الفاخرة يتراوح بين 8,000 و25,000 درهم. مشاريع المطورين والإعلانات العقارية الكاملة تبدأ من 25,000 درهم."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "هل تصوير العقارات بالطائرة المسيّرة في دبي يحتاج تصريح؟",
-      "acceptedAnswer": {
-        "@type": "Answer",
- "text": "نعم، كل عملية تصوير جوي تجاري بالطائرات المسيّرة في الإمارات يجب أن تكون مرخصة من الهيئة العامة للطيران المدني. التصوير في مناطق دبي المركزية مثل وسط المدينة، ونخلة جميرا، والمرسى يحتاج أيضاً تصريحاً مسبقاً من هيئة الطيران المدني في دبي (DCAA). التصوير الجوي يُنفَّذ بموجب الترخيص اللازم، ونتولى إجراءات التصريح نيابة عن العملاء."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "ما أفضل نوع محتوى لبيع العقارات الفاخرة في دبي؟",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "للعقارات الفاخرة في دبي، الفيديو السينمائي المعبر عن أسلوب الحياة يتفوق باستمرار على جولات الفيديو التقليدية. فيلم رئيسي من 2-3 دقائق يبرز الضوء والمساحة وأسلوب الحياة، مصحوباً بمقطع أقصر من 30-60 ثانية للإنستاغرام وتيك توك، بالإضافة إلى لقطات جوية توضح موقع العقار وسياقه. للمشاريع على المخطط، الفيديو المدعوم بتصور ثلاثي الأبعاد هو المعيار الحالي."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "ما المناطق التي تُغطّونها في دبي لتصوير العقارات؟",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "نُغطي جميع مناطق دبي السكنية: وسط المدينة، دبي مارينا، نخلة جميرا، مركز دبي المالي العالمي، جزيرة جميرا باي، تلال الإمارات، دبي هيلز إستيت، المرابع العربية، ووان بيزنس باي. كما نعمل في أبوظبي والشارقة ورأس الخيمة وسائر إمارات الدولة لمشاريع المطورين الكبرى."
-      }
-    },
-  ]
-};
 
 const SECTIONS = [
   {
@@ -80,13 +43,12 @@ export default function TaswirEmolakDubai2026() {
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"الرئيسية\",\"item\":\"https://www.backyardstudioofficial.com/ar\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"المدوّنة\",\"item\":\"https://www.backyardstudioofficial.com/ar/blog\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"تصوير العقارات في دبي 2026\",\"item\":\"https://www.backyardstudioofficial.com/ar/blog/taswiremolak-dubai-2026\"}]}" }} />
 
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({
         "@context": "https://schema.org",
         "@type": "Article",
-    "image": "https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=1400&q=80",
+    "image": "https://www.backyardstudioofficial.com/images/work/marina-holiday-home.webp",
     "mainEntityOfPage": { "@type": "WebPage", "@id": "https://www.backyardstudioofficial.com/ar/blog/taswiremolak-dubai-2026" },
-    "dateModified": "2026-05-29",
+    "dateModified": "2026-12-28",
         "headline": "تصوير العقارات في دبي 2026",
         "author": { "@type": "Person", "name": "سيد مظهر زيدي", "url": "https://www.backyardstudioofficial.com/about" },
         "publisher": { "@type": "Organization", "name": "Backyard Studio Official", "url": "https://www.backyardstudioofficial.com" },
@@ -115,9 +77,7 @@ export default function TaswirEmolakDubai2026() {
 
       <article style={{ padding: "3rem 2rem 5rem", background: "#0a0a0a", direction: "rtl" }}>
         <div style={{ maxWidth: "780px", margin: "0 auto" }}>
-
-
-          <img src="https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=1400&q=80" alt="Taswiremolak Dubai 2026" style={{ width: "100%", height: "420px", objectFit: "cover", borderRadius: "4px", marginBottom: "3rem", display: "block" }} loading="lazy" />
+        <PostHero src="/images/work/marina-holiday-home.webp" alt="تصوير العقارات في دبي 2026 دليل الأسعار والخدمات الاحترافية" />
           {SECTIONS.map((s, i) => (
             <div key={i} style={{ marginBottom: "3rem" }}>
               <h2 style={{ fontFamily: "Cairo, sans-serif", color: "var(--cream)", fontSize: "clamp(1.3rem, 3vw, 1.7rem)", fontWeight: 800, marginBottom: "1.25rem", lineHeight: 1.4 }}>
@@ -134,33 +94,9 @@ export default function TaswirEmolakDubai2026() {
             <h2 style={{ fontFamily: "Cairo, sans-serif", color: "var(--gold)", fontWeight: 800, fontSize: "1.4rem", marginBottom: "1.5rem" }}>
               أسعار تصوير العقارات في دبي 2026
             </h2>
-            {[
-              { type: "تصوير الشقق الاحترافي", price: "2,500 – 4,500 درهم", desc: "صور احترافية كاملة مع تحرير + نسخة للسوشيال ميديا" },
-              { type: "فيديو جولة عقارية", price: "3,500 – 7,000 درهم", desc: "فيديو داخلي سينمائي 1.5-3 دقائق مع تحرير كامل" },
-              { type: "إضافة تصوير جوي", price: "+ 1,500 – 2,500 درهم", desc: "طائرة مسيّرة مع تصريح DCAA مدرج في السعر" },
-              { type: "إنتاج فيلا فاخرة كامل", price: "8,000 – 20,000 درهم", desc: "يشمل جوي + غروب الشمس + مونتاج سينمائي" },
-              { type: "حملة مطوّر عقاري", price: "25,000 – 80,000 درهم", desc: "مشاريع كاملة، صور + فيديو + تصوير جوي متعدد الأيام" },
-            ].map((row, i) => (
-              <div key={i} style={{ display: "flex", justifyContent: "space-between", alignItems: "flex-start", padding: "1rem 0", borderBottom: i < 4 ? "1px solid rgba(212,175,55,0.08)" : "none", gap: "1rem" }}>
-                <div style={{ flex: 1 }}>
-                  <div style={{ fontFamily: "Cairo, sans-serif", color: "var(--cream)", fontWeight: 700, fontSize: "0.95rem" }}>{row.type}</div>
-                  <div style={{ fontFamily: "Cairo, sans-serif", color: "rgba(245,240,225,0.68)", fontSize: "0.8rem", marginTop: "0.25rem" }}>{row.desc}</div>
-                </div>
-                <div style={{ fontFamily: "Cairo, sans-serif", color: "var(--gold)", fontWeight: 800, fontSize: "0.95rem", whiteSpace: "nowrap" }}>{row.price}</div>
-              </div>
-            ))}
+        <PostPrices locale="ar" slug="taswiremolak-dubai-2026" />
           </div>
 
-          {/* FAQ */}
-          <h2 style={{ fontFamily: "Cairo, sans-serif", color: "var(--cream)", fontSize: "1.6rem", fontWeight: 800, marginBottom: "1.5rem", marginTop: "3rem" }}>
-            أسئلة شائعة حول تصوير العقارات في دبي
-          </h2>
-          {faqSchema.mainEntity.map((faq, i) => (
-            <div key={i} style={{ marginBottom: "1.5rem", padding: "1.5rem", background: "rgba(255,255,255,0.03)", border: "1px solid rgba(212,175,55,0.1)", borderRadius: "4px" }}>
-              <h3 style={{ fontFamily: "Cairo, sans-serif", color: "var(--gold)", fontWeight: 700, fontSize: "1rem", marginBottom: "0.75rem" }}>{faq.name}</h3>
-              <p style={{ fontFamily: "Cairo, sans-serif", color: "rgba(245,240,225,0.7)", fontSize: "0.9rem", lineHeight: 1.8 }}>{faq.acceptedAnswer.text}</p>
-            </div>
-          ))}
 
           {/* CTA */}
           <div style={{ textAlign: "center", marginTop: "3rem", padding: "3rem 2rem", background: "rgba(212,175,55,0.05)", border: "1px solid rgba(212,175,55,0.15)", borderRadius: "6px" }}>
@@ -175,6 +111,8 @@ export default function TaswirEmolakDubai2026() {
             </a>
           </div>
         </div>
+        <PostExtras locale="ar" slug="taswiremolak-dubai-2026" kept={[{"q": "هل تصوير العقارات بالطائرة المسيّرة في دبي يحتاج تصريح؟", "a": "نعم، كل عملية تصوير جوي تجاري بالطائرات المسيّرة في الإمارات يجب أن تكون مرخصة من الهيئة العامة للطيران المدني. التصوير في مناطق دبي المركزية مثل وسط المدينة، ونخلة جميرا، والمرسى يحتاج أيضاً تصريحاً مسبقاً من هيئة الطيران المدني في دبي (DCAA). التصوير الجوي يُنفَّذ بموجب الترخيص اللازم، ونتولى إجراءات التصريح نيابة عن العملاء."}, {"q": "ما أفضل نوع محتوى لبيع العقارات الفاخرة في دبي؟", "a": "للعقارات الفاخرة في دبي، الفيديو السينمائي المعبر عن أسلوب الحياة يتفوق باستمرار على جولات الفيديو التقليدية. فيلم رئيسي من 2-3 دقائق يبرز الضوء والمساحة وأسلوب الحياة، مصحوباً بمقطع أقصر من 30-60 ثانية للإنستاغرام وتيك توك، بالإضافة إلى لقطات جوية توضح موقع العقار وسياقه. للمشاريع على المخطط، الفيديو المدعوم بتصور ثلاثي الأبعاد هو المعيار الحالي."}, {"q": "ما المناطق التي تُغطّونها في دبي لتصوير العقارات؟", "a": "نُغطي جميع مناطق دبي السكنية: وسط المدينة، دبي مارينا، نخلة جميرا، مركز دبي المالي العالمي، جزيرة جميرا باي، تلال الإمارات، دبي هيلز إستيت، المرابع العربية، ووان بيزنس باي. كما نعمل في أبوظبي والشارقة ورأس الخيمة وسائر إمارات الدولة لمشاريع المطورين الكبرى."}]} />
+
       </article>
     </>
   );

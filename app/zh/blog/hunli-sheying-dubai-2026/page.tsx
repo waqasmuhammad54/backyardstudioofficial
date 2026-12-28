@@ -1,15 +1,16 @@
 import type { Metadata } from "next";
+import { PostExtras } from "@/components/blog/LocalizedPostParts";
 
 export const metadata: Metadata = {
   title: "迪拜婚礼摄影价格与地点2026",
-  description: "在迪拜举办婚礼？本文详解迪拜婚礼摄影摄像费用（AED 3,500起）、棕榈岛和亚斯岛等最佳拍摄地点、如何选择专业婚礼摄影团队及注意事项。Backyard Studio专业婚礼摄影。",
+  description: "在迪拜举办婚礼？本文详解迪拜婚礼摄影摄像费用（3,500 迪拉姆起）、棕榈岛和亚斯岛等最佳拍摄地点、如何选择专业婚礼摄影团队及注意事项。Backyard Studio专业婚礼摄影。",
   alternates: { canonical: "https://www.backyardstudioofficial.com/zh/blog/hunli-sheying-dubai-2026" },
 };
 
 export default function ZhBlogHunliPage() {
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"Article\",\"headline\":\"迪拜婚礼摄影价格与地点2026\",\"description\":\"在迪拜举办婚礼？本文详解迪拜婚礼摄影摄像费用（AED 3,500起）、棕榈岛和亚斯岛等最佳拍摄地点、如何选择专业婚礼摄影团队及注意事项。Backyard Studio专业婚礼摄影。\",\"image\":\"https://www.backyardstudioofficial.com/og-image.jpg\",\"inLanguage\":\"zh-Hans\",\"url\":\"https://www.backyardstudioofficial.com/zh/blog/hunli-sheying-dubai-2026\",\"mainEntityOfPage\":{\"@type\":\"WebPage\",\"@id\":\"https://www.backyardstudioofficial.com/zh/blog/hunli-sheying-dubai-2026\"},\"author\":{\"@type\":\"Organization\",\"@id\":\"https://www.backyardstudioofficial.com/#organization\",\"name\":\"Backyard Studio Official\",\"url\":\"https://www.backyardstudioofficial.com\"},\"publisher\":{\"@type\":\"Organization\",\"@id\":\"https://www.backyardstudioofficial.com/#organization\",\"name\":\"Backyard Studio Official\",\"url\":\"https://www.backyardstudioofficial.com\",\"logo\":{\"@type\":\"ImageObject\",\"url\":\"https://www.backyardstudioofficial.com/logo-black.png\",\"width\":2475,\"height\":3114}}}" }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"Article\",\"headline\":\"迪拜婚礼摄影价格与地点2026\",\"description\":\"在迪拜举办婚礼？本文详解迪拜婚礼摄影摄像费用（3,500 迪拉姆起）、棕榈岛和亚斯岛等最佳拍摄地点、如何选择专业婚礼摄影团队及注意事项。Backyard Studio专业婚礼摄影。\",\"image\":\"https://www.backyardstudioofficial.com/og-image.jpg\",\"inLanguage\":\"zh-Hans\",\"url\":\"https://www.backyardstudioofficial.com/zh/blog/hunli-sheying-dubai-2026\",\"mainEntityOfPage\":{\"@type\":\"WebPage\",\"@id\":\"https://www.backyardstudioofficial.com/zh/blog/hunli-sheying-dubai-2026\"},\"author\":{\"@type\":\"Organization\",\"@id\":\"https://www.backyardstudioofficial.com/#organization\",\"name\":\"Backyard Studio Official\",\"url\":\"https://www.backyardstudioofficial.com\"},\"publisher\":{\"@type\":\"Organization\",\"@id\":\"https://www.backyardstudioofficial.com/#organization\",\"name\":\"Backyard Studio Official\",\"url\":\"https://www.backyardstudioofficial.com\",\"logo\":{\"@type\":\"ImageObject\",\"url\":\"https://www.backyardstudioofficial.com/logo-black.png\",\"width\":2475,\"height\":3114}}}" }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"首页\",\"item\":\"https://www.backyardstudioofficial.com/zh\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"博客\",\"item\":\"https://www.backyardstudioofficial.com/zh/blog\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"迪拜婚礼摄影价格与地点2026\",\"item\":\"https://www.backyardstudioofficial.com/zh/blog/hunli-sheying-dubai-2026\"}]}" }} />
 
       <section style={{ background: "#111", padding: "4rem 2rem 3rem", textAlign: "center" }}>
@@ -28,8 +29,8 @@ export default function ZhBlogHunliPage() {
             迪拜婚礼摄影费用是多少？
           </h2>
           <p style={{ fontFamily: "'Noto Sans SC', sans-serif", color: "rgba(245,240,225,0.75)", lineHeight: 2, fontSize: "0.95rem", marginBottom: "1.5rem" }}>
-            迪拜婚礼摄影摄像服务价格从<strong style={{ color: "var(--cream)" }}>AED 3,500</strong>起，涵盖专业摄影师、摄像师各一名，精剪集锦视频及200张以上精修照片。
-            豪华全套套餐（双摄影双摄像 + 无人机 + 完整婚礼影片）通常在<strong style={{ color: "var(--cream)" }}>AED 7,000–15,000</strong>范围内。
+            迪拜婚礼仅照片三小时 3,500 迪拉姆起，照片加影片 7,500 迪拉姆起。
+            更完整的套餐为 15,500、22,500 和 65,000 迪拉姆，内容见价格页。
             我们的建议：提前3个月以上预约，尤其是10月至翌年3月的旺季，档期非常紧张。
           </p>
 
@@ -63,6 +64,8 @@ export default function ZhBlogHunliPage() {
             在阿联酋进行商业摄影摄像需确认拍摄场所是否需要额外许可（如公共沙滩、政府建筑前等）。
  我们持有阿联酋商业摄影执照，航拍作业均在合法许可下执行，可在任何合法场所为您服务，无需您额外操心手续问题。
           </p>
+
+        <PostExtras locale="zh" slug="hunli-sheying-dubai-2026" prices />
 
           <div style={{ background: "#111", border: "1px solid rgba(212,175,55,0.25)", borderRadius: "4px", padding: "1.75rem", textAlign: "center" }}>
             <h3 style={{ fontFamily: "'Noto Sans SC', sans-serif", color: "var(--cream)", fontWeight: 700, fontSize: "1.1rem", marginBottom: "0.75rem" }}>

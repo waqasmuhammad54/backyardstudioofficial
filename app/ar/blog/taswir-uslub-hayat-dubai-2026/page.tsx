@@ -1,9 +1,10 @@
 import type { Metadata } from "next";
+import { PostExtras, PostHero, PostPrices } from "@/components/blog/LocalizedPostParts";
 
 export const metadata: Metadata = {
   title: "تصوير أسلوب الحياة في دبي 2026",
   description:
-    "تصوير لايف ستايل احترافي في دبي — للأفراد، العلامات التجارية، المؤثرين. جلسات في أجمل مواقع دبي تعكس أسلوب حياتك الحقيقي. من 1,200 درهم.",
+    "تصوير لايف ستايل احترافي في دبي — للأفراد، العلامات التجارية، المؤثرين. جلسات في أجمل مواقع دبي تعكس أسلوب حياتك الحقيقي. من 1,500 درهم.",
   alternates: {
     canonical: "https://www.backyardstudioofficial.com/ar/blog/taswir-uslub-hayat-dubai-2026",
     languages: {
@@ -23,7 +24,7 @@ export default function LifestylePhotoArPage() {
   const articleSchema = {
     "@context": "https://schema.org",
     "@type": "Article",
-    image: "https://images.unsplash.com/photo-1529156069898-49953e39b3ac?w=1200&q=80",
+    image: "https://www.backyardstudioofficial.com/images/work/dubai-destination.webp",
     mainEntityOfPage: { "@type": "WebPage", "@id": "https://www.backyardstudioofficial.com/ar/blog/taswir-uslub-hayat-dubai-2026" },
     headline: "تصوير أسلوب الحياة في دبي 2026",
     author: { "@type": "Person", name: "Fahad Iqbal Butt", jobTitle: "المدير الإبداعي — باكيارد ستوديو أوفيشيال" },
@@ -66,7 +67,7 @@ export default function LifestylePhotoArPage() {
         </div>
 
         <div style={{ width: "100%", height: "420px", borderRadius: "4px", marginBottom: "3rem", overflow: "hidden", position: "relative" }}>
-          <img src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?w=1200&q=80" alt="Lifestyle Photography Dubai 2026" style={{ width: "100%", height: "100%", objectFit: "cover", display: "block" }} loading="lazy" />
+        <PostHero src="/images/work/dubai-destination.webp" alt="تصوير أسلوب الحياة في دبي 2026 جلسات تعكس حياتك الحقيقية في أجمل مدينة" />
         </div>
 
         <p style={{ fontSize: "1.1rem", marginBottom: "1.5rem" }}>
@@ -99,22 +100,9 @@ export default function LifestylePhotoArPage() {
         <h2 style={{ fontSize: "1.5rem", fontWeight: 700, color: "var(--gold)", marginBottom: "1.5rem", marginTop: "3rem" }}>
           باقات تصوير الليف ستايل في دبي
         </h2>
-        <div style={{ background: "rgba(212,175,55,0.06)", border: "1px solid rgba(212,175,55,0.15)", borderRadius: "4px", padding: "1.5rem 2rem", marginBottom: "2rem" }}>
-          {[
-            { pkg: "جلسة سريعة", detail: "ساعتان / موقع واحد / 25 صورة", price: "من AED 1,200" },
-            { pkg: "جلسة متوسطة", detail: "4 ساعات / موقعان / 50 صورة + ريلز", price: "من AED 2,200" },
-            { pkg: "جلسة يوم كامل", detail: "8 ساعات / 3 مواقع / 100 صورة + 3 ريلز", price: "من AED 3,800" },
-            { pkg: "باقة المحتوى الشهري", detail: "جلستان شهرياً + محتوى مستمر", price: "من AED 6,000 / شهر" },
-          ].map(({ pkg, detail, price }) => (
-            <div key={pkg} style={{ display: "flex", justifyContent: "space-between", alignItems: "flex-start", padding: "0.75rem 0", borderBottom: "1px solid rgba(212,175,55,0.08)" }}>
-              <div>
-                <div style={{ fontWeight: 700, color: "var(--cream)", fontSize: "0.95rem" }}>{pkg}</div>
-                <div style={{ fontSize: "0.8rem", color: "rgba(245,240,225,0.68)", marginTop: "0.2rem" }}>{detail}</div>
-              </div>
-              <div style={{ color: "var(--gold)", fontWeight: 700, whiteSpace: "nowrap", marginLeft: "1rem" }}>{price}</div>
-            </div>
-          ))}
-        </div>
+        <PostPrices locale="ar" slug="taswir-uslub-hayat-dubai-2026" />
+
+        <PostExtras locale="ar" slug="taswir-uslub-hayat-dubai-2026" />
 
         <div style={{ background: "rgba(212,175,55,0.08)", border: "1px solid rgba(212,175,55,0.2)", borderRadius: "4px", padding: "2rem", marginTop: "3rem", textAlign: "center" }}>
           <p style={{ color: "var(--gold)", fontWeight: 700, fontSize: "1.1rem", marginBottom: "0.5rem" }}>احجز جلسة الليف ستايل في دبي</p>

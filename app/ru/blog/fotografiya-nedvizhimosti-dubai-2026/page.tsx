@@ -1,9 +1,10 @@
 import type { Metadata } from "next";
+import { PostExtras, PostHero, PostPrices } from "@/components/blog/LocalizedPostParts";
 
 export const metadata: Metadata = {
   title: "Фотография недвижимости Дубай 2026",
   description:
- "Фотосъёмка недвижимости в Дубае от AED 1,500. Интерьеры, экстерьеры, аэросъёмка дроном, видеотуры. Backyard Studio — доставка за 24 часа.",
+ "Фотосъёмка недвижимости в Дубае от 800 AED. Интерьеры, экстерьеры, аэросъёмка дроном, видеотуры. Backyard Studio — доставка за 24 часа.",
   alternates: {
     canonical: "https://www.backyardstudioofficial.com/ru/blog/fotografiya-nedvizhimosti-dubai-2026",
     languages: {
@@ -32,7 +33,7 @@ export default function RealEstatePhotographyRuPage() {
 
   return (
     <div className="min-h-screen" style={{ background: "var(--black)", color: "var(--cream)" }}>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"Article\",\"headline\":\"Фотография недвижимости Дубай 2026\",\"description\":\"Фотосъёмка недвижимости в Дубае от AED 1,500. Интерьеры, экстерьеры, аэросъёмка дроном, видеотуры. Backyard Studio — доставка за 24 часа.\",\"image\":\"https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=1400&q=80\",\"inLanguage\":\"ru\",\"url\":\"https://www.backyardstudioofficial.com/ru/blog/fotografiya-nedvizhimosti-dubai-2026\",\"mainEntityOfPage\":{\"@type\":\"WebPage\",\"@id\":\"https://www.backyardstudioofficial.com/ru/blog/fotografiya-nedvizhimosti-dubai-2026\"},\"author\":{\"@type\":\"Organization\",\"@id\":\"https://www.backyardstudioofficial.com/#organization\",\"name\":\"Backyard Studio Official\",\"url\":\"https://www.backyardstudioofficial.com\"},\"publisher\":{\"@type\":\"Organization\",\"@id\":\"https://www.backyardstudioofficial.com/#organization\",\"name\":\"Backyard Studio Official\",\"url\":\"https://www.backyardstudioofficial.com\",\"logo\":{\"@type\":\"ImageObject\",\"url\":\"https://www.backyardstudioofficial.com/logo-black.png\",\"width\":2475,\"height\":3114}}}" }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"Article\",\"headline\":\"Фотография недвижимости Дубай 2026\",\"description\":\"Фотосъёмка недвижимости в Дубае от 800 AED. Интерьеры, экстерьеры, аэросъёмка дроном, видеотуры. Backyard Studio — доставка за 24 часа.\",\"image\":\"https://www.backyardstudioofficial.com/images/work/marina-holiday-home.webp\",\"inLanguage\":\"ru\",\"url\":\"https://www.backyardstudioofficial.com/ru/blog/fotografiya-nedvizhimosti-dubai-2026\",\"mainEntityOfPage\":{\"@type\":\"WebPage\",\"@id\":\"https://www.backyardstudioofficial.com/ru/blog/fotografiya-nedvizhimosti-dubai-2026\"},\"author\":{\"@type\":\"Organization\",\"@id\":\"https://www.backyardstudioofficial.com/#organization\",\"name\":\"Backyard Studio Official\",\"url\":\"https://www.backyardstudioofficial.com\"},\"publisher\":{\"@type\":\"Organization\",\"@id\":\"https://www.backyardstudioofficial.com/#organization\",\"name\":\"Backyard Studio Official\",\"url\":\"https://www.backyardstudioofficial.com\",\"logo\":{\"@type\":\"ImageObject\",\"url\":\"https://www.backyardstudioofficial.com/logo-black.png\",\"width\":2475,\"height\":3114}}}" }} />
 
 <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
 
@@ -53,7 +54,7 @@ export default function RealEstatePhotographyRuPage() {
       <article className="max-w-4xl mx-auto px-6 py-16 space-y-12">
 
         <div style={{ width: "100%", height: "420px", borderRadius: "4px", marginBottom: "2rem", overflow: "hidden" }}>
-          <img src="https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=1400&q=80" alt="Fotografiya Nedvizhimosti Dubai 2026" style={{ width: "100%", height: "420px", objectFit: "cover", borderRadius: "4px", marginBottom: "3rem", display: "block" }} loading="lazy" />
+        <PostHero src="/images/work/marina-holiday-home.webp" alt="Фотография недвижимости в Дубае 2026" />
         </div>
 
         <section>
@@ -64,7 +65,7 @@ export default function RealEstatePhotographyRuPage() {
             Рынок недвижимости Дубая — один из самых конкурентных в мире. Сотни похожих объектов борются за внимание покупателей и арендаторов в одном и том же ценовом диапазоне. В этих условиях первое впечатление от листинга формируется за 3–5 секунд — именно столько времени требуется потенциальному покупателю, чтобы решить, стоит ли читать дальше.
           </p>
           <p className="text-base leading-relaxed" style={{ color: "var(--silver)" }}>
-            Исследования показывают: объекты с профессиональными фотографиями продаются в среднем на 32% быстрее и на 11% дороже, чем аналогичные объекты со смартфонными снимками. В дубайском контексте, где речь может идти о сделках на AED 500,000–50,000,000+, вложение в качественную съёмку — это инвестиция с очевидной отдачей.
+            Покупатель решает, открыть ли объявление, по первому фото. Ровные линии, правильная экспозиция и видимый вид за окном дают объекту шанс попасть в список на просмотр. В дубайском контексте, где речь может идти о сделках на AED 500,000–50,000,000+, вложение в качественную съёмку — это инвестиция с очевидной отдачей.
           </p>
         </section>
 
@@ -93,25 +94,7 @@ export default function RealEstatePhotographyRuPage() {
           <h2 className="font-display text-3xl mb-6" style={{ color: "var(--gold)" }}>
             Цены на съёмку недвижимости в Дубае — 2026
           </h2>
-          <div className="space-y-4">
-            {[
-              { type: "Стандартная квартира / студия", price: "от AED 1,500", desc: "15–25 фото, полная обработка, доставка за 24 ч. До 1,500 кв. футов." },
-              { type: "Вилла / таунхаус / пентхаус", price: "от AED 2,500", desc: "25–40 фото, фото экстерьера, доставка за 24 ч. Большие площади и несколько этажей." },
- { type: "Пакет с аэросъёмкой", price: "от AED 3,500", desc: "Фото интерьера + экстерьера + 5–8 аэроснимков дроном. Для объектов с видом или расположенных в закрытых комплексах." },
-              { type: "Полный пакет (фото + видео + дрон)", price: "от AED 5,000", desc: "Полный набор: фотографии, видеотур 60–90 секунд, аэросъёмка. Для листингов премиум-класса." },
-              { type: "Вечерняя / сумеречная съёмка", price: "+ AED 800", desc: "Дополнительная сессия в сумерках для максимально эффектного визуального результата." },
-            ].map((item, i) => (
-              <div key={i} className="flex gap-4 p-4 rounded-lg flex-wrap" style={{ background: "rgba(255,255,255,0.02)", border: "1px solid rgba(212,175,55,0.12)" }}>
-                <div style={{ minWidth: "130px" }}>
-                  <p className="font-bold" style={{ color: "var(--gold)" }}>{item.price}</p>
-                </div>
-                <div className="flex-1">
-                  <p className="font-semibold mb-1" style={{ color: "var(--cream)" }}>{item.type}</p>
-                  <p className="text-sm" style={{ color: "var(--silver)" }}>{item.desc}</p>
-                </div>
-              </div>
-            ))}
-          </div>
+        <PostPrices locale="ru" slug="fotografiya-nedvizhimosti-dubai-2026" />
         </section>
 
         <section>
@@ -139,20 +122,6 @@ export default function RealEstatePhotographyRuPage() {
         </section>
 
         <section>
-          <h2 className="font-display text-3xl mb-8" style={{ color: "var(--gold)" }}>Часто задаваемые вопросы</h2>
-          <div className="space-y-6">
-            {[
-              { q: "Сколько стоит фотосъёмка недвижимости в Дубае?", a: "От AED 1,500 за стандартную квартиру до AED 7,000+ за полный пакет с дроном и видеотуром для виллы или пентхауса. Стоимость зависит от площади объекта, набора услуг и срочности." },
-              { q: "Как быстро мы получим фотографии?", a: "Отредактированные фотографии — в течение 24 часов после съёмки. Видеотур — 48 часов. Экспресс-доставка за 12 часов доступна по запросу." },
-              { q: "Вы снимаете объекты за пределами Дубая?", a: "Да, мы работаем по всем эмиратам ОАЭ — Абу-Даби, Шарджа, Рас-эль-Хайма, Фуджейра и другие. Стоимость выезда уточняйте при запросе." },
- { q: "Можно ли снять дрон в жилых комплексах Дубая?", a: "В большинстве случаев — да, при наличии действующей лицензия на полёт и согласования с управляющей компанией комплекса. Мы берём на себя всю организацию. В некоторых закрытых комплексах могут требоваться дополнительные разрешения." },
-            ].map((faq, i) => (
-              <div key={i} className="p-6 rounded-lg" style={{ background: "rgba(255,255,255,0.03)", border: "1px solid rgba(212,175,55,0.15)" }}>
-                <h3 className="font-semibold text-lg mb-3" style={{ color: "var(--cream)" }}>{faq.q}</h3>
-                <p className="text-base leading-relaxed" style={{ color: "var(--silver)" }}>{faq.a}</p>
-              </div>
-            ))}
-          </div>
         </section>
 
         <section className="text-center p-10 rounded-2xl" style={{ background: "rgba(212,175,55,0.06)", border: "1px solid rgba(212,175,55,0.25)" }}>
@@ -160,6 +129,8 @@ export default function RealEstatePhotographyRuPage() {
           <p className="mb-8 text-lg" style={{ color: "var(--silver)" }}>
             Укажите адрес объекта, площадь и желаемую дату — и мы вышлем точную стоимость в течение 2 часов, 7 дней в неделю.
           </p>
+        <PostExtras locale="ru" slug="fotografiya-nedvizhimosti-dubai-2026" kept={[{"q": "Как быстро мы получим фотографии?", "a": "Отредактированные фотографии — в течение 24 часов после съёмки. Видеотур — 48 часов. Экспресс-доставка за 12 часов доступна по запросу."}, {"q": "Вы снимаете объекты за пределами Дубая?", "a": "Да, мы работаем по всем эмиратам ОАЭ — Абу-Даби, Шарджа, Рас-эль-Хайма, Фуджейра и другие. Стоимость выезда уточняйте при запросе."}, {"q": "Можно ли снять дрон в жилых комплексах Дубая?", "a": "В большинстве случаев — да, при наличии действующей лицензия на полёт и согласования с управляющей компанией комплекса. Мы берём на себя всю организацию. В некоторых закрытых комплексах могут требоваться дополнительные разрешения."}]} />
+
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <a href="/ru/contact" className="inline-block px-8 py-4 rounded font-semibold" style={{ background: "var(--gold)", color: "#000" }}>
               Получить бесплатный расчёт

@@ -1,9 +1,10 @@
 import type { Metadata } from "next";
+import { PostExtras, PostHero, PostPrices } from "@/components/blog/LocalizedPostParts";
 
 export const metadata: Metadata = {
   title: "迪拜Reels与TikTok短视频制作2026",
   description:
-    "迪拜品牌短视频拍摄AED 1,800起——Instagram Reels、TikTok、小红书内容制作。专业剪辑、字幕、多平台格式交付。Backyard Studio为您服务。",
+    "迪拜品牌短视频拍摄2,500 迪拉姆起——Instagram Reels、TikTok、小红书内容制作。专业剪辑、字幕、多平台格式交付。Backyard Studio为您服务。",
   alternates: {
     canonical: "https://www.backyardstudioofficial.com/zh/blog/shejiao-meiti-neirong-dubai-2026",
     languages: {
@@ -14,7 +15,7 @@ export const metadata: Metadata = {
   openGraph: {
     locale: "zh_CN",
     title: "迪拜社交媒体短视频制作2026 | Backyard Studio",
-    description: "Reels、TikTok、小红书——迪拜专业短视频制作AED 1,800起。",
+    description: "Reels、TikTok、小红书——迪拜专业短视频制作2,500 迪拉姆起。",
     images: [{ url: "/og-image.jpg", width: 1200, height: 630 }],
   },
 };
@@ -23,7 +24,7 @@ export default function SocialMediaZhPage() {
   const articleSchema = {
     "@context": "https://schema.org",
     "@type": "Article",
-    image: "https://images.unsplash.com/photo-1611162617474-5b21e879e113?w=1400&q=80",
+    image: "https://www.backyardstudioofficial.com/images/work/restaurant-bts.webp",
     mainEntityOfPage: { "@type": "WebPage", "@id": "https://www.backyardstudioofficial.com/zh/blog/shejiao-meiti-neirong-dubai-2026" },
     headline: "迪拜社交媒体短视频制作2026：Reels与TikTok拍摄指南",
     author: { "@type": "Person", name: "Syed Mazhar Zaidi", jobTitle: "Director — Backyard Studio Official" },
@@ -51,7 +52,7 @@ export default function SocialMediaZhPage() {
         <div style={{ display: "flex", gap: "1.5rem", fontSize: "0.85rem", color: "rgba(245,240,225,0.68)", marginBottom: "3rem", flexWrap: "wrap" }}>
           <span>Syed Mazhar Zaidi</span><span>2026年6月</span><span>7分钟阅读</span>
         </div>
-        <img src="https://images.unsplash.com/photo-1611162617474-5b21e879e113?w=1400&q=80" alt="迪拜品牌短视频拍摄制作现场" style={{ width: "100%", height: "360px", objectFit: "cover", borderRadius: "4px", marginBottom: "3rem" }} />
+        <PostHero src="/images/work/restaurant-bts.webp" alt="迪拜社交媒体短视频制作2026 Reels · TikTok · 小红书内容一站式服务" />
         <p style={{ fontSize: "1.05rem", marginBottom: "1.5rem" }}>迪拜是全球最上镜的城市之一。哈利法塔、棕榈岛、金色沙漠——这些场景是品牌内容天然的视觉背书。问题不在于迪拜美不美，而在于你的内容是否能在用户滑动屏幕的1.5秒内留住眼球。</p>
         <p style={{ marginBottom: "2.5rem" }}>Backyard Studio为迪拜的品牌、餐厅、博主和企业制作Instagram Reels、TikTok、YouTube Shorts和小红书内容。我们把每一条短视频都当作微型叙事——开头有钩子，中段有价值，结尾有行动召唤。</p>
 
@@ -75,36 +76,10 @@ export default function SocialMediaZhPage() {
         <p style={{ marginBottom: "2.5rem" }}>迪拜的中文社区规模庞大且持续增长。我们熟悉小红书的图文与视频逻辑、TikTok的推流机制。制作迪拜场景下的中文内容，我们比任何本地机构都更了解两个世界的交汇点。</p>
 
         <h2 style={{ fontSize: "1.4rem", fontWeight: 700, color: "var(--gold)", marginBottom: "1.2rem", marginTop: "3rem" }}>2026年短视频制作收费参考</h2>
-        <div style={{ background: "rgba(212,175,55,0.06)", border: "1px solid rgba(212,175,55,0.15)", borderRadius: "4px", padding: "1.5rem 2rem", marginBottom: "2rem" }}>
-          {[
-            { pkg: "单次拍摄", detail: "半天 / 3-5条成品视频 / 剪辑+字幕", price: "AED 1,800 – 3,000" },
-            { pkg: "全天套餐", detail: "全天 / 6-10条视频 / 多场景切换", price: "AED 4,500 – 7,000" },
-            { pkg: "月度套餐", detail: "2次拍摄/月 / 12-16条视频 / 内容策划", price: "AED 7,500 – 12,000/月" },
-            { pkg: "广告UGC套餐", detail: "付费广告素材 / A/B测试版本 / 无水印", price: "AED 2,500 – 5,000" },
-          ].map(({ pkg, detail, price }) => (
-            <div key={pkg} style={{ display: "grid", gridTemplateColumns: "1fr 2fr 1fr", gap: "1rem", padding: "0.75rem 0", borderBottom: "1px solid rgba(212,175,55,0.08)" }}>
-              <span style={{ fontWeight: 700, color: "var(--cream)" }}>{pkg}</span>
-              <span style={{ color: "rgba(245,240,225,0.6)", fontSize: "0.875rem" }}>{detail}</span>
-              <span style={{ color: "var(--gold)", fontWeight: 600, textAlign: "right" }}>{price}</span>
-            </div>
-          ))}
-        </div>
+        <PostPrices locale="zh" slug="shejiao-meiti-neirong-dubai-2026" />
 
-        <h2 style={{ fontSize: "1.4rem", fontWeight: 700, color: "var(--gold)", marginBottom: "1.5rem", marginTop: "3rem" }}>常见问题</h2>
-        <div style={{ display: "flex", flexDirection: "column", gap: "1.25rem", marginBottom: "3rem" }}>
-          {[
-            { q: "拍摄Reels费用多少？", a: "从AED 1,800起（半天，3-5条视频）。月度套餐从AED 7,500起。" },
-            { q: "你们做小红书内容吗？", a: "是的，我们熟悉小红书、TikTok和Instagram的内容逻辑，可制作双语内容。" },
-            { q: "一天能拍几条？", a: "全天拍摄通常产出6-10条成品视频。" },
-          ].map(({ q, a }) => (
-            <details key={q} style={{ borderBottom: "1px solid rgba(212,175,55,0.12)", paddingBottom: "1rem" }}>
-              <summary style={{ fontWeight: 600, cursor: "pointer", color: "var(--cream)", listStyle: "none", display: "flex", justifyContent: "space-between" }}>
-                {q}<span style={{ color: "var(--gold)" }}>+</span>
-              </summary>
-              <p style={{ marginTop: "0.75rem", color: "rgba(245,240,225,0.7)", lineHeight: "1.8" }}>{a}</p>
-            </details>
-          ))}
-        </div>
+
+        <PostExtras locale="zh" slug="shejiao-meiti-neirong-dubai-2026" kept={[{"q": "你们做小红书内容吗？", "a": "是的，我们熟悉小红书、TikTok和Instagram的内容逻辑，可制作双语内容。"}, {"q": "一天能拍几条？", "a": "全天拍摄通常产出6-10条成品视频。"}]} />
 
         <div style={{ background: "linear-gradient(135deg, rgba(212,175,55,0.1) 0%, rgba(10,10,10,0.5) 100%)", border: "1px solid rgba(212,175,55,0.25)", borderRadius: "4px", padding: "2.5rem", textAlign: "center" }}>
           <h3 style={{ color: "var(--gold)", fontWeight: 800, fontSize: "1.3rem", marginBottom: "0.75rem" }}>开始制作您的内容</h3>
