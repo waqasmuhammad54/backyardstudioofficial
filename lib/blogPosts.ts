@@ -457,7 +457,7 @@ export const BLOG_POSTS: BlogPost[] = [
     date: "May 3, 2026",
     dateISO: "2026-05-03",
     readTime: "6 min",
-    image: "https://images.unsplash.com/photo-1611162617474-5b21e879e113?w=1200&q=80",
+    image: "https://images.unsplash.com/photo-1611162617213-7d7a39e9b1d7?w=1200&q=80",
     excerpt: "The UAE's social media content market is more competitive than ever. Here's how to find a production partner that creates content that actually grows your brand — not just content that looks good.",
     author: "Backyard Studio Editorial",
     faqs: [
@@ -545,7 +545,7 @@ export const BLOG_POSTS: BlogPost[] = [
     date: "Apr 20, 2026",
     dateISO: "2026-04-20",
     readTime: "6 min",
-    image: "https://images.unsplash.com/photo-1611162616475-46b635cb6868?w=1200&q=80",
+    image: "https://images.unsplash.com/photo-1611162617213-7d7a39e9b1d7?w=1200&q=80",
     excerpt: "Instagram Reels are still the single highest organic reach format on Instagram in 2026 — but the algorithm has changed significantly. Here's the updated playbook for UAE brands.",
     author: "Backyard Studio Editorial",
     faqs: [
@@ -590,7 +590,7 @@ export const BLOG_POSTS: BlogPost[] = [
     date: "Apr 16, 2026",
     dateISO: "2026-04-16",
     readTime: "10 min",
-    image: "https://images.unsplash.com/photo-1512453979798-5ea266f8880c?w=1200&q=80",
+    image: "/images/places/dubai-skyline-burj-khalifa.webp",
     excerpt: "After 2,400+ productions across Dubai, here are the 20 filming locations our cinematography team returns to most — with permit information, best shooting times, and the angles that actually work.",
     author: "Backyard Studio Editorial",
     faqs: [
@@ -781,7 +781,7 @@ export const BLOG_POSTS: BlogPost[] = [
     date: "Mar 28, 2026",
     dateISO: "2026-03-28",
     readTime: "5 min",
-    image: "https://images.unsplash.com/photo-1581093458791-9d42cc050e30?w=1200&q=80",
+    image: "/images/work/showreel.webp",
     excerpt: "The difference between a production company that elevates your brand and one that wastes your budget is visible before you even see their reel. Here's how to spot it.",
     author: "Backyard Studio Editorial",
     faqs: [
@@ -1432,7 +1432,7 @@ export const BLOG_POSTS: BlogPost[] = [
     date: "May 29, 2026",
     dateISO: "2026-05-29",
     readTime: "11 min",
-    image: "https://images.unsplash.com/photo-1611532736597-de2d4265fba3?w=1200&q=80",
+    image: "https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?w=1200&q=80",
     excerpt: "A brand film is the most important single piece of content your company can produce. This is what goes on your homepage, your investor deck, your trade booth screen. Here is what it costs, what makes one work, and how we approach the brief.",
     author: "Fahad Iqbal Butt",
     faqs: [
@@ -2255,7 +2255,7 @@ export const BLOG_POSTS: BlogPost[] = [
     dateISO: "2026-06-06",
     readingTime: 7,
     author: "Fahad Iqbal Butt",
-    image: "https://images.unsplash.com/photo-1486325212027-8081e485255e?w=1200&q=80",
+    image: "/images/places/sheikh-zayed-road-dubai.webp",
     faqs: [
       {
         question: "Do I need permits for architecture photography in Dubai?",
@@ -2386,7 +2386,7 @@ export const BLOG_POSTS: BlogPost[] = [
     dateISO: "2026-06-06",
     readingTime: 6,
     author: "Fahad Iqbal Butt",
-    image: "https://images.unsplash.com/photo-1560472355-536de3962603?w=1200&q=80",
+    image: "/images/work/corporate-gala.webp",
     faqs: [
       { question: "How do you make a testimonial video feel authentic rather than scripted?", answer: "We never give clients a script to read. Instead, we send structured question sets in advance so they can think about their answers, then conduct a natural conversation on camera. Our director guides the conversation and asks follow-up questions to draw out specific, credible statements. The result sounds like a real person talking about a genuine experience — because it is." },
       { question: "How long should a testimonial video be?", answer: "The most effective testimonial videos are 60–90 seconds — long enough to establish the client, describe the challenge, explain the solution, and land on a clear outcome. We produce a master cut and short 15–30 second cuts for social media ads from every testimonial shoot." },
@@ -2417,7 +2417,7 @@ export const BLOG_POSTS: BlogPost[] = [
     dateISO: "2026-06-06",
     readingTime: 6,
     author: "Fahad Iqbal Butt",
-    image: "https://images.unsplash.com/photo-1611162617474-5b21e879e113?w=1200&q=80",
+    image: "https://images.unsplash.com/photo-1611162617213-7d7a39e9b1d7?w=1200&q=80",
     faqs: [
       { question: "What is UGC video production and how is it different from a standard brand video?", answer: "UGC (user-generated content) style video is designed to look and feel like organic creator content rather than produced brand advertising. It performs dramatically better on paid social platforms because it doesn't trigger the mental 'skip this ad' response. We produce UGC-style content with professional production values hidden inside an authentic creator aesthetic." },
       { question: "Do you work with influencers directly or only with brands?", answer: "Both. We work with brands needing UGC-style content without managing an influencer relationship, with agencies producing content at scale for multiple brand clients, and with influencers and creators who need professional production support to elevate their content quality while maintaining their authentic voice." },
@@ -2447,7 +2447,7 @@ export const BLOG_POSTS: BlogPost[] = [
     dateISO: "2026-06-06",
     readingTime: 6,
     author: "Fahad Iqbal Butt",
-    image: "https://images.unsplash.com/photo-1512453979798-5ea266f8880c?w=1200&q=80",
+    image: "/images/places/dubai-skyline-burj-khalifa.webp",
     faqs: [
       { question: "What are the best photography locations in Downtown Dubai?", answer: "The most iconic Downtown Dubai photography locations include the Burj Khalifa plaza and fountain area, the Dubai Fountain boardwalk, the Souk Al Bahar bridge, the Dubai Mall entrance, and the residential tower rooftops overlooking the skyline. For corporate photography, the DIFC and Business Bay areas offer excellent architecture and modern interior settings." },
       { question: "Do you need permits to shoot in Downtown Dubai?", answer: "Commercial photography in public areas of Downtown Dubai typically requires a Dubai Media Office or Dubai Tourism permit. Shooting within mall common areas requires a Dubai Mall permit. We handle all permit applications as part of our pre-production process — most permits are processed within 2–5 working days." },
@@ -2567,7 +2567,7 @@ export const BLOG_POSTS: BlogPost[] = [
     dateISO: "2026-06-06",
     readingTime: 6,
     author: "Fahad Iqbal Butt",
-    image: "https://images.unsplash.com/photo-1578895101408-1a36b834405b?w=1200&q=80",
+    image: "/images/places/sheikh-zayed-grand-mosque-abu-dhabi.webp",
     faqs: [
       { question: "Do you cover Abu Dhabi from your Dubai studio?", answer: "Yes. We travel to Abu Dhabi regularly for shoots at client premises, hotels, government facilities, Yas Island venues, Saadiyat Island, and across the capital. Travel to Abu Dhabi incurs a standard travel supplement of AED 350–500 depending on the specific location." },
       { question: "What types of photography do you do in Abu Dhabi?", answer: "We cover corporate photography (headshots, team photos, office shoots), event coverage (conferences, gala dinners, award ceremonies), product and commercial photography, real estate and architectural photography, hotel and hospitality photography, and government and institutional photography." },
@@ -2627,7 +2627,7 @@ export const BLOG_POSTS: BlogPost[] = [
     dateISO: "2026-06-06",
     readingTime: 5,
     author: "Fahad Iqbal Butt",
-    image: "https://images.unsplash.com/photo-1585503418537-88331351ad99?w=1200&q=80",
+    image: "https://images.unsplash.com/photo-1471341971476-ae15ff5dd4ea?w=1200&q=80",
     faqs: [
       { question: "What can green screen be used for in commercial production?", answer: "Green screen enables virtual background replacement — placing talent in any environment from a specific real location to a fully designed virtual set. Common uses include news-style corporate communications, product demonstrations where the background needs to change per market or campaign, e-learning content, broadcast advertising requiring locations that can't be filmed on-site, and social media content requiring custom branded backgrounds." },
       { question: "How large is your green screen setup?", answer: "Our portable green screen setup covers a shooting area of up to 6m wide by 3m high — sufficient for single or two-person shoots, presenter formats, and product demonstration content. For larger productions requiring 4+ people on screen simultaneously, we can recommend dedicated studio facilities in Dubai that we work in regularly." },
@@ -2657,7 +2657,7 @@ export const BLOG_POSTS: BlogPost[] = [
     dateISO: "2026-06-06",
     readingTime: 7,
     author: "Fahad Iqbal Butt",
-    image: "https://images.unsplash.com/photo-1523050854058-8df90110c9f1?w=1200&q=80",
+    image: "https://images.unsplash.com/photo-1627556704302-624286467c65?w=1200&q=80",
     faqs: [
       {
         question: "How much does school photography cost in Dubai?",
@@ -2999,7 +2999,7 @@ export const BLOG_POSTS: BlogPost[] = [
     date: "June 16, 2026",
     dateISO: "2026-06-16",
     readTime: "7 min",
-    image: "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=1200&q=80",
+    image: "/images/places/dubai-skyline-burj-khalifa.webp",
     excerpt: "Aerial videography in Dubai opens perspectives no ground crew can match. This guide covers permits, no-fly zones, pricing, and what each aerial format achieves across UAE's most demanding production environments.",
     author: "Backyard Studio Editorial",
     faqs: [
@@ -3044,7 +3044,7 @@ export const BLOG_POSTS: BlogPost[] = [
     date: "June 16, 2026",
     dateISO: "2026-06-16",
     readTime: "6 min",
-    image: "https://images.unsplash.com/photo-1511895426328-dc8714191011?w=1200&q=80",
+    image: "https://images.unsplash.com/photo-1531983412531-1f49a365ffed?w=1200&q=80",
     excerpt: "A great family photoshoot in Dubai captures real moments, not posed stiffness. This guide covers the best locations, timing, session formats and pricing for Dubai family photography in 2026.",
     author: "Backyard Studio Editorial",
     faqs: [
@@ -3090,7 +3090,7 @@ export const BLOG_POSTS: BlogPost[] = [
     date: "June 16, 2026",
     dateISO: "2026-06-16",
     readTime: "5 min",
-    image: "https://images.unsplash.com/photo-1578662996442-48f60103fc96?w=1200&q=80",
+    image: "https://images.unsplash.com/photo-1560250097-0b93528c311a?w=1200&q=80",
     excerpt: "Getting passport and visa photos right in Dubai matters — rejected photos delay applications. This guide covers every country's spec, where to get them, and what to expect.",
     author: "Backyard Studio Editorial",
     faqs: [
@@ -3450,7 +3450,7 @@ export const BLOG_POSTS: BlogPost[] = [
     date: "June 17, 2026",
     dateISO: "2026-06-17",
     readTime: "7 min",
-    image: "https://images.unsplash.com/photo-1611162616475-46b635cb6868?w=1200&q=80",
+    image: "https://images.unsplash.com/photo-1611162617213-7d7a39e9b1d7?w=1200&q=80",
     excerpt: "Short-form video is the highest-return content investment most Dubai brands and creators can make in 2026. This guide covers what a reels videographer does, what it costs, and how to brief one properly for maximum impact.",
     author: "Backyard Studio Editorial",
     faqs: [
@@ -3859,7 +3859,7 @@ export const BLOG_POSTS: BlogPost[] = [
     date: "June 18, 2026",
     dateISO: "2026-06-18",
     readTime: "8 min",
-    image: "https://images.unsplash.com/photo-1519741347686-c1e0aadf4611?w=1200&q=80",
+    image: "https://images.unsplash.com/photo-1583939003579-730e3918a45a?w=1200&q=80",
     excerpt: "Dubai's largest expat community is Indian — over 3.5 million NRIs call the UAE home. Indian weddings in Dubai are multi-day celebrations involving Mehendi, Sangeet, Baraat, and Reception, each with their own visual language and photography requirements. This guide covers what to expect from an Indian wedding photographer in Dubai, how to plan multi-event coverage, and what it costs.",
     author: "Backyard Studio Editorial",
     faqs: [
@@ -4743,7 +4743,7 @@ export const BLOG_POSTS: BlogPost[] = [
     date: "June 18, 2026",
     dateISO: "2026-06-18",
     readTime: "6 min",
-    image: "https://images.unsplash.com/photo-1471286174890-9c112ac6476d?w=1200&q=80",
+    image: "https://images.unsplash.com/photo-1516627145497-ae6968895b74?w=1200&q=80",
     excerpt: "Children grow faster than any parent is ready for. Professional children's photography in Dubai captures the moments, expressions, and personalities of childhood that memory alone cannot hold — the gap-toothed smile, the first birthday, the confidence of a three-year-old who has fully come into their own. This guide covers professional kids photography in Dubai for all ages from newborn through teenagers.",
     author: "Backyard Studio Editorial",
     faqs: [
@@ -4848,7 +4848,7 @@ export const BLOG_POSTS: BlogPost[] = [
     date: "June 18, 2026",
     dateISO: "2026-06-18",
     readTime: "6 min",
-    image: "https://images.unsplash.com/photo-1492725764893-90b379c2b6e7?w=1200&q=80",
+    image: "https://images.unsplash.com/photo-1531983412531-1f49a365ffed?w=1200&q=80",
     excerpt: "Pregnancy is a transformation unlike any other — and it passes in nine months. A professional maternity photoshoot in Dubai captures the beauty of this period: the curve of the bump, the anticipation on a partner's face, the transition into parenthood documented at its most visible. This guide covers maternity photography in Dubai — when to shoot, where to shoot, and what to expect from a professional pregnancy photoshoot.",
     author: "Backyard Studio Editorial",
     faqs: [
@@ -4899,7 +4899,7 @@ export const BLOG_POSTS: BlogPost[] = [
     date: "June 18, 2026",
     dateISO: "2026-06-18",
     readTime: "7 min",
-    image: "https://images.unsplash.com/photo-1509316785289-025f5b846b35?w=1200&q=80",
+    image: "/images/places/dubai-desert-dunes.webp",
     excerpt: "The Arabian desert is one of the world's most photogenic natural environments — golden sand, dramatic dunes, extraordinary light, and the absolute silence of a landscape that feels ancient. A desert photoshoot in Dubai is one of the most distinctive photography experiences available in the UAE, producing images that are instantly recognisable and endlessly beautiful. This guide covers the best desert photography locations near Dubai, timing, and what to expect.",
     author: "Backyard Studio Editorial",
     faqs: [
@@ -5215,7 +5215,7 @@ export const BLOG_POSTS: BlogPost[] = [
     date: "June 18, 2026",
     dateISO: "2026-06-18",
     readTime: "6 min",
-    image: "https://images.unsplash.com/photo-1541643600914-78b084683702?w=1200&q=80",
+    image: "/images/products/product-04.webp",
     excerpt: "Dubai is the world capital of oud and Arabian fragrance — a city where perfume is woven into the culture, where the oud market generates billions annually, and where luxury fragrance brands from across the world have their regional headquarters. Perfume photography in Dubai is a specialist discipline that requires mastery of glass, liquid, and reflective surface photography — some of the most technically demanding product photography that exists.",
     author: "Backyard Studio Editorial",
     faqs: [
@@ -5326,7 +5326,7 @@ export const BLOG_POSTS: BlogPost[] = [
     date: "June 18, 2026",
     dateISO: "2026-06-18",
     readTime: "6 min",
-    image: "https://images.unsplash.com/photo-1611162616475-46b635cb6868?w=1200&q=80",
+    image: "https://images.unsplash.com/photo-1611162617213-7d7a39e9b1d7?w=1200&q=80",
     excerpt: "Instagram Reels is now the primary organic discovery tool for brands and creators in the UAE — consistently outperforming static posts, Stories, and carousel content in reach and engagement. This guide covers professional Instagram Reels production in Dubai: what makes Reels perform, how professional production differs from in-house content, and what a Reels session with Backyard Studio delivers.",
     author: "Backyard Studio Editorial",
     faqs: [
@@ -5490,7 +5490,7 @@ export const BLOG_POSTS: BlogPost[] = [
     date: "June 18, 2026",
     dateISO: "2026-06-18",
     readTime: "7 min read",
-    image: "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=1200&q=80",
+    image: "https://images.unsplash.com/photo-1574717025058-2f8737d2e2b7?w=1200&q=80",
     excerpt: "Motion graphics that make your message move — Backyard Studio creates animated graphics for corporate video, social media, brand campaigns and more across Dubai and the UAE.",
     author: "Backyard Studio Editorial",
     faqs: [
@@ -5646,7 +5646,7 @@ export const BLOG_POSTS: BlogPost[] = [
     date: "June 18, 2026",
     dateISO: "2026-06-18",
     readTime: "7 min read",
-    image: "https://images.unsplash.com/photo-1633356122544-f134324a6cee?w=1200&q=80",
+    image: "https://images.unsplash.com/photo-1598550476439-6847785fcea6?w=1200&q=80",
     excerpt: "3D animation in Dubai for product visualisation, architectural walkthroughs, CGI and brand content — photorealistic rendering and creative animation from Backyard Studio.",
     author: "Backyard Studio Editorial",
     faqs: [
@@ -5792,7 +5792,7 @@ export const BLOG_POSTS: BlogPost[] = [
     date: "June 18, 2026",
     dateISO: "2026-06-18",
     readTime: "6 min read",
-    image: "https://images.unsplash.com/photo-1598387993441-a364f854c3e1?w=1200&q=80",
+    image: "https://images.unsplash.com/photo-1471341971476-ae15ff5dd4ea?w=1200&q=80",
     excerpt: "Photography and film studio rental in Dubai with professional lighting, cyclorama wall, green screen, makeup room and production facilities — hire by the hour or full day.",
     author: "Backyard Studio Editorial",
     faqs: [
@@ -6018,7 +6018,7 @@ export const BLOG_POSTS: BlogPost[] = [
     date: "June 18, 2026",
     dateISO: "2026-06-18",
     readTime: "6 min read",
-    image: "https://images.unsplash.com/photo-1486325212027-8081e485255e?w=1200&q=80",
+    image: "/images/places/sheikh-zayed-road-dubai.webp",
     excerpt: "Timelapse video production in Dubai for construction documentation, corporate events and brand content — single-day shoots and long-term monthly site visits from Backyard Studio.",
     author: "Backyard Studio Editorial",
     faqs: [
@@ -6527,7 +6527,7 @@ export const BLOG_POSTS: BlogPost[] = [
     date: "June 18, 2026",
     dateISO: "2026-06-18",
     readTime: "6 min read",
-    image: "https://images.unsplash.com/photo-1611532736597-de2d4265fba3?w=1200&q=80",
+    image: "https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?w=1200&q=80",
     excerpt: "Explainer video production in Dubai for apps, SaaS products, services and brand concepts — live-action, animated and mixed-media explainers from script to final delivery.",
     author: "Backyard Studio Editorial",
     faqs: [
@@ -6979,7 +6979,7 @@ export const BLOG_POSTS: BlogPost[] = [
     date: "June 22, 2026",
     dateISO: "2026-06-22",
     readTime: "6 min read",
-    image: "https://images.unsplash.com/photo-1584616349163-de96b64baad2?w=1200&q=80",
+    image: "https://images.unsplash.com/photo-1531983412531-1f49a365ffed?w=1200&q=80",
     excerpt: "Maternity photography in Dubai captures one of the most significant and visually beautiful periods of a woman's life. Here is what makes a maternity shoot in Dubai unique, when to schedule it, and what to expect from a professional session.",
     author: "Backyard Studio Editorial",
     faqs: [
@@ -7348,7 +7348,7 @@ export const BLOG_POSTS: BlogPost[] = [
     date: "June 23, 2026",
     dateISO: "2026-06-23",
     readTime: "6 min read",
-    image: "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=1200&q=80",
+    image: "/images/places/al-mairid-sunset-ras-al-khaimah.webp",
     excerpt: "Ras Al Khaimah gives couples access to Jebel Jais mountain ridgelines, Dhayah Fort hilltops, and Al Marjan Island's Arabian Gulf coastline — all within a single production day. Here is how we use them for engagement photography.",
     author: "Backyard Studio Editorial",
     faqs: [
@@ -7430,7 +7430,7 @@ export const BLOG_POSTS: BlogPost[] = [
     date: "June 23, 2026",
     dateISO: "2026-06-23",
     readTime: "5 min read",
-    image: "https://images.unsplash.com/photo-1590086783191-a0694c7d1e6e?w=1200&q=80",
+    image: "https://images.unsplash.com/photo-1555252333-9f8e92e65df9?w=1200&q=80",
     excerpt: "The first weeks of a baby's life are unrepeatable. Here is how Sharjah families can capture them with a professional newborn photographer who comes to you.",
     author: "Backyard Studio Editorial",
     faqs: [

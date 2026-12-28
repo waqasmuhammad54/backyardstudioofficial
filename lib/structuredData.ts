@@ -347,7 +347,7 @@ export function articleSchema(opts: {
     "@type": "Article",
     headline: opts.title,
     description: opts.description,
-    image: opts.image,
+    image: opts.image.startsWith("/") ? `https://www.backyardstudioofficial.com${opts.image}` : opts.image,
     datePublished: opts.datePublished,
     dateModified: opts.dateModified || opts.datePublished,
     author: { "@type": "Person", name: opts.authorName },

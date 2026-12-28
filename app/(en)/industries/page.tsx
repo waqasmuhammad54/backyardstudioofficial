@@ -364,7 +364,7 @@ const INDUSTRIES = [
     slug: "education",
     label: "Education",
     desc: "Campus photography, student testimonials, e-learning video production, and institutional brand campaigns for UAE schools and universities.",
-    image: "https://images.unsplash.com/photo-1523050854058-8df90110c9f1?w=800&q=80",
+    image: "https://images.unsplash.com/photo-1562774053-701939374585?w=800&q=80",
     tags: ["Campus Photography", "Student Testimonials", "E-Learning Video", "Institution Branding"],
     detail: {
       events: [
@@ -506,8 +506,8 @@ export default function IndustriesPage() {
                 alt="Sports event coverage Dubai" width={400} height={267} sizes="(max-width: 768px) 50vw, 25vw" className="w-full h-40 object-cover" />
               <Image src="https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?w=400&q=80"
                 alt="Athlete photography UAE" width={400} height={267} sizes="(max-width: 768px) 50vw, 25vw" className="w-full h-40 object-cover" />
-              <Image src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=400&q=80"
-                alt="Sports drone filming Dubai" width={400} height={267} sizes="(max-width: 768px) 50vw, 25vw" className="w-full h-40 object-cover" />
+              <Image src="https://images.unsplash.com/photo-1579952363873-27f3bade9f55?w=400&q=80"
+                alt="Football coverage in the UAE" width={400} height={267} sizes="(max-width: 768px) 50vw, 25vw" className="w-full h-40 object-cover" />
               <Image src="https://images.unsplash.com/photo-1535131749006-b7f58c99034b?w=400&q=80"
                 alt="Sports social media content UAE" width={400} height={267} sizes="(max-width: 768px) 50vw, 25vw" className="w-full h-40 object-cover" />
             </div>

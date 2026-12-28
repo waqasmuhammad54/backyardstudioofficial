@@ -54,14 +54,14 @@ const LOCATIONS_ITEM_LIST = [
 ];
 
 const EMIRATES = [
-  { name: "Dubai",          slug: "dubai",         image: "https://images.unsplash.com/photo-1512453979798-5ea266f8880c?w=800&q=80", areas: 25, desc: "Downtown, Marina, JBR, DIFC, Palm, Business Bay, JLT and more." },
-  { name: "Abu Dhabi",      slug: "abu-dhabi",     image: "https://images.unsplash.com/photo-1526495124232-a04e1849168c?w=800&q=80", areas: 10, desc: "Yas Island, Saadiyat, Corniche, Al Reem, ADGM and more." },
-  { name: "Al Ain",         slug: "al-ain",        image: "https://images.unsplash.com/photo-1548013146-72479768bada?w=800&q=80", areas: 12, desc: "Al Ain Oasis, Al Jahili, Al Hili, Jebel Hafit and more." },
-  { name: "Sharjah",        slug: "sharjah",       image: "https://images.unsplash.com/photo-1579027989536-b7b1f875659b?w=800&q=80", areas: 5,  desc: "Al Majaz, Al Qasba, Sharjah Waterfront, Al Khan." },
-  { name: "Ajman",          slug: "ajman",         image: "https://images.unsplash.com/photo-1590073242678-70ee3fc28f8e?w=800&q=80", areas: 4,  desc: "Ajman Corniche, Al Jurf, Al Rashidiya." },
-  { name: "Ras Al Khaimah", slug: "ras-al-khaimah",image: "https://images.unsplash.com/photo-1503023345310-bd7c1de61c7d?w=800&q=80", areas: 4,  desc: "RAK City, Al Hamra Village, Jebel Jais." },
-  { name: "Fujairah",       slug: "fujairah",      image: "https://images.unsplash.com/photo-1590004987778-bece5c9adab6?w=800&q=80", areas: 3,  desc: "Fujairah City, Dibba, Khorfakkan coastline." },
-  { name: "Umm Al Quwain",  slug: "umm-al-quwain", image: "https://images.unsplash.com/photo-1597773150796-e5c14ebecbf5?w=800&q=80", areas: 2,  desc: "UAQ City, Dreamland Aqua Park area." },
+  { name: "Dubai",          slug: "dubai",         image: "/images/places/dubai-skyline-burj-khalifa.webp", alt: "Dubai skyline with the Burj Khalifa at sunrise", areas: 25, desc: "Downtown, Marina, JBR, DIFC, Palm, Business Bay, JLT and more." },
+  { name: "Abu Dhabi",      slug: "abu-dhabi",     image: "/images/places/abu-dhabi-skyline-night.webp", alt: "Abu Dhabi Corniche towers at night", areas: 10, desc: "Yas Island, Saadiyat, Corniche, Al Reem, ADGM and more." },
+  { name: "Al Ain",         slug: "al-ain",        image: "/images/places/al-jahili-fort-al-ain.webp", alt: "Al Jahili Fort in Al Ain", areas: 12, desc: "Al Ain Oasis, Al Jahili, Al Hili, Jebel Hafit and more." },
+  { name: "Sharjah",        slug: "sharjah",       image: "/images/places/al-majaz-sharjah.webp", alt: "Al Noor Island and the Al Majaz waterfront in Sharjah", areas: 5,  desc: "Al Majaz, Al Qasba, Sharjah Waterfront, Al Khan." },
+  { name: "Ajman",          slug: "ajman",         image: "/images/places/ajman-corniche-beach.webp", alt: "Beach umbrellas along Ajman Corniche", areas: 4,  desc: "Ajman Corniche, Al Jurf, Al Rashidiya." },
+  { name: "Ras Al Khaimah", slug: "ras-al-khaimah",image: "/images/places/jebel-jais-road-ras-al-khaimah.webp", alt: "Mountain road to Jebel Jais, Ras Al Khaimah", areas: 4,  desc: "RAK City, Al Hamra Village, Jebel Jais." },
+  { name: "Fujairah",       slug: "fujairah",      image: "/images/places/fujairah-fishing-boats.webp", alt: "Fishing boats on the Fujairah coast", areas: 3,  desc: "Fujairah City, Dibba, Khorfakkan coastline." },
+  { name: "Umm Al Quwain",  slug: "umm-al-quwain", image: "/images/places/umm-al-quwain-fort.webp", alt: "Umm Al Quwain Fort", areas: 2,  desc: "UAQ City, Dreamland Aqua Park area." },
 ];
 
 export default function LocationsPage() {
@@ -92,7 +92,7 @@ export default function LocationsPage() {
           {EMIRATES.map((e) => (
             <Link key={e.slug} href={`/locations/${e.slug}`} className="group block border border-[#2a2a2a] rounded-sm overflow-hidden bg-[#1a1a1a] card-glow">
               <div className="aspect-video relative overflow-hidden">
-                <Image src={e.image} alt={`Video production in ${e.name}`} fill
+                <Image src={e.image} alt={e.alt} fill
                   className="object-cover transition-transform duration-700 group-hover:scale-110" sizes="25vw" />
                 <div className="absolute inset-0 bg-black/40 group-hover:bg-black/20 transition-all" />
                 <div className="absolute bottom-3 left-3">

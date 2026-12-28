@@ -224,7 +224,7 @@ export default function ZhHomePage() {
           <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(250px, 1fr))", gap: "2rem" }}>
             {PROCESS_ZH.map((step) => (
               <div key={step.num} style={{ padding: "2rem", border: "1px solid rgba(212,175,55,0.12)", borderRadius: "4px", background: "rgba(255,255,255,0.02)" }}>
-                <div style={{ fontFamily: "'Noto Sans SC', sans-serif", fontSize: "2.5rem", fontWeight: 900, color: "rgba(212,175,55,0.15)", lineHeight: 1, marginBottom: "0.75rem" }}>{step.num}</div>
+                <div style={{ fontFamily: "'Noto Sans SC', sans-serif", fontSize: "2.5rem", fontWeight: 900, color: "rgba(212,175,55,0.62)", lineHeight: 1, marginBottom: "0.75rem" }}>{step.num}</div>
                 <h3 style={{ fontFamily: "'Noto Sans SC', sans-serif", color: "var(--gold)", fontWeight: 700, fontSize: "1.05rem", marginBottom: "0.6rem" }}>{step.title}</h3>
                 <p style={{ fontFamily: "'Noto Sans SC', sans-serif", color: "rgba(245,240,225,0.65)", fontSize: "0.88rem", lineHeight: 1.8, margin: 0 }}>{step.desc}</p>
               </div>

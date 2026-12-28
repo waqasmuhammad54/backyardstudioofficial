@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-28T00:20:48.388Z",
+  "generatedAt": "2026-12-28T00:40:05.334Z",
   "source": "Verified live canonical crawl",
-  "pageCount": 320,
-  "imageReferenceCount": 883,
-  "uniqueImageCount": 116,
+  "pageCount": 347,
+  "imageReferenceCount": 947,
+  "uniqueImageCount": 129,
   "entries": [
     {
       "pageUrl": "https://www.backyardstudioofficial.com",
@@ -919,6 +919,10 @@
         {
           "loc": "https://www.backyardstudioofficial.com/images/blog/chatgpt-image-jul-17-2026-05_01_09-pm.png",
           "alt": "Best Video Production Company in Dubai for Corporate Video (2026 Guide)"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/places/dubai-skyline-burj-khalifa.webp",
+          "alt": "Aerial Videography Dubai 2026 — Professional Drone Production"
         }
       ]
     },
@@ -953,11 +957,24 @@
       ]
     },
     {
+      "pageUrl": "https://www.backyardstudioofficial.com/blog/abu-dhabi-photographer-2026",
+      "images": [
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/places/sheikh-zayed-grand-mosque-abu-dhabi.webp",
+          "alt": "Abu Dhabi Photographer 2026 | Photography & Video Production Abu Dhabi"
+        }
+      ]
+    },
+    {
       "pageUrl": "https://www.backyardstudioofficial.com/blog/aerial-videography-dubai-2026",
       "images": [
         {
           "loc": "https://www.backyardstudioofficial.com/images/blog/chatgpt-image-jul-17-2026-05_01_09-pm.png",
           "alt": "Best Video Production Company in Dubai for Corporate Video (2026 Guide)"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/places/dubai-skyline-burj-khalifa.webp",
+          "alt": "Aerial Videography Dubai 2026 — Professional Drone Production"
         }
       ]
     },
@@ -1060,6 +1077,28 @@
         {
           "loc": "https://www.backyardstudioofficial.com/images/creative/creative-04.webp",
           "alt": "TVC Production UAE — TV Commercial Costs, Process & Guide 2026"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/places/sheikh-zayed-road-dubai.webp",
+          "alt": "Architecture Photography Dubai 2026 | Buildings & Development UAE"
+        }
+      ]
+    },
+    {
+      "pageUrl": "https://www.backyardstudioofficial.com/blog/automotive-photography-dubai-2026",
+      "images": [
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/places/dubai-skyline-burj-khalifa.webp",
+          "alt": "Top 20 Filming Locations in Dubai 2026 — A Cinematographer's Guide"
+        }
+      ]
+    },
+    {
+      "pageUrl": "https://www.backyardstudioofficial.com/blog/best-event-videographers-dubai-2026",
+      "images": [
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/places/dubai-skyline-burj-khalifa.webp",
+          "alt": "Top 20 Filming Locations in Dubai 2026 — A Cinematographer's Guide"
         }
       ]
     },
@@ -1081,6 +1120,15 @@
         {
           "loc": "https://www.backyardstudioofficial.com/images/creative/creative-04.webp",
           "alt": "No, We Won't Start Filming Without the Deposit. Here's Exactly Why."
+        }
+      ]
+    },
+    {
+      "pageUrl": "https://www.backyardstudioofficial.com/blog/best-production-companies-dubai-2026",
+      "images": [
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/showreel.webp",
+          "alt": "How to Choose a Production Company in Dubai — 7 Things to Check"
         }
       ]
     },
@@ -1188,6 +1236,15 @@
       ]
     },
     {
+      "pageUrl": "https://www.backyardstudioofficial.com/blog/car-commercial-dubai-2026",
+      "images": [
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/places/dubai-skyline-burj-khalifa.webp",
+          "alt": "Aerial Videography Dubai 2026 — Professional Drone Production"
+        }
+      ]
+    },
+    {
       "pageUrl": "https://www.backyardstudioofficial.com/blog/car-commercial-production-uae-2026",
       "images": [
         {
@@ -1222,6 +1279,10 @@
         {
           "loc": "https://www.backyardstudioofficial.com/images/blog/web-app-development-for-uae-businesses-by-backyard-studio-official.jpg",
           "alt": "Web App Development for UAE Businesses — Pricing, Process & Guide 2026"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/places/dubai-skyline-burj-khalifa.webp",
+          "alt": "Top 20 Filming Locations in Dubai 2026 — A Cinematographer's Guide"
         }
       ]
     },
@@ -1283,6 +1344,30 @@
         {
           "loc": "https://www.backyardstudioofficial.com/images/blog/ras-al-khaimah-creative-studio-showcase.jpg",
           "alt": "Ras Al Khaimah Photographer & Videographer 2026 — Photography & Video Production in RAK, UAE"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/places/al-mairid-sunset-ras-al-khaimah.webp",
+          "alt": "Engagement Photographer Ras Al Khaimah 2026 | Pre-Wedding Shoots RAK"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/places/dubai-skyline-burj-khalifa.webp",
+          "alt": "Downtown Dubai Photographer 2026 | Photography & Video in Downtown"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/places/sheikh-zayed-grand-mosque-abu-dhabi.webp",
+          "alt": "Abu Dhabi Photographer 2026 | Photography & Video Production Abu Dhabi"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/places/sheikh-zayed-road-dubai.webp",
+          "alt": "Architecture Photography Dubai 2026 | Buildings & Development UAE"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/products/product-04.webp",
+          "alt": "Perfume Photography Dubai 2026 — Fragrance & Oud Product Photography UAE"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/showreel.webp",
+          "alt": "How to Choose a Production Company in Dubai — 7 Things to Check"
         }
       ]
     },
@@ -1487,8 +1572,33 @@
           "alt": "No, We Won't Start Filming Without the Deposit. Here's Exactly Why."
         },
         {
+          "loc": "https://www.backyardstudioofficial.com/images/places/dubai-skyline-burj-khalifa.webp",
+          "alt": "Aerial Videography Dubai 2026 — Professional Drone Production"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/places/sheikh-zayed-road-dubai.webp",
+          "alt": "Timelapse Video Dubai 2026"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/corporate-gala.webp",
+          "alt": "Testimonial Video Production Dubai 2026 | Client Review Videos UAE"
+        },
+        {
           "loc": "https://www.backyardstudioofficial.com/images/work/showreel.webp",
           "alt": "YouTube Video Production Dubai 2026 — Full-Service Channel Strategy & Filming"
+        }
+      ]
+    },
+    {
+      "pageUrl": "https://www.backyardstudioofficial.com/blog/choose-production-company-dubai",
+      "images": [
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/places/dubai-skyline-burj-khalifa.webp",
+          "alt": "Top 20 Filming Locations in Dubai 2026 — A Cinematographer's Guide"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/showreel.webp",
+          "alt": "How to Choose a Production Company in Dubai — 7 Things to Check"
         }
       ]
     },
@@ -1528,6 +1638,10 @@
         {
           "loc": "https://www.backyardstudioofficial.com/images/blog/chatgpt-image-jul-17-2026-05_01_09-pm.png",
           "alt": "Best Video Production Company in Dubai for Corporate Video (2026 Guide)"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/corporate-gala.webp",
+          "alt": "Testimonial Video Production Dubai 2026 | Client Review Videos UAE"
         }
       ]
     },
@@ -1541,6 +1655,15 @@
         {
           "loc": "https://www.backyardstudioofficial.com/images/creative/creative-04.webp",
           "alt": "Social Media Video Production UAE — Pricing, Process & Strategy Guide 2026"
+        }
+      ]
+    },
+    {
+      "pageUrl": "https://www.backyardstudioofficial.com/blog/conference-photographer-dubai-2026",
+      "images": [
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/places/dubai-skyline-burj-khalifa.webp",
+          "alt": "Aerial Videography Dubai 2026 — Professional Drone Production"
         }
       ]
     },
@@ -1601,6 +1724,10 @@
         {
           "loc": "https://www.backyardstudioofficial.com/images/blog/chatgpt-image-jul-17-2026-05_01_09-pm.png",
           "alt": "Best Video Production Company in Dubai for Corporate Video (2026 Guide)"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/places/dubai-skyline-burj-khalifa.webp",
+          "alt": "Aerial Videography Dubai 2026 — Professional Drone Production"
         }
       ]
     },
@@ -1687,6 +1814,19 @@
         {
           "loc": "https://www.backyardstudioofficial.com/images/blog/podcast-uae-guide-hero-v2.webp",
           "alt": "How to Start a Video Podcast in the UAE: Dubai Guide 2026"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/showreel.webp",
+          "alt": "How to Choose a Production Company in Dubai — 7 Things to Check"
+        }
+      ]
+    },
+    {
+      "pageUrl": "https://www.backyardstudioofficial.com/blog/cosmetics-photography-dubai-2026",
+      "images": [
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/products/product-04.webp",
+          "alt": "Perfume Photography Dubai 2026 — Fragrance & Oud Product Photography UAE"
         }
       ]
     },
@@ -1712,11 +1852,29 @@
       ]
     },
     {
+      "pageUrl": "https://www.backyardstudioofficial.com/blog/desert-photoshoot-dubai-2026",
+      "images": [
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/places/dubai-desert-dunes.webp",
+          "alt": "Desert Photoshoot Dubai 2026 — Desert Photography Locations & Packages UAE"
+        }
+      ]
+    },
+    {
       "pageUrl": "https://www.backyardstudioofficial.com/blog/documentary-production-uae-pricing-process-guide-2026",
       "images": [
         {
           "loc": "https://www.backyardstudioofficial.com/images/creative/creative-04.webp",
           "alt": "Documentary Production UAE — Pricing, Process & Guide 2026"
+        }
+      ]
+    },
+    {
+      "pageUrl": "https://www.backyardstudioofficial.com/blog/downtown-dubai-photographer-2026",
+      "images": [
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/places/dubai-skyline-burj-khalifa.webp",
+          "alt": "Downtown Dubai Photographer 2026 | Photography & Video in Downtown"
         }
       ]
     },
@@ -1772,6 +1930,33 @@
         {
           "loc": "https://www.backyardstudioofficial.com/images/blog/schools-and-university-event-and-yearbook-photography-and-photography.jpg",
           "alt": "School & University Event and Yearbook Videography UAE — Pricing, Process & Guide 2026"
+        }
+      ]
+    },
+    {
+      "pageUrl": "https://www.backyardstudioofficial.com/blog/emirati-wedding-photography-dubai-2026",
+      "images": [
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/places/dubai-skyline-burj-khalifa.webp",
+          "alt": "Aerial Videography Dubai 2026 — Professional Drone Production"
+        }
+      ]
+    },
+    {
+      "pageUrl": "https://www.backyardstudioofficial.com/blog/engagement-photographer-abu-dhabi-2026",
+      "images": [
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/places/al-mairid-sunset-ras-al-khaimah.webp",
+          "alt": "Engagement Photographer Ras Al Khaimah 2026 | Pre-Wedding Shoots RAK"
+        }
+      ]
+    },
+    {
+      "pageUrl": "https://www.backyardstudioofficial.com/blog/engagement-photographer-ras-al-khaimah-2026",
+      "images": [
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/places/al-mairid-sunset-ras-al-khaimah.webp",
+          "alt": "Engagement Photographer Ras Al Khaimah 2026 | Pre-Wedding Shoots RAK"
         }
       ]
     },
@@ -1842,6 +2027,15 @@
         {
           "loc": "https://www.backyardstudioofficial.com/images/blog/uae-recruitment-video-production-banner.jpg",
           "alt": "Recruitment & Employer Branding Video Production in the UAE — Hiring Videos, Job Ads & Careers Content (2026 Guide)"
+        }
+      ]
+    },
+    {
+      "pageUrl": "https://www.backyardstudioofficial.com/blog/filming-locations-dubai-2026",
+      "images": [
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/places/dubai-skyline-burj-khalifa.webp",
+          "alt": "Top 20 Filming Locations in Dubai 2026 — A Cinematographer's Guide"
         }
       ]
     },
@@ -1939,6 +2133,15 @@
       ]
     },
     {
+      "pageUrl": "https://www.backyardstudioofficial.com/blog/headshot-photographer-sharjah-2026",
+      "images": [
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/places/al-mairid-sunset-ras-al-khaimah.webp",
+          "alt": "Engagement Photographer Ras Al Khaimah 2026 | Pre-Wedding Shoots RAK"
+        }
+      ]
+    },
+    {
       "pageUrl": "https://www.backyardstudioofficial.com/blog/holiday-home-airbnb-photography-and-reels-in-dubai-uae-monthly-social-media-content-from-aed-8-000-2026",
       "images": [
         {
@@ -1998,6 +2201,15 @@
         {
           "loc": "https://www.backyardstudioofficial.com/images/blog/uae-national-day-campaign-video-photography-production.jpg",
           "alt": "UAE National Day Campaign Video & Photography Production — Pricing, Process & Guide 2026"
+        }
+      ]
+    },
+    {
+      "pageUrl": "https://www.backyardstudioofficial.com/blog/how-much-does-video-production-cost-dubai-2026",
+      "images": [
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/showreel.webp",
+          "alt": "How to Choose a Production Company in Dubai — 7 Things to Check"
         }
       ]
     },
@@ -2086,6 +2298,24 @@
       ]
     },
     {
+      "pageUrl": "https://www.backyardstudioofficial.com/blog/interior-photography-dubai-2026",
+      "images": [
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/places/sheikh-zayed-road-dubai.webp",
+          "alt": "Architecture Photography Dubai 2026 | Buildings & Development UAE"
+        }
+      ]
+    },
+    {
+      "pageUrl": "https://www.backyardstudioofficial.com/blog/jewelry-photography-dubai-2026",
+      "images": [
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/places/sheikh-zayed-road-dubai.webp",
+          "alt": "Architecture Photography Dubai 2026 | Buildings & Development UAE"
+        }
+      ]
+    },
+    {
       "pageUrl": "https://www.backyardstudioofficial.com/blog/live-streaming-dubai-2026",
       "images": [
         {
@@ -2100,6 +2330,15 @@
         {
           "loc": "https://www.backyardstudioofficial.com/images/blog/fashion-photography-ecommerce-shoots-videos-fashion-films-by-backyard-studio-official-3.png",
           "alt": "Fashion Photography Dubai 2026 — Editorial, Lookbook & Brand Campaign Shoots"
+        }
+      ]
+    },
+    {
+      "pageUrl": "https://www.backyardstudioofficial.com/blog/maternity-photography-ras-al-khaimah-2026",
+      "images": [
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/places/al-mairid-sunset-ras-al-khaimah.webp",
+          "alt": "Engagement Photographer Ras Al Khaimah 2026 | Pre-Wedding Shoots RAK"
         }
       ]
     },
@@ -2151,6 +2390,15 @@
         {
           "loc": "https://www.backyardstudioofficial.com/images/blog/chatgpt-image-jul-17-2026-05_01_09-pm.png",
           "alt": "Best Video Production Company in Dubai for Corporate Video (2026 Guide)"
+        }
+      ]
+    },
+    {
+      "pageUrl": "https://www.backyardstudioofficial.com/blog/motorsport-photographer-dubai-2026",
+      "images": [
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/places/dubai-skyline-burj-khalifa.webp",
+          "alt": "Aerial Videography Dubai 2026 — Professional Drone Production"
         }
       ]
     },
@@ -2257,6 +2505,15 @@
       ]
     },
     {
+      "pageUrl": "https://www.backyardstudioofficial.com/blog/perfume-photography-dubai-2026",
+      "images": [
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/products/product-04.webp",
+          "alt": "Perfume Photography Dubai 2026 — Fragrance & Oud Product Photography UAE"
+        }
+      ]
+    },
+    {
       "pageUrl": "https://www.backyardstudioofficial.com/blog/podcast-studio-dubai-2026",
       "images": [
         {
@@ -2288,6 +2545,15 @@
         {
           "loc": "https://www.backyardstudioofficial.com/images/blog/chatgpt-image-jul-17-2026-05_01_09-pm.png",
           "alt": "Best Video Production Company in Dubai for Corporate Video (2026 Guide)"
+        }
+      ]
+    },
+    {
+      "pageUrl": "https://www.backyardstudioofficial.com/blog/pre-wedding-shoot-dubai-2026",
+      "images": [
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/places/dubai-desert-dunes.webp",
+          "alt": "Desert Photoshoot Dubai 2026 — Desert Photography Locations & Packages UAE"
         }
       ]
     },
@@ -2360,6 +2626,24 @@
         {
           "loc": "https://www.backyardstudioofficial.com/images/blog/ras-al-khaimah-creative-studio-showcase.jpg",
           "alt": "Ras Al Khaimah Photographer & Videographer 2026 — Photography & Video Production in RAK, UAE"
+        }
+      ]
+    },
+    {
+      "pageUrl": "https://www.backyardstudioofficial.com/blog/real-estate-photography-dubai-2026",
+      "images": [
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/places/dubai-skyline-burj-khalifa.webp",
+          "alt": "Top 20 Filming Locations in Dubai 2026 — A Cinematographer's Guide"
+        }
+      ]
+    },
+    {
+      "pageUrl": "https://www.backyardstudioofficial.com/blog/real-estate-photography-guide-uae-2026",
+      "images": [
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/places/dubai-skyline-burj-khalifa.webp",
+          "alt": "Aerial Videography Dubai 2026 — Professional Drone Production"
         }
       ]
     },
@@ -2549,6 +2833,10 @@
         {
           "loc": "https://www.backyardstudioofficial.com/images/blog/chatgpt-image-jul-17-2026-05_01_09-pm.png",
           "alt": "Best Video Production Company in Dubai for Corporate Video (2026 Guide)"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/corporate-gala.webp",
+          "alt": "Testimonial Video Production Dubai 2026 | Client Review Videos UAE"
         }
       ]
     },
@@ -2567,6 +2855,14 @@
         {
           "loc": "https://www.backyardstudioofficial.com/images/blog/chatgpt-image-jul-17-2026-05_01_09-pm.png",
           "alt": "Best Video Production Company in Dubai for Corporate Video (2026 Guide)"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/places/dubai-skyline-burj-khalifa.webp",
+          "alt": "Aerial Videography Dubai 2026 — Professional Drone Production"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/places/sheikh-zayed-road-dubai.webp",
+          "alt": "Timelapse Video Dubai 2026"
         }
       ]
     },
@@ -2708,6 +3004,10 @@
         {
           "loc": "https://www.backyardstudioofficial.com/images/blog/podcast-uae-guide-hero-v2.webp",
           "alt": "How to Start a Video Podcast in the UAE: Dubai Guide 2026"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/showreel.webp",
+          "alt": "How to Choose a Production Company in Dubai — 7 Things to Check"
         }
       ]
     },
@@ -2742,6 +3042,10 @@
         {
           "loc": "https://www.backyardstudioofficial.com/images/blog/web-app-development-for-uae-businesses-by-backyard-studio-official.jpg",
           "alt": "Web App Development for UAE Businesses — Pricing, Process & Guide 2026"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/places/dubai-skyline-burj-khalifa.webp",
+          "alt": "Top 20 Filming Locations in Dubai 2026 — A Cinematographer's Guide"
         }
       ]
     },
@@ -3035,6 +3339,15 @@
       ]
     },
     {
+      "pageUrl": "https://www.backyardstudioofficial.com/industries/fashion/modest-fashion",
+      "images": [
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/fashion-film.webp",
+          "alt": "Modest & Abaya Fashion Photography"
+        }
+      ]
+    },
+    {
       "pageUrl": "https://www.backyardstudioofficial.com/industries/hospitality/holiday-home-content",
       "images": [
         {
@@ -3048,6 +3361,15 @@
         {
           "loc": "https://www.backyardstudioofficial.com/images/work/marina-holiday-home.webp",
           "alt": ""
+        }
+      ]
+    },
+    {
+      "pageUrl": "https://www.backyardstudioofficial.com/industries/real-estate/off-plan",
+      "images": [
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/places/dubai-skyline-burj-khalifa.webp",
+          "alt": "Off-Plan Launch Content"
         }
       ]
     },
@@ -3070,8 +3392,49 @@
       ]
     },
     {
+      "pageUrl": "https://www.backyardstudioofficial.com/locations",
+      "images": [
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/places/abu-dhabi-skyline-night.webp",
+          "alt": "Abu Dhabi Corniche towers at night"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/places/ajman-corniche-beach.webp",
+          "alt": "Beach umbrellas along Ajman Corniche"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/places/al-jahili-fort-al-ain.webp",
+          "alt": "Al Jahili Fort in Al Ain"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/places/al-majaz-sharjah.webp",
+          "alt": "Al Noor Island and the Al Majaz waterfront in Sharjah"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/places/dubai-skyline-burj-khalifa.webp",
+          "alt": "Dubai skyline with the Burj Khalifa at sunrise"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/places/fujairah-fishing-boats.webp",
+          "alt": "Fishing boats on the Fujairah coast"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/places/jebel-jais-road-ras-al-khaimah.webp",
+          "alt": "Mountain road to Jebel Jais, Ras Al Khaimah"
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/places/umm-al-quwain-fort.webp",
+          "alt": "Umm Al Quwain Fort"
+        }
+      ]
+    },
+    {
       "pageUrl": "https://www.backyardstudioofficial.com/locations/abu-dhabi",
       "images": [
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/places/abu-dhabi-skyline-night.webp",
+          "alt": "Abu Dhabi Corniche towers at night"
+        },
         {
           "loc": "https://www.backyardstudioofficial.com/images/work/corporate-training.webp",
           "alt": ""
@@ -3094,6 +3457,10 @@
       "pageUrl": "https://www.backyardstudioofficial.com/locations/ajman",
       "images": [
         {
+          "loc": "https://www.backyardstudioofficial.com/images/places/ajman-corniche-beach.webp",
+          "alt": "Beach umbrellas along Ajman Corniche"
+        },
+        {
           "loc": "https://www.backyardstudioofficial.com/images/work/corporate-training.webp",
           "alt": ""
         },
@@ -3114,6 +3481,10 @@
     {
       "pageUrl": "https://www.backyardstudioofficial.com/locations/al-ain",
       "images": [
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/places/al-jahili-fort-al-ain.webp",
+          "alt": "Al Jahili Fort in Al Ain"
+        },
         {
           "loc": "https://www.backyardstudioofficial.com/images/work/corporate-training.webp",
           "alt": ""
@@ -3136,6 +3507,10 @@
       "pageUrl": "https://www.backyardstudioofficial.com/locations/dubai",
       "images": [
         {
+          "loc": "https://www.backyardstudioofficial.com/images/places/dubai-skyline-burj-khalifa.webp",
+          "alt": "Dubai skyline with the Burj Khalifa at sunrise"
+        },
+        {
           "loc": "https://www.backyardstudioofficial.com/images/work/corporate-training.webp",
           "alt": ""
         },
@@ -3156,6 +3531,10 @@
     {
       "pageUrl": "https://www.backyardstudioofficial.com/locations/fujairah",
       "images": [
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/places/fujairah-fishing-boats.webp",
+          "alt": "Fishing boats on the Fujairah coast"
+        },
         {
           "loc": "https://www.backyardstudioofficial.com/images/work/corporate-training.webp",
           "alt": ""
@@ -3178,6 +3557,10 @@
       "pageUrl": "https://www.backyardstudioofficial.com/locations/ras-al-khaimah",
       "images": [
         {
+          "loc": "https://www.backyardstudioofficial.com/images/places/jebel-jais-road-ras-al-khaimah.webp",
+          "alt": "Mountain road to Jebel Jais, Ras Al Khaimah"
+        },
+        {
           "loc": "https://www.backyardstudioofficial.com/images/work/corporate-training.webp",
           "alt": ""
         },
@@ -3199,6 +3582,10 @@
       "pageUrl": "https://www.backyardstudioofficial.com/locations/sharjah",
       "images": [
         {
+          "loc": "https://www.backyardstudioofficial.com/images/places/al-majaz-sharjah.webp",
+          "alt": "Al Noor Island and the Al Majaz waterfront in Sharjah"
+        },
+        {
           "loc": "https://www.backyardstudioofficial.com/images/work/corporate-training.webp",
           "alt": ""
         },
@@ -3219,6 +3606,10 @@
     {
       "pageUrl": "https://www.backyardstudioofficial.com/locations/umm-al-quwain",
       "images": [
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/places/umm-al-quwain-fort.webp",
+          "alt": "Umm Al Quwain Fort"
+        },
         {
           "loc": "https://www.backyardstudioofficial.com/images/work/corporate-training.webp",
           "alt": ""
