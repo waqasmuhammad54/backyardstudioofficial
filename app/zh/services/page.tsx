@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import NextLinks from "@/components/shared/NextLinks";
 import { LocalizedServiceIndex } from "@/components/shared/LocalizedSections";
 
 export const metadata: Metadata = {
@@ -191,6 +192,7 @@ export default function ZhServicesPage() {
           立即咨询
         </a>
       </section>
+      <NextLinks heading="相关页面" links={[{"label": "关于我们", "href": "/zh/about"}, {"label": "客户评价", "href": "/zh/testimonials"}, {"label": "价格与套餐", "href": "/zh/pricing"}, {"label": "影片作品", "href": "/zh/portfolio"}, {"label": "服务范围", "href": "/zh/locations"}]} />
     </>
   );
 }

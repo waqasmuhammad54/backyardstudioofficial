@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import NextLinks from "@/components/shared/NextLinks";
 
 export const metadata: Metadata = {
   title: "О нас | Команда видеопродакшна в Дубае",
@@ -203,7 +204,7 @@ export default function RuAboutPage() {
             { num: "2 400+", label: "выполненных проектов" },
             { num: "7", label: "эмиратов покрытия" },
             { num: "6+", label: "лет опыта" },
-            { num: "2 часа", label: "гарантия ответа" },
+            { num: "2 часа", label: "среднее время ответа" },
           ].map((s) => (
             <div key={s.label}>
               <div style={{ fontFamily: "Inter, sans-serif", fontSize: "2.5rem", fontWeight: 900, color: "var(--gold)", lineHeight: 1 }}>{s.num}</div>
@@ -222,6 +223,7 @@ export default function RuAboutPage() {
           <a href="https://wa.me/971585882685" target="_blank" rel="noreferrer" style={{ border: "1px solid rgba(212,175,55,0.5)", color: "var(--gold)", padding: "0.9rem 2.5rem", fontFamily: "Inter, sans-serif", fontWeight: 600, borderRadius: "2px", textDecoration: "none", fontSize: "1rem" }}>WhatsApp Фахад</a>
         </div>
       </section>
+      <NextLinks heading="Что посмотреть дальше" links={[{"label": "Цены и пакеты", "href": "/ru/pricing"}, {"label": "Наши фильмы", "href": "/ru/portfolio"}, {"label": "Отзывы клиентов", "href": "/ru/testimonials"}, {"label": "Работа во всех эмиратах", "href": "/ru/locations"}, {"label": "Все услуги", "href": "/ru/services"}, {"label": "Блог", "href": "/ru/blog"}, {"label": "Получить расчёт", "href": "/ru/contact"}]} />
     </>
   );
 }

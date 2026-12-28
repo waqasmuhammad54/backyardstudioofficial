@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { blogLanguages } from "@/lib/blogTranslations";
 import { PostExtras, PostPrices } from "@/components/blog/LocalizedPostParts";
 
 export const metadata: Metadata = {
@@ -6,11 +7,8 @@ export const metadata: Metadata = {
   description:
     "مصور احترافي لحفلات أعياد الميلاد في دبي من 1,500 درهم. أطفال وبالغين، حفلات منزلية وقاعات، تسليم خلال 48 ساعة.",
   alternates: {
+    languages: blogLanguages("ar", "musawir-eid-milad-dubai-2026"),
     canonical: "https://www.backyardstudioofficial.com/ar/blog/musawir-eid-milad-dubai-2026",
-    languages: {
-      ar: "https://www.backyardstudioofficial.com/ar/blog/musawir-eid-milad-dubai-2026",
-      en: "https://www.backyardstudioofficial.com/blog/birthday-photographer-dubai-2026",
-    },
   },
   openGraph: {
     locale: "ar_AE",

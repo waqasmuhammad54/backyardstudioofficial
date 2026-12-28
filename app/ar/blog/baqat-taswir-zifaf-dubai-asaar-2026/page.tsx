@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { blogLanguages } from "@/lib/blogTranslations";
 import { PostExtras } from "@/components/blog/LocalizedPostParts";
 
 export const metadata: Metadata = {
@@ -13,12 +14,9 @@ export const metadata: Metadata = {
     "باقات تصوير زفاف الإمارات",
   ],
   alternates: {
+    languages: blogLanguages("ar", "baqat-taswir-zifaf-dubai-asaar-2026"),
     canonical:
       "https://www.backyardstudioofficial.com/ar/blog/baqat-taswir-zifaf-dubai-asaar-2026",
-    languages: {
-      ar: "https://www.backyardstudioofficial.com/ar/blog/baqat-taswir-zifaf-dubai-asaar-2026",
-      en: "https://www.backyardstudioofficial.com/blog/wedding-photography-packages-in-dubai-real-2026-pricing-guide-2026",
-    },
   },
   openGraph: {
     locale: "ar_AE",

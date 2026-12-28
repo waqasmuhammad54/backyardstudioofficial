@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { blogLanguages } from "@/lib/blogTranslations";
 import { PostExtras, PostHero, PostPrices } from "@/components/blog/LocalizedPostParts";
 
 export const metadata: Metadata = {
@@ -6,17 +7,14 @@ export const metadata: Metadata = {
   description:
     "Фотограф и видеограф на индийскую свадьбу в Дубае. Мехенди, сангит, бараат, никах, рецепшн — полное сопровождение многодневного торжества. От 3 500 AED.",
   alternates: {
+    languages: blogLanguages("ru", "svadebnyi-fotograf-indiyskaya-svadba-dubai-2026"),
     canonical: "https://www.backyardstudioofficial.com/ru/blog/svadebnyi-fotograf-indiyskaya-svadba-dubai-2026",
-    languages: {
-      ru: "https://www.backyardstudioofficial.com/ru/blog/svadebnyi-fotograf-indiyskaya-svadba-dubai-2026",
-      en: "https://www.backyardstudioofficial.com/blog/indian-wedding-photographer-dubai-2026",
-    },
   },
   openGraph: {
     locale: "ru_RU",
     title: "Фотограф на индийскую свадьбу в Дубае 2026",
     description:
-      "Как выбрать фотографа на индийскую свадьбу в Дубае — цены, пакеты, мехенди и бараат. Опыт съёмки 250+ индийских торжеств.",
+      "Как выбрать фотографа на индийскую свадьбу в Дубае — цены, пакеты, мехенди и бараат.",
     images: [{ url: "/og-image.jpg", width: 1200, height: 630 }],
   },
 };
@@ -67,9 +65,7 @@ export default function IndianWeddingRuPage() {
           <span>7 минут чтения</span>
         </div>
 
-        <div style={{ width: "100%", height: "420px", borderRadius: "4px", marginBottom: "3rem", overflow: "hidden", position: "relative" }}>
         <PostHero src="/images/work/wedding-film.webp" alt="Фотограф на индийскую свадьбу в Дубае 2026 Мехенди, бараат, рецепшн — полное сопровождение" />
-        </div>
 
         <p style={{ fontSize: "1.1rem", marginBottom: "1.5rem" }}>
           Индийская свадьба в Дубае — это не одно событие. Это 2–4 дня торжеств, каждый из которых требует
@@ -78,7 +74,7 @@ export default function IndianWeddingRuPage() {
           ключевые моменты, которые нельзя пропустить.
         </p>
         <p style={{ marginBottom: "2.5rem" }}>
-          Backyard Studio Official сняла более 300 индийских свадеб в ОАЭ — от скромных никахов в Аджмане
+          Backyard Studio Official снимает индийские свадьбы в ОАЭ: от скромных никахов в Аджмане
           до трёхдневных торжеств на 800 гостей в пятизвёздочных отелях Дубая. Этот гид объясняет, как
           выбрать правильного фотографа и что нужно обсудить до бронирования.
         </p>

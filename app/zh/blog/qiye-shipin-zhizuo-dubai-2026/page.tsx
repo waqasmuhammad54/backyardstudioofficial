@@ -1,10 +1,12 @@
 import type { Metadata } from "next";
+import { blogLanguages } from "@/lib/blogTranslations";
 import { PostExtras } from "@/components/blog/LocalizedPostParts";
 
 export const metadata: Metadata = {
   title: "迪拜企业视频制作指南2026",
   description: "迪拜专业企业视频制作，5,000 迪拉姆起。品牌影片、企业宣传片、数字广告制作。已完成2,400+项目，Fahad Iqbal Butt导演。2小时内免费报价。",
-  alternates: { canonical: "https://www.backyardstudioofficial.com/zh/blog/qiye-shipin-zhizuo-dubai-2026" },
+  alternates: {
+    languages: blogLanguages("zh", "qiye-shipin-zhizuo-dubai-2026"), canonical: "https://www.backyardstudioofficial.com/zh/blog/qiye-shipin-zhizuo-dubai-2026" },
 };
 
 export default function ZhBlogQiyeShipinPage() {

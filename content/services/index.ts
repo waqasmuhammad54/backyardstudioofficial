@@ -82,7 +82,7 @@ export const RELATED_POSTS: Record<Locale, Record<string, string[]>> = {
   ar: {
     "event-video-editing": ["tasjil-video-faaliyat-dubai-2026", "asear-tasswirvideo-dubai-2026"],
     "dvcs": ["asear-tasswirvideo-dubai-2026", "video-sharikaat-dubai-2026"],
-    "reels": ["sani-muhtawa-shbaka-ijtimaia-dubai-2026", "asear-tasswirvideo-dubai-2026"],
+    "reels": ["sani-muhtawa-shbaka-ijtimaia-dubai-2026", "taswir-riyadi-dubai-2026"],
     "photo-shoots": ["musawir-eid-milad-dubai-2026", "taswir-nisa-dubai-2026", "taswir-atfal-dubai-2026"],
     "social-media-content": ["sani-muhtawa-shbaka-ijtimaia-dubai-2026", "taswir-uslub-hayat-dubai-2026"],
     "testimonial-videos": ["video-sharikaat-dubai-2026", "taswir-brand-shakhsi-dubai-2026"],

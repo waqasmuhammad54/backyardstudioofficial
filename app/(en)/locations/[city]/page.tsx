@@ -7,7 +7,9 @@ import WorkGrid from "@/components/shared/WorkGrid";
 import { CITY_WORK } from "@/lib/work";
 import { notFound } from "next/navigation";
 import { MapPin, Camera, ArrowRight } from "lucide-react";
-import { breadcrumbSchema } from "@/lib/structuredData";
+import { breadcrumbSchema, faqSchema } from "@/lib/structuredData";
+import { CITY_QUESTIONS } from "@/lib/searchQuestions";
+import FaqList from "@/components/shared/FaqList";
 import { EMIRATE_FACTS } from "@/lib/emirateFacts";
 import { COVERAGE_SERVICES, COVERAGE_SERVICE_GROUPS } from "@/lib/serviceCoverage";
 import AnswerSummary from "@/components/shared/AnswerSummary";
@@ -372,6 +374,7 @@ export default function CityPage({ params }: { params: { city: string } }) {
   if (!CITY_DATA[params.city]) notFound();
   const data = CITY_DATA[params.city] || DEFAULT_CITY(params.city);
   const cityFacts = EMIRATE_FACTS[params.city];
+  const questions = (CITY_QUESTIONS[params.city] ?? []).map(({ q, a }) => ({ question: q, answer: a }));
   const pageUrl = `https://www.backyardstudioofficial.com/locations/${params.city}`;
   const cityBreadcrumb = breadcrumbSchema([
     { name: "Home", url: "https://www.backyardstudioofficial.com" },
@@ -381,6 +384,7 @@ export default function CityPage({ params }: { params: { city: string } }) {
   return (
     <div className="pt-24">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(cityBreadcrumb) }} />
+      {questions.length > 0 && <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema(questions)) }} />}
       {/* Hero */}
       <section className="relative h-80 flex items-end overflow-hidden">
         <Image src={data.image} alt={`Video production in ${data.name}`} fill className="object-cover" sizes="100vw" />
@@ -556,6 +560,15 @@ export default function CityPage({ params }: { params: { city: string } }) {
                 )
               )}
             </div>
+          </div>
+        </section>
+      )}
+
+      {questions.length > 0 && (
+        <section className="section-pad bg-[#0a0a0a] border-t border-[#1a1a1a]">
+          <div className="container-xl">
+            <h2 className="font-display text-4xl text-white mb-8">Questions about filming in {data.name}</h2>
+            <FaqList items={questions} />
           </div>
         </section>
       )}

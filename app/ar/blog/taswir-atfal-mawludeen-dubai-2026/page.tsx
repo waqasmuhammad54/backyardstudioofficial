@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { blogLanguages } from "@/lib/blogTranslations";
 import { PostExtras, PostPrices } from "@/components/blog/LocalizedPostParts";
 
 export const metadata: Metadata = {
@@ -6,11 +7,8 @@ export const metadata: Metadata = {
   description:
     "تصوير جلسات المواليد الجدد في دبي من 1,500 درهم. في أول 14 يوماً من الولادة، مصورة متخصصة، أجواء آمنة ودافئة. استشارة مجانية.",
   alternates: {
+    languages: blogLanguages("ar", "taswir-atfal-mawludeen-dubai-2026"),
     canonical: "https://www.backyardstudioofficial.com/ar/blog/taswir-atfal-mawludeen-dubai-2026",
-    languages: {
-      ar: "https://www.backyardstudioofficial.com/ar/blog/taswir-atfal-mawludeen-dubai-2026",
-      en: "https://www.backyardstudioofficial.com/blog/newborn-photographer-dubai-2026",
-    },
   },
   openGraph: {
     locale: "ar_AE",

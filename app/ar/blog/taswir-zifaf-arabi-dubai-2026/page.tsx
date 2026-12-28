@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { blogLanguages } from "@/lib/blogTranslations";
 import { PostExtras, PostHero, PostPrices } from "@/components/blog/LocalizedPostParts";
 
 export const metadata: Metadata = {
@@ -6,11 +7,8 @@ export const metadata: Metadata = {
   description:
     "تصوير الأعراس العربية في دبي من 3,500 درهم. خبرة في الأعراس اللبنانية والخليجية والمصرية. فريق يتحدث العربية وتصوير جوي مرخّص. استشارة مجانية.",
   alternates: {
+    languages: blogLanguages("ar", "taswir-zifaf-arabi-dubai-2026"),
     canonical: "https://www.backyardstudioofficial.com/ar/blog/taswir-zifaf-arabi-dubai-2026",
-    languages: {
-      en: "https://www.backyardstudioofficial.com/blog/arabic-wedding-photography-dubai-2026",
-      ar: "https://www.backyardstudioofficial.com/ar/blog/taswir-zifaf-arabi-dubai-2026",
-    },
   },
   openGraph: {
     locale: "ar_AE",
@@ -78,9 +76,7 @@ export default function ArabicWeddingArPage() {
           <span>10 دقائق للقراءة</span>
         </div>
 
-        <div style={{ width: "100%", height: "420px", borderRadius: "4px", marginBottom: "3rem", overflow: "hidden", position: "relative" }}>
         <PostHero src="/images/work/wedding-film.webp" alt="تصوير حفلات الزفاف العربية في دبي 2026 لبنانية، خليجية، مصرية — فريق يفهم ثقافتك" />
-        </div>
 
         <p style={{ fontSize: "1.1rem", marginBottom: "1.5rem" }}>
           دبي تضم مئات الآلاف من العرب من جنسيات مختلفة — لبنانيون، مصريون، سوريون، أردنيون، خليجيون
@@ -88,7 +84,7 @@ export default function ArabicWeddingArPage() {
           تصوير هذا التنوع يتطلب فريقاً لا يكتفي بالتقنية وحدها — بل يحتاج إلى ثقافة وفهم وحضور حقيقي.
         </p>
         <p style={{ marginBottom: "2.5rem" }}>
-          في باكيارد ستوديو، صوّرنا بحمد الله أكثر من 800 عرس عربي بدبي على مدار السنوات الماضية.
+          في باكيارد ستوديو، نصوّر الأعراس العربية في دبي وجميع الإمارات.
           نعرف الفرق بين الزفة اللبنانية بموسيقاها الصاخبة ودبكتها العفوية، وبين مراسم العرس المصري
           بأفراحه الممتدة ولحظاته الإنسانية العميقة، وبين الوقار والأناقة في حفلات الخليجيين.
         </p>

@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { blogLanguages } from "@/lib/blogTranslations";
 import { PostExtras, PostHero, PostPrices } from "@/components/blog/LocalizedPostParts";
 
 export const metadata: Metadata = {
@@ -6,11 +7,8 @@ export const metadata: Metadata = {
   description:
     "Производство контента для Instagram, TikTok и YouTube в Дубае. Фото, Reels, видео для брендов и инфлюенсеров. От 2 500 AED за сессию.",
   alternates: {
+    languages: blogLanguages("ru", "kreator-kontenta-sotssetey-dubai-2026"),
     canonical: "https://www.backyardstudioofficial.com/ru/blog/kreator-kontenta-sotssetey-dubai-2026",
-    languages: {
-      ru: "https://www.backyardstudioofficial.com/ru/blog/kreator-kontenta-sotssetey-dubai-2026",
-      en: "https://www.backyardstudioofficial.com/blog/social-media-content-creator-dubai-2026",
-    },
   },
   openGraph: {
     locale: "ru_RU",

@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { blogLanguages } from "@/lib/blogTranslations";
 import { PostExtras, PostPrices } from "@/components/blog/LocalizedPostParts";
 
 export const metadata: Metadata = {
@@ -6,11 +7,8 @@ export const metadata: Metadata = {
   description:
     "Профессиональный фотограф на день рождения в Дубае от 1 500 AED. Дети и взрослые, домашние вечеринки и залы, сдача за 48 часов.",
   alternates: {
+    languages: blogLanguages("ru", "fotograf-na-den-rozhdeniya-dubai-2026"),
     canonical: "https://www.backyardstudioofficial.com/ru/blog/fotograf-na-den-rozhdeniya-dubai-2026",
-    languages: {
-      ru: "https://www.backyardstudioofficial.com/ru/blog/fotograf-na-den-rozhdeniya-dubai-2026",
-      en: "https://www.backyardstudioofficial.com/blog/birthday-photographer-dubai-2026",
-    },
   },
   openGraph: {
     locale: "ru_RU",

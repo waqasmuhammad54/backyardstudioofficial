@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { blogLanguages } from "@/lib/blogTranslations";
 import { PostExtras, PostHero, PostPrices } from "@/components/blog/LocalizedPostParts";
 
 export const metadata: Metadata = {
@@ -6,11 +7,8 @@ export const metadata: Metadata = {
   description:
     "إنتاج محتوى احترافي لإنستغرام وتيك توك ويوتيوب في دبي. صور وريلز وفيديوهات تسويقية من 2,500 درهم. نساعدك تنمو رقمياً.",
   alternates: {
+    languages: blogLanguages("ar", "sani-muhtawa-shbaka-ijtimaia-dubai-2026"),
     canonical: "https://www.backyardstudioofficial.com/ar/blog/sani-muhtawa-shbaka-ijtimaia-dubai-2026",
-    languages: {
-      ar: "https://www.backyardstudioofficial.com/ar/blog/sani-muhtawa-shbaka-ijtimaia-dubai-2026",
-      en: "https://www.backyardstudioofficial.com/blog/social-media-content-creator-dubai-2026",
-    },
   },
   openGraph: {
     locale: "ar_AE",

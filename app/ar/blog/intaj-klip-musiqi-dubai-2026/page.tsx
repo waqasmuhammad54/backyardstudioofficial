@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { blogLanguages } from "@/lib/blogTranslations";
 import { PostExtras, PostHero, PostPrices } from "@/components/blog/LocalizedPostParts";
 
 export const metadata: Metadata = {
@@ -6,11 +7,8 @@ export const metadata: Metadata = {
   description:
     "إنتاج كليب موسيقي في دبي. فيديو سينمائي لفنانين الإمارات ودول الخليج. معالجة المخرج، التصاريح، التدرج اللوني والتسليم. استشارة مجانية.",
   alternates: {
+    languages: blogLanguages("ar", "intaj-klip-musiqi-dubai-2026"),
     canonical: "https://www.backyardstudioofficial.com/ar/blog/intaj-klip-musiqi-dubai-2026",
-    languages: {
-      en: "https://www.backyardstudioofficial.com/blog/music-video-production-dubai-2026",
-      ar: "https://www.backyardstudioofficial.com/ar/blog/intaj-klip-musiqi-dubai-2026",
-    },
   },
   openGraph: {
     locale: "ar_AE",
@@ -73,9 +71,7 @@ export default function MusicVideoArPage() {
           <span>10 دقائق للقراءة</span>
         </div>
 
-        <div style={{ width: "100%", height: "420px", borderRadius: "4px", marginBottom: "3rem", overflow: "hidden", position: "relative" }}>
         <PostHero src="/images/work/on-location.webp" alt="إنتاج كليب موسيقي في دبي 2026 رؤية إخراجية واضحة، تنفيذ سينمائي لا تنازل فيه" />
-        </div>
 
         <p style={{ fontSize: "1.1rem", marginBottom: "1.5rem" }}>
           دبي باتت منصة إطلاق حقيقية للفنانين العرب والدوليين. الفنان الذي يُصوّر كليباً في دبي لا يحصل

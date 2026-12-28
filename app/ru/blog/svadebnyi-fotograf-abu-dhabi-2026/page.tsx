@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { blogLanguages } from "@/lib/blogTranslations";
 import { PostExtras, PostHero, PostPrices } from "@/components/blog/LocalizedPostParts";
 
 export const metadata: Metadata = {
@@ -6,11 +7,8 @@ export const metadata: Metadata = {
   description:
  "Свадебная съёмка в Абу-Даби от 3 500 AED. Emirates Palace, Yas Island, Saadiyat. дрон. Backyard Studio — ответ за 2 часа, съёмка по всем 7 эмиратам.",
   alternates: {
+    languages: blogLanguages("ru", "svadebnyi-fotograf-abu-dhabi-2026"),
     canonical: "https://www.backyardstudioofficial.com/ru/blog/svadebnyi-fotograf-abu-dhabi-2026",
-    languages: {
-      en: "https://www.backyardstudioofficial.com/blog/wedding-videography-abu-dhabi-2026",
-      ru: "https://www.backyardstudioofficial.com/ru/blog/svadebnyi-fotograf-abu-dhabi-2026",
-    },
   },
   openGraph: {
     locale: "ru_RU",
@@ -53,9 +51,7 @@ export default function WeddingPhotographerAbuDhabiRuPage() {
 
       <article className="max-w-4xl mx-auto px-6 py-16 space-y-12">
 
-        <div style={{ width: "100%", height: "420px", borderRadius: "4px", marginBottom: "2rem", overflow: "hidden" }}>
         <PostHero src="/images/work/wedding-film.webp" alt="Свадебный фотограф в Абу-Даби 2026" />
-        </div>
 
         <section>
           <h2 className="font-display text-3xl mb-4" style={{ color: "var(--gold)" }}>
@@ -65,7 +61,7 @@ export default function WeddingPhotographerAbuDhabiRuPage() {
             Абу-Даби — столица ОАЭ — отличается своим особым характером. Здесь меньше туристической суеты и больше архитектурного величия. Emirates Palace, Qasr Al Watan, St. Regis Saadiyat — эти площадки создают визуальный масштаб, который просто не с чем сравнить. Именно поэтому свадьбы в Абу-Даби требуют фотографов и видеографов с реальным опытом съёмки на местных площадках.
           </p>
           <p className="text-base leading-relaxed" style={{ color: "var(--silver)" }}>
-            Команда Backyard Studio снимала свадьбы в Абу-Даби с 2022 года. Мы знаем особенности освещения в Emirates Palace, понимаем логистику работы с координаторами местных отелей и умеем позиционировать камеры так, чтобы передать весь масштаб этих потрясающих пространств.
+            Команда Backyard Studio снимает свадьбы в Абу-Даби и Аль-Айне. Мы знаем особенности освещения в Emirates Palace, понимаем логистику работы с координаторами местных отелей и умеем позиционировать камеры так, чтобы передать весь масштаб этих потрясающих пространств.
           </p>
         </section>
 

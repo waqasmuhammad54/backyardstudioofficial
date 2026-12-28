@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import PageDepth from "@/components/shared/PageDepth";
 import AnswerSummary from "@/components/shared/AnswerSummary";
 import { alternatesFor } from "@/lib/hreflang";
 import Link from "next/link";
@@ -124,6 +125,7 @@ export default function LocationsPage() {
           </div>
         </div>
       </section>
+      <PageDepth page="locations" />
     </div>
   );
 }

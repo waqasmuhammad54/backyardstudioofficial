@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
+import NextLinks from "@/components/shared/NextLinks";
 import { ArrowUpRight, ChevronDown } from "lucide-react";
 import { notFound } from "next/navigation";
 import { breadcrumbSchema, faqSchema } from "@/lib/structuredData";
@@ -843,6 +844,11 @@ export default function IndustryPage({ params }: { params: { industry: string } 
           </div>
         </div>
       </section>
+
+      <NextLinks
+        heading="Other industries we film for"
+        links={[1, 2, 3, 4].map((step) => SLUGS[(SLUGS.indexOf(params.industry) + step) % SLUGS.length]).map((slug) => ({ label: INDUSTRY_DATA[slug].name, href: `/industries/${slug}` }))}
+      />
 
       {/* ── CTA ── */}
       <section className="py-24 text-center border-t" style={{ background: "var(--black)", borderColor: "var(--border)" }}>

@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import PageDepth from "@/components/shared/PageDepth";
 import AnswerSummary from "@/components/shared/AnswerSummary";
 import Link from "next/link";
 import Image from "next/image";
@@ -170,6 +171,7 @@ export default function CaseStudiesIndexPage() {
           Get a Free Quote
         </a>
       </section>
+      <PageDepth page="case-studies" />
     </>
   );
 }

@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { blogLanguages } from "@/lib/blogTranslations";
 import { PostExtras, PostPrices } from "@/components/blog/LocalizedPostParts";
 
 export const metadata: Metadata = {
@@ -6,11 +7,8 @@ export const metadata: Metadata = {
   description:
     "جلسات تصوير الحمل في دبي من 1,500 درهم. أجواء رومانسية ودافئة، استديو أو خارجي، مصورة متخصصة. احجزي في الشهر السابع أو الثامن.",
   alternates: {
+    languages: blogLanguages("ar", "taswir-haml-dubai-2026"),
     canonical: "https://www.backyardstudioofficial.com/ar/blog/taswir-haml-dubai-2026",
-    languages: {
-      ar: "https://www.backyardstudioofficial.com/ar/blog/taswir-haml-dubai-2026",
-      en: "https://www.backyardstudioofficial.com/blog/maternity-photographer-dubai-2026",
-    },
   },
   openGraph: {
     locale: "ar_AE",

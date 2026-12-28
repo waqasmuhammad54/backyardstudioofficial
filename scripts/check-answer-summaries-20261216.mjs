@@ -31,9 +31,6 @@ const requiredTemplates = [
   "app/(en)/case-studies/[slug]/page.tsx",
   "app/(en)/guides/page.tsx",
   "app/(en)/guides/[slug]/page.tsx",
-  "app/ar/services/[slug]/page.tsx",
-  "app/ru/services/[slug]/page.tsx",
-  "app/zh/services/[slug]/page.tsx",
 ];
 
 const serviceRoot = path.join(root, "app", "(en)", "services");
@@ -45,6 +42,11 @@ const staticServicePages = fs.readdirSync(serviceRoot, { withFileTypes: true })
 for (const file of [...requiredTemplates, ...staticServicePages]) {
   const source = read(file);
   if (!source.includes("<AnswerSummary")) failures.push(`${file}: missing AnswerSummary`);
+}
+
+// Translated service pages share one template, which opens with its own answer.
+if (!read("components/services/LocalizedServicePage.tsx").includes("data-answer-summary")) {
+  failures.push("LocalizedServicePage: missing answer block");
 }
 
 const component = read("components/shared/AnswerSummary.tsx");

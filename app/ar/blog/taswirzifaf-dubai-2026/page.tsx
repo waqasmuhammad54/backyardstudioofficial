@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { blogLanguages } from "@/lib/blogTranslations";
 import { PostExtras, PostHero, PostPrices } from "@/components/blog/LocalizedPostParts";
 
 export const metadata: Metadata = {
@@ -6,11 +7,8 @@ export const metadata: Metadata = {
   description:
     "كيف تختار أفضل مصور أعراس في دبي؟ أسعار الزفاف، الفرق بين الفيديو السينمائي والتقليدي، وكيف يعمل فريق باكيارد ستوديو في يومك الأهم.",
   alternates: {
+    languages: blogLanguages("ar", "taswirzifaf-dubai-2026"),
     canonical: "https://www.backyardstudioofficial.com/ar/blog/taswirzifaf-dubai-2026",
-    languages: {
-      en: "https://www.backyardstudioofficial.com/blog/best-wedding-photographers-dubai-2026",
-      ar: "https://www.backyardstudioofficial.com/ar/blog/taswirzifaf-dubai-2026",
-    },
   },
   openGraph: {
     locale: "ar_AE",
@@ -115,9 +113,7 @@ export default function WeddingPhotographyArPage() {
         </div>
 
         {/* Hero Image placeholder */}
-        <div style={{ width: "100%", height: "420px", borderRadius: "4px", marginBottom: "3rem", overflow: "hidden" }}>
         <PostHero src="/images/work/wedding-film.webp" alt="تصوير حفلات الزفاف في دبي 2026 دليلك الكامل لاختيار المصور المثالي" />
-        </div>
 
         {/* Intro */}
         <p style={{ fontSize: "1.1rem", marginBottom: "1.5rem" }}>

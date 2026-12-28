@@ -1,4 +1,6 @@
 import type { Metadata } from "next";
+import { LocalizedDepth } from "@/components/shared/LocalizedSections";
+import NextLinks from "@/components/shared/NextLinks";
 import { LocalizedWork } from "@/components/home/LocalizedBlocks";
 import { alternatesFor } from "@/lib/hreflang";
 import { workSchema } from "@/lib/work";
@@ -31,6 +33,7 @@ export default function RuPortfolioPage() {
       </section>
 
       <LocalizedWork locale="ru" heading={false} />
+      <LocalizedDepth locale="ru" page="portfolio" />
 
       <section style={{ padding: "0 2rem 4rem", background: "#111" }}>
         <div style={{ maxWidth: "1200px", margin: "0 auto" }}>
@@ -44,6 +47,7 @@ export default function RuPortfolioPage() {
           </div>
         </div>
       </section>
+      <NextLinks heading="Что посмотреть дальше" links={[{"label": "О студии", "href": "/ru/about"}, {"label": "Цены и пакеты", "href": "/ru/pricing"}, {"label": "Отзывы клиентов", "href": "/ru/testimonials"}, {"label": "Работа во всех эмиратах", "href": "/ru/locations"}, {"label": "Все услуги", "href": "/ru/services"}, {"label": "Блог", "href": "/ru/blog"}, {"label": "Получить расчёт", "href": "/ru/contact"}]} />
     </>
   );
 }

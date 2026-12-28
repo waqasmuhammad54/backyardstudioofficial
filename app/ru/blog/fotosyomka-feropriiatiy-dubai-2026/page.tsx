@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { blogLanguages } from "@/lib/blogTranslations";
 import { PostExtras, PostHero, PostPrices } from "@/components/blog/LocalizedPostParts";
 
 export const metadata: Metadata = {
@@ -6,11 +7,8 @@ export const metadata: Metadata = {
   description:
     "Фотограф на мероприятие в Дубае от 2 500 AED. Корпоративы, конференции, выставки — DWTC, Madinat, Atlantis. Хайлайт-пакет в тот же день.",
   alternates: {
+    languages: blogLanguages("ru", "fotosyomka-feropriiatiy-dubai-2026"),
     canonical: "https://www.backyardstudioofficial.com/ru/blog/fotosyomka-feropriiatiy-dubai-2026",
-    languages: {
-      ru: "https://www.backyardstudioofficial.com/ru/blog/fotosyomka-feropriiatiy-dubai-2026",
-      en: "https://www.backyardstudioofficial.com/blog/conference-photographer-dubai-2026",
-    },
   },
   openGraph: {
     locale: "ru_RU",

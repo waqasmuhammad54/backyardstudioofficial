@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { blogLanguages } from "@/lib/blogTranslations";
 import { PostExtras, PostPrices } from "@/components/blog/LocalizedPostParts";
 
 export const metadata: Metadata = {
@@ -6,11 +7,8 @@ export const metadata: Metadata = {
   description:
     "تصوير الأطفال في دبي — استديو وخارجي. مصور متخصص يتعامل مع الأطفال بطريقة ممتعة وطبيعية. من 1,500 درهم، تسليم 48 ساعة.",
   alternates: {
+    languages: blogLanguages("ar", "taswir-atfal-ihtirafiya-dubai-2026"),
     canonical: "https://www.backyardstudioofficial.com/ar/blog/taswir-atfal-ihtirafiya-dubai-2026",
-    languages: {
-      ar: "https://www.backyardstudioofficial.com/ar/blog/taswir-atfal-ihtirafiya-dubai-2026",
-      en: "https://www.backyardstudioofficial.com/blog/kids-photographer-dubai-2026",
-    },
   },
   openGraph: {
     locale: "ar_AE",

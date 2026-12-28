@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { blogLanguages } from "@/lib/blogTranslations";
 import { PostExtras, PostHero, PostPrices } from "@/components/blog/LocalizedPostParts";
 
 export const metadata: Metadata = {
@@ -6,11 +7,8 @@ export const metadata: Metadata = {
   description:
  "迪拜专业房产摄影800 迪拉姆起——公寓、别墅、开发商项目。无人机航拍，48小时交付。Backyard Studio专业团队为您服务。",
   alternates: {
+    languages: blogLanguages("zh", "fangchan-paizhao-dubai-2026"),
     canonical: "https://www.backyardstudioofficial.com/zh/blog/fangchan-paizhao-dubai-2026",
-    languages: {
-      zh: "https://www.backyardstudioofficial.com/zh/blog/fangchan-paizhao-dubai-2026",
-      en: "https://www.backyardstudioofficial.com/blog/real-estate-photography-dubai-2026",
-    },
   },
   openGraph: {
     locale: "zh_CN",
@@ -61,7 +59,7 @@ export default function RealEstateZhPage() {
         <PostHero src="/images/work/marina-holiday-home.webp" alt="迪拜房产摄影2026 价格透明 · 48小时交付 · 航拍" />
 
         <p style={{ fontSize: "1.05rem", marginBottom: "1.5rem" }}>
-          迪拜房产市场竞争激烈。Property Finder和Bayut上每天新增数百条房源，买家和租客的注意力就是稀缺资源。研究表明，高质量房产照片能使房源点击率提升118%，而专业视频导览更能让询盘量增加403%。
+          迪拜房产市场竞争激烈。Property Finder和Bayut上每天新增数百条房源，买家和租客的注意力就是稀缺资源。买家往往只看第一张图就决定是否点开，清晰的照片和看房视频能让房源更容易进入看房名单。
         </p>
         <p style={{ marginBottom: "2.5rem" }}>
           Backyard Studio为迪拜房产开发商、中介和私人业主提供专业房产摄影摄像服务。从Marina的高层公寓到Palm Jumeirah的顶层豪宅，我们深知每个区域的光线特点和最佳拍摄时机。

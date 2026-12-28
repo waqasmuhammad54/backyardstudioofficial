@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import NextLinks from "@/components/shared/NextLinks";
 
 export const metadata: Metadata = {
   // ⚠️ Measure this title in WIDTHS, not characters. CJK glyphs are
@@ -234,6 +235,7 @@ export default function ZhAboutPage() {
           <a href="https://wa.me/971585882685" target="_blank" rel="noreferrer" style={{ border: "1px solid rgba(212,175,55,0.5)", color: "var(--gold)", padding: "0.9rem 2.5rem", fontFamily: "'Noto Sans SC', sans-serif", fontWeight: 600, borderRadius: "2px", textDecoration: "none", fontSize: "1rem" }}>WhatsApp法哈德</a>
         </div>
       </section>
+      <NextLinks heading="相关页面" links={[{"label": "价格与套餐", "href": "/zh/pricing"}, {"label": "影片作品", "href": "/zh/portfolio"}, {"label": "客户评价", "href": "/zh/testimonials"}, {"label": "服务范围", "href": "/zh/locations"}, {"label": "全部服务", "href": "/zh/services"}, {"label": "博客", "href": "/zh/blog"}, {"label": "获取报价", "href": "/zh/contact"}]} />
     </>
   );
 }

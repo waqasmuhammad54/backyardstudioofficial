@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { blogLanguages } from "@/lib/blogTranslations";
 import { PostExtras, PostHero, PostPrices } from "@/components/blog/LocalizedPostParts";
 
 export const metadata: Metadata = {
@@ -6,11 +7,8 @@ export const metadata: Metadata = {
   description:
     "Деликатная профессиональная фотосъёмка никаха в Дубае — в мечети, дома, в зале. Уважение к традициям, естественные снимки самого важного момента. От 3 500 AED.",
   alternates: {
+    languages: blogLanguages("ru", "nikah-fotografiya-dubai-2026"),
     canonical: "https://www.backyardstudioofficial.com/ru/blog/nikah-fotografiya-dubai-2026",
-    languages: {
-      ru: "https://www.backyardstudioofficial.com/ru/blog/nikah-fotografiya-dubai-2026",
-      en: "https://www.backyardstudioofficial.com/blog/nikah-photography-dubai-2026",
-    },
   },
   openGraph: {
     locale: "ru_RU",
@@ -66,9 +64,7 @@ export default function NikahPhotoRuPage() {
           <span>6 минут чтения</span>
         </div>
 
-        <div style={{ width: "100%", height: "420px", borderRadius: "4px", marginBottom: "3rem", overflow: "hidden", position: "relative" }}>
         <PostHero src="/images/work/wedding-film.webp" alt="Никах фотосъёмка в Дубае 2026 Деликатная документация священного момента" />
-        </div>
 
         <p style={{ fontSize: "1.1rem", marginBottom: "1.5rem" }}>
           Никах — самый значимый момент в жизни мусульманской пары. В отличие от пышных свадебных

@@ -1,15 +1,13 @@
 import type { Metadata } from "next";
+import { blogLanguages } from "@/lib/blogTranslations";
 import { PostExtras, PostHero, PostPrices } from "@/components/blog/LocalizedPostParts";
 
 export const metadata: Metadata = {
   title: "Выездная свадьба в Дубае 2026 — фотосъёмка",
   description: "Фотосъёмка выездных свадеб (destination wedding) в Дубае — роскошные отели, Бурдж-Халифа, Пальма, пустыня. От 3 500 AED.",
   alternates: {
+    languages: blogLanguages("ru", "vyezdnaya-svadba-dubai-2026"),
     canonical: "https://www.backyardstudioofficial.com/ru/blog/vyezdnaya-svadba-dubai-2026",
-    languages: {
-      ru: "https://www.backyardstudioofficial.com/ru/blog/vyezdnaya-svadba-dubai-2026",
-      en: "https://www.backyardstudioofficial.com/blog/destination-wedding-dubai-2026",
-    },
   },
   openGraph: {
     locale: "ru_RU",
@@ -65,9 +63,7 @@ export default function DestinationWeddingRuPage() {
           <span>7 минут чтения</span>
         </div>
 
-        <div style={{ width: "100%", height: "420px", borderRadius: "4px", marginBottom: "3rem", overflow: "hidden", position: "relative" }}>
         <PostHero src="/images/work/wedding-film.webp" alt="Выездная свадьба в Дубае 2026 Роскошные локации, кинематографические кадры" />
-        </div>
 
         <p style={{ fontSize: "1.1rem", marginBottom: "1.5rem" }}>
           Дубай — это не просто город для свадьбы. Это декорация мирового масштаба. Пустыня в золоте

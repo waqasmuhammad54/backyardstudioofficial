@@ -1,10 +1,12 @@
 import type { Metadata } from "next";
+import { blogLanguages } from "@/lib/blogTranslations";
 import { PostExtras, PostHero, PostPrices } from "@/components/blog/LocalizedPostParts";
 
 export const metadata: Metadata = {
   title: "إنتاج فيديو الشركات دبي 2026",
   description: "إنتاج فيديو الشركات في دبي من 5,000 درهم. فيديو مؤسسي، فيديو تدريبي، فيديو المنتجات. باكيارد ستوديو — أكثر من 2,400 مشروع في الإمارات.",
-  alternates: { canonical: "https://www.backyardstudioofficial.com/ar/blog/video-sharikaat-dubai-2026" },
+  alternates: {
+    languages: blogLanguages("ar", "video-sharikaat-dubai-2026"), canonical: "https://www.backyardstudioofficial.com/ar/blog/video-sharikaat-dubai-2026" },
   openGraph: {
     title: "إنتاج فيديو الشركات في دبي 2026 | باكيارد ستوديو",
     description: "دليل شامل لإنتاج الفيديو المؤسسي في دبي — الأسعار، الأنواع، وكيف تختار الاستوديو المناسب لشركتك.",

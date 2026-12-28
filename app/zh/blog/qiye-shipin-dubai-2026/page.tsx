@@ -1,16 +1,14 @@
 import type { Metadata } from "next";
+import { blogLanguages } from "@/lib/blogTranslations";
 import { PostExtras, PostHero, PostPrices } from "@/components/blog/LocalizedPostParts";
 
 export const metadata: Metadata = {
   title: "迪拜企业宣传片与客户证言2026",
   description:
-    "迪拜专业企业视频制作5,000 迪拉姆起——企业品牌片、产品宣传视频、客户证言、招募影片。Backyard Studio为迪拜100+品牌提供服务。",
+    "迪拜专业企业视频制作5,000 迪拉姆起——企业品牌片、产品宣传视频、客户证言、招募影片，提供中英阿多语版本。",
   alternates: {
+    languages: blogLanguages("zh", "qiye-shipin-dubai-2026"),
     canonical: "https://www.backyardstudioofficial.com/zh/blog/qiye-shipin-dubai-2026",
-    languages: {
-      zh: "https://www.backyardstudioofficial.com/zh/blog/qiye-shipin-dubai-2026",
-      en: "https://www.backyardstudioofficial.com/blog/corporate-video-production-dubai-2026",
-    },
   },
   openGraph: {
     locale: "zh_CN",

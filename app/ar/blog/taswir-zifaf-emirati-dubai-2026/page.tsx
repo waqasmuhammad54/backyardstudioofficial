@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { blogLanguages } from "@/lib/blogTranslations";
 import { PostExtras, PostHero, PostPrices } from "@/components/blog/LocalizedPostParts";
 
 export const metadata: Metadata = {
@@ -6,11 +7,8 @@ export const metadata: Metadata = {
   description:
     "تصوير حفلات الزفاف الإماراتية من 3,500 درهم. فريق يتحدث العربية، رخصة طيران مسيّر من هيئة الطيران المدني، خبرة في الأعراس الخليجية والإماراتية. استشارة مجانية.",
   alternates: {
+    languages: blogLanguages("ar", "taswir-zifaf-emirati-dubai-2026"),
     canonical: "https://www.backyardstudioofficial.com/ar/blog/taswir-zifaf-emirati-dubai-2026",
-    languages: {
-      en: "https://www.backyardstudioofficial.com/blog/emirati-wedding-photography-dubai-2026",
-      ar: "https://www.backyardstudioofficial.com/ar/blog/taswir-zifaf-emirati-dubai-2026",
-    },
   },
   openGraph: {
     locale: "ar_AE",
@@ -112,9 +110,7 @@ export default function EmiratiWeddingArPage() {
           <span>9 دقائق للقراءة</span>
         </div>
 
-        <div style={{ width: "100%", height: "420px", borderRadius: "4px", marginBottom: "3rem", overflow: "hidden" }}>
         <PostHero src="/images/work/wedding-film.webp" alt="تصوير حفلات الزفاف الإماراتية في دبي 2026 خبرة خليجية أصيلة، فريق عربي متخصص" />
-        </div>
 
         <p style={{ fontSize: "1.1rem", marginBottom: "1.5rem" }}>
           العرس الإماراتي ليس مجرد احتفال — هو تعبير عن هوية راسخة وتقاليد ممتدة عبر أجيال. من ليلة الحناء
@@ -123,7 +119,7 @@ export default function EmiratiWeddingArPage() {
         </p>
         <p style={{ marginBottom: "2.5rem" }}>
           في باكيارد ستوديو أوفيشيال، نفخر بفريق عربي يعمل في دبي وسائر إمارات الدولة منذ سنوات طويلة.
-          فهمنا للعرس الخليجي الإماراتي لا يأتي من الكتب — بل من حضور أكثر من 600 حفل زفاف إماراتي
+          فهمنا للعرس الخليجي الإماراتي لا يأتي من الكتب — بل من العمل داخل حفلات الزفاف الإماراتية
           ومن العلاقات الإنسانية التي بنّيناها مع العائلات على مدار هذه السنوات.
         </p>
 

@@ -1,10 +1,12 @@
 import type { Metadata } from "next";
+import { blogLanguages } from "@/lib/blogTranslations";
 import { PostExtras, PostHero, PostPrices } from "@/components/blog/LocalizedPostParts";
 
 export const metadata: Metadata = {
   title: "تصوير العقارات في دبي 2026",
   description: "تصوير العقارات في دبي من 800 درهم. فيديو جولات العقارات، تصوير جوي مرخص من هيئة الطيران المدني، مشاريع فاخرة ومطورين. أسعار 2026.",
-  alternates: { canonical: "https://www.backyardstudioofficial.com/ar/blog/taswiremolak-dubai-2026" },
+  alternates: {
+    languages: blogLanguages("ar", "taswiremolak-dubai-2026"), canonical: "https://www.backyardstudioofficial.com/ar/blog/taswiremolak-dubai-2026" },
   openGraph: {
     title: "تصوير العقارات في دبي 2026 | باكيارد ستوديو",
     description: "من الشقق السكنية إلى الفلل الفاخرة ومشاريع المطورين — دليل شامل لتصوير العقارات في دبي والإمارات.",

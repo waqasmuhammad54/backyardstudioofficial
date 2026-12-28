@@ -1,10 +1,12 @@
 import type { Metadata } from "next";
+import { blogLanguages } from "@/lib/blogTranslations";
 import { PostExtras, PostHero, PostPrices } from "@/components/blog/LocalizedPostParts";
 
 export const metadata: Metadata = {
   title: "Съёмка недвижимости Дубай 2026",
  description: "Съёмка недвижимости в Дубае от 800 AED. Видеотуры, аэросъёмка, квартиры, виллы, элитные объекты и застройщики. Реальные цены 2026.",
-  alternates: { canonical: "https://www.backyardstudioofficial.com/ru/blog/semka-nedvizhimosti-dubai-2026" },
+  alternates: {
+    languages: blogLanguages("ru", "semka-nedvizhimosti-dubai-2026"), canonical: "https://www.backyardstudioofficial.com/ru/blog/semka-nedvizhimosti-dubai-2026" },
   openGraph: {
     title: "Съёмка недвижимости в Дубае 2026 | Backyard Studio",
     description: "От квартир до элитных вилл и проектов застройщиков — полный гид по съёмке недвижимости в Дубае и ОАЭ.",

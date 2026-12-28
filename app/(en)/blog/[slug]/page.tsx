@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { blogLanguages } from "@/lib/blogTranslations";
 import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
@@ -79,13 +80,6 @@ export function generateStaticParams() {
  * EN blog slug → translated counterparts.
  * Add an entry here whenever a post is translated so hreflang stays bidirectional.
  */
-const TRANSLATED_POSTS: Record<string, Record<string, string>> = {
-  "wedding-photography-packages-in-dubai-real-2026-pricing-guide-2026": {
-    en: `${BASE}/blog/wedding-photography-packages-in-dubai-real-2026-pricing-guide-2026`,
-    ar: `${BASE}/ar/blog/baqat-taswir-zifaf-dubai-asaar-2026`,
-  },
-};
-
 export async function generateMetadata({
   params,
 }: {
@@ -160,9 +154,7 @@ export async function generateMetadata({
       // Bidirectional hreflang for posts that have a translated counterpart.
       // Google needs the link declared on BOTH sides to treat them as alternates
       // rather than as competing duplicates.
-      ...(TRANSLATED_POSTS[post.slug]
-        ? { languages: { ...TRANSLATED_POSTS[post.slug], "x-default": `${BASE}/blog/${post.slug}` } }
-        : {}),
+      languages: blogLanguages("en", post.slug),
     },
     openGraph: {
       title: safeTitle,
@@ -356,7 +348,7 @@ export default function BlogPostPage({ params }: { params: { slug: string } }) {
                   Backyard Studio Official is a full-service production studio in Dubai.
                   2,400+ projects delivered across all 7 UAE emirates since 2019.
                 </p>
-                <Link href="/about" className="text-[#e8c547] text-xs font-semibold hover:underline">Learn more</Link>
+                <Link href="/about" className="text-[#e8c547] text-xs font-semibold hover:underline">About the studio</Link>
               </div>
 
               {/* Reverse siloing: informational blog traffic is pushed into the

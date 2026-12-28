@@ -2,6 +2,8 @@ import type { Metadata } from "next";
 import { alternatesFor } from "@/lib/hreflang";
 import Image from "next/image";
 import Link from "next/link";
+import NextLinks from "@/components/shared/NextLinks";
+import { SERVICE_LINKS, SERVICE_QUESTIONS } from "@/lib/searchQuestions";
 import { notFound } from "next/navigation";
 import { ArrowLeft, Check, ArrowUpRight, ChevronDown } from "lucide-react";
 import VimeoEmbed from "@/components/shared/VimeoEmbed";
@@ -1026,10 +1028,11 @@ export async function generateMetadata({ params }: { params: { slug: string } })
 export default function ServicePage({ params }: { params: { slug: string } }) {
   // Same guard as generateMetadata: unknown slugs produce a real HTTP 404.
   if (!(SERVICE_SLUGS as readonly string[]).includes(params.slug)) notFound();
-  const service = SERVICE_DATA[params.slug] || {
+  const baseService = SERVICE_DATA[params.slug] || {
     ...DEFAULT_SERVICE,
     title: params.slug.replace(/-/g, " ").replace(/\b\w/g, (c) => c.toUpperCase()),
   };
+  const service = { ...baseService, faqs: [...baseService.faqs, ...(SERVICE_QUESTIONS[params.slug] ?? [])] };
   const imgs  = SERVICE_IMAGES[params.slug] || DEFAULT_IMAGES;
   const video = SERVICE_VIDEOS[params.slug] || null;
   const serviceWork = SERVICE_WORK[params.slug] ?? [];
@@ -1298,6 +1301,8 @@ export default function ServicePage({ params }: { params: { slug: string } }) {
 
         </div>
       </section>
+
+      <NextLinks heading="Related pages" links={SERVICE_LINKS[params.slug] ?? []} />
 
       {/* ── OUR OWN FOOTAGE FOR THIS SERVICE (schema-backed, zero new URLs) ── */}
       {SERVICE_YOUTUBE[params.slug] && (

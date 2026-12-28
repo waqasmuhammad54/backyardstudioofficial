@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { blogLanguages } from "@/lib/blogTranslations";
 import { PostExtras, PostHero, PostPrices } from "@/components/blog/LocalizedPostParts";
 
 export const metadata: Metadata = {
@@ -6,11 +7,8 @@ export const metadata: Metadata = {
   description:
     "Съёмка еды в Дубае от 1 500 AED. Меню для ресторанов, Talabat/Deliveroo, Instagram, рекламные кампании. Доставка за 48 часов. Реквизит включён.",
   alternates: {
+    languages: blogLanguages("ru", "fotografiya-edy-dubai-2026"),
     canonical: "https://www.backyardstudioofficial.com/ru/blog/fotografiya-edy-dubai-2026",
-    languages: {
-      ru: "https://www.backyardstudioofficial.com/ru/blog/fotografiya-edy-dubai-2026",
-      en: "https://www.backyardstudioofficial.com/blog/food-photography-dubai-2026",
-    },
   },
   openGraph: {
     locale: "ru_RU",

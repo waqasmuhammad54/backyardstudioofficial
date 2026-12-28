@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { blogLanguages } from "@/lib/blogTranslations";
 import { PostExtras, PostPrices } from "@/components/blog/LocalizedPostParts";
 
 export const metadata: Metadata = {
@@ -6,11 +7,8 @@ export const metadata: Metadata = {
   description:
     "تصوير منتجات احترافي في دبي للتجارة الإلكترونية، الكتالوجات وحملات العلامات التجارية. مجوهرات، عطور، مستحضرات تجميل، منتجات غذائية. من 150 درهم/صورة.",
   alternates: {
+    languages: blogLanguages("ar", "taswir-intaj-dubai-2026"),
     canonical: "https://www.backyardstudioofficial.com/ar/blog/taswir-intaj-dubai-2026",
-    languages: {
-      ar: "https://www.backyardstudioofficial.com/ar/blog/taswir-intaj-dubai-2026",
-      en: "https://www.backyardstudioofficial.com/blog/product-photography-dubai-2026",
-    },
   },
   openGraph: {
     locale: "ar_AE",
@@ -64,8 +62,6 @@ export default function ProductPhotographyArPage() {
           <span>6 دقائق للقراءة</span>
         </div>
 
-        <div style={{ width: "100%", height: "420px", borderRadius: "4px", marginBottom: "3rem", overflow: "hidden", position: "relative" }}>
-        </div>
 
         <p style={{ fontSize: "1.1rem", marginBottom: "1.5rem" }}>
           في عالم التجارة الإلكترونية، الصورة هي البائع الأول. المستهلك في دبي لا يستطيع لمس المنتج

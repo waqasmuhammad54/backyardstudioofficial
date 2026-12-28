@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { blogLanguages } from "@/lib/blogTranslations";
 import { PostExtras, PostHero, PostPrices } from "@/components/blog/LocalizedPostParts";
 
 export const metadata: Metadata = {
@@ -6,11 +7,8 @@ export const metadata: Metadata = {
   description:
     "تصوير الطعام في دبي من 1,500 درهم. تصوير المنيو، حملات F&B، محتوى منصات التوصيل للمطاعم وسلاسل الفنادق في الإمارات. احجز الآن.",
   alternates: {
+    languages: blogLanguages("ar", "taswir-taaam-dubai-2026"),
     canonical: "https://www.backyardstudioofficial.com/ar/blog/taswir-taaam-dubai-2026",
-    languages: {
-      en: "https://www.backyardstudioofficial.com/blog/food-photography-dubai-2026",
-      ar: "https://www.backyardstudioofficial.com/ar/blog/taswir-taaam-dubai-2026",
-    },
   },
   openGraph: {
     locale: "ar_AE",
@@ -73,9 +71,7 @@ export default function FoodPhotographyArPage() {
           <span>8 دقائق للقراءة</span>
         </div>
 
-        <div style={{ width: "100%", height: "420px", borderRadius: "4px", marginBottom: "3rem", overflow: "hidden", position: "relative" }}>
         <PostHero src="/images/work/restaurant-bts.webp" alt="تصوير الطعام في دبي 2026 صور تُباع وتُقنع قبل أول قضمة" />
-        </div>
 
         <p style={{ fontSize: "1.1rem", marginBottom: "1.5rem" }}>
           في دبي، قبل أن يقرأ الزبون قائمة الطعام، يرى الصورة. وفي عالم منصات التواصل الاجتماعي وتطبيقات
@@ -83,7 +79,7 @@ export default function FoodPhotographyArPage() {
           تصوير احترافي للطعام تلاحظ فارقاً واضحاً في معدلات الطلب وتفاعل المتابعين.
         </p>
         <p style={{ marginBottom: "2.5rem" }}>
-          باكيارد ستوديو عملت مع أكثر من 120 مطعماً وعلامة تجارية في قطاع الأغذية والمشروبات بدبي والإمارات.
+          يصوّر باكيارد ستوديو للمطاعم والمقاهي وعلامات الأغذية في دبي والإمارات.
           من مطاعم الشاورما الشعبية في ديرة إلى مطاعم المائدة الواحدة في فنادق نخلة جميرا — نعرف كيف
           نجعل كل طبق يبدو كما يستحق.
         </p>
@@ -92,7 +88,7 @@ export default function FoodPhotographyArPage() {
           لماذا تصوير الطعام الاحترافي قرار تجاري لا رفاهية؟
         </h2>
         <p style={{ marginBottom: "1.2rem" }}>
-          الأرقام واضحة: الطلبات على المنصات ترتفع بمعدل 30-40% عندما تُستبدل صور الهاتف بصور احترافية.
+          على شاشة الهاتف يختار الزبون بعينيه أولاً، والصورة الواضحة تختصر عليه القرار.
           حساب إنستغرام بصور عالية الجودة يجذب متابعين أكثر ويحقق مبيعات مباشرة. المنيو الرقمي ذو الصور
           الجذابة يزيد متوسط الطلب للزبون الواحد.
         </p>

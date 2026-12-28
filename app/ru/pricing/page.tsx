@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import NextLinks from "@/components/shared/NextLinks";
 
 export const metadata: Metadata = {
   title: "Цены на производство в Дубае 2026 | Пакеты",
@@ -204,6 +205,7 @@ export default function RuPricingPage() {
         </div>
         <p style={{ fontFamily: "Inter, sans-serif", color: "rgba(245,240,225,0.68)", fontSize: "0.75rem", marginTop: "2rem" }}>Все цены в AED. НДС применяется по необходимости. Цены актуальны по состоянию на 2026 год.</p>
       </section>
+      <NextLinks heading="Что посмотреть дальше" links={[{"label": "О студии", "href": "/ru/about"}, {"label": "Наши фильмы", "href": "/ru/portfolio"}, {"label": "Отзывы клиентов", "href": "/ru/testimonials"}, {"label": "Работа во всех эмиратах", "href": "/ru/locations"}, {"label": "Получить расчёт", "href": "/ru/contact"}, {"label": "Съёмка мероприятий", "href": "/ru/services/event-videography"}, {"label": "Съёмка Reels", "href": "/ru/services/reels"}, {"label": "Корпоративные фильмы", "href": "/ru/services/corporate-films"}, {"label": "Предметная съёмка", "href": "/ru/services/product-shoots"}]} />
     </>
   );
 }

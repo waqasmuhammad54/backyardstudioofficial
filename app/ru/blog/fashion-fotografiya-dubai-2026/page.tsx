@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { blogLanguages } from "@/lib/blogTranslations";
 import { PostExtras, PostHero, PostPrices } from "@/components/blog/LocalizedPostParts";
 
 export const metadata: Metadata = {
@@ -6,11 +7,8 @@ export const metadata: Metadata = {
   description:
     "Профессиональная фэшн фотосессия в Дубае для брендов, дизайнеров и инфлюенсеров. От 1 950 AED. Студийная и выездная съёмка, сдача за 72 часа.",
   alternates: {
+    languages: blogLanguages("ru", "fashion-fotografiya-dubai-2026"),
     canonical: "https://www.backyardstudioofficial.com/ru/blog/fashion-fotografiya-dubai-2026",
-    languages: {
-      ru: "https://www.backyardstudioofficial.com/ru/blog/fashion-fotografiya-dubai-2026",
-      en: "https://www.backyardstudioofficial.com/blog/fashion-photography-dubai-2026",
-    },
   },
   openGraph: {
     locale: "ru_RU",

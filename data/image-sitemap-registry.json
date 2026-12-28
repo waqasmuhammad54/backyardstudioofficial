@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-27T22:52:41.135Z",
+  "generatedAt": "2026-12-28T00:20:48.388Z",
   "source": "Verified live canonical crawl",
-  "pageCount": 266,
-  "imageReferenceCount": 932,
-  "uniqueImageCount": 121,
+  "pageCount": 320,
+  "imageReferenceCount": 883,
+  "uniqueImageCount": 116,
   "entries": [
     {
       "pageUrl": "https://www.backyardstudioofficial.com",
@@ -163,23 +163,309 @@
       ]
     },
     {
+      "pageUrl": "https://www.backyardstudioofficial.com/ar/blog/asear-tasswirvideo-dubai-2026",
+      "images": [
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/on-location.webp",
+          "alt": "أسعار تصوير الفيديو في دبي 2026 دليل شامل للميزانية والتوقعات"
+        }
+      ]
+    },
+    {
+      "pageUrl": "https://www.backyardstudioofficial.com/ar/blog/asear-video-sharkati-dubai-2026",
+      "images": [
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/corporate-training.webp",
+          "alt": "أسعار إنتاج الفيديو الشركاتي في دبي 2026"
+        }
+      ]
+    },
+    {
+      "pageUrl": "https://www.backyardstudioofficial.com/ar/blog/intaj-klip-musiqi-dubai-2026",
+      "images": [
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/on-location.webp",
+          "alt": "إنتاج كليب موسيقي في دبي 2026 رؤية إخراجية واضحة، تنفيذ سينمائي لا تنازل فيه"
+        }
+      ]
+    },
+    {
+      "pageUrl": "https://www.backyardstudioofficial.com/ar/blog/musawir-khetuba-ihtirafiya-dubai-2026",
+      "images": [
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/couple-film.webp",
+          "alt": "مصور الخطوبة الاحترافي في دبي 2026 صور تعكس قصة حبكما بأسلوب حقيقي"
+        }
+      ]
+    },
+    {
+      "pageUrl": "https://www.backyardstudioofficial.com/ar/blog/sani-muhtawa-shbaka-ijtimaia-dubai-2026",
+      "images": [
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/restaurant-bts.webp",
+          "alt": "صانع محتوى السوشيال ميديا في دبي 2026 محتوى يبني جمهوراً حقيقياً"
+        }
+      ]
+    },
+    {
+      "pageUrl": "https://www.backyardstudioofficial.com/ar/blog/tasjil-video-faaliyat-dubai-2026",
+      "images": [
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/showreel.webp",
+          "alt": "تصوير فيديو الفعاليات في دبي 2026 هايلايت يُنشر قبل نهاية الليلة"
+        }
+      ]
+    },
+    {
+      "pageUrl": "https://www.backyardstudioofficial.com/ar/blog/taswir-afraah-arabiya-dubai-2026",
+      "images": [
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/wedding-film.webp",
+          "alt": "تصوير الأفراح العربية في دبي 2026 مجلس العرس، الحناء، الوليمة — توثيق كامل"
+        }
+      ]
+    },
+    {
+      "pageUrl": "https://www.backyardstudioofficial.com/ar/blog/taswir-aqariya-dubai-2026",
+      "images": [
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/marina-holiday-home.webp",
+          "alt": "تصوير عقاري في دبي 2026 صور تبيع العقار — قبل أي زيارة"
+        }
+      ]
+    },
+    {
+      "pageUrl": "https://www.backyardstudioofficial.com/ar/blog/taswir-aris-hindi-dubai-2026",
+      "images": [
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/wedding-film.webp",
+          "alt": "تصوير أعراس هندية في دبي 2026 مهندي، بارات، ريسبشن — توثيق كامل"
+        }
+      ]
+    },
+    {
+      "pageUrl": "https://www.backyardstudioofficial.com/ar/blog/taswir-khetuba-dubai-2026",
+      "images": [
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/couple-film.webp",
+          "alt": "تصوير الخطوبة في دبي 2026 جلسة لا تُنسى في أجمل مواقع المدينة"
+        }
+      ]
+    },
+    {
+      "pageUrl": "https://www.backyardstudioofficial.com/ar/blog/taswir-mataam-ihtirafi-dubai-2026",
+      "images": [
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/restaurant-bts.webp",
+          "alt": "تصوير الطعام الاحترافي في دبي 2026 اجعل طعامك لا يُقاوَم بصرياً"
+        }
+      ]
+    },
+    {
+      "pageUrl": "https://www.backyardstudioofficial.com/ar/blog/taswir-moda-ihtirafiya-dubai-2026",
+      "images": [
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/fashion-film.webp",
+          "alt": "تصوير الموضة الاحترافي في دبي 2026 صور تحكي قصة علامتك التجارية"
+        }
+      ]
+    },
+    {
+      "pageUrl": "https://www.backyardstudioofficial.com/ar/blog/taswir-muatamart-dubai-2026",
+      "images": [
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/showreel.webp",
+          "alt": "تصوير المؤتمرات والفعاليات في دبي 2026 هايلايت سريع، جودة احترافية، حضور كامل"
+        }
+      ]
+    },
+    {
+      "pageUrl": "https://www.backyardstudioofficial.com/ar/blog/taswir-nikah-dubai-2026",
+      "images": [
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/wedding-film.webp",
+          "alt": "تصوير النكاح في دبي 2026 توثيق رقيق لأقدس المواثيق"
+        }
+      ]
+    },
+    {
+      "pageUrl": "https://www.backyardstudioofficial.com/ar/blog/taswir-riyadi-dubai-2026",
+      "images": [
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/show-jumping.webp",
+          "alt": "تصوير رياضي في دبي 2026 القوة والحركة — اللحظة الحقيقية"
+        }
+      ]
+    },
+    {
+      "pageUrl": "https://www.backyardstudioofficial.com/ar/blog/taswir-taaam-dubai-2026",
+      "images": [
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/restaurant-bts.webp",
+          "alt": "تصوير الطعام في دبي 2026 صور تُباع وتُقنع قبل أول قضمة"
+        }
+      ]
+    },
+    {
+      "pageUrl": "https://www.backyardstudioofficial.com/ar/blog/taswir-uslub-hayat-dubai-2026",
+      "images": [
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/dubai-destination.webp",
+          "alt": "تصوير أسلوب الحياة في دبي 2026 جلسات تعكس حياتك الحقيقية في أجمل مدينة"
+        }
+      ]
+    },
+    {
+      "pageUrl": "https://www.backyardstudioofficial.com/ar/blog/taswir-zifaf-arabi-dubai-2026",
+      "images": [
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/wedding-film.webp",
+          "alt": "تصوير حفلات الزفاف العربية في دبي 2026 لبنانية، خليجية، مصرية — فريق يفهم ثقافتك"
+        }
+      ]
+    },
+    {
+      "pageUrl": "https://www.backyardstudioofficial.com/ar/blog/taswir-zifaf-emirati-dubai-2026",
+      "images": [
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/wedding-film.webp",
+          "alt": "تصوير حفلات الزفاف الإماراتية في دبي 2026 خبرة خليجية أصيلة، فريق عربي متخصص"
+        }
+      ]
+    },
+    {
+      "pageUrl": "https://www.backyardstudioofficial.com/ar/blog/taswir-zifaf-hindi-dubai-2026",
+      "images": [
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/wedding-film.webp",
+          "alt": "تصوير الأعراس الهندية في دبي 2026 دليلك الكامل — باقات، أسعار، خبرة ميدانية"
+        }
+      ]
+    },
+    {
+      "pageUrl": "https://www.backyardstudioofficial.com/ar/blog/taswir-zifaf-wajiha-dubai-2026",
+      "images": [
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/wedding-film.webp",
+          "alt": "تصوير أعراس الوجهة في دبي 2026 فنادق فاخرة، مناظر أيقونية، ذكريات أبدية"
+        }
+      ]
+    },
+    {
+      "pageUrl": "https://www.backyardstudioofficial.com/ar/blog/taswirafidiyat-dubai-2026",
+      "images": [
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/showreel.webp",
+          "alt": "تصوير الفعاليات في دبي 2026"
+        }
+      ]
+    },
+    {
+      "pageUrl": "https://www.backyardstudioofficial.com/ar/blog/taswiremolak-dubai-2026",
+      "images": [
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/marina-holiday-home.webp",
+          "alt": "تصوير العقارات في دبي 2026 دليل الأسعار والخدمات الاحترافية"
+        }
+      ]
+    },
+    {
+      "pageUrl": "https://www.backyardstudioofficial.com/ar/blog/taswirzifaf-dubai-2026",
+      "images": [
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/wedding-film.webp",
+          "alt": "تصوير حفلات الزفاف في دبي 2026 دليلك الكامل لاختيار المصور المثالي"
+        }
+      ]
+    },
+    {
+      "pageUrl": "https://www.backyardstudioofficial.com/ar/blog/video-sharikaat-dubai-2026",
+      "images": [
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/corporate-training.webp",
+          "alt": "إنتاج فيديو الشركات في دبي 2026 الدليل الكامل للأسعار والخدمات"
+        }
+      ]
+    },
+    {
+      "pageUrl": "https://www.backyardstudioofficial.com/ar/portfolio",
+      "images": [
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/apartment-tour.webp",
+          "alt": ""
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/before-after.webp",
+          "alt": ""
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/corporate-gala.webp",
+          "alt": ""
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/corporate-training.webp",
+          "alt": ""
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/couple-film.webp",
+          "alt": ""
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/dking-combat.webp",
+          "alt": ""
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/dubai-destination.webp",
+          "alt": ""
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/fashion-film.webp",
+          "alt": ""
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/marina-holiday-home.webp",
+          "alt": ""
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/on-location.webp",
+          "alt": ""
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/pro-fitness.webp",
+          "alt": ""
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/restaurant-bts.webp",
+          "alt": ""
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/sadpara-documentary.webp",
+          "alt": ""
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/show-jumping.webp",
+          "alt": ""
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/showreel.webp",
+          "alt": ""
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/total-parco-dvc.webp",
+          "alt": ""
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/wedding-film.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
       "pageUrl": "https://www.backyardstudioofficial.com/ar/services/ads-shooting",
       "images": [
         {
-          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-04.webp",
-          "alt": "تصوير الإعلانات والحملات التسويقية — عمل 1"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/events/event-02.webp",
-          "alt": "تصوير الإعلانات والحملات التسويقية"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/events/event-03.webp",
-          "alt": "تصوير الإعلانات والحملات التسويقية — عمل 3"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/products/product-03.webp",
-          "alt": "تصوير الإعلانات والحملات التسويقية — عمل 2"
+          "loc": "https://www.backyardstudioofficial.com/images/hero/hero-wide-v1.webp",
+          "alt": ""
         }
       ]
     },
@@ -187,16 +473,8 @@
       "pageUrl": "https://www.backyardstudioofficial.com/ar/services/automotive",
       "images": [
         {
-          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-04.webp",
-          "alt": "تصوير السيارات في دبي والإمارات — عمل 1"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/events/event-02.webp",
-          "alt": "تصوير السيارات في دبي والإمارات"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/events/event-03.webp",
-          "alt": "تصوير السيارات في دبي والإمارات — عمل 2"
+          "loc": "https://www.backyardstudioofficial.com/images/hero/hero-wide-v1.webp",
+          "alt": ""
         }
       ]
     },
@@ -204,20 +482,8 @@
       "pageUrl": "https://www.backyardstudioofficial.com/ar/services/brand-events",
       "images": [
         {
-          "loc": "https://www.backyardstudioofficial.com/images/events/event-01.webp",
-          "alt": "أحداث وإطلاقات العلامات التجارية"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/events/event-02.webp",
-          "alt": "أحداث وإطلاقات العلامات التجارية — عمل 1"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/events/event-05.webp",
-          "alt": "أحداث وإطلاقات العلامات التجارية — عمل 2"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/events/event-06.webp",
-          "alt": "أحداث وإطلاقات العلامات التجارية — عمل 3"
+          "loc": "https://www.backyardstudioofficial.com/images/work/showreel.webp",
+          "alt": ""
         }
       ]
     },
@@ -225,16 +491,8 @@
       "pageUrl": "https://www.backyardstudioofficial.com/ar/services/car-commercials",
       "images": [
         {
-          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-04.webp",
-          "alt": "إعلانات السيارات التجارية — دبي والإمارات — عمل 1"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-10.webp",
-          "alt": "إعلانات السيارات التجارية — دبي والإمارات — عمل 2"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/events/event-02.webp",
-          "alt": "إعلانات السيارات التجارية — دبي والإمارات"
+          "loc": "https://www.backyardstudioofficial.com/images/hero/hero-wide-v1.webp",
+          "alt": ""
         }
       ]
     },
@@ -242,16 +500,12 @@
       "pageUrl": "https://www.backyardstudioofficial.com/ar/services/corporate-brand-films",
       "images": [
         {
-          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-04.webp",
-          "alt": "أفلام هوية العلامة التجارية — دبي — عمل 2"
+          "loc": "https://www.backyardstudioofficial.com/images/work/corporate-training.webp",
+          "alt": ""
         },
         {
-          "loc": "https://www.backyardstudioofficial.com/images/events/event-01.webp",
-          "alt": "أفلام هوية العلامة التجارية — دبي — عمل 1"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/events/event-05.webp",
-          "alt": "أفلام هوية العلامة التجارية — دبي"
+          "loc": "https://www.backyardstudioofficial.com/images/work/showreel.webp",
+          "alt": ""
         }
       ]
     },
@@ -259,16 +513,12 @@
       "pageUrl": "https://www.backyardstudioofficial.com/ar/services/corporate-films",
       "images": [
         {
-          "loc": "https://www.backyardstudioofficial.com/images/events/event-01.webp",
-          "alt": "أفلام الشركات والمؤسسات — دبي — عمل 1"
+          "loc": "https://www.backyardstudioofficial.com/images/work/corporate-training.webp",
+          "alt": ""
         },
         {
-          "loc": "https://www.backyardstudioofficial.com/images/events/event-05.webp",
-          "alt": "أفلام الشركات والمؤسسات — دبي"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/events/event-06.webp",
-          "alt": "أفلام الشركات والمؤسسات — دبي — عمل 2"
+          "loc": "https://www.backyardstudioofficial.com/images/work/showreel.webp",
+          "alt": ""
         }
       ]
     },
@@ -276,16 +526,12 @@
       "pageUrl": "https://www.backyardstudioofficial.com/ar/services/corporate-videography",
       "images": [
         {
-          "loc": "https://www.backyardstudioofficial.com/images/events/event-01.webp",
-          "alt": "تصوير فيديو الشركات والمؤتمرات"
+          "loc": "https://www.backyardstudioofficial.com/images/work/corporate-training.webp",
+          "alt": ""
         },
         {
-          "loc": "https://www.backyardstudioofficial.com/images/events/event-03.webp",
-          "alt": "تصوير فيديو الشركات والمؤتمرات — عمل 2"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/events/event-05.webp",
-          "alt": "تصوير فيديو الشركات والمؤتمرات — عمل 1"
+          "loc": "https://www.backyardstudioofficial.com/images/work/showreel.webp",
+          "alt": ""
         }
       ]
     },
@@ -293,16 +539,8 @@
       "pageUrl": "https://www.backyardstudioofficial.com/ar/services/documentary",
       "images": [
         {
-          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-01.webp",
-          "alt": "إنتاج الأفلام الوثائقية — دبي والإمارات — عمل 2"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/events/event-01.webp",
-          "alt": "إنتاج الأفلام الوثائقية — دبي والإمارات — عمل 1"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/events/event-06.webp",
-          "alt": "إنتاج الأفلام الوثائقية — دبي والإمارات"
+          "loc": "https://www.backyardstudioofficial.com/images/hero/hero-wide-v1.webp",
+          "alt": ""
         }
       ]
     },
@@ -310,20 +548,8 @@
       "pageUrl": "https://www.backyardstudioofficial.com/ar/services/dvcs",
       "images": [
         {
-          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-04.webp",
-          "alt": "إعلانات DVC وفيديوهات تجارية دبي"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-05.webp",
-          "alt": "إعلانات DVC وفيديوهات تجارية دبي — عمل 1"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-10.webp",
-          "alt": "إعلانات DVC وفيديوهات تجارية دبي — عمل 3"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-13.webp",
-          "alt": "إعلانات DVC وفيديوهات تجارية دبي — عمل 2"
+          "loc": "https://www.backyardstudioofficial.com/images/hero/hero-wide-v1.webp",
+          "alt": ""
         }
       ]
     },
@@ -331,16 +557,12 @@
       "pageUrl": "https://www.backyardstudioofficial.com/ar/services/event-video-editing",
       "images": [
         {
-          "loc": "https://www.backyardstudioofficial.com/images/events/event-01.webp",
-          "alt": "مونتاج فيديو الفعاليات — عمل 1"
+          "loc": "https://www.backyardstudioofficial.com/images/work/show-jumping.webp",
+          "alt": ""
         },
         {
-          "loc": "https://www.backyardstudioofficial.com/images/events/event-03.webp",
-          "alt": "مونتاج فيديو الفعاليات"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/events/event-05.webp",
-          "alt": "مونتاج فيديو الفعاليات — عمل 2"
+          "loc": "https://www.backyardstudioofficial.com/images/work/showreel.webp",
+          "alt": ""
         }
       ]
     },
@@ -348,20 +570,16 @@
       "pageUrl": "https://www.backyardstudioofficial.com/ar/services/event-videography",
       "images": [
         {
-          "loc": "https://www.backyardstudioofficial.com/images/events/event-01.webp",
-          "alt": "تصوير فيديو الفعاليات والمؤتمرات"
+          "loc": "https://www.backyardstudioofficial.com/images/work/on-location.webp",
+          "alt": ""
         },
         {
-          "loc": "https://www.backyardstudioofficial.com/images/events/event-02.webp",
-          "alt": "تصوير فيديو الفعاليات والمؤتمرات — عمل 1"
+          "loc": "https://www.backyardstudioofficial.com/images/work/show-jumping.webp",
+          "alt": ""
         },
         {
-          "loc": "https://www.backyardstudioofficial.com/images/events/event-03.webp",
-          "alt": "تصوير فيديو الفعاليات والمؤتمرات — عمل 2"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/events/event-05.webp",
-          "alt": "تصوير فيديو الفعاليات والمؤتمرات — عمل 3"
+          "loc": "https://www.backyardstudioofficial.com/images/work/showreel.webp",
+          "alt": ""
         }
       ]
     },
@@ -369,20 +587,8 @@
       "pageUrl": "https://www.backyardstudioofficial.com/ar/services/fashion-shoots",
       "images": [
         {
-          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-04.webp",
-          "alt": "تصوير الأزياء والموضة في دبي — عمل 1"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-10.webp",
-          "alt": "تصوير الأزياء والموضة في دبي — عمل 2"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-13.webp",
-          "alt": "تصوير الأزياء والموضة في دبي — عمل 3"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-24.webp",
-          "alt": "تصوير الأزياء والموضة في دبي"
+          "loc": "https://www.backyardstudioofficial.com/images/hero/hero-wide-v1.webp",
+          "alt": ""
         }
       ]
     },
@@ -390,16 +596,8 @@
       "pageUrl": "https://www.backyardstudioofficial.com/ar/services/food",
       "images": [
         {
-          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-05.webp",
-          "alt": "تصوير الطعام والمطاعم في دبي — عمل 2"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/products/product-01.webp",
-          "alt": "تصوير الطعام والمطاعم في دبي — عمل 1"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/products/product-03.webp",
-          "alt": "تصوير الطعام والمطاعم في دبي"
+          "loc": "https://www.backyardstudioofficial.com/images/work/restaurant-bts.webp",
+          "alt": ""
         }
       ]
     },
@@ -407,16 +605,12 @@
       "pageUrl": "https://www.backyardstudioofficial.com/ar/services/hotel-photography",
       "images": [
         {
-          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-05.webp",
-          "alt": "تصوير الفنادق والمنتجعات في دبي — عمل 2"
+          "loc": "https://www.backyardstudioofficial.com/images/work/apartment-tour.webp",
+          "alt": ""
         },
         {
-          "loc": "https://www.backyardstudioofficial.com/images/events/event-04.webp",
-          "alt": "تصوير الفنادق والمنتجعات في دبي — عمل 1"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/events/event-05.webp",
-          "alt": "تصوير الفنادق والمنتجعات في دبي"
+          "loc": "https://www.backyardstudioofficial.com/images/work/marina-holiday-home.webp",
+          "alt": ""
         }
       ]
     },
@@ -424,20 +618,8 @@
       "pageUrl": "https://www.backyardstudioofficial.com/ar/services/photo-shoots",
       "images": [
         {
-          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-04.webp",
-          "alt": "جلسات تصوير احترافية دبي"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-13.webp",
-          "alt": "جلسات تصوير احترافية دبي — عمل 3"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/products/product-03.webp",
-          "alt": "جلسات تصوير احترافية دبي — عمل 2"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/wedding/wedding-06.webp",
-          "alt": "جلسات تصوير احترافية دبي — عمل 1"
+          "loc": "https://www.backyardstudioofficial.com/images/hero/hero-wide-v1.webp",
+          "alt": ""
         }
       ]
     },
@@ -445,16 +627,8 @@
       "pageUrl": "https://www.backyardstudioofficial.com/ar/services/podcast",
       "images": [
         {
-          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-01.webp",
-          "alt": "إنتاج البودكاست بدبي — عمل 2"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/events/event-02.webp",
-          "alt": "إنتاج البودكاست بدبي — عمل 1"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/events/event-04.webp",
-          "alt": "إنتاج البودكاست بدبي"
+          "loc": "https://www.backyardstudioofficial.com/images/hero/hero-wide-v1.webp",
+          "alt": ""
         }
       ]
     },
@@ -462,16 +636,8 @@
       "pageUrl": "https://www.backyardstudioofficial.com/ar/services/pre-post-production",
       "images": [
         {
-          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-01.webp",
-          "alt": "خدمات ما قبل وما بعد الإنتاج"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-04.webp",
-          "alt": "خدمات ما قبل وما بعد الإنتاج — عمل 1"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-13.webp",
-          "alt": "خدمات ما قبل وما بعد الإنتاج — عمل 2"
+          "loc": "https://www.backyardstudioofficial.com/images/hero/hero-wide-v1.webp",
+          "alt": ""
         }
       ]
     },
@@ -479,16 +645,8 @@
       "pageUrl": "https://www.backyardstudioofficial.com/ar/services/product-shoots",
       "images": [
         {
-          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-13.webp",
-          "alt": "تصوير المنتجات والبضائع دبي — عمل 2"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/products/product-01.webp",
-          "alt": "تصوير المنتجات والبضائع دبي"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/products/product-03.webp",
-          "alt": "تصوير المنتجات والبضائع دبي — عمل 1"
+          "loc": "https://www.backyardstudioofficial.com/images/hero/hero-wide-v1.webp",
+          "alt": ""
         }
       ]
     },
@@ -496,16 +654,16 @@
       "pageUrl": "https://www.backyardstudioofficial.com/ar/services/real-estate",
       "images": [
         {
-          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-13.webp",
-          "alt": "تصوير العقارات والمشاريع الإنشائية دبي — عمل 2"
+          "loc": "https://www.backyardstudioofficial.com/images/work/apartment-tour.webp",
+          "alt": ""
         },
         {
-          "loc": "https://www.backyardstudioofficial.com/images/events/event-01.webp",
-          "alt": "تصوير العقارات والمشاريع الإنشائية دبي — عمل 1"
+          "loc": "https://www.backyardstudioofficial.com/images/work/before-after.webp",
+          "alt": ""
         },
         {
-          "loc": "https://www.backyardstudioofficial.com/images/events/event-05.webp",
-          "alt": "تصوير العقارات والمشاريع الإنشائية دبي"
+          "loc": "https://www.backyardstudioofficial.com/images/work/marina-holiday-home.webp",
+          "alt": ""
         }
       ]
     },
@@ -513,20 +671,20 @@
       "pageUrl": "https://www.backyardstudioofficial.com/ar/services/reels",
       "images": [
         {
-          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-04.webp",
-          "alt": "إنتاج ريلز احترافية دبي — عمل 2"
+          "loc": "https://www.backyardstudioofficial.com/images/work/marina-holiday-home.webp",
+          "alt": ""
         },
         {
-          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-10.webp",
-          "alt": "إنتاج ريلز احترافية دبي — عمل 3"
+          "loc": "https://www.backyardstudioofficial.com/images/work/pro-fitness.webp",
+          "alt": ""
         },
         {
-          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-13.webp",
-          "alt": "إنتاج ريلز احترافية دبي"
+          "loc": "https://www.backyardstudioofficial.com/images/work/restaurant-bts.webp",
+          "alt": ""
         },
         {
-          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-24.webp",
-          "alt": "إنتاج ريلز احترافية دبي — عمل 1"
+          "loc": "https://www.backyardstudioofficial.com/images/work/show-jumping.webp",
+          "alt": ""
         }
       ]
     },
@@ -534,20 +692,16 @@
       "pageUrl": "https://www.backyardstudioofficial.com/ar/services/social-media-content",
       "images": [
         {
-          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-01.webp",
-          "alt": "محتوى السوشيال ميديا دبي — عمل 1"
+          "loc": "https://www.backyardstudioofficial.com/images/work/marina-holiday-home.webp",
+          "alt": ""
         },
         {
-          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-04.webp",
-          "alt": "محتوى السوشيال ميديا دبي — عمل 2"
+          "loc": "https://www.backyardstudioofficial.com/images/work/pro-fitness.webp",
+          "alt": ""
         },
         {
-          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-05.webp",
-          "alt": "محتوى السوشيال ميديا دبي"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-13.webp",
-          "alt": "محتوى السوشيال ميديا دبي — عمل 3"
+          "loc": "https://www.backyardstudioofficial.com/images/work/restaurant-bts.webp",
+          "alt": ""
         }
       ]
     },
@@ -555,20 +709,16 @@
       "pageUrl": "https://www.backyardstudioofficial.com/ar/services/social-media-shoots",
       "images": [
         {
-          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-01.webp",
-          "alt": "جلسات تصوير السوشيال ميديا دبي — عمل 1"
+          "loc": "https://www.backyardstudioofficial.com/images/work/on-location.webp",
+          "alt": ""
         },
         {
-          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-05.webp",
-          "alt": "جلسات تصوير السوشيال ميديا دبي"
+          "loc": "https://www.backyardstudioofficial.com/images/work/restaurant-bts.webp",
+          "alt": ""
         },
         {
-          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-13.webp",
-          "alt": "جلسات تصوير السوشيال ميديا دبي — عمل 2"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-24.webp",
-          "alt": "جلسات تصوير السوشيال ميديا دبي — عمل 3"
+          "loc": "https://www.backyardstudioofficial.com/images/work/show-jumping.webp",
+          "alt": ""
         }
       ]
     },
@@ -576,16 +726,8 @@
       "pageUrl": "https://www.backyardstudioofficial.com/ar/services/testimonial-videos",
       "images": [
         {
-          "loc": "https://www.backyardstudioofficial.com/images/events/event-01.webp",
-          "alt": "فيديوهات الشهادات والتقييمات — عمل 1"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/events/event-02.webp",
-          "alt": "فيديوهات الشهادات والتقييمات — عمل 2"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/events/event-04.webp",
-          "alt": "فيديوهات الشهادات والتقييمات"
+          "loc": "https://www.backyardstudioofficial.com/images/hero/hero-wide-v1.webp",
+          "alt": ""
         }
       ]
     },
@@ -593,16 +735,8 @@
       "pageUrl": "https://www.backyardstudioofficial.com/ar/services/travel-lifestyle",
       "images": [
         {
-          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-01.webp",
-          "alt": "تصوير السياحة ونمط الحياة في الإمارات — عمل 1"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-05.webp",
-          "alt": "تصوير السياحة ونمط الحياة في الإمارات — عمل 2"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-10.webp",
-          "alt": "تصوير السياحة ونمط الحياة في الإمارات"
+          "loc": "https://www.backyardstudioofficial.com/images/hero/hero-wide-v1.webp",
+          "alt": ""
         }
       ]
     },
@@ -610,16 +744,8 @@
       "pageUrl": "https://www.backyardstudioofficial.com/ar/services/tv-commercials",
       "images": [
         {
-          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-04.webp",
-          "alt": "إنتاج إعلانات التلفزيون — TVC دبي — عمل 1"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-13.webp",
-          "alt": "إنتاج إعلانات التلفزيون — TVC دبي"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/events/event-02.webp",
-          "alt": "إنتاج إعلانات التلفزيون — TVC دبي — عمل 2"
+          "loc": "https://www.backyardstudioofficial.com/images/hero/hero-wide-v1.webp",
+          "alt": ""
         }
       ]
     },
@@ -627,16 +753,8 @@
       "pageUrl": "https://www.backyardstudioofficial.com/ar/services/youtube-content",
       "images": [
         {
-          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-01.webp",
-          "alt": "إنتاج محتوى يوتيوب دبي"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-04.webp",
-          "alt": "إنتاج محتوى يوتيوب دبي — عمل 1"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-05.webp",
-          "alt": "إنتاج محتوى يوتيوب دبي — عمل 2"
+          "loc": "https://www.backyardstudioofficial.com/images/hero/hero-wide-v1.webp",
+          "alt": ""
         }
       ]
     },
@@ -3271,23 +3389,282 @@
       ]
     },
     {
+      "pageUrl": "https://www.backyardstudioofficial.com/ru/blog/arabskaya-svadba-fotografiya-dubai-2026",
+      "images": [
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/wedding-film.webp",
+          "alt": "Арабская свадьба: фотосъёмка в Дубае 2026 Культурная деликатность и профессиональное качес"
+        }
+      ]
+    },
+    {
+      "pageUrl": "https://www.backyardstudioofficial.com/ru/blog/fashion-fotografiya-dubai-2026",
+      "images": [
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/fashion-film.webp",
+          "alt": "Фэшн фотография в Дубае 2026 Снимки, которые продают образ"
+        }
+      ]
+    },
+    {
+      "pageUrl": "https://www.backyardstudioofficial.com/ru/blog/fotograf-na-pomolvku-dubai-2026",
+      "images": [
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/couple-film.webp",
+          "alt": "Фотограф на помолвку в Дубае 2026 Ваша история — в каждом кадре"
+        }
+      ]
+    },
+    {
+      "pageUrl": "https://www.backyardstudioofficial.com/ru/blog/fotograf-para-dubai-2026",
+      "images": [
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/couple-film.webp",
+          "alt": "Фотограф для пар в Дубае 2026 Живые кадры, настоящие эмоции"
+        }
+      ]
+    },
+    {
+      "pageUrl": "https://www.backyardstudioofficial.com/ru/blog/fotografiya-edy-dubai-2026",
+      "images": [
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/restaurant-bts.webp",
+          "alt": "Фудфотография в Дубае 2026 Снимаем еду, которую хочется заказать"
+        }
+      ]
+    },
+    {
+      "pageUrl": "https://www.backyardstudioofficial.com/ru/blog/fotografiya-nedvizhimosti-dubai-2026",
+      "images": [
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/marina-holiday-home.webp",
+          "alt": "Фотография недвижимости в Дубае 2026"
+        }
+      ]
+    },
+    {
+      "pageUrl": "https://www.backyardstudioofficial.com/ru/blog/fotografiya-restoranov-dubai-2026",
+      "images": [
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/restaurant-bts.webp",
+          "alt": "Фотосъёмка ресторанов и еды в Дубае 2026 Контент, который заставляет бронировать столик"
+        }
+      ]
+    },
+    {
+      "pageUrl": "https://www.backyardstudioofficial.com/ru/blog/fotosyomka-feropriiatiy-dubai-2026",
+      "images": [
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/showreel.webp",
+          "alt": "Фотосъёмка мероприятий в Дубае 2026 Корпоративы, конференции, запуски продуктов"
+        }
+      ]
+    },
+    {
+      "pageUrl": "https://www.backyardstudioofficial.com/ru/blog/indiyskaya-svadba-fotografiya-dubai-2026",
+      "images": [
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/wedding-film.webp",
+          "alt": "Индийская свадьба: фотосъёмка в Дубае 2026 Мехенди, бараат, рецепшн — полное сопровождение"
+        }
+      ]
+    },
+    {
+      "pageUrl": "https://www.backyardstudioofficial.com/ru/blog/korporativnoe-video-dubai-2026",
+      "images": [
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/corporate-training.webp",
+          "alt": "Корпоративное видео в Дубае 2026 Цены, виды и как выбрать студию"
+        }
+      ]
+    },
+    {
+      "pageUrl": "https://www.backyardstudioofficial.com/ru/blog/kreator-kontenta-sotssetey-dubai-2026",
+      "images": [
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/restaurant-bts.webp",
+          "alt": "Создатель контента для соцсетей в Дубае 2026 Контент, который строит реальную аудиторию"
+        }
+      ]
+    },
+    {
+      "pageUrl": "https://www.backyardstudioofficial.com/ru/blog/layfstayl-fotografiya-dubai-2026",
+      "images": [
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/dubai-destination.webp",
+          "alt": "Лайфстайл фотосъёмка в Дубае 2026 Живые кадры, которые строят вашу аудиторию"
+        }
+      ]
+    },
+    {
+      "pageUrl": "https://www.backyardstudioofficial.com/ru/blog/nikah-fotografiya-dubai-2026",
+      "images": [
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/wedding-film.webp",
+          "alt": "Никах фотосъёмка в Дубае 2026 Деликатная документация священного момента"
+        }
+      ]
+    },
+    {
+      "pageUrl": "https://www.backyardstudioofficial.com/ru/blog/predsvadebnaya-fotosessiya-dubai-2026",
+      "images": [
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/couple-film.webp",
+          "alt": "Предсвадебная фотосессия в Дубае 2026 Love Story с видом на золотой закат"
+        }
+      ]
+    },
+    {
+      "pageUrl": "https://www.backyardstudioofficial.com/ru/blog/rily-socsietey-dubai-2026",
+      "images": [
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/restaurant-bts.webp",
+          "alt": "Рилсы и контент для соцсетей в Дубае 2026 Снимаем то, что смотрят и которым делятся"
+        }
+      ]
+    },
+    {
+      "pageUrl": "https://www.backyardstudioofficial.com/ru/blog/semka-nedvizhimosti-dubai-2026",
+      "images": [
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/marina-holiday-home.webp",
+          "alt": "Съёмка недвижимости в Дубае 2026 Цены, форматы и аэросъёмка"
+        }
+      ]
+    },
+    {
+      "pageUrl": "https://www.backyardstudioofficial.com/ru/blog/sportivnyi-fotograf-dubai-2026",
+      "images": [
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/show-jumping.webp",
+          "alt": "Спортивный фотограф в Дубае 2026 Динамика, сила, настоящий момент"
+        }
+      ]
+    },
+    {
+      "pageUrl": "https://www.backyardstudioofficial.com/ru/blog/stoimost-videosemki-dubai-2026",
+      "images": [
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/on-location.webp",
+          "alt": "Стоимость видеосъёмки в Дубае 2026 Реальные цены без воды"
+        }
+      ]
+    },
+    {
+      "pageUrl": "https://www.backyardstudioofficial.com/ru/blog/svadebnyi-fotograf-abu-dhabi-2026",
+      "images": [
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/wedding-film.webp",
+          "alt": "Свадебный фотограф в Абу-Даби 2026"
+        }
+      ]
+    },
+    {
+      "pageUrl": "https://www.backyardstudioofficial.com/ru/blog/svadebnyi-fotograf-dubai-2026",
+      "images": [
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/wedding-film.webp",
+          "alt": "Свадебный фотограф и видеограф в Дубае 2026 Как выбрать и сколько это стоит"
+        }
+      ]
+    },
+    {
+      "pageUrl": "https://www.backyardstudioofficial.com/ru/blog/svadebnyi-fotograf-indiyskaya-svadba-dubai-2026",
+      "images": [
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/wedding-film.webp",
+          "alt": "Фотограф на индийскую свадьбу в Дубае 2026 Мехенди, бараат, рецепшн — полное сопровождение"
+        }
+      ]
+    },
+    {
+      "pageUrl": "https://www.backyardstudioofficial.com/ru/blog/vyezdnaya-svadba-dubai-2026",
+      "images": [
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/wedding-film.webp",
+          "alt": "Выездная свадьба в Дубае 2026 Роскошные локации, кинематографические кадры"
+        }
+      ]
+    },
+    {
+      "pageUrl": "https://www.backyardstudioofficial.com/ru/portfolio",
+      "images": [
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/apartment-tour.webp",
+          "alt": ""
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/before-after.webp",
+          "alt": ""
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/corporate-gala.webp",
+          "alt": ""
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/corporate-training.webp",
+          "alt": ""
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/couple-film.webp",
+          "alt": ""
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/dking-combat.webp",
+          "alt": ""
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/dubai-destination.webp",
+          "alt": ""
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/fashion-film.webp",
+          "alt": ""
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/marina-holiday-home.webp",
+          "alt": ""
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/on-location.webp",
+          "alt": ""
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/pro-fitness.webp",
+          "alt": ""
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/restaurant-bts.webp",
+          "alt": ""
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/sadpara-documentary.webp",
+          "alt": ""
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/show-jumping.webp",
+          "alt": ""
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/showreel.webp",
+          "alt": ""
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/total-parco-dvc.webp",
+          "alt": ""
+        },
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/wedding-film.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
       "pageUrl": "https://www.backyardstudioofficial.com/ru/services/ads-shooting",
       "images": [
         {
-          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-04.webp",
-          "alt": "Рекламная съёмка и маркетинговые кампании — работа 1"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/events/event-02.webp",
-          "alt": "Рекламная съёмка и маркетинговые кампании"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/events/event-03.webp",
-          "alt": "Рекламная съёмка и маркетинговые кампании — работа 3"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/products/product-03.webp",
-          "alt": "Рекламная съёмка и маркетинговые кампании — работа 2"
+          "loc": "https://www.backyardstudioofficial.com/images/hero/hero-wide-v1.webp",
+          "alt": ""
         }
       ]
     },
@@ -3295,16 +3672,8 @@
       "pageUrl": "https://www.backyardstudioofficial.com/ru/services/automotive",
       "images": [
         {
-          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-04.webp",
-          "alt": "Автомобильная фотосъёмка в Дубае — работа 1"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/events/event-02.webp",
-          "alt": "Автомобильная фотосъёмка в Дубае"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/events/event-03.webp",
-          "alt": "Автомобильная фотосъёмка в Дубае — работа 2"
+          "loc": "https://www.backyardstudioofficial.com/images/hero/hero-wide-v1.webp",
+          "alt": ""
         }
       ]
     },
@@ -3312,20 +3681,8 @@
       "pageUrl": "https://www.backyardstudioofficial.com/ru/services/brand-events",
       "images": [
         {
-          "loc": "https://www.backyardstudioofficial.com/images/events/event-01.webp",
-          "alt": "Корпоративные мероприятия и запуски брендов"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/events/event-02.webp",
-          "alt": "Корпоративные мероприятия и запуски брендов — работа 1"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/events/event-05.webp",
-          "alt": "Корпоративные мероприятия и запуски брендов — работа 2"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/events/event-06.webp",
-          "alt": "Корпоративные мероприятия и запуски брендов — работа 3"
+          "loc": "https://www.backyardstudioofficial.com/images/work/showreel.webp",
+          "alt": ""
         }
       ]
     },
@@ -3333,16 +3690,8 @@
       "pageUrl": "https://www.backyardstudioofficial.com/ru/services/car-commercials",
       "images": [
         {
-          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-04.webp",
-          "alt": "Автомобильная реклама в Дубае и ОАЭ — работа 1"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-10.webp",
-          "alt": "Автомобильная реклама в Дубае и ОАЭ — работа 2"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/events/event-02.webp",
-          "alt": "Автомобильная реклама в Дубае и ОАЭ"
+          "loc": "https://www.backyardstudioofficial.com/images/hero/hero-wide-v1.webp",
+          "alt": ""
         }
       ]
     },
@@ -3350,16 +3699,12 @@
       "pageUrl": "https://www.backyardstudioofficial.com/ru/services/corporate-brand-films",
       "images": [
         {
-          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-04.webp",
-          "alt": "Корпоративные брендовые фильмы в Дубае — работа 2"
+          "loc": "https://www.backyardstudioofficial.com/images/work/corporate-training.webp",
+          "alt": ""
         },
         {
-          "loc": "https://www.backyardstudioofficial.com/images/events/event-01.webp",
-          "alt": "Корпоративные брендовые фильмы в Дубае — работа 1"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/events/event-05.webp",
-          "alt": "Корпоративные брендовые фильмы в Дубае"
+          "loc": "https://www.backyardstudioofficial.com/images/work/showreel.webp",
+          "alt": ""
         }
       ]
     },
@@ -3367,16 +3712,12 @@
       "pageUrl": "https://www.backyardstudioofficial.com/ru/services/corporate-films",
       "images": [
         {
-          "loc": "https://www.backyardstudioofficial.com/images/events/event-01.webp",
-          "alt": "Корпоративные фильмы для компаний в Дубае — работа 1"
+          "loc": "https://www.backyardstudioofficial.com/images/work/corporate-training.webp",
+          "alt": ""
         },
         {
-          "loc": "https://www.backyardstudioofficial.com/images/events/event-05.webp",
-          "alt": "Корпоративные фильмы для компаний в Дубае"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/events/event-06.webp",
-          "alt": "Корпоративные фильмы для компаний в Дубае — работа 2"
+          "loc": "https://www.backyardstudioofficial.com/images/work/showreel.webp",
+          "alt": ""
         }
       ]
     },
@@ -3384,16 +3725,12 @@
       "pageUrl": "https://www.backyardstudioofficial.com/ru/services/corporate-videography",
       "images": [
         {
-          "loc": "https://www.backyardstudioofficial.com/images/events/event-01.webp",
-          "alt": "Корпоративная видеосъёмка и конференции"
+          "loc": "https://www.backyardstudioofficial.com/images/work/corporate-training.webp",
+          "alt": ""
         },
         {
-          "loc": "https://www.backyardstudioofficial.com/images/events/event-03.webp",
-          "alt": "Корпоративная видеосъёмка и конференции — работа 2"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/events/event-05.webp",
-          "alt": "Корпоративная видеосъёмка и конференции — работа 1"
+          "loc": "https://www.backyardstudioofficial.com/images/work/showreel.webp",
+          "alt": ""
         }
       ]
     },
@@ -3401,16 +3738,8 @@
       "pageUrl": "https://www.backyardstudioofficial.com/ru/services/documentary",
       "images": [
         {
-          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-01.webp",
-          "alt": "Производство документальных фильмов в ОАЭ — работа 2"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/events/event-01.webp",
-          "alt": "Производство документальных фильмов в ОАЭ — работа 1"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/events/event-06.webp",
-          "alt": "Производство документальных фильмов в ОАЭ"
+          "loc": "https://www.backyardstudioofficial.com/images/hero/hero-wide-v1.webp",
+          "alt": ""
         }
       ]
     },
@@ -3418,20 +3747,8 @@
       "pageUrl": "https://www.backyardstudioofficial.com/ru/services/dvcs",
       "images": [
         {
-          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-04.webp",
-          "alt": "DVC и коммерческая видеосъёмка в Дубае"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-05.webp",
-          "alt": "DVC и коммерческая видеосъёмка в Дубае — работа 1"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-10.webp",
-          "alt": "DVC и коммерческая видеосъёмка в Дубае — работа 3"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-13.webp",
-          "alt": "DVC и коммерческая видеосъёмка в Дубае — работа 2"
+          "loc": "https://www.backyardstudioofficial.com/images/hero/hero-wide-v1.webp",
+          "alt": ""
         }
       ]
     },
@@ -3439,16 +3756,12 @@
       "pageUrl": "https://www.backyardstudioofficial.com/ru/services/event-video-editing",
       "images": [
         {
-          "loc": "https://www.backyardstudioofficial.com/images/events/event-01.webp",
-          "alt": "Монтаж видео мероприятий — работа 1"
+          "loc": "https://www.backyardstudioofficial.com/images/work/show-jumping.webp",
+          "alt": ""
         },
         {
-          "loc": "https://www.backyardstudioofficial.com/images/events/event-03.webp",
-          "alt": "Монтаж видео мероприятий"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/events/event-05.webp",
-          "alt": "Монтаж видео мероприятий — работа 2"
+          "loc": "https://www.backyardstudioofficial.com/images/work/showreel.webp",
+          "alt": ""
         }
       ]
     },
@@ -3456,20 +3769,16 @@
       "pageUrl": "https://www.backyardstudioofficial.com/ru/services/event-videography",
       "images": [
         {
-          "loc": "https://www.backyardstudioofficial.com/images/events/event-01.webp",
-          "alt": "Видеосъёмка мероприятий и конференций"
+          "loc": "https://www.backyardstudioofficial.com/images/work/on-location.webp",
+          "alt": ""
         },
         {
-          "loc": "https://www.backyardstudioofficial.com/images/events/event-02.webp",
-          "alt": "Видеосъёмка мероприятий и конференций — работа 1"
+          "loc": "https://www.backyardstudioofficial.com/images/work/show-jumping.webp",
+          "alt": ""
         },
         {
-          "loc": "https://www.backyardstudioofficial.com/images/events/event-03.webp",
-          "alt": "Видеосъёмка мероприятий и конференций — работа 2"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/events/event-05.webp",
-          "alt": "Видеосъёмка мероприятий и конференций — работа 3"
+          "loc": "https://www.backyardstudioofficial.com/images/work/showreel.webp",
+          "alt": ""
         }
       ]
     },
@@ -3477,20 +3786,8 @@
       "pageUrl": "https://www.backyardstudioofficial.com/ru/services/fashion-shoots",
       "images": [
         {
-          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-04.webp",
-          "alt": "Фэшн-съёмка в Дубае — работа 1"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-10.webp",
-          "alt": "Фэшн-съёмка в Дубае — работа 2"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-13.webp",
-          "alt": "Фэшн-съёмка в Дубае — работа 3"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-24.webp",
-          "alt": "Фэшн-съёмка в Дубае"
+          "loc": "https://www.backyardstudioofficial.com/images/hero/hero-wide-v1.webp",
+          "alt": ""
         }
       ]
     },
@@ -3498,16 +3795,8 @@
       "pageUrl": "https://www.backyardstudioofficial.com/ru/services/food",
       "images": [
         {
-          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-05.webp",
-          "alt": "Фуд-фотография для ресторанов в Дубае — работа 2"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/products/product-01.webp",
-          "alt": "Фуд-фотография для ресторанов в Дубае — работа 1"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/products/product-03.webp",
-          "alt": "Фуд-фотография для ресторанов в Дубае"
+          "loc": "https://www.backyardstudioofficial.com/images/work/restaurant-bts.webp",
+          "alt": ""
         }
       ]
     },
@@ -3515,16 +3804,12 @@
       "pageUrl": "https://www.backyardstudioofficial.com/ru/services/hotel-photography",
       "images": [
         {
-          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-05.webp",
-          "alt": "Фотосъёмка отелей и курортов в Дубае — работа 2"
+          "loc": "https://www.backyardstudioofficial.com/images/work/apartment-tour.webp",
+          "alt": ""
         },
         {
-          "loc": "https://www.backyardstudioofficial.com/images/events/event-04.webp",
-          "alt": "Фотосъёмка отелей и курортов в Дубае — работа 1"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/events/event-05.webp",
-          "alt": "Фотосъёмка отелей и курортов в Дубае"
+          "loc": "https://www.backyardstudioofficial.com/images/work/marina-holiday-home.webp",
+          "alt": ""
         }
       ]
     },
@@ -3532,20 +3817,8 @@
       "pageUrl": "https://www.backyardstudioofficial.com/ru/services/photo-shoots",
       "images": [
         {
-          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-04.webp",
-          "alt": "Профессиональные фотосессии в Дубае"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-13.webp",
-          "alt": "Профессиональные фотосессии в Дубае — работа 3"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/products/product-03.webp",
-          "alt": "Профессиональные фотосессии в Дубае — работа 2"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/wedding/wedding-06.webp",
-          "alt": "Профессиональные фотосессии в Дубае — работа 1"
+          "loc": "https://www.backyardstudioofficial.com/images/hero/hero-wide-v1.webp",
+          "alt": ""
         }
       ]
     },
@@ -3553,16 +3826,8 @@
       "pageUrl": "https://www.backyardstudioofficial.com/ru/services/podcast",
       "images": [
         {
-          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-01.webp",
-          "alt": "Производство подкастов в Дубае — работа 2"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/events/event-02.webp",
-          "alt": "Производство подкастов в Дубае — работа 1"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/events/event-04.webp",
-          "alt": "Производство подкастов в Дубае"
+          "loc": "https://www.backyardstudioofficial.com/images/hero/hero-wide-v1.webp",
+          "alt": ""
         }
       ]
     },
@@ -3570,16 +3835,8 @@
       "pageUrl": "https://www.backyardstudioofficial.com/ru/services/pre-post-production",
       "images": [
         {
-          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-01.webp",
-          "alt": "Пре- и постпродакшн-услуги"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-04.webp",
-          "alt": "Пре- и постпродакшн-услуги — работа 1"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-13.webp",
-          "alt": "Пре- и постпродакшн-услуги — работа 2"
+          "loc": "https://www.backyardstudioofficial.com/images/hero/hero-wide-v1.webp",
+          "alt": ""
         }
       ]
     },
@@ -3587,16 +3844,8 @@
       "pageUrl": "https://www.backyardstudioofficial.com/ru/services/product-shoots",
       "images": [
         {
-          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-13.webp",
-          "alt": "Съёмка продуктов для e-commerce в Дубае — работа 2"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/products/product-01.webp",
-          "alt": "Съёмка продуктов для e-commerce в Дубае"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/products/product-03.webp",
-          "alt": "Съёмка продуктов для e-commerce в Дубае — работа 1"
+          "loc": "https://www.backyardstudioofficial.com/images/hero/hero-wide-v1.webp",
+          "alt": ""
         }
       ]
     },
@@ -3604,16 +3853,16 @@
       "pageUrl": "https://www.backyardstudioofficial.com/ru/services/real-estate",
       "images": [
         {
-          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-13.webp",
-          "alt": "Фотосъёмка недвижимости в Дубае — работа 2"
+          "loc": "https://www.backyardstudioofficial.com/images/work/apartment-tour.webp",
+          "alt": ""
         },
         {
-          "loc": "https://www.backyardstudioofficial.com/images/events/event-01.webp",
-          "alt": "Фотосъёмка недвижимости в Дубае — работа 1"
+          "loc": "https://www.backyardstudioofficial.com/images/work/before-after.webp",
+          "alt": ""
         },
         {
-          "loc": "https://www.backyardstudioofficial.com/images/events/event-05.webp",
-          "alt": "Фотосъёмка недвижимости в Дубае"
+          "loc": "https://www.backyardstudioofficial.com/images/work/marina-holiday-home.webp",
+          "alt": ""
         }
       ]
     },
@@ -3621,20 +3870,20 @@
       "pageUrl": "https://www.backyardstudioofficial.com/ru/services/reels",
       "images": [
         {
-          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-04.webp",
-          "alt": "Производство Reels в Дубае — работа 2"
+          "loc": "https://www.backyardstudioofficial.com/images/work/marina-holiday-home.webp",
+          "alt": ""
         },
         {
-          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-10.webp",
-          "alt": "Производство Reels в Дубае — работа 3"
+          "loc": "https://www.backyardstudioofficial.com/images/work/pro-fitness.webp",
+          "alt": ""
         },
         {
-          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-13.webp",
-          "alt": "Производство Reels в Дубае"
+          "loc": "https://www.backyardstudioofficial.com/images/work/restaurant-bts.webp",
+          "alt": ""
         },
         {
-          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-24.webp",
-          "alt": "Производство Reels в Дубае — работа 1"
+          "loc": "https://www.backyardstudioofficial.com/images/work/show-jumping.webp",
+          "alt": ""
         }
       ]
     },
@@ -3642,20 +3891,16 @@
       "pageUrl": "https://www.backyardstudioofficial.com/ru/services/social-media-content",
       "images": [
         {
-          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-01.webp",
-          "alt": "Контент для социальных сетей в Дубае — работа 1"
+          "loc": "https://www.backyardstudioofficial.com/images/work/marina-holiday-home.webp",
+          "alt": ""
         },
         {
-          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-04.webp",
-          "alt": "Контент для социальных сетей в Дубае — работа 2"
+          "loc": "https://www.backyardstudioofficial.com/images/work/pro-fitness.webp",
+          "alt": ""
         },
         {
-          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-05.webp",
-          "alt": "Контент для социальных сетей в Дубае"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-13.webp",
-          "alt": "Контент для социальных сетей в Дубае — работа 3"
+          "loc": "https://www.backyardstudioofficial.com/images/work/restaurant-bts.webp",
+          "alt": ""
         }
       ]
     },
@@ -3663,20 +3908,16 @@
       "pageUrl": "https://www.backyardstudioofficial.com/ru/services/social-media-shoots",
       "images": [
         {
-          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-01.webp",
-          "alt": "Фотосъёмка для социальных сетей в Дубае — работа 1"
+          "loc": "https://www.backyardstudioofficial.com/images/work/on-location.webp",
+          "alt": ""
         },
         {
-          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-05.webp",
-          "alt": "Фотосъёмка для социальных сетей в Дубае"
+          "loc": "https://www.backyardstudioofficial.com/images/work/restaurant-bts.webp",
+          "alt": ""
         },
         {
-          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-13.webp",
-          "alt": "Фотосъёмка для социальных сетей в Дубае — работа 2"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-24.webp",
-          "alt": "Фотосъёмка для социальных сетей в Дубае — работа 3"
+          "loc": "https://www.backyardstudioofficial.com/images/work/show-jumping.webp",
+          "alt": ""
         }
       ]
     },
@@ -3684,16 +3925,8 @@
       "pageUrl": "https://www.backyardstudioofficial.com/ru/services/testimonial-videos",
       "images": [
         {
-          "loc": "https://www.backyardstudioofficial.com/images/events/event-01.webp",
-          "alt": "Видеоотзывы клиентов в Дубае — работа 1"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/events/event-02.webp",
-          "alt": "Видеоотзывы клиентов в Дубае — работа 2"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/events/event-04.webp",
-          "alt": "Видеоотзывы клиентов в Дубае"
+          "loc": "https://www.backyardstudioofficial.com/images/hero/hero-wide-v1.webp",
+          "alt": ""
         }
       ]
     },
@@ -3701,16 +3934,8 @@
       "pageUrl": "https://www.backyardstudioofficial.com/ru/services/travel-lifestyle",
       "images": [
         {
-          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-01.webp",
-          "alt": "Туристическая и lifestyle-съёмка в ОАЭ — работа 1"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-05.webp",
-          "alt": "Туристическая и lifestyle-съёмка в ОАЭ — работа 2"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-10.webp",
-          "alt": "Туристическая и lifestyle-съёмка в ОАЭ"
+          "loc": "https://www.backyardstudioofficial.com/images/hero/hero-wide-v1.webp",
+          "alt": ""
         }
       ]
     },
@@ -3718,16 +3943,8 @@
       "pageUrl": "https://www.backyardstudioofficial.com/ru/services/tv-commercials",
       "images": [
         {
-          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-04.webp",
-          "alt": "Производство телевизионной рекламы (TVC) в Дубае — работа 1"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-13.webp",
-          "alt": "Производство телевизионной рекламы (TVC) в Дубае"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/events/event-02.webp",
-          "alt": "Производство телевизионной рекламы (TVC) в Дубае — работа 2"
+          "loc": "https://www.backyardstudioofficial.com/images/hero/hero-wide-v1.webp",
+          "alt": ""
         }
       ]
     },
@@ -3735,16 +3952,8 @@
       "pageUrl": "https://www.backyardstudioofficial.com/ru/services/youtube-content",
       "images": [
         {
-          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-01.webp",
-          "alt": "Производство YouTube-контента в Дубае"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-04.webp",
-          "alt": "Производство YouTube-контента в Дубае — работа 1"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-05.webp",
-          "alt": "Производство YouTube-контента в Дубае — работа 2"
+          "loc": "https://www.backyardstudioofficial.com/images/hero/hero-wide-v1.webp",
+          "alt": ""
         }
       ]
     },
@@ -4473,6 +4682,51 @@
       ]
     },
     {
+      "pageUrl": "https://www.backyardstudioofficial.com/zh/blog/fangchan-paizhao-dubai-2026",
+      "images": [
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/marina-holiday-home.webp",
+          "alt": "迪拜房产摄影2026 价格透明 · 48小时交付 · 航拍"
+        }
+      ]
+    },
+    {
+      "pageUrl": "https://www.backyardstudioofficial.com/zh/blog/huodong-paizhao-dubai-2026",
+      "images": [
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/showreel.webp",
+          "alt": "迪拜活动摄影2026 展会 · 年会 · 发布会 · 颁奖典礼"
+        }
+      ]
+    },
+    {
+      "pageUrl": "https://www.backyardstudioofficial.com/zh/blog/meishi-paizhao-dubai-2026",
+      "images": [
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/restaurant-bts.webp",
+          "alt": "迪拜美食摄影2026 让每道菜都像它最美味的那一刻"
+        }
+      ]
+    },
+    {
+      "pageUrl": "https://www.backyardstudioofficial.com/zh/blog/qiye-shipin-dubai-2026",
+      "images": [
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/corporate-training.webp",
+          "alt": "迪拜企业视频制作2026 品牌影片 · 客户证言 · 产品宣传视频"
+        }
+      ]
+    },
+    {
+      "pageUrl": "https://www.backyardstudioofficial.com/zh/blog/shejiao-meiti-neirong-dubai-2026",
+      "images": [
+        {
+          "loc": "https://www.backyardstudioofficial.com/images/work/restaurant-bts.webp",
+          "alt": "迪拜社交媒体短视频制作2026 Reels · TikTok · 小红书内容一站式服务"
+        }
+      ]
+    },
+    {
       "pageUrl": "https://www.backyardstudioofficial.com/zh/portfolio",
       "images": [
         {
@@ -4549,20 +4803,8 @@
       "pageUrl": "https://www.backyardstudioofficial.com/zh/services/ads-shooting",
       "images": [
         {
-          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-04.webp",
-          "alt": "广告拍摄与营销活动制作 — 作品 1"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/events/event-02.webp",
-          "alt": "广告拍摄与营销活动制作"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/events/event-03.webp",
-          "alt": "广告拍摄与营销活动制作 — 作品 3"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/products/product-03.webp",
-          "alt": "广告拍摄与营销活动制作 — 作品 2"
+          "loc": "https://www.backyardstudioofficial.com/images/hero/hero-wide-v1.webp",
+          "alt": ""
         }
       ]
     },
@@ -4570,16 +4812,8 @@
       "pageUrl": "https://www.backyardstudioofficial.com/zh/services/automotive",
       "images": [
         {
-          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-04.webp",
-          "alt": "迪拜汽车摄影服务 — 作品 1"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/events/event-02.webp",
-          "alt": "迪拜汽车摄影服务"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/events/event-03.webp",
-          "alt": "迪拜汽车摄影服务 — 作品 2"
+          "loc": "https://www.backyardstudioofficial.com/images/hero/hero-wide-v1.webp",
+          "alt": ""
         }
       ]
     },
@@ -4587,20 +4821,8 @@
       "pageUrl": "https://www.backyardstudioofficial.com/zh/services/brand-events",
       "images": [
         {
-          "loc": "https://www.backyardstudioofficial.com/images/events/event-01.webp",
-          "alt": "企业活动与品牌发布会"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/events/event-02.webp",
-          "alt": "企业活动与品牌发布会 — 作品 1"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/events/event-05.webp",
-          "alt": "企业活动与品牌发布会 — 作品 2"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/events/event-06.webp",
-          "alt": "企业活动与品牌发布会 — 作品 3"
+          "loc": "https://www.backyardstudioofficial.com/images/work/showreel.webp",
+          "alt": ""
         }
       ]
     },
@@ -4608,16 +4830,8 @@
       "pageUrl": "https://www.backyardstudioofficial.com/zh/services/car-commercials",
       "images": [
         {
-          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-04.webp",
-          "alt": "迪拜与阿联酋汽车广告制作 — 作品 1"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-10.webp",
-          "alt": "迪拜与阿联酋汽车广告制作 — 作品 2"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/events/event-02.webp",
-          "alt": "迪拜与阿联酋汽车广告制作"
+          "loc": "https://www.backyardstudioofficial.com/images/hero/hero-wide-v1.webp",
+          "alt": ""
         }
       ]
     },
@@ -4625,16 +4839,12 @@
       "pageUrl": "https://www.backyardstudioofficial.com/zh/services/corporate-brand-films",
       "images": [
         {
-          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-04.webp",
-          "alt": "迪拜企业品牌影片 — 作品 2"
+          "loc": "https://www.backyardstudioofficial.com/images/work/corporate-training.webp",
+          "alt": ""
         },
         {
-          "loc": "https://www.backyardstudioofficial.com/images/events/event-01.webp",
-          "alt": "迪拜企业品牌影片 — 作品 1"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/events/event-05.webp",
-          "alt": "迪拜企业品牌影片"
+          "loc": "https://www.backyardstudioofficial.com/images/work/showreel.webp",
+          "alt": ""
         }
       ]
     },
@@ -4642,16 +4852,12 @@
       "pageUrl": "https://www.backyardstudioofficial.com/zh/services/corporate-films",
       "images": [
         {
-          "loc": "https://www.backyardstudioofficial.com/images/events/event-01.webp",
-          "alt": "迪拜企业形象片制作 — 作品 1"
+          "loc": "https://www.backyardstudioofficial.com/images/work/corporate-training.webp",
+          "alt": ""
         },
         {
-          "loc": "https://www.backyardstudioofficial.com/images/events/event-05.webp",
-          "alt": "迪拜企业形象片制作"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/events/event-06.webp",
-          "alt": "迪拜企业形象片制作 — 作品 2"
+          "loc": "https://www.backyardstudioofficial.com/images/work/showreel.webp",
+          "alt": ""
         }
       ]
     },
@@ -4659,16 +4865,12 @@
       "pageUrl": "https://www.backyardstudioofficial.com/zh/services/corporate-videography",
       "images": [
         {
-          "loc": "https://www.backyardstudioofficial.com/images/events/event-01.webp",
-          "alt": "企业视频拍摄与会议记录"
+          "loc": "https://www.backyardstudioofficial.com/images/work/corporate-training.webp",
+          "alt": ""
         },
         {
-          "loc": "https://www.backyardstudioofficial.com/images/events/event-03.webp",
-          "alt": "企业视频拍摄与会议记录 — 作品 2"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/events/event-05.webp",
-          "alt": "企业视频拍摄与会议记录 — 作品 1"
+          "loc": "https://www.backyardstudioofficial.com/images/work/showreel.webp",
+          "alt": ""
         }
       ]
     },
@@ -4676,16 +4878,8 @@
       "pageUrl": "https://www.backyardstudioofficial.com/zh/services/documentary",
       "images": [
         {
-          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-01.webp",
-          "alt": "阿联酋纪录片制作 — 作品 2"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/events/event-01.webp",
-          "alt": "阿联酋纪录片制作 — 作品 1"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/events/event-06.webp",
-          "alt": "阿联酋纪录片制作"
+          "loc": "https://www.backyardstudioofficial.com/images/hero/hero-wide-v1.webp",
+          "alt": ""
         }
       ]
     },
@@ -4693,20 +4887,8 @@
       "pageUrl": "https://www.backyardstudioofficial.com/zh/services/dvcs",
       "images": [
         {
-          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-04.webp",
-          "alt": "迪拜DVC商业视频制作"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-05.webp",
-          "alt": "迪拜DVC商业视频制作 — 作品 1"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-10.webp",
-          "alt": "迪拜DVC商业视频制作 — 作品 3"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-13.webp",
-          "alt": "迪拜DVC商业视频制作 — 作品 2"
+          "loc": "https://www.backyardstudioofficial.com/images/hero/hero-wide-v1.webp",
+          "alt": ""
         }
       ]
     },
@@ -4714,16 +4896,12 @@
       "pageUrl": "https://www.backyardstudioofficial.com/zh/services/event-video-editing",
       "images": [
         {
-          "loc": "https://www.backyardstudioofficial.com/images/events/event-01.webp",
-          "alt": "活动视频剪辑与后期制作 — 作品 1"
+          "loc": "https://www.backyardstudioofficial.com/images/work/show-jumping.webp",
+          "alt": ""
         },
         {
-          "loc": "https://www.backyardstudioofficial.com/images/events/event-03.webp",
-          "alt": "活动视频剪辑与后期制作"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/events/event-05.webp",
-          "alt": "活动视频剪辑与后期制作 — 作品 2"
+          "loc": "https://www.backyardstudioofficial.com/images/work/showreel.webp",
+          "alt": ""
         }
       ]
     },
@@ -4731,20 +4909,16 @@
       "pageUrl": "https://www.backyardstudioofficial.com/zh/services/event-videography",
       "images": [
         {
-          "loc": "https://www.backyardstudioofficial.com/images/events/event-01.webp",
-          "alt": "活动与会议视频摄制"
+          "loc": "https://www.backyardstudioofficial.com/images/work/on-location.webp",
+          "alt": ""
         },
         {
-          "loc": "https://www.backyardstudioofficial.com/images/events/event-02.webp",
-          "alt": "活动与会议视频摄制 — 作品 1"
+          "loc": "https://www.backyardstudioofficial.com/images/work/show-jumping.webp",
+          "alt": ""
         },
         {
-          "loc": "https://www.backyardstudioofficial.com/images/events/event-03.webp",
-          "alt": "活动与会议视频摄制 — 作品 2"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/events/event-05.webp",
-          "alt": "活动与会议视频摄制 — 作品 3"
+          "loc": "https://www.backyardstudioofficial.com/images/work/showreel.webp",
+          "alt": ""
         }
       ]
     },
@@ -4752,20 +4926,8 @@
       "pageUrl": "https://www.backyardstudioofficial.com/zh/services/fashion-shoots",
       "images": [
         {
-          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-04.webp",
-          "alt": "迪拜时装摄影服务 — 作品 1"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-10.webp",
-          "alt": "迪拜时装摄影服务 — 作品 2"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-13.webp",
-          "alt": "迪拜时装摄影服务 — 作品 3"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-24.webp",
-          "alt": "迪拜时装摄影服务"
+          "loc": "https://www.backyardstudioofficial.com/images/hero/hero-wide-v1.webp",
+          "alt": ""
         }
       ]
     },
@@ -4773,16 +4935,8 @@
       "pageUrl": "https://www.backyardstudioofficial.com/zh/services/food",
       "images": [
         {
-          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-05.webp",
-          "alt": "迪拜餐厅美食摄影 — 作品 2"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/products/product-01.webp",
-          "alt": "迪拜餐厅美食摄影 — 作品 1"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/products/product-03.webp",
-          "alt": "迪拜餐厅美食摄影"
+          "loc": "https://www.backyardstudioofficial.com/images/work/restaurant-bts.webp",
+          "alt": ""
         }
       ]
     },
@@ -4790,16 +4944,12 @@
       "pageUrl": "https://www.backyardstudioofficial.com/zh/services/hotel-photography",
       "images": [
         {
-          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-05.webp",
-          "alt": "迪拜酒店与度假村摄影 — 作品 2"
+          "loc": "https://www.backyardstudioofficial.com/images/work/apartment-tour.webp",
+          "alt": ""
         },
         {
-          "loc": "https://www.backyardstudioofficial.com/images/events/event-04.webp",
-          "alt": "迪拜酒店与度假村摄影 — 作品 1"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/events/event-05.webp",
-          "alt": "迪拜酒店与度假村摄影"
+          "loc": "https://www.backyardstudioofficial.com/images/work/marina-holiday-home.webp",
+          "alt": ""
         }
       ]
     },
@@ -4807,20 +4957,8 @@
       "pageUrl": "https://www.backyardstudioofficial.com/zh/services/photo-shoots",
       "images": [
         {
-          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-04.webp",
-          "alt": "迪拜专业摄影服务"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-13.webp",
-          "alt": "迪拜专业摄影服务 — 作品 3"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/products/product-03.webp",
-          "alt": "迪拜专业摄影服务 — 作品 2"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/wedding/wedding-06.webp",
-          "alt": "迪拜专业摄影服务 — 作品 1"
+          "loc": "https://www.backyardstudioofficial.com/images/hero/hero-wide-v1.webp",
+          "alt": ""
         }
       ]
     },
@@ -4828,16 +4966,8 @@
       "pageUrl": "https://www.backyardstudioofficial.com/zh/services/podcast",
       "images": [
         {
-          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-01.webp",
-          "alt": "迪拜播客制作服务 — 作品 2"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/events/event-02.webp",
-          "alt": "迪拜播客制作服务 — 作品 1"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/events/event-04.webp",
-          "alt": "迪拜播客制作服务"
+          "loc": "https://www.backyardstudioofficial.com/images/hero/hero-wide-v1.webp",
+          "alt": ""
         }
       ]
     },
@@ -4845,16 +4975,8 @@
       "pageUrl": "https://www.backyardstudioofficial.com/zh/services/pre-post-production",
       "images": [
         {
-          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-01.webp",
-          "alt": "前期与后期制作服务"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-04.webp",
-          "alt": "前期与后期制作服务 — 作品 1"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-13.webp",
-          "alt": "前期与后期制作服务 — 作品 2"
+          "loc": "https://www.backyardstudioofficial.com/images/hero/hero-wide-v1.webp",
+          "alt": ""
         }
       ]
     },
@@ -4862,16 +4984,8 @@
       "pageUrl": "https://www.backyardstudioofficial.com/zh/services/product-shoots",
       "images": [
         {
-          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-13.webp",
-          "alt": "迪拜电商产品摄影 — 作品 2"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/products/product-01.webp",
-          "alt": "迪拜电商产品摄影"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/products/product-03.webp",
-          "alt": "迪拜电商产品摄影 — 作品 1"
+          "loc": "https://www.backyardstudioofficial.com/images/hero/hero-wide-v1.webp",
+          "alt": ""
         }
       ]
     },
@@ -4879,16 +4993,16 @@
       "pageUrl": "https://www.backyardstudioofficial.com/zh/services/real-estate",
       "images": [
         {
-          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-13.webp",
-          "alt": "迪拜房产摄影服务 — 作品 2"
+          "loc": "https://www.backyardstudioofficial.com/images/work/apartment-tour.webp",
+          "alt": ""
         },
         {
-          "loc": "https://www.backyardstudioofficial.com/images/events/event-01.webp",
-          "alt": "迪拜房产摄影服务 — 作品 1"
+          "loc": "https://www.backyardstudioofficial.com/images/work/before-after.webp",
+          "alt": ""
         },
         {
-          "loc": "https://www.backyardstudioofficial.com/images/events/event-05.webp",
-          "alt": "迪拜房产摄影服务"
+          "loc": "https://www.backyardstudioofficial.com/images/work/marina-holiday-home.webp",
+          "alt": ""
         }
       ]
     },
@@ -4896,20 +5010,20 @@
       "pageUrl": "https://www.backyardstudioofficial.com/zh/services/reels",
       "images": [
         {
-          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-04.webp",
-          "alt": "迪拜Reels短视频制作 — 作品 2"
+          "loc": "https://www.backyardstudioofficial.com/images/work/marina-holiday-home.webp",
+          "alt": ""
         },
         {
-          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-10.webp",
-          "alt": "迪拜Reels短视频制作 — 作品 3"
+          "loc": "https://www.backyardstudioofficial.com/images/work/pro-fitness.webp",
+          "alt": ""
         },
         {
-          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-13.webp",
-          "alt": "迪拜Reels短视频制作"
+          "loc": "https://www.backyardstudioofficial.com/images/work/restaurant-bts.webp",
+          "alt": ""
         },
         {
-          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-24.webp",
-          "alt": "迪拜Reels短视频制作 — 作品 1"
+          "loc": "https://www.backyardstudioofficial.com/images/work/show-jumping.webp",
+          "alt": ""
         }
       ]
     },
@@ -4917,20 +5031,16 @@
       "pageUrl": "https://www.backyardstudioofficial.com/zh/services/social-media-content",
       "images": [
         {
-          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-01.webp",
-          "alt": "迪拜社交媒体内容制作 — 作品 1"
+          "loc": "https://www.backyardstudioofficial.com/images/work/marina-holiday-home.webp",
+          "alt": ""
         },
         {
-          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-04.webp",
-          "alt": "迪拜社交媒体内容制作 — 作品 2"
+          "loc": "https://www.backyardstudioofficial.com/images/work/pro-fitness.webp",
+          "alt": ""
         },
         {
-          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-05.webp",
-          "alt": "迪拜社交媒体内容制作"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-13.webp",
-          "alt": "迪拜社交媒体内容制作 — 作品 3"
+          "loc": "https://www.backyardstudioofficial.com/images/work/restaurant-bts.webp",
+          "alt": ""
         }
       ]
     },
@@ -4938,20 +5048,16 @@
       "pageUrl": "https://www.backyardstudioofficial.com/zh/services/social-media-shoots",
       "images": [
         {
-          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-01.webp",
-          "alt": "迪拜社交媒体专项拍摄 — 作品 1"
+          "loc": "https://www.backyardstudioofficial.com/images/work/on-location.webp",
+          "alt": ""
         },
         {
-          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-05.webp",
-          "alt": "迪拜社交媒体专项拍摄"
+          "loc": "https://www.backyardstudioofficial.com/images/work/restaurant-bts.webp",
+          "alt": ""
         },
         {
-          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-13.webp",
-          "alt": "迪拜社交媒体专项拍摄 — 作品 2"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-24.webp",
-          "alt": "迪拜社交媒体专项拍摄 — 作品 3"
+          "loc": "https://www.backyardstudioofficial.com/images/work/show-jumping.webp",
+          "alt": ""
         }
       ]
     },
@@ -4959,16 +5065,8 @@
       "pageUrl": "https://www.backyardstudioofficial.com/zh/services/testimonial-videos",
       "images": [
         {
-          "loc": "https://www.backyardstudioofficial.com/images/events/event-01.webp",
-          "alt": "迪拜客户证言视频制作 — 作品 1"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/events/event-02.webp",
-          "alt": "迪拜客户证言视频制作 — 作品 2"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/events/event-04.webp",
-          "alt": "迪拜客户证言视频制作"
+          "loc": "https://www.backyardstudioofficial.com/images/hero/hero-wide-v1.webp",
+          "alt": ""
         }
       ]
     },
@@ -4976,16 +5074,8 @@
       "pageUrl": "https://www.backyardstudioofficial.com/zh/services/travel-lifestyle",
       "images": [
         {
-          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-01.webp",
-          "alt": "阿联酋旅游与生活方式摄影 — 作品 1"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-05.webp",
-          "alt": "阿联酋旅游与生活方式摄影 — 作品 2"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-10.webp",
-          "alt": "阿联酋旅游与生活方式摄影"
+          "loc": "https://www.backyardstudioofficial.com/images/hero/hero-wide-v1.webp",
+          "alt": ""
         }
       ]
     },
@@ -4993,16 +5083,8 @@
       "pageUrl": "https://www.backyardstudioofficial.com/zh/services/tv-commercials",
       "images": [
         {
-          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-04.webp",
-          "alt": "迪拜电视广告（TVC）制作 — 作品 1"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-13.webp",
-          "alt": "迪拜电视广告（TVC）制作"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/events/event-02.webp",
-          "alt": "迪拜电视广告（TVC）制作 — 作品 2"
+          "loc": "https://www.backyardstudioofficial.com/images/hero/hero-wide-v1.webp",
+          "alt": ""
         }
       ]
     },
@@ -5010,16 +5092,8 @@
       "pageUrl": "https://www.backyardstudioofficial.com/zh/services/youtube-content",
       "images": [
         {
-          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-01.webp",
-          "alt": "迪拜YouTube内容制作"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-04.webp",
-          "alt": "迪拜YouTube内容制作 — 作品 1"
-        },
-        {
-          "loc": "https://www.backyardstudioofficial.com/images/creative/creative-05.webp",
-          "alt": "迪拜YouTube内容制作 — 作品 2"
+          "loc": "https://www.backyardstudioofficial.com/images/hero/hero-wide-v1.webp",
+          "alt": ""
         }
       ]
     },

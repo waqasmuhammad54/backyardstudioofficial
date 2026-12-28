@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { blogLanguages } from "@/lib/blogTranslations";
 import { PostExtras, PostHero, PostPrices } from "@/components/blog/LocalizedPostParts";
 
 export const metadata: Metadata = {
@@ -6,11 +7,8 @@ export const metadata: Metadata = {
   description:
  "Фотосъёмка недвижимости в Дубае от 800 AED. Интерьеры, экстерьеры, аэросъёмка дроном, видеотуры. Backyard Studio — доставка за 24 часа.",
   alternates: {
+    languages: blogLanguages("ru", "fotografiya-nedvizhimosti-dubai-2026"),
     canonical: "https://www.backyardstudioofficial.com/ru/blog/fotografiya-nedvizhimosti-dubai-2026",
-    languages: {
-      en: "https://www.backyardstudioofficial.com/blog/real-estate-photography-dubai-2026",
-      ru: "https://www.backyardstudioofficial.com/ru/blog/fotografiya-nedvizhimosti-dubai-2026",
-    },
   },
   openGraph: {
     locale: "ru_RU",
@@ -53,9 +51,7 @@ export default function RealEstatePhotographyRuPage() {
 
       <article className="max-w-4xl mx-auto px-6 py-16 space-y-12">
 
-        <div style={{ width: "100%", height: "420px", borderRadius: "4px", marginBottom: "2rem", overflow: "hidden" }}>
         <PostHero src="/images/work/marina-holiday-home.webp" alt="Фотография недвижимости в Дубае 2026" />
-        </div>
 
         <section>
           <h2 className="font-display text-3xl mb-4" style={{ color: "var(--gold)" }}>

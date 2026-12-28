@@ -1,10 +1,12 @@
 import type { Metadata } from "next";
+import { blogLanguages } from "@/lib/blogTranslations";
 import { PostExtras } from "@/components/blog/LocalizedPostParts";
 
 export const metadata: Metadata = {
   title: "迪拜婚礼摄影价格与地点2026",
   description: "在迪拜举办婚礼？本文详解迪拜婚礼摄影摄像费用（3,500 迪拉姆起）、棕榈岛和亚斯岛等最佳拍摄地点、如何选择专业婚礼摄影团队及注意事项。Backyard Studio专业婚礼摄影。",
-  alternates: { canonical: "https://www.backyardstudioofficial.com/zh/blog/hunli-sheying-dubai-2026" },
+  alternates: {
+    languages: blogLanguages("zh", "hunli-sheying-dubai-2026"), canonical: "https://www.backyardstudioofficial.com/zh/blog/hunli-sheying-dubai-2026" },
 };
 
 export default function ZhBlogHunliPage() {

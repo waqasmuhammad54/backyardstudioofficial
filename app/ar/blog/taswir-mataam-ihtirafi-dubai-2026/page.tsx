@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { blogLanguages } from "@/lib/blogTranslations";
 import { PostExtras, PostHero, PostPrices } from "@/components/blog/LocalizedPostParts";
 
 export const metadata: Metadata = {
@@ -6,11 +7,8 @@ export const metadata: Metadata = {
   description:
     "تصوير طعام ومطاعم احترافي في دبي — قوائم المطاعم، التسويق على السوشيال ميديا، إعلانات المأكولات. يجعل طعامك لا يُقاوَم بصرياً. من 1,500 درهم.",
   alternates: {
+    languages: blogLanguages("ar", "taswir-mataam-ihtirafi-dubai-2026"),
     canonical: "https://www.backyardstudioofficial.com/ar/blog/taswir-mataam-ihtirafi-dubai-2026",
-    languages: {
-      ar: "https://www.backyardstudioofficial.com/ar/blog/taswir-mataam-ihtirafi-dubai-2026",
-      en: "https://www.backyardstudioofficial.com/blog/food-photography-dubai-2026",
-    },
   },
   openGraph: {
     locale: "ar_AE",
@@ -66,9 +64,7 @@ export default function FoodPhotoArPage() {
           <span>6 دقائق للقراءة</span>
         </div>
 
-        <div style={{ width: "100%", height: "420px", borderRadius: "4px", marginBottom: "3rem", overflow: "hidden", position: "relative" }}>
         <PostHero src="/images/work/restaurant-bts.webp" alt="تصوير الطعام الاحترافي في دبي 2026 اجعل طعامك لا يُقاوَم بصرياً" />
-        </div>
 
         <p style={{ fontSize: "1.1rem", marginBottom: "1.5rem" }}>
           في سوق الأغذية والمطاعم بدبي، الصورة تبيع قبل أن يتذوّق الزبون أي شيء. قائمة طعام رديئة

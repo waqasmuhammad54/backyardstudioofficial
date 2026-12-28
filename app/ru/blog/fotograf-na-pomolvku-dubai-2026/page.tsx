@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { blogLanguages } from "@/lib/blogTranslations";
 import { PostExtras, PostHero, PostPrices } from "@/components/blog/LocalizedPostParts";
 
 export const metadata: Metadata = {
@@ -6,11 +7,8 @@ export const metadata: Metadata = {
   description:
     "Профессиональный фотограф на помолвку в Дубае. Романтичные фотосессии в лучших локациях города. От 1 500 AED. Естественный стиль, живые эмоции.",
   alternates: {
+    languages: blogLanguages("ru", "fotograf-na-pomolvku-dubai-2026"),
     canonical: "https://www.backyardstudioofficial.com/ru/blog/fotograf-na-pomolvku-dubai-2026",
-    languages: {
-      ru: "https://www.backyardstudioofficial.com/ru/blog/fotograf-na-pomolvku-dubai-2026",
-      en: "https://www.backyardstudioofficial.com/blog/engagement-photographer-dubai-2026",
-    },
   },
   openGraph: {
     locale: "ru_RU",

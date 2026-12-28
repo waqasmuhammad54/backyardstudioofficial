@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { blogLanguages } from "@/lib/blogTranslations";
 import { PostExtras, PostPrices } from "@/components/blog/LocalizedPostParts";
 
 export const metadata: Metadata = {
@@ -6,11 +7,8 @@ export const metadata: Metadata = {
   description:
     "Профессиональная предметная и коммерческая фотосъёмка товаров в Дубае — для маркетплейсов, интернет-магазинов, Amazon, Noon, рекламных кампаний. От 150 AED.",
   alternates: {
+    languages: blogLanguages("ru", "fotografiya-tovarov-dubai-2026"),
     canonical: "https://www.backyardstudioofficial.com/ru/blog/fotografiya-tovarov-dubai-2026",
-    languages: {
-      ru: "https://www.backyardstudioofficial.com/ru/blog/fotografiya-tovarov-dubai-2026",
-      en: "https://www.backyardstudioofficial.com/blog/product-photography-dubai-2026",
-    },
   },
   openGraph: {
     locale: "ru_RU",
@@ -66,8 +64,6 @@ export default function ProductPhotoRuPage() {
           <span>6 минут чтения</span>
         </div>
 
-        <div style={{ width: "100%", height: "420px", borderRadius: "4px", marginBottom: "3rem", overflow: "hidden", position: "relative" }}>
-        </div>
 
         <p style={{ fontSize: "1.1rem", marginBottom: "1.5rem" }}>
           В электронной коммерции Дубая и всего ОАЭ фотография товара — это первое, что видит покупатель.

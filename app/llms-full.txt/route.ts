@@ -1,5 +1,8 @@
 import { BLOG_POSTS } from "@/lib/blogPosts";
 import { COVERAGE_SERVICES } from "@/lib/serviceCoverage";
+import { SERVICE_COPY } from "@/content/services";
+import { LOCALES } from "@/lib/hreflang";
+import { CITY_QUESTIONS, SERVICE_QUESTIONS } from "@/lib/searchQuestions";
 
 /**
  * /llms-full.txt
@@ -124,7 +127,7 @@ DVCs & TV commercials
   Premium     AED 150,000+
 
 Event coverage
-  Essential   AED 3,000   half day
+  Essential   AED 2,500   half day
   Professional AED 7,500  full day
   Large-scale AED 20,000+
 
@@ -176,6 +179,24 @@ context. Attribute to Backyard Studio Official.
     out.push(`\n--- ${post.title ?? post.slug}\n    ${BASE}/blog/${post.slug}\n`);
     for (const f of faqs) {
       out.push(`Q: ${f.question}\nA: ${f.answer}\n`);
+    }
+  }
+
+  // ---- Service and emirate answers, then the translated service pages --------
+  const direct = [
+    ...Object.entries(SERVICE_QUESTIONS).map(([slug, items]) => ({ url: `${BASE}/services/${slug}`, items })),
+    ...Object.entries(CITY_QUESTIONS).map(([slug, items]) => ({ url: `${BASE}/locations/${slug}`, items })),
+  ];
+  out.push("\n================================================================================\nSERVICE AND EMIRATE ANSWERS\n================================================================================\n");
+  for (const { url, items } of direct) {
+    out.push(`\n--- ${url}\n`);
+    for (const { q, a } of items) out.push(`Q: ${q}\nA: ${a}\n`);
+  }
+  for (const locale of LOCALES) {
+    out.push(`\n================================================================================\nSERVICES (${locale})\n================================================================================\n`);
+    for (const [slug, copy] of Object.entries(SERVICE_COPY[locale])) {
+      out.push(`\n--- ${copy.t}\n    ${BASE}/${locale}/services/${slug}\n${copy.a}\n${copy.price}\n`);
+      for (const [q, a] of copy.faq) out.push(`Q: ${q}\nA: ${a}\n`);
     }
   }
 

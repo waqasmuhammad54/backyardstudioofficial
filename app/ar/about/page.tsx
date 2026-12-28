@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import NextLinks from "@/components/shared/NextLinks";
 
 export const metadata: Metadata = {
   title: "عن فريق باكيارد ستوديو في دبي",
@@ -203,7 +204,7 @@ export default function ArAboutPage() {
             { num: "2,400+", label: "مشروع منجز" },
             { num: "7", label: "إمارات تغطيتنا" },
             { num: "6+", label: "سنوات خبرة" },
-            { num: "2 ساعة", label: "ضمان الاستجابة" },
+            { num: "2 ساعة", label: "متوسط وقت الرد" },
           ].map((s) => (
             <div key={s.label}>
               <div style={{ fontFamily: "Cairo, sans-serif", fontSize: "2.5rem", fontWeight: 900, color: "var(--gold)", lineHeight: 1 }}>{s.num}</div>
@@ -222,6 +223,7 @@ export default function ArAboutPage() {
           <a href="https://wa.me/971585882685" target="_blank" rel="noreferrer" style={{ border: "1px solid rgba(212,175,55,0.5)", color: "var(--gold)", padding: "0.9rem 2.5rem", fontFamily: "Cairo, sans-serif", fontWeight: 600, borderRadius: "2px", textDecoration: "none", fontSize: "1rem" }}>واتساب فهد</a>
         </div>
       </section>
+      <NextLinks heading="صفحات قد تهمك" links={[{"label": "الأسعار والباقات", "href": "/ar/pricing"}, {"label": "أفلامنا", "href": "/ar/portfolio"}, {"label": "آراء العملاء", "href": "/ar/testimonials"}, {"label": "التغطية في الإمارات", "href": "/ar/locations"}, {"label": "جميع الخدمات", "href": "/ar/services"}, {"label": "المدونة", "href": "/ar/blog"}, {"label": "اطلب عرض سعر", "href": "/ar/contact"}]} />
     </>
   );
 }

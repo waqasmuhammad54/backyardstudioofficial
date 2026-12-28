@@ -1,15 +1,13 @@
 import type { Metadata } from "next";
+import { blogLanguages } from "@/lib/blogTranslations";
 import { PostExtras, PostHero, PostPrices } from "@/components/blog/LocalizedPostParts";
 
 export const metadata: Metadata = {
   title: "Фотосъёмка ресторанов и еды в Дубае 2026",
   description: "Профессиональная фуд-фотография и съёмка ресторанов в Дубае — меню, соцсети, рекламные кампании. От 1 500 AED.",
   alternates: {
+    languages: blogLanguages("ru", "fotografiya-restoranov-dubai-2026"),
     canonical: "https://www.backyardstudioofficial.com/ru/blog/fotografiya-restoranov-dubai-2026",
-    languages: {
-      ru: "https://www.backyardstudioofficial.com/ru/blog/fotografiya-restoranov-dubai-2026",
-      en: "https://www.backyardstudioofficial.com/blog/food-photography-dubai-2026",
-    },
   },
   openGraph: {
     locale: "ru_RU",
@@ -65,9 +63,7 @@ export default function FoodPhotoRuPage() {
           <span>6 минут чтения</span>
         </div>
 
-        <div style={{ width: "100%", height: "420px", borderRadius: "4px", marginBottom: "3rem", overflow: "hidden", position: "relative" }}>
         <PostHero src="/images/work/restaurant-bts.webp" alt="Фотосъёмка ресторанов и еды в Дубае 2026 Контент, который заставляет бронировать столик" />
-        </div>
 
         <p style={{ fontSize: "1.1rem", marginBottom: "1.5rem" }}>
           В Дубае тысячи ресторанов и кафе — и решение, куда идти, люди принимают по Instagram. Размытые

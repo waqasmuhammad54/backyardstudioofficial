@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { blogLanguages } from "@/lib/blogTranslations";
 import { PostExtras, PostHero, PostPrices } from "@/components/blog/LocalizedPostParts";
 
 export const metadata: Metadata = {
@@ -6,11 +7,8 @@ export const metadata: Metadata = {
   description:
     "Съёмка Reels и TikTok в Дубае от 2 500 AED. Контент для Instagram, TikTok и YouTube Shorts — монтаж, цветокоррекция и публикация. Для брендов и блогеров.",
   alternates: {
+    languages: blogLanguages("ru", "rily-socsietey-dubai-2026"),
     canonical: "https://www.backyardstudioofficial.com/ru/blog/rily-socsietey-dubai-2026",
-    languages: {
-      ru: "https://www.backyardstudioofficial.com/ru/blog/rily-socsietey-dubai-2026",
-      en: "https://www.backyardstudioofficial.com/blog/social-media-content-creator-dubai-2026",
-    },
   },
   openGraph: {
     locale: "ru_RU",

@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { blogLanguages } from "@/lib/blogTranslations";
 import { PostExtras, PostPrices } from "@/components/blog/LocalizedPostParts";
 
 export const metadata: Metadata = {
@@ -6,11 +7,8 @@ export const metadata: Metadata = {
   description:
     "Профессиональная фотосессия беременности в Дубае от 1 500 AED. Студийная и выездная съёмка, 7–8 месяц беременности. Нежная, женственная, запоминающаяся.",
   alternates: {
+    languages: blogLanguages("ru", "fotografiya-beremennosti-dubai-2026"),
     canonical: "https://www.backyardstudioofficial.com/ru/blog/fotografiya-beremennosti-dubai-2026",
-    languages: {
-      ru: "https://www.backyardstudioofficial.com/ru/blog/fotografiya-beremennosti-dubai-2026",
-      en: "https://www.backyardstudioofficial.com/blog/maternity-photographer-dubai-2026",
-    },
   },
   openGraph: {
     locale: "ru_RU",

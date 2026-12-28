@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { blogLanguages } from "@/lib/blogTranslations";
 import { PostExtras, PostHero, PostPrices } from "@/components/blog/LocalizedPostParts";
 
 export const metadata: Metadata = {
@@ -6,11 +7,8 @@ export const metadata: Metadata = {
   description:
     "Профессиональная фотосъёмка индийских свадеб в Дубае — мехенди, халди, сангит, бараат, рецепшн. Полная документация многодневной свадьбы. От 3 500 AED.",
   alternates: {
+    languages: blogLanguages("ru", "indiyskaya-svadba-fotografiya-dubai-2026"),
     canonical: "https://www.backyardstudioofficial.com/ru/blog/indiyskaya-svadba-fotografiya-dubai-2026",
-    languages: {
-      ru: "https://www.backyardstudioofficial.com/ru/blog/indiyskaya-svadba-fotografiya-dubai-2026",
-      en: "https://www.backyardstudioofficial.com/blog/indian-wedding-photographer-dubai-2026",
-    },
   },
   openGraph: {
     locale: "ru_RU",
@@ -66,9 +64,7 @@ export default function IndianWeddingPhotoRuPage() {
           <span>7 минут чтения</span>
         </div>
 
-        <div style={{ width: "100%", height: "420px", borderRadius: "4px", marginBottom: "3rem", overflow: "hidden", position: "relative" }}>
         <PostHero src="/images/work/wedding-film.webp" alt="Индийская свадьба: фотосъёмка в Дубае 2026 Мехенди, бараат, рецепшн — полное сопровождение" />
-        </div>
 
         <p style={{ fontSize: "1.1rem", marginBottom: "1.5rem" }}>
           Индийская свадьба в Дубае — это не одно событие, а целая неделя торжеств, каждое из которых
@@ -76,7 +72,7 @@ export default function IndianWeddingPhotoRuPage() {
           гостей — документировать это нужно с командой, которая понимает культурный контекст каждой церемонии.
         </p>
         <p style={{ marginBottom: "2.5rem" }}>
-          Backyard Studio Official сняла более 300 индийских свадеб в ОАЭ. Мы знаем, когда жених появится
+          Backyard Studio Official снимает индийские свадьбы по всем эмиратам. Мы знаем, когда жених появится
           на барааткой процессии, как поймать реакцию невесты во время jai mala, и где встать, чтобы
           никакой гость не перекрыл кадр. Это не теория — это опыт.
         </p>

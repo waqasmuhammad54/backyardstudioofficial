@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import NextLinks from "@/components/shared/NextLinks";
 import { LocalizedServiceIndex } from "@/components/shared/LocalizedSections";
 
 export const metadata: Metadata = {
@@ -174,6 +175,7 @@ export default function RuServicesPage() {
           </div>
         </div>
       </section>
+      <NextLinks heading="Что посмотреть дальше" links={[{"label": "О студии", "href": "/ru/about"}, {"label": "Отзывы клиентов", "href": "/ru/testimonials"}, {"label": "Цены и пакеты", "href": "/ru/pricing"}, {"label": "Наши фильмы", "href": "/ru/portfolio"}, {"label": "Работа во всех эмиратах", "href": "/ru/locations"}]} />
     </>
   );
 }

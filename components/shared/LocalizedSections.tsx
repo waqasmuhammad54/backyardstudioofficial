@@ -54,8 +54,8 @@ export function LocalizedLocations({ locale, title, intro, faqs }: { locale: Loc
 }
 
 /** Extra sections and onward links for the contact and reviews pages. */
-export function LocalizedDepth({ locale, page }: { locale: Locale; page: "contact" | "testimonials" }) {
-  const { s, links } = PAGE_DEPTH[page][locale];
+export function LocalizedDepth({ locale, page }: { locale: Locale; page: "contact" | "testimonials" | "portfolio" }) {
+  const { s, f, links } = PAGE_DEPTH[page][locale];
   return (
     <div className="svc container-xl">
       <div className="svc__body">
@@ -65,6 +65,13 @@ export function LocalizedDepth({ locale, page }: { locale: Locale; page: "contac
             {paragraphs.map((text) => <p key={text.slice(0, 24)}>{text}</p>)}
           </section>
         ))}
+        {f && (
+          <section>
+            <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema(f.q)) }} />
+            <h2>{f.t}</h2>
+            <FaqList items={f.q} />
+          </section>
+        )}
         <section>
           <ul className="svc__ticks loc__links">{links.map(([label, href]) => <li key={href}><a href={`/${locale}${href}`}>{label}</a></li>)}</ul>
         </section>

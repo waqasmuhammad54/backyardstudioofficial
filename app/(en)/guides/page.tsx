@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import PageDepth from "@/components/shared/PageDepth";
 import Link from "next/link";
 import { ArrowUpRight, BookOpen, Calculator, CheckSquare, FileText } from "lucide-react";
 import { BASE_URL, RESOURCE_GUIDES, RESOURCE_REVIEW_DATE } from "@/lib/growthResources";
@@ -116,6 +117,7 @@ export default function GuidesPage() {
           </Link>
         </div>
       </section>
+      <PageDepth page="guides" />
     </main>
   );
 }

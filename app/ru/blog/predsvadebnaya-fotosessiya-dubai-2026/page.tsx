@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { blogLanguages } from "@/lib/blogTranslations";
 import { PostExtras, PostHero, PostPrices } from "@/components/blog/LocalizedPostParts";
 
 export const metadata: Metadata = {
@@ -6,11 +7,8 @@ export const metadata: Metadata = {
   description:
     "Профессиональная предсвадебная (love story) фотосессия в Дубае. Пляж, пустыня, городские локации. Романтичные снимки пары до свадьбы. От 1 500 AED.",
   alternates: {
+    languages: blogLanguages("ru", "predsvadebnaya-fotosessiya-dubai-2026"),
     canonical: "https://www.backyardstudioofficial.com/ru/blog/predsvadebnaya-fotosessiya-dubai-2026",
-    languages: {
-      ru: "https://www.backyardstudioofficial.com/ru/blog/predsvadebnaya-fotosessiya-dubai-2026",
-      en: "https://www.backyardstudioofficial.com/blog/pre-wedding-shoot-dubai-2026",
-    },
   },
   openGraph: {
     locale: "ru_RU",
@@ -64,9 +62,7 @@ export default function PreWeddingRuPage() {
           <span>5 минут чтения</span>
         </div>
 
-        <div style={{ width: "100%", height: "420px", borderRadius: "4px", marginBottom: "3rem", overflow: "hidden", position: "relative" }}>
         <PostHero src="/images/work/couple-film.webp" alt="Предсвадебная фотосессия в Дубае 2026 Love Story с видом на золотой закат" />
-        </div>
 
         <p style={{ fontSize: "1.1rem", marginBottom: "1.5rem" }}>
           Предсвадебная фотосессия в Дубае — это не просто красивые снимки пары. Это возможность

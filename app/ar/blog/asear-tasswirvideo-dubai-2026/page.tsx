@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { blogLanguages } from "@/lib/blogTranslations";
 import { PostExtras, PostHero } from "@/components/blog/LocalizedPostParts";
 
 export const metadata: Metadata = {
@@ -6,10 +7,8 @@ export const metadata: Metadata = {
   description:
     "أسعار تصوير الفيديو الاحترافي في دبي 2026 — فيديو الشركات، المحتوى الرقمي، الإعلانات، التصوير الجوي. أرقام واقعية ومقارنة للحزم من باكيارد ستوديو.",
   alternates: {
+    languages: blogLanguages("ar", "asear-tasswirvideo-dubai-2026"),
     canonical: "https://www.backyardstudioofficial.com/ar/blog/asear-tasswirvideo-dubai-2026",
-    languages: {
-      ar: "https://www.backyardstudioofficial.com/ar/blog/asear-tasswirvideo-dubai-2026",
-    },
   },
   openGraph: {
     locale: "ar_AE",

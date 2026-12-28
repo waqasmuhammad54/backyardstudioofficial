@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import NextLinks from "@/components/shared/NextLinks";
 
 export const metadata: Metadata = {
   title: "أسعار الإنتاج في دبي 2026 | الباقات والعروض",
@@ -204,6 +205,7 @@ export default function ArPricingPage() {
         </div>
         <p style={{ fontFamily: "Cairo, sans-serif", color: "rgba(245,240,225,0.68)", fontSize: "0.75rem", marginTop: "2rem" }}>جميع الأسعار بالدرهم الإماراتي. تُطبَّق ضريبة القيمة المضافة. الأسعار صحيحة اعتباراً من 2026.</p>
       </section>
+      <NextLinks heading="صفحات قد تهمك" links={[{"label": "من نحن", "href": "/ar/about"}, {"label": "أفلامنا", "href": "/ar/portfolio"}, {"label": "آراء العملاء", "href": "/ar/testimonials"}, {"label": "التغطية في الإمارات", "href": "/ar/locations"}, {"label": "اطلب عرض سعر", "href": "/ar/contact"}, {"label": "تصوير الفعاليات", "href": "/ar/services/event-videography"}, {"label": "تصوير الريلز", "href": "/ar/services/reels"}, {"label": "أفلام الشركات", "href": "/ar/services/corporate-films"}, {"label": "تصوير المنتجات", "href": "/ar/services/product-shoots"}]} />
     </>
   );
 }

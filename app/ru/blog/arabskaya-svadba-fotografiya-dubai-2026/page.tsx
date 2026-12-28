@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { blogLanguages } from "@/lib/blogTranslations";
 import { PostExtras, PostHero, PostPrices } from "@/components/blog/LocalizedPostParts";
 
 export const metadata: Metadata = {
@@ -6,11 +7,8 @@ export const metadata: Metadata = {
   description:
     "Профессиональная фотосъёмка арабских свадеб в Дубае — вечер хны, мужской маджлис, женский зал. Культурная экспертиза и деликатный подход. От 3 500 AED.",
   alternates: {
+    languages: blogLanguages("ru", "arabskaya-svadba-fotografiya-dubai-2026"),
     canonical: "https://www.backyardstudioofficial.com/ru/blog/arabskaya-svadba-fotografiya-dubai-2026",
-    languages: {
-      ru: "https://www.backyardstudioofficial.com/ru/blog/arabskaya-svadba-fotografiya-dubai-2026",
-      en: "https://www.backyardstudioofficial.com/blog/arabic-wedding-photography-dubai-2026",
-    },
   },
   openGraph: {
     locale: "ru_RU",
@@ -66,9 +64,7 @@ export default function ArabicWeddingPhotoRuPage() {
           <span>7 минут чтения</span>
         </div>
 
-        <div style={{ width: "100%", height: "420px", borderRadius: "4px", marginBottom: "3rem", overflow: "hidden", position: "relative" }}>
         <PostHero src="/images/work/wedding-film.webp" alt="Арабская свадьба: фотосъёмка в Дубае 2026 Культурная деликатность и профессиональное качес" />
-        </div>
 
         <p style={{ fontSize: "1.1rem", marginBottom: "1.5rem" }}>
           Арабская свадьба в Дубае объединяет богатые культурные традиции с современной роскошью.

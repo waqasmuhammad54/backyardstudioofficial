@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { blogLanguages } from "@/lib/blogTranslations";
 import { PostExtras, PostHero, PostPrices } from "@/components/blog/LocalizedPostParts";
 
 export const metadata: Metadata = {
@@ -6,11 +7,8 @@ export const metadata: Metadata = {
   description:
     "مصور متخصص في الأعراس الهندية بدبي. تصوير المهندي، السانغيت، البارات والاحتفالات متعددة الأيام. من 3,500 درهم.",
   alternates: {
+    languages: blogLanguages("ar", "taswir-aris-hindi-dubai-2026"),
     canonical: "https://www.backyardstudioofficial.com/ar/blog/taswir-aris-hindi-dubai-2026",
-    languages: {
-      ar: "https://www.backyardstudioofficial.com/ar/blog/taswir-aris-hindi-dubai-2026",
-      en: "https://www.backyardstudioofficial.com/blog/indian-wedding-photographer-dubai-2026",
-    },
   },
   openGraph: {
     locale: "ar_AE",
@@ -66,9 +64,7 @@ export default function IndianWeddingArPage() {
           <span>7 دقائق للقراءة</span>
         </div>
 
-        <div style={{ width: "100%", height: "420px", borderRadius: "4px", marginBottom: "3rem", overflow: "hidden", position: "relative" }}>
         <PostHero src="/images/work/wedding-film.webp" alt="تصوير أعراس هندية في دبي 2026 مهندي، بارات، ريسبشن — توثيق كامل" />
-        </div>
 
         <p style={{ fontSize: "1.1rem", marginBottom: "1.5rem" }}>
           يُعدّ الزفاف الهندي في دبي من أكثر الاحتفالات بهجةً وتعقيداً في العالم. ليس حفلاً واحداً،
@@ -76,7 +72,7 @@ export default function IndianWeddingArPage() {
           التي يجب توثيقها بعناية ومعرفة.
         </p>
         <p style={{ marginBottom: "2.5rem" }}>
-          صوّر فريق باكيارد ستوديو أوفيشيال أكثر من 300 زفاف هندي في الإمارات — من احتفالات النيكاح
+          يصوّر فريق باكيارد ستوديو أوفيشيال الأعراس الهندية في الإمارات — من احتفالات النيكاح
           الصغيرة في عجمان، إلى أفراح ضخمة من ثلاثة أيام في أرقى فنادق دبي. هذا الدليل يشرح كيف
           تختار المصوّر المناسب وما الذي يجب مناقشته قبل الحجز.
         </p>

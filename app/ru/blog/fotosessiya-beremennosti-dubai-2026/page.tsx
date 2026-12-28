@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { blogLanguages } from "@/lib/blogTranslations";
 import { PostExtras, PostPrices } from "@/components/blog/LocalizedPostParts";
 
 export const metadata: Metadata = {
@@ -6,11 +7,8 @@ export const metadata: Metadata = {
   description:
     "Профессиональная фотосессия беременности в Дубае. Нежные, художественные снимки в студии и на природе. Оптимальное время — 30–34 недели. От 1 500 AED.",
   alternates: {
+    languages: blogLanguages("ru", "fotosessiya-beremennosti-dubai-2026"),
     canonical: "https://www.backyardstudioofficial.com/ru/blog/fotosessiya-beremennosti-dubai-2026",
-    languages: {
-      ru: "https://www.backyardstudioofficial.com/ru/blog/fotosessiya-beremennosti-dubai-2026",
-      en: "https://www.backyardstudioofficial.com/blog/maternity-photographer-dubai-2026",
-    },
   },
   openGraph: {
     locale: "ru_RU",
@@ -64,8 +62,6 @@ export default function PregnancyPhotoshootRuPage() {
           <span>5 минут чтения</span>
         </div>
 
-        <div style={{ width: "100%", height: "420px", borderRadius: "4px", marginBottom: "3rem", overflow: "hidden", position: "relative" }}>
-        </div>
 
         <p style={{ fontSize: "1.1rem", marginBottom: "1.5rem" }}>
           Беременность — один из самых коротких и самых прекрасных периодов жизни. Девять месяцев

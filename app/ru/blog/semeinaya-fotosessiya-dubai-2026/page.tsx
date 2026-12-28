@@ -1,15 +1,13 @@
 import type { Metadata } from "next";
+import { blogLanguages } from "@/lib/blogTranslations";
 import { PostExtras, PostPrices } from "@/components/blog/LocalizedPostParts";
 
 export const metadata: Metadata = {
   title: "Семейная фотосессия Дубай 2026",
   description: "Семейная фотосессия в Дубае от 1 500 AED. Лучшие локации — Creek Harbour, Jumeirah Beach, Downtown Dubai.",
   alternates: {
+    languages: blogLanguages("ru", "semeinaya-fotosessiya-dubai-2026"),
     canonical: "https://www.backyardstudioofficial.com/ru/blog/semeinaya-fotosessiya-dubai-2026",
-    languages: {
-      ru: "https://www.backyardstudioofficial.com/ru/blog/semeinaya-fotosessiya-dubai-2026",
-      en: "https://www.backyardstudioofficial.com/blog/family-photographer-dubai-2026",
-    },
   },
   openGraph: {
     locale: "ru_RU",
@@ -81,8 +79,6 @@ export default function FamilyPhotographyRuPage() {
           <span>8 минут чтения</span>
         </div>
 
-        <div style={{ width: "100%", height: "420px", borderRadius: "4px", marginBottom: "3rem", overflow: "hidden" }}>
-        </div>
 
         <p style={{ fontSize: "1.1rem", marginBottom: "1.5rem" }}>
           Дубай — удивительный город для семейной фотосессии. Здесь можно за один день отснять
@@ -92,7 +88,7 @@ export default function FamilyPhotographyRuPage() {
         </p>
 
         <p style={{ marginBottom: "2.5rem" }}>
-          В Backyard Studio мы снимаем семьи с 2016 года. Фахад Икбал Батт и его команда умеют
+          В Backyard Studio мы снимаем семьи на природе, дома и в студии. Фахад Икбал Батт и его команда умеют
           создать атмосферу, при которой дети забывают о камере, взрослые расслабляются, и получаются
           те самые искренние кадры — не постановочные «улыбки в объектив», а живые моменты,
           которые дороги именно потому, что настоящие.

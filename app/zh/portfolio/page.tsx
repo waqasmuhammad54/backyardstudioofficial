@@ -1,4 +1,6 @@
 import type { Metadata } from "next";
+import { LocalizedDepth } from "@/components/shared/LocalizedSections";
+import NextLinks from "@/components/shared/NextLinks";
 import { LocalizedWork } from "@/components/home/LocalizedBlocks";
 import { alternatesFor } from "@/lib/hreflang";
 import { workSchema } from "@/lib/work";
@@ -61,6 +63,7 @@ export default function ZhPortfolioPage() {
       </section>
 
       <LocalizedWork locale="zh" heading={false} />
+      <LocalizedDepth locale="zh" page="portfolio" />
 
       <section style={{ padding: "0 2rem 4rem", background: "#111" }}>
         <div style={{ maxWidth: "900px", margin: "0 auto" }}>
@@ -79,6 +82,7 @@ export default function ZhPortfolioPage() {
           </div>
         </div>
       </section>
+      <NextLinks heading="相关页面" links={[{"label": "关于我们", "href": "/zh/about"}, {"label": "价格与套餐", "href": "/zh/pricing"}, {"label": "客户评价", "href": "/zh/testimonials"}, {"label": "服务范围", "href": "/zh/locations"}, {"label": "全部服务", "href": "/zh/services"}, {"label": "博客", "href": "/zh/blog"}, {"label": "获取报价", "href": "/zh/contact"}]} />
     </>
   );
 }

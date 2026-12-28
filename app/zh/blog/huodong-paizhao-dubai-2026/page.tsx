@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { blogLanguages } from "@/lib/blogTranslations";
 import { PostExtras, PostHero, PostPrices } from "@/components/blog/LocalizedPostParts";
 
 export const metadata: Metadata = {
@@ -6,11 +7,8 @@ export const metadata: Metadata = {
   description:
     "迪拜专业活动摄影2,500 迪拉姆起——企业年会、展会、产品发布、颁奖典礼。DWTC、Madinat、Atlantis常驻拍摄团队，当天交付精选集锦。",
   alternates: {
+    languages: blogLanguages("zh", "huodong-paizhao-dubai-2026"),
     canonical: "https://www.backyardstudioofficial.com/zh/blog/huodong-paizhao-dubai-2026",
-    languages: {
-      zh: "https://www.backyardstudioofficial.com/zh/blog/huodong-paizhao-dubai-2026",
-      en: "https://www.backyardstudioofficial.com/blog/conference-photographer-dubai-2026",
-    },
   },
   openGraph: {
     locale: "zh_CN",

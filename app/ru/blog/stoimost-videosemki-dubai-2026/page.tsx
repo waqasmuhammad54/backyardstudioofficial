@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { blogLanguages } from "@/lib/blogTranslations";
 import { PostExtras, PostHero } from "@/components/blog/LocalizedPostParts";
 
 export const metadata: Metadata = {
@@ -6,10 +7,8 @@ export const metadata: Metadata = {
   description:
     "Цены на видеосъёмку в Дубае 2026: корпоративное видео, реклама, соцсети, мероприятия. Честные цены в дирхамах, факторы бюджета от Backyard Studio.",
   alternates: {
+    languages: blogLanguages("ru", "stoimost-videosemki-dubai-2026"),
     canonical: "https://www.backyardstudioofficial.com/ru/blog/stoimost-videosemki-dubai-2026",
-    languages: {
-      ru: "https://www.backyardstudioofficial.com/ru/blog/stoimost-videosemki-dubai-2026",
-    },
   },
   openGraph: {
     locale: "ru_RU",
@@ -67,7 +66,7 @@ export default function VideoCostRuPage() {
           вроде "зависит от задачи". Всё верно, зависит. Но это не повод не давать хотя бы ориентиры.
         </p>
         <p style={{ marginBottom: "2.5rem" }}>
-          Backyard Studio Official работает в Дубае с 2018 года. За это время мы реализовали более
+          Backyard Studio Official основана в 2019 году и работает в ОАЭ с 2023 года. За это время мы реализовали более
           2 400 проектов — от коротких видео для Instagram до полнометражных рекламных кампаний для
           международных брендов. Вот что мы знаем о ценах на видеопродакшн в ОАЭ в 2026 году.
         </p>
@@ -170,10 +169,10 @@ export default function VideoCostRuPage() {
         </h2>
         <ol style={{ paddingLeft: "1.5rem", display: "flex", flexDirection: "column", gap: "0.85rem", marginBottom: "2.5rem" }}>
           {[
-            { tip: "Снимайте несколько задач за один съёмочный день", detail: "Имиджевый ролик + контент для соцсетей за один день — экономия 20-30%." },
-            { tip: "Бронируйте в низкий сезон", detail: "Апрель–август — не пиковое время в Дубае. Многие студии дают скидки 15-25%." },
-            { tip: "Готовьте чёткий бриф заранее", detail: "Расплывчатое задание = переработки и правки. Конкретный бриф экономит до 30% постпродакшн-времени." },
-            { tip: "Заключайте ежемесячный договор", detail: "Контент-партнёрство на 3-6 месяцев выгоднее разовых заказов на 25-35%." },
+            { tip: "Снимайте несколько задач за один съёмочный день", detail: "Имиджевый ролик + контент для соцсетей за один день: свет, команда и дорога оплачиваются один раз." },
+            { tip: "Бронируйте в низкий сезон", detail: "Апрель–август — не пиковое время в Дубае. Проще выбрать дату и площадку." },
+            { tip: "Готовьте чёткий бриф заранее", detail: "Расплывчатое задание = переработки и правки. Конкретный бриф экономит раунд правок." },
+            { tip: "Заключайте ежемесячный договор", detail: "Контент-партнёрство на 3-6 месяцев обычно выгоднее разовых заказов." },
           ].map(({ tip, detail }, i) => (
             <li key={i} style={{ color: "rgba(245,240,225,0.85)" }}>
               <strong style={{ color: "var(--cream)" }}>{tip}.</strong> {detail}

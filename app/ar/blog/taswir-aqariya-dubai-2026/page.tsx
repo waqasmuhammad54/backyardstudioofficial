@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { blogLanguages } from "@/lib/blogTranslations";
 import { PostExtras, PostHero, PostPrices } from "@/components/blog/LocalizedPostParts";
 
 export const metadata: Metadata = {
@@ -6,11 +7,8 @@ export const metadata: Metadata = {
   description:
  "تصوير عقاري احترافي في دبي للفلل، الشقق، المشاريع على الخارطة والفنادق. تصوير داخلي خارجي + طائرة مسيّرة. من 800 درهم.",
   alternates: {
+    languages: blogLanguages("ar", "taswir-aqariya-dubai-2026"),
     canonical: "https://www.backyardstudioofficial.com/ar/blog/taswir-aqariya-dubai-2026",
-    languages: {
-      ar: "https://www.backyardstudioofficial.com/ar/blog/taswir-aqariya-dubai-2026",
-      en: "https://www.backyardstudioofficial.com/blog/real-estate-photography-dubai-2026",
-    },
   },
   openGraph: {
     locale: "ar_AE",
@@ -64,9 +62,7 @@ export default function RealEstatePhotographerArPage() {
           <span>6 دقائق للقراءة</span>
         </div>
 
-        <div style={{ width: "100%", height: "420px", borderRadius: "4px", marginBottom: "3rem", overflow: "hidden", position: "relative" }}>
         <PostHero src="/images/work/marina-holiday-home.webp" alt="تصوير عقاري في دبي 2026 صور تبيع العقار — قبل أي زيارة" />
-        </div>
 
         <p style={{ fontSize: "1.1rem", marginBottom: "1.5rem" }}>
           سوق العقارات في دبي من أكثر الأسواق تنافسية في العالم. المشتري والمستأجر يتصفّح عشرات

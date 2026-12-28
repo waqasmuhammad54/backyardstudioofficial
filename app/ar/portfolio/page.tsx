@@ -1,4 +1,6 @@
 import type { Metadata } from "next";
+import { LocalizedDepth } from "@/components/shared/LocalizedSections";
+import NextLinks from "@/components/shared/NextLinks";
 import { LocalizedWork } from "@/components/home/LocalizedBlocks";
 import { alternatesFor } from "@/lib/hreflang";
 import { workSchema } from "@/lib/work";
@@ -30,6 +32,7 @@ export default function ArPortfolioPage() {
       </section>
 
       <LocalizedWork locale="ar" heading={false} />
+      <LocalizedDepth locale="ar" page="portfolio" />
 
       <section style={{ padding: "0 2rem 4rem", background: "#111" }}>
         <div style={{ maxWidth: "1200px", margin: "0 auto" }}>
@@ -43,6 +46,7 @@ export default function ArPortfolioPage() {
           </div>
         </div>
       </section>
+      <NextLinks heading="صفحات قد تهمك" links={[{"label": "من نحن", "href": "/ar/about"}, {"label": "الأسعار والباقات", "href": "/ar/pricing"}, {"label": "آراء العملاء", "href": "/ar/testimonials"}, {"label": "التغطية في الإمارات", "href": "/ar/locations"}, {"label": "جميع الخدمات", "href": "/ar/services"}, {"label": "المدونة", "href": "/ar/blog"}, {"label": "اطلب عرض سعر", "href": "/ar/contact"}]} />
     </>
   );
 }

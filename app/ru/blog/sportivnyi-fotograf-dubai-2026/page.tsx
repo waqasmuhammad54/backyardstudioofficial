@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { blogLanguages } from "@/lib/blogTranslations";
 import { PostExtras, PostHero, PostPrices } from "@/components/blog/LocalizedPostParts";
 
 export const metadata: Metadata = {
@@ -6,11 +7,8 @@ export const metadata: Metadata = {
   description:
  "Профессиональный спортивный фотограф в Дубае. Съёмка футбола, крикета, тенниса, фитнеса, марафонов и боевых искусств.. Аэросъёмка. От 1 500 AED.",
   alternates: {
+    languages: blogLanguages("ru", "sportivnyi-fotograf-dubai-2026"),
     canonical: "https://www.backyardstudioofficial.com/ru/blog/sportivnyi-fotograf-dubai-2026",
-    languages: {
-      ru: "https://www.backyardstudioofficial.com/ru/blog/sportivnyi-fotograf-dubai-2026",
-      en: "https://www.backyardstudioofficial.com/blog/sports-photography-dubai-2026",
-    },
   },
   openGraph: {
     locale: "ru_RU",
@@ -64,9 +62,7 @@ export default function SportsPhotographerRuPage() {
           <span>6 минут чтения</span>
         </div>
 
-        <div style={{ width: "100%", height: "420px", borderRadius: "4px", marginBottom: "3rem", overflow: "hidden", position: "relative" }}>
         <PostHero src="/images/work/show-jumping.webp" alt="Спортивный фотограф в Дубае 2026 Динамика, сила, настоящий момент" />
-        </div>
 
         <p style={{ fontSize: "1.1rem", marginBottom: "1.5rem" }}>
           Дубай — спортивная столица Ближнего Востока. Чемпионат по теннису Dubai Duty Free,
@@ -74,7 +70,7 @@ export default function SportsPhotographerRuPage() {
           падел-теннису и ММА — всё это происходит здесь. И всё это требует профессиональной съёмки.
         </p>
         <p style={{ marginBottom: "2.5rem" }}>
-          Backyard Studio Official снимает спорт в Дубае с 2017 года — профессиональные матчи,
+          Backyard Studio Official снимает спорт в Дубае: профессиональные матчи,
           клубные турниры, персональные сессии атлетов и контент для фитнес-брендов. Наши фотографы
           понимают физику спорта и умеют поймать кульминационный момент раньше, чем он случится.
         </p>

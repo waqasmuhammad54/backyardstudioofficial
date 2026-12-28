@@ -65,12 +65,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: BASE + "/services",         lastModified: upgradeDate, changeFrequency: "monthly", priority: 0.9 },
     { url: BASE + "/portfolio",        lastModified: upgradeDate, changeFrequency: "weekly",  priority: 0.9 },
     { url: BASE + "/pricing",          lastModified: summaryReleaseDate, changeFrequency: "monthly", priority: 0.9 },
-    { url: BASE + "/industries",       lastModified: summaryReleaseDate, changeFrequency: "monthly", priority: 0.85 },
-    { url: BASE + "/about",            lastModified: summaryReleaseDate, changeFrequency: "monthly", priority: 0.8 },
+    { url: BASE + "/industries",       lastModified: upgradeDate, changeFrequency: "monthly", priority: 0.85 },
+    { url: BASE + "/about",            lastModified: upgradeDate, changeFrequency: "monthly", priority: 0.8 },
     { url: BASE + "/contact",          lastModified: upgradeDate, changeFrequency: "monthly", priority: 0.8 },
     { url: BASE + "/testimonials",     lastModified: upgradeDate, changeFrequency: "monthly", priority: 0.7 },
     { url: BASE + "/blog",             lastModified: summaryReleaseDate, changeFrequency: "weekly",  priority: 0.8 },
-    { url: BASE + "/locations",        lastModified: summaryReleaseDate, changeFrequency: "monthly", priority: 0.8 },
+    { url: BASE + "/locations",        lastModified: upgradeDate, changeFrequency: "monthly", priority: 0.8 },
     { url: BASE + "/wedding-packages", lastModified: summaryReleaseDate, changeFrequency: "monthly", priority: 0.9 },
     { url: BASE + "/weddings",         lastModified: summaryReleaseDate, changeFrequency: "weekly",  priority: 0.9 },
     { url: BASE + "/sitemap",          lastModified: now, changeFrequency: "monthly", priority: 0.5 },
@@ -152,7 +152,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   const locations: MetadataRoute.Sitemap = CITIES.map((city) => ({
     url: BASE + "/locations/" + city,
-    lastModified: summaryReleaseDate,
+    lastModified: upgradeDate,
     changeFrequency: "monthly" as const,
     priority: 0.9,
   }));
@@ -241,6 +241,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     // Google has not been told about undermines the whole cluster, so the
     // asymmetry was silently suppressing all four language versions of both
     // pages. Keep the four locales symmetrical when adding locale pages.
+    { url: BASE + "/ar/portfolio", lastModified: now, changeFrequency: "monthly", priority: 0.75 },
     { url: BASE + "/ar/testimonials",                            lastModified: now, changeFrequency: "monthly", priority: 0.7 },
     { url: BASE + "/ar/locations",                               lastModified: now, changeFrequency: "monthly", priority: 0.75 },
     { url: BASE + "/ar/blog/taswirzifaf-dubai-2026",             lastModified: now, changeFrequency: "monthly", priority: 0.75 },
@@ -294,6 +295,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: BASE + "/ru/contact",                                 lastModified: now, changeFrequency: "monthly", priority: 0.7 },
     { url: BASE + "/ru/blog",                                    lastModified: now, changeFrequency: "weekly",  priority: 0.7 },
     // See the note on /ar/testimonials above — same omission, same cluster.
+    { url: BASE + "/ru/portfolio", lastModified: now, changeFrequency: "monthly", priority: 0.75 },
     { url: BASE + "/ru/testimonials",                            lastModified: now, changeFrequency: "monthly", priority: 0.7 },
     { url: BASE + "/ru/locations",                               lastModified: now, changeFrequency: "monthly", priority: 0.75 },
     { url: BASE + "/ru/blog/svadebnyi-fotograf-dubai-2026",      lastModified: now, changeFrequency: "monthly", priority: 0.75 },
@@ -399,7 +401,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...uaqSubPages,
   ].map((entry) => ({ ...entry, lastModified: summaryReleaseDate }));
 
-  const entries = [...core, ...locationDetailPages, ...services, ...locations, ...industries, ...industrySubPages, ...growthResources, ...caseStudies, ...blogPosts, ...blogCategories, ...internationalBlogPosts, ...localizedServices, ...arCore, ...ruCore, ...zhCore];
+  // Every translated page was rewritten or extended on 28 Dec 2026.
+  const localized = [...internationalBlogPosts, ...localizedServices, ...arCore, ...ruCore, ...zhCore].map((entry) => ({ ...entry, lastModified: upgradeDate }));
+
+  const entries = [...core, ...locationDetailPages, ...services, ...locations, ...industries, ...industrySubPages, ...growthResources, ...caseStudies, ...blogPosts, ...blogCategories, ...localized];
 
   return Array.from(
     new Map(

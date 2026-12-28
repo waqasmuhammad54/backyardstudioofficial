@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { blogLanguages } from "@/lib/blogTranslations";
 import { PostExtras, PostHero, PostPrices } from "@/components/blog/LocalizedPostParts";
 
 export const metadata: Metadata = {
@@ -6,11 +7,8 @@ export const metadata: Metadata = {
   description:
     "Профессиональная фотосессия для пар в Дубае — годовщина, помолвка, романтическая сессия. Пляж, пустыня, городские локации. От 1 500 AED.",
   alternates: {
+    languages: blogLanguages("ru", "fotograf-para-dubai-2026"),
     canonical: "https://www.backyardstudioofficial.com/ru/blog/fotograf-para-dubai-2026",
-    languages: {
-      ru: "https://www.backyardstudioofficial.com/ru/blog/fotograf-para-dubai-2026",
-      en: "https://www.backyardstudioofficial.com/blog/couple-photoshoot-dubai-2026",
-    },
   },
   openGraph: {
     locale: "ru_RU",
@@ -64,9 +62,7 @@ export default function CouplePhotographerRuPage() {
           <span>5 минут чтения</span>
         </div>
 
-        <div style={{ width: "100%", height: "420px", borderRadius: "4px", marginBottom: "3rem", overflow: "hidden", position: "relative" }}>
         <PostHero src="/images/work/couple-film.webp" alt="Фотограф для пар в Дубае 2026 Живые кадры, настоящие эмоции" />
-        </div>
 
         <p style={{ fontSize: "1.1rem", marginBottom: "1.5rem" }}>
           Дубай создан для романтических фотографий. Золотые дюны на закате, бирюзовый залив,

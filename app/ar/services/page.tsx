@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import NextLinks from "@/components/shared/NextLinks";
 import { LocalizedServiceIndex } from "@/components/shared/LocalizedSections";
 
 export const metadata: Metadata = {
@@ -218,6 +219,7 @@ export default function ArServicesPage() {
           </div>
         </div>
       </section>
+      <NextLinks heading="صفحات قد تهمك" links={[{"label": "من نحن", "href": "/ar/about"}, {"label": "آراء العملاء", "href": "/ar/testimonials"}, {"label": "الأسعار والباقات", "href": "/ar/pricing"}, {"label": "أفلامنا", "href": "/ar/portfolio"}, {"label": "التغطية في الإمارات", "href": "/ar/locations"}]} />
     </>
   );
 }

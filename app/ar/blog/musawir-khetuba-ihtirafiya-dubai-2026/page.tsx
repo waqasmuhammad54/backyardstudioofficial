@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { blogLanguages } from "@/lib/blogTranslations";
 import { PostExtras, PostHero, PostPrices } from "@/components/blog/LocalizedPostParts";
 
 export const metadata: Metadata = {
@@ -6,11 +7,8 @@ export const metadata: Metadata = {
   description:
     "مصور خطوبة احترافي في دبي. جلسات رومانسية في أجمل مواقع المدينة من 1,500 درهم. ضوء طبيعي، أسلوب تلقائي، تسليم خلال 48 ساعة.",
   alternates: {
+    languages: blogLanguages("ar", "musawir-khetuba-ihtirafiya-dubai-2026"),
     canonical: "https://www.backyardstudioofficial.com/ar/blog/musawir-khetuba-ihtirafiya-dubai-2026",
-    languages: {
-      ar: "https://www.backyardstudioofficial.com/ar/blog/musawir-khetuba-ihtirafiya-dubai-2026",
-      en: "https://www.backyardstudioofficial.com/blog/engagement-photographer-dubai-2026",
-    },
   },
   openGraph: {
     locale: "ar_AE",

@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { blogLanguages } from "@/lib/blogTranslations";
 import { PostExtras, PostHero, PostPrices } from "@/components/blog/LocalizedPostParts";
 
 export const metadata: Metadata = {
@@ -6,11 +7,8 @@ export const metadata: Metadata = {
   description:
  "مصوّر رياضي محترف في دبي. تصوير كرة القدم، الكريكيت، التنس، اللياقة، الماراثون والفنون القتالية. خدمة تصوير جوي. من 1,500 درهم.",
   alternates: {
+    languages: blogLanguages("ar", "taswir-riyadi-dubai-2026"),
     canonical: "https://www.backyardstudioofficial.com/ar/blog/taswir-riyadi-dubai-2026",
-    languages: {
-      ar: "https://www.backyardstudioofficial.com/ar/blog/taswir-riyadi-dubai-2026",
-      en: "https://www.backyardstudioofficial.com/blog/sports-photography-dubai-2026",
-    },
   },
   openGraph: {
     locale: "ar_AE",
@@ -64,9 +62,7 @@ export default function SportsPhotographerArPage() {
           <span>5 دقائق للقراءة</span>
         </div>
 
-        <div style={{ width: "100%", height: "420px", borderRadius: "4px", marginBottom: "3rem", overflow: "hidden", position: "relative" }}>
         <PostHero src="/images/work/show-jumping.webp" alt="تصوير رياضي في دبي 2026 القوة والحركة — اللحظة الحقيقية" />
-        </div>
 
         <p style={{ fontSize: "1.1rem", marginBottom: "1.5rem" }}>
           دبي عاصمة الرياضة في الشرق الأوسط. بطولة دبي للتنس، سباقات الفورمولا E، ماراثون دبي،
@@ -74,7 +70,7 @@ export default function SportsPhotographerArPage() {
           يعرف ميكانيكا الرياضة قبل أن يضغط زر الشاتر.
         </p>
         <p style={{ marginBottom: "2.5rem" }}>
-          يصوّر فريق باكيارد ستوديو الرياضة في دبي منذ 2017 — مباريات احترافية، بطولات نادية،
+          يصوّر فريق باكيارد ستوديو الرياضة في دبي: مباريات احترافية، بطولات نادية،
           جلسات شخصية للرياضيين ومحتوى لعلامات اللياقة البدنية. نصطاد اللحظة الذروة قبل أن تحدث.
         </p>
 

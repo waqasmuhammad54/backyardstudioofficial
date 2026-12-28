@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import PageDepth from "@/components/shared/PageDepth";
 import Link from "next/link";
 import { alternatesFor } from "@/lib/hreflang";
 import { breadcrumbSchema } from "@/lib/structuredData";
@@ -45,6 +46,7 @@ export default function TestimonialsPage() {
           </div>
         </div>
       </section>
+      <PageDepth page="testimonials" />
     </div>
   );
 }

@@ -3,6 +3,8 @@ import { HOLIDAY_HOME_WORK } from "@/lib/work";
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
+import NextLinks from "@/components/shared/NextLinks";
+import { SPORT_GUIDES } from "@/lib/searchQuestions";
 import { ArrowUpRight, ChevronDown } from "lucide-react";
 import { notFound } from "next/navigation";
 import { breadcrumbSchema, faqSchema } from "@/lib/structuredData";
@@ -2074,6 +2076,9 @@ export default function SubIndustryPage({
 }) {
   const data = SUB_INDUSTRY_DATA[params.industry]?.[params.slug];
   if (!data) notFound();
+  // Start after the current page and wrap round, so every page in a group gets linked.
+  const group = Object.keys(SUB_INDUSTRY_DATA[params.industry]);
+  const siblings = group.map((_, index) => group[(group.indexOf(params.slug) + 1 + index) % group.length]);
 
   const breadcrumbJsonLd = breadcrumbSchema([
     { name: "Home", url: "https://www.backyardstudioofficial.com" },
@@ -2386,6 +2391,14 @@ export default function SubIndustryPage({
           </Link>
         </div>
       </section>
+
+      <NextLinks
+        heading={`More in ${data.parentName}`}
+        links={[
+          ...siblings.filter((slug) => slug !== params.slug).slice(0, 6).map((slug) => ({ label: SUB_INDUSTRY_DATA[params.industry][slug].name, href: `/industries/${params.industry}/${slug}` })),
+          ...(SPORT_GUIDES[params.slug] ? [SPORT_GUIDES[params.slug]] : []),
+        ]}
+      />
 
       {/* ── CTA ── */}
       <section className="py-24 text-center border-t" style={{ background: "var(--black)", borderColor: "var(--border)" }}>

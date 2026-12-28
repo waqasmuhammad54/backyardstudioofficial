@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { blogLanguages } from "@/lib/blogTranslations";
 import { PostExtras, PostPrices } from "@/components/blog/LocalizedPostParts";
 
 export const metadata: Metadata = {
@@ -6,11 +7,8 @@ export const metadata: Metadata = {
   description:
     "جلسات تصوير نسائية احترافية في دبي — بورتريه، برسونال براندينج، حمل، مناسبات. بيئة آمنة ومريحة. من 1,500 درهم.",
   alternates: {
+    languages: blogLanguages("ar", "taswir-nisa-dubai-2026"),
     canonical: "https://www.backyardstudioofficial.com/ar/blog/taswir-nisa-dubai-2026",
-    languages: {
-      ar: "https://www.backyardstudioofficial.com/ar/blog/taswir-nisa-dubai-2026",
-      en: "https://www.backyardstudioofficial.com/blog/portrait-photographer-dubai-2026",
-    },
   },
   openGraph: {
     locale: "ar_AE",
@@ -64,8 +62,6 @@ export default function WomenPhotographerArPage() {
           <span>5 دقائق للقراءة</span>
         </div>
 
-        <div style={{ width: "100%", height: "420px", borderRadius: "4px", marginBottom: "3rem", overflow: "hidden", position: "relative" }}>
-        </div>
 
         <p style={{ fontSize: "1.1rem", marginBottom: "1.5rem" }}>
           تصوير المرأة فن يتطلّب مهارةً واحتراماً وفهماً عميقاً لكيفية نقل الجمال والشخصية والقوة

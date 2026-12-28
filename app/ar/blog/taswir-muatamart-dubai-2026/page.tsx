@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { blogLanguages } from "@/lib/blogTranslations";
 import { PostExtras, PostHero, PostPrices } from "@/components/blog/LocalizedPostParts";
 
 export const metadata: Metadata = {
@@ -6,11 +7,8 @@ export const metadata: Metadata = {
   description:
     "تصوير المؤتمرات والفعاليات في دبي من 2,500 درهم. تغطية DWTC وMadinat وAtlantis. هايلايت سوشيال في نفس اليوم. معارض، إطلاق منتجات، حفلات شركات.",
   alternates: {
+    languages: blogLanguages("ar", "taswir-muatamart-dubai-2026"),
     canonical: "https://www.backyardstudioofficial.com/ar/blog/taswir-muatamart-dubai-2026",
-    languages: {
-      en: "https://www.backyardstudioofficial.com/blog/conference-photographer-dubai-2026",
-      ar: "https://www.backyardstudioofficial.com/ar/blog/taswir-muatamart-dubai-2026",
-    },
   },
   openGraph: {
     locale: "ar_AE",
@@ -73,9 +71,7 @@ export default function ConferencePhotographyArPage() {
           <span>8 دقائق للقراءة</span>
         </div>
 
-        <div style={{ width: "100%", height: "420px", borderRadius: "4px", marginBottom: "3rem", overflow: "hidden", position: "relative" }}>
         <PostHero src="/images/work/showreel.webp" alt="تصوير المؤتمرات والفعاليات في دبي 2026 هايلايت سريع، جودة احترافية، حضور كامل" />
-        </div>
 
         <p style={{ fontSize: "1.1rem", marginBottom: "1.5rem" }}>
           دبي من أكثر مدن العالم استضافةً للمؤتمرات والفعاليات التجارية — من قمم GITEX العالمية إلى حفلات

@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { blogLanguages } from "@/lib/blogTranslations";
 import { PostExtras, PostHero, PostPrices } from "@/components/blog/LocalizedPostParts";
 
 export const metadata: Metadata = {
@@ -6,11 +7,8 @@ export const metadata: Metadata = {
   description:
  "تصوير فيديو الفعاليات في دبي من 2,500 درهم. هايلايت في نفس اليوم، تصوير متعدد الكاميرات، لقطات جوية. مؤتمرات، حفلات غالا، فعاليات الماركات.",
   alternates: {
+    languages: blogLanguages("ar", "tasjil-video-faaliyat-dubai-2026"),
     canonical: "https://www.backyardstudioofficial.com/ar/blog/tasjil-video-faaliyat-dubai-2026",
-    languages: {
-      en: "https://www.backyardstudioofficial.com/blog/event-videography-dubai-2026",
-      ar: "https://www.backyardstudioofficial.com/ar/blog/tasjil-video-faaliyat-dubai-2026",
-    },
   },
   openGraph: {
     locale: "ar_AE",
@@ -73,9 +71,7 @@ export default function EventVideographyArPage() {
           <span>9 دقائق للقراءة</span>
         </div>
 
-        <div style={{ width: "100%", height: "420px", borderRadius: "4px", marginBottom: "3rem", overflow: "hidden", position: "relative" }}>
         <PostHero src="/images/work/showreel.webp" alt="تصوير فيديو الفعاليات في دبي 2026 هايلايت يُنشر قبل نهاية الليلة" />
-        </div>
 
         <p style={{ fontSize: "1.1rem", marginBottom: "1.5rem" }}>
           فيديو الفعالية اليوم لم يعد مجرد توثيق للأرشيف — هو أداة تسويقية تحيا لأشهر بعد انتهاء الحدث.
@@ -84,7 +80,7 @@ export default function EventVideographyArPage() {
           يعرف كيف يُفكر في الناتج النهائي قبل أن يضغط زر التسجيل.
         </p>
         <p style={{ marginBottom: "2.5rem" }}>
-          باكيارد ستوديو وثّق أكثر من 400 فعالية تجارية في دبي خلال السنوات الماضية. من المؤتمرات
+          يوثّق باكيارد ستوديو الفعاليات التجارية في دبي وجميع الإمارات. من المؤتمرات
           التقنية في GITEX إلى حفلات الجوائز الفندقية الفاخرة إلى إطلاق المنتجات على شاطئ الجميرا —
           نعرف كيف تختلف متطلبات كل نوع وكيف نُنتج محتوى يستحق أن يُشاهَد.
         </p>

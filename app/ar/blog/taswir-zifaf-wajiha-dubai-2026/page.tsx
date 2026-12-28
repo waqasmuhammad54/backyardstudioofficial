@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { blogLanguages } from "@/lib/blogTranslations";
 import { PostExtras, PostHero, PostPrices } from "@/components/blog/LocalizedPostParts";
 
 export const metadata: Metadata = {
@@ -6,11 +7,8 @@ export const metadata: Metadata = {
   description:
     "دبي وجهة أعراس عالمية — تصوير احترافي لحفلات الزفاف في فنادق دبي الفاخرة والمواقع الأيقونية. باقات شاملة من 3,500 درهم.",
   alternates: {
+    languages: blogLanguages("ar", "taswir-zifaf-wajiha-dubai-2026"),
     canonical: "https://www.backyardstudioofficial.com/ar/blog/taswir-zifaf-wajiha-dubai-2026",
-    languages: {
-      ar: "https://www.backyardstudioofficial.com/ar/blog/taswir-zifaf-wajiha-dubai-2026",
-      en: "https://www.backyardstudioofficial.com/blog/destination-wedding-dubai-2026",
-    },
   },
   openGraph: {
     locale: "ar_AE",
@@ -66,9 +64,7 @@ export default function DestinationWeddingArPage() {
           <span>7 دقائق للقراءة</span>
         </div>
 
-        <div style={{ width: "100%", height: "420px", borderRadius: "4px", marginBottom: "3rem", overflow: "hidden", position: "relative" }}>
         <PostHero src="/images/work/wedding-film.webp" alt="تصوير أعراس الوجهة في دبي 2026 فنادق فاخرة، مناظر أيقونية، ذكريات أبدية" />
-        </div>
 
         <p style={{ fontSize: "1.1rem", marginBottom: "1.5rem" }}>
           دبي ليست مجرد مدينة — هي خلفية سينمائية لزفافك. برج خليفة يضيء السماء، صحراء الخيبيصي

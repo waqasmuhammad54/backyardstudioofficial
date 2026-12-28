@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { blogLanguages } from "@/lib/blogTranslations";
 import { PostExtras, PostPrices } from "@/components/blog/LocalizedPostParts";
 
 export const metadata: Metadata = {
@@ -6,11 +7,8 @@ export const metadata: Metadata = {
   description:
     "Профессиональная детская фотография в Дубае — студия и натура. Живые, настоящие кадры. Фотограф, умеющий работать с детьми. От 1 500 AED.",
   alternates: {
+    languages: blogLanguages("ru", "fotografiya-detey-dubai-2026"),
     canonical: "https://www.backyardstudioofficial.com/ru/blog/fotografiya-detey-dubai-2026",
-    languages: {
-      ru: "https://www.backyardstudioofficial.com/ru/blog/fotografiya-detey-dubai-2026",
-      en: "https://www.backyardstudioofficial.com/blog/kids-photographer-dubai-2026",
-    },
   },
   openGraph: {
     locale: "ru_RU",

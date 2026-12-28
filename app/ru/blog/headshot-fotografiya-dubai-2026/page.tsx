@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { blogLanguages } from "@/lib/blogTranslations";
 import { PostExtras, PostPrices } from "@/components/blog/LocalizedPostParts";
 
 export const metadata: Metadata = {
@@ -6,11 +7,8 @@ export const metadata: Metadata = {
   description:
     "Профессиональная хедшот фотосессия в Дубае от 500 AED. Снимки для LinkedIn, актёрского портфолио, корпоративного профиля. Сдача за 48 часов.",
   alternates: {
+    languages: blogLanguages("ru", "headshot-fotografiya-dubai-2026"),
     canonical: "https://www.backyardstudioofficial.com/ru/blog/headshot-fotografiya-dubai-2026",
-    languages: {
-      ru: "https://www.backyardstudioofficial.com/ru/blog/headshot-fotografiya-dubai-2026",
-      en: "https://www.backyardstudioofficial.com/blog/headshot-photographer-dubai-2026",
-    },
   },
   openGraph: {
     locale: "ru_RU",

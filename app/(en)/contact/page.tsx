@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import NextLinks from "@/components/shared/NextLinks";
 import { alternatesFor } from "@/lib/hreflang";
 import ContactSection from "@/components/home/ContactSection";
 import { faqSchema, breadcrumbSchema } from "@/lib/structuredData";
@@ -78,6 +79,7 @@ export default function ContactPage() {
         </div>
       </section>
 
+      <NextLinks heading="Before you write to us" links={[{"label": "Pricing", "href": "/pricing"}, {"label": "Our films", "href": "/portfolio"}, {"label": "Client reviews", "href": "/testimonials"}, {"label": "Production brief template", "href": "/guides/video-production-brief-template"}, {"label": "Dubai filming permit guide", "href": "/guides/dubai-filming-permit"}, {"label": "All pages", "href": "/sitemap"}]} />
     </div>
   );
 }

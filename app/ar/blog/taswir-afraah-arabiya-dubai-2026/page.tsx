@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { blogLanguages } from "@/lib/blogTranslations";
 import { PostExtras, PostHero, PostPrices } from "@/components/blog/LocalizedPostParts";
 
 export const metadata: Metadata = {
@@ -6,11 +7,8 @@ export const metadata: Metadata = {
   description:
     "تصوير احترافي للأفراح العربية في دبي — مجلس العرس، حفلة الحناء، مراسم الزواج التقليدية. خبرة واسعة في التقاليد الإماراتية والخليجية. من 3,500 درهم.",
   alternates: {
+    languages: blogLanguages("ar", "taswir-afraah-arabiya-dubai-2026"),
     canonical: "https://www.backyardstudioofficial.com/ar/blog/taswir-afraah-arabiya-dubai-2026",
-    languages: {
-      ar: "https://www.backyardstudioofficial.com/ar/blog/taswir-afraah-arabiya-dubai-2026",
-      en: "https://www.backyardstudioofficial.com/blog/arabic-wedding-photography-dubai-2026",
-    },
   },
   openGraph: {
     locale: "ar_AE",
@@ -66,9 +64,7 @@ export default function ArabicWeddingPhotoArPage() {
           <span>7 دقائق للقراءة</span>
         </div>
 
-        <div style={{ width: "100%", height: "420px", borderRadius: "4px", marginBottom: "3rem", overflow: "hidden", position: "relative" }}>
         <PostHero src="/images/work/wedding-film.webp" alt="تصوير الأفراح العربية في دبي 2026 مجلس العرس، الحناء، الوليمة — توثيق كامل" />
-        </div>
 
         <p style={{ fontSize: "1.1rem", marginBottom: "1.5rem" }}>
           الفرح العربي في دبي يجمع بين الأصالة والفخامة. من مجالس الرجال التي تعبق بالبخور، إلى حفلات

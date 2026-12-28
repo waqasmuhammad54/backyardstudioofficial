@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import NextLinks from "@/components/shared/NextLinks";
 import AnswerSummary from "@/components/shared/AnswerSummary";
 import { alternatesFor } from "@/lib/hreflang";
 import Image from "next/image";
@@ -355,6 +356,7 @@ export default function AboutPage() {
           </a>
         </div>
       </section>
+      <NextLinks heading="Keep exploring" links={[{"label": "Client reviews", "href": "/testimonials"}, {"label": "Our films", "href": "/portfolio"}, {"label": "Case studies", "href": "/case-studies"}, {"label": "Pricing", "href": "/pricing"}, {"label": "Services", "href": "/services"}, {"label": "UAE coverage", "href": "/locations"}]} />
     </div>
   );
 }

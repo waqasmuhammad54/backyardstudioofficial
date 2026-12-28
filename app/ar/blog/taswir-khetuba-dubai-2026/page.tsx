@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { blogLanguages } from "@/lib/blogTranslations";
 import { PostExtras, PostHero, PostPrices } from "@/components/blog/LocalizedPostParts";
 
 export const metadata: Metadata = {
@@ -6,11 +7,8 @@ export const metadata: Metadata = {
   description:
     "تصوير جلسة الخطوبة في دبي من 1,500 درهم. مواقع مميزة، مصور متخصص بالمناسبات العاطفية، تسليم الصور خلال 48 ساعة. استشارة مجانية.",
   alternates: {
+    languages: blogLanguages("ar", "taswir-khetuba-dubai-2026"),
     canonical: "https://www.backyardstudioofficial.com/ar/blog/taswir-khetuba-dubai-2026",
-    languages: {
-      ar: "https://www.backyardstudioofficial.com/ar/blog/taswir-khetuba-dubai-2026",
-      en: "https://www.backyardstudioofficial.com/blog/engagement-photographer-dubai-2026",
-    },
   },
   openGraph: {
     locale: "ar_AE",
@@ -88,9 +86,7 @@ export default function EngagementPhotographyArPage() {
           <span>8 دقائق للقراءة</span>
         </div>
 
-        <div style={{ width: "100%", height: "420px", borderRadius: "4px", marginBottom: "3rem", overflow: "hidden" }}>
         <PostHero src="/images/work/couple-film.webp" alt="تصوير الخطوبة في دبي 2026 جلسة لا تُنسى في أجمل مواقع المدينة" />
-        </div>
 
         <p style={{ fontSize: "1.1rem", marginBottom: "1.5rem" }}>
           جلسة الخطوبة هي أول لقطة مشتركة لزوجي المستقبل — وهي الصورة التي ستُعلق في المنازل،

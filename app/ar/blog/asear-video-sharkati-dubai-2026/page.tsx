@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { blogLanguages } from "@/lib/blogTranslations";
 import { PostExtras, PostHero, PostPrices } from "@/components/blog/LocalizedPostParts";
 
 export const metadata: Metadata = {
@@ -6,11 +7,8 @@ export const metadata: Metadata = {
   description:
     "تكلفة إنتاج الفيديو الشركاتي في دبي — أفلام العلامات التجارية، DVCs والمحتوى المؤسسي في الإمارات. باكيارد ستوديو — عرض سعر مجاني خلال ساعتين.",
   alternates: {
+    languages: blogLanguages("ar", "asear-video-sharkati-dubai-2026"),
     canonical: "https://www.backyardstudioofficial.com/ar/blog/asear-video-sharkati-dubai-2026",
-    languages: {
-      en: "https://www.backyardstudioofficial.com/blog/how-much-does-video-production-cost-dubai-2026",
-      ar: "https://www.backyardstudioofficial.com/ar/blog/asear-video-sharkati-dubai-2026",
-    },
   },
   openGraph: {
     locale: "ar_AE",
@@ -53,9 +51,7 @@ export default function CorporateVideoPricingArPage() {
 
       <article className="max-w-4xl mx-auto px-6 py-16 space-y-12">
 
-        <div style={{ width: "100%", height: "420px", borderRadius: "4px", marginBottom: "2rem", overflow: "hidden" }}>
         <PostHero src="/images/work/corporate-training.webp" alt="أسعار إنتاج الفيديو الشركاتي في دبي 2026" />
-        </div>
 
         <section>
           <h2 className="font-display text-3xl mb-4" style={{ color: "var(--gold)" }}>

@@ -1,10 +1,12 @@
 import type { Metadata } from "next";
+import { blogLanguages } from "@/lib/blogTranslations";
 import { PostExtras, PostHero, PostPrices } from "@/components/blog/LocalizedPostParts";
 
 export const metadata: Metadata = {
   title: "Корпоративное видео Дубай 2026",
   description: "Корпоративное видео в Дубае от 5 000 AED. Корпоративные фильмы, видео о компании, рекламные ролики. Реальные цены, опыт 2,400+ проектов по всем ОАЭ.",
-  alternates: { canonical: "https://www.backyardstudioofficial.com/ru/blog/korporativnoe-video-dubai-2026" },
+  alternates: {
+    languages: blogLanguages("ru", "korporativnoe-video-dubai-2026"), canonical: "https://www.backyardstudioofficial.com/ru/blog/korporativnoe-video-dubai-2026" },
   openGraph: {
     title: "Корпоративное видео в Дубае 2026 | Backyard Studio",
     description: "Полный гид по производству корпоративного видео в Дубае — виды, цены, процесс, выбор студии.",

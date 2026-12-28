@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { blogLanguages } from "@/lib/blogTranslations";
 import { PostExtras, PostHero, PostPrices } from "@/components/blog/LocalizedPostParts";
 
 export const metadata: Metadata = {
@@ -6,11 +7,8 @@ export const metadata: Metadata = {
   description:
     "迪拜品牌短视频拍摄2,500 迪拉姆起——Instagram Reels、TikTok、小红书内容制作。专业剪辑、字幕、多平台格式交付。Backyard Studio为您服务。",
   alternates: {
+    languages: blogLanguages("zh", "shejiao-meiti-neirong-dubai-2026"),
     canonical: "https://www.backyardstudioofficial.com/zh/blog/shejiao-meiti-neirong-dubai-2026",
-    languages: {
-      zh: "https://www.backyardstudioofficial.com/zh/blog/shejiao-meiti-neirong-dubai-2026",
-      en: "https://www.backyardstudioofficial.com/blog/social-media-content-creator-dubai-2026",
-    },
   },
   openGraph: {
     locale: "zh_CN",

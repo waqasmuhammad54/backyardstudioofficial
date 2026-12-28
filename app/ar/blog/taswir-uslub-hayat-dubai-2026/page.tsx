@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { blogLanguages } from "@/lib/blogTranslations";
 import { PostExtras, PostHero, PostPrices } from "@/components/blog/LocalizedPostParts";
 
 export const metadata: Metadata = {
@@ -6,11 +7,8 @@ export const metadata: Metadata = {
   description:
     "تصوير لايف ستايل احترافي في دبي — للأفراد، العلامات التجارية، المؤثرين. جلسات في أجمل مواقع دبي تعكس أسلوب حياتك الحقيقي. من 1,500 درهم.",
   alternates: {
+    languages: blogLanguages("ar", "taswir-uslub-hayat-dubai-2026"),
     canonical: "https://www.backyardstudioofficial.com/ar/blog/taswir-uslub-hayat-dubai-2026",
-    languages: {
-      ar: "https://www.backyardstudioofficial.com/ar/blog/taswir-uslub-hayat-dubai-2026",
-      en: "https://www.backyardstudioofficial.com/blog/lifestyle-photography-dubai-2026",
-    },
   },
   openGraph: {
     locale: "ar_AE",
@@ -66,9 +64,7 @@ export default function LifestylePhotoArPage() {
           <span>6 دقائق للقراءة</span>
         </div>
 
-        <div style={{ width: "100%", height: "420px", borderRadius: "4px", marginBottom: "3rem", overflow: "hidden", position: "relative" }}>
         <PostHero src="/images/work/dubai-destination.webp" alt="تصوير أسلوب الحياة في دبي 2026 جلسات تعكس حياتك الحقيقية في أجمل مدينة" />
-        </div>
 
         <p style={{ fontSize: "1.1rem", marginBottom: "1.5rem" }}>
           دبي مدينة تصنع لحظات استثنائية كل يوم — الغروب على الخور، القهوة في كافيه مارينا، الجري

@@ -89,7 +89,7 @@ export default function LocalizedServicePage({ locale, slug }: { locale: Locale;
       ))}
 
       <header className="svc__top">
-        <Image src={films[0]?.poster ?? "/images/hero/hero-wide-v1.webp"} alt="" fill priority sizes="100vw" quality={45} className="svc__bg" />
+        <Image src={films[0]?.poster ?? "/images/hero/hero-wide-v1.webp"} alt="" fill priority sizes="(max-width: 700px) 60vw, 100vw" quality={40} className="svc__bg" />
         <div className="container-xl">
           <nav aria-label="Breadcrumb" className="svc__crumbs">
             <a href={base}>{ui.home}</a><span aria-hidden="true">/</span>

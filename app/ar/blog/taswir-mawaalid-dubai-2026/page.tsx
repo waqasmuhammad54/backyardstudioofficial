@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { blogLanguages } from "@/lib/blogTranslations";
 import { PostExtras, PostPrices } from "@/components/blog/LocalizedPostParts";
 
 export const metadata: Metadata = {
@@ -6,11 +7,8 @@ export const metadata: Metadata = {
   description:
     "تصوير حديثي الولادة في دبي من 1,500 درهم. جلسة نيوبورن آمنة في الاستديو، طاقم متخصص، تسليم خلال 5 أيام. احجز الآن قبل الولادة بـ 4 أسابيع.",
   alternates: {
+    languages: blogLanguages("ar", "taswir-mawaalid-dubai-2026"),
     canonical: "https://www.backyardstudioofficial.com/ar/blog/taswir-mawaalid-dubai-2026",
-    languages: {
-      ar: "https://www.backyardstudioofficial.com/ar/blog/taswir-mawaalid-dubai-2026",
-      en: "https://www.backyardstudioofficial.com/blog/newborn-photographer-dubai-2026",
-    },
   },
   openGraph: {
     locale: "ar_AE",
@@ -88,8 +86,6 @@ export default function NewbornPhotographyArPage() {
           <span>7 دقائق للقراءة</span>
         </div>
 
-        <div style={{ width: "100%", height: "420px", borderRadius: "4px", marginBottom: "3rem", overflow: "hidden" }}>
-        </div>
 
         <p style={{ fontSize: "1.1rem", marginBottom: "1.5rem" }}>
           الأيام العشرة الأولى في حياة طفلك تمر بسرعة لا تتخيلها. ما يبدو وكأنه ثانية من الأمس
@@ -98,7 +94,7 @@ export default function NewbornPhotographyArPage() {
         </p>
 
         <p style={{ marginBottom: "2.5rem" }}>
-          في باكيارد ستوديو، صوّرنا أكثر من 400 مولود في دبي خلال السنوات الخمس الماضية. نعرف
+          في باكيارد ستوديو نصوّر المواليد في المنزل والاستوديو. نعرف
           كيف نتعامل مع الرضّع بحنان وأمان، وكيف نصنع الوضعيات الجميلة دون أن نُزعج الطفل.
           الحرارة اللازمة، الهدوء المطلوب، والصبر الكافي — كلها موجودة في استديونا.
         </p>

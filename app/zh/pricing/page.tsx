@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import NextLinks from "@/components/shared/NextLinks";
 
 export const metadata: Metadata = {
   title: "迪拜制作价格2026 | 套餐与报价",
@@ -203,6 +204,7 @@ export default function ZhPricingPage() {
         </div>
         <p style={{ fontFamily: "'Noto Sans SC', sans-serif", color: "rgba(245,240,225,0.68)", fontSize: "0.75rem", marginTop: "2rem" }}>所有价格以AED计算。适用情况下收取增值税。价格以2026年为准。</p>
       </section>
+      <NextLinks heading="相关页面" links={[{"label": "关于我们", "href": "/zh/about"}, {"label": "影片作品", "href": "/zh/portfolio"}, {"label": "客户评价", "href": "/zh/testimonials"}, {"label": "服务范围", "href": "/zh/locations"}, {"label": "获取报价", "href": "/zh/contact"}, {"label": "活动拍摄", "href": "/zh/services/event-videography"}, {"label": "短视频拍摄", "href": "/zh/services/reels"}, {"label": "企业宣传片", "href": "/zh/services/corporate-films"}, {"label": "产品摄影", "href": "/zh/services/product-shoots"}]} />
     </>
   );
 }

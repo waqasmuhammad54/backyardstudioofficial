@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { blogLanguages } from "@/lib/blogTranslations";
 import { PostExtras, PostHero, PostPrices } from "@/components/blog/LocalizedPostParts";
 
 export const metadata: Metadata = {
@@ -6,11 +7,8 @@ export const metadata: Metadata = {
   description:
     "تصوير احترافي للأعراس الهندية في دبي — مهندي، هالدي، سانغيت، بارات، ريسبشن. أسعار تبدأ من 3,500 درهم.",
   alternates: {
+    languages: blogLanguages("ar", "taswir-zifaf-hindi-dubai-2026"),
     canonical: "https://www.backyardstudioofficial.com/ar/blog/taswir-zifaf-hindi-dubai-2026",
-    languages: {
-      ar: "https://www.backyardstudioofficial.com/ar/blog/taswir-zifaf-hindi-dubai-2026",
-      en: "https://www.backyardstudioofficial.com/blog/indian-wedding-photographer-dubai-2026",
-    },
   },
   openGraph: {
     locale: "ar_AE",
@@ -66,9 +64,7 @@ export default function IndianWeddingPhotoArPage() {
           <span>8 دقائق للقراءة</span>
         </div>
 
-        <div style={{ width: "100%", height: "420px", borderRadius: "4px", marginBottom: "3rem", overflow: "hidden", position: "relative" }}>
         <PostHero src="/images/work/wedding-film.webp" alt="تصوير الأعراس الهندية في دبي 2026 دليلك الكامل — باقات، أسعار، خبرة ميدانية" />
-        </div>
 
         <p style={{ fontSize: "1.1rem", marginBottom: "1.5rem" }}>
           الزفاف الهندي في دبي تجربة بصرية لا مثيل لها — ألوان زاهية، مراسم ممتدة على أيام، وتفاصيل
@@ -76,7 +72,7 @@ export default function IndianWeddingPhotoArPage() {
           وأرشيف فني يعيش معك عمراً.
         </p>
         <p style={{ marginBottom: "2.5rem" }}>
-          صوّر فريق باكيارد ستوديو أوفيشيال أكثر من 300 زفاف هندي في الإمارات. في هذا الدليل نشرح
+          يصوّر فريق باكيارد ستوديو أوفيشيال الأعراس الهندية في جميع الإمارات. في هذا الدليل نشرح
           كيف نتعامل مع كل مرحلة من مراحل الزفاف الهندي وما الذي يميّز مصوّراً محترفاً في هذا المجال.
         </p>
 

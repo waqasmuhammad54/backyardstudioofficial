@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { blogLanguages } from "@/lib/blogTranslations";
 import { PostExtras, PostHero } from "@/components/blog/LocalizedPostParts";
 
 export const metadata: Metadata = {
@@ -6,11 +7,8 @@ export const metadata: Metadata = {
   description:
     "احجز أفضل مصور فعاليات في دبي. تغطية احترافية للمؤتمرات والحفلات والمعارض في الإمارات. باكيارد ستوديو — 2,400+ مشروع، رد في ساعتين.",
   alternates: {
+    languages: blogLanguages("ar", "taswirafidiyat-dubai-2026"),
     canonical: "https://www.backyardstudioofficial.com/ar/blog/taswirafidiyat-dubai-2026",
-    languages: {
-      en: "https://www.backyardstudioofficial.com/blog/event-photography-dubai-2026",
-      ar: "https://www.backyardstudioofficial.com/ar/blog/taswirafidiyat-dubai-2026",
-    },
   },
   openGraph: {
     locale: "ar_AE",
@@ -56,9 +54,7 @@ export default function EventPhotographyArPage() {
       {/* Content */}
       <article className="max-w-4xl mx-auto px-6 py-16 space-y-12">
 
-        <div style={{ width: "100%", height: "420px", borderRadius: "4px", marginBottom: "2rem", overflow: "hidden" }}>
         <PostHero src="/images/work/showreel.webp" alt="تصوير الفعاليات في دبي 2026" />
-        </div>
 
         <section>
           <h2 className="font-display text-3xl mb-4" style={{ color: "var(--gold)" }}>
@@ -68,7 +64,7 @@ export default function EventPhotographyArPage() {
             دبي من أكثر مدن العالم حيوية في مجال الفعاليات — من المؤتمرات الدولية الكبرى في مركز دبي التجاري العالمي، إلى حفلات الغالا الفاخرة في برج العرب وفنادق النخلة، وصولاً إلى إطلاقات المنتجات والمعارض التجارية. هذا المستوى من الأحداث يستوجب فريق تصوير يفهم المعايير البصرية المطلوبة ويعمل بكفاءة تحت الضغط.
           </p>
           <p className="text-base leading-relaxed" style={{ color: "var(--silver)" }}>
-            في باكيارد ستوديو، غطينا أكثر من 500 فعالية في الإمارات منذ تأسيسنا عام 2019 — من اجتماعات مجالس الإدارة الحصرية إلى مؤتمرات بحضور 5,000 مشارك. الخبرة العملية في المواقع، وفهم إيقاع يوم الفعالية، والقدرة على التقاط اللحظات العفوية التي تجعل الصورة حية — هذا ما يفرق بين التوثيق المهني والتصوير العادي.
+            في باكيارد ستوديو، نغطي الفعاليات في جميع الإمارات، من اجتماعات مجالس الإدارة الحصرية إلى مؤتمرات كبرى. الخبرة العملية في المواقع، وفهم إيقاع يوم الفعالية، والقدرة على التقاط اللحظات العفوية التي تجعل الصورة حية — هذا ما يفرق بين التوثيق المهني والتصوير العادي.
           </p>
         </section>
 

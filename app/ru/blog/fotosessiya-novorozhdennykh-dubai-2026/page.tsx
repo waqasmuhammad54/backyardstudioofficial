@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { blogLanguages } from "@/lib/blogTranslations";
 import { PostExtras, PostPrices } from "@/components/blog/LocalizedPostParts";
 
 export const metadata: Metadata = {
@@ -6,11 +7,8 @@ export const metadata: Metadata = {
   description:
     "Профессиональная фотосессия новорождённого в Дубае от 1 500 AED. Первые 14 дней жизни, безопасная студия, тёплая атмосфера. Бронируйте заранее.",
   alternates: {
+    languages: blogLanguages("ru", "fotosessiya-novorozhdennykh-dubai-2026"),
     canonical: "https://www.backyardstudioofficial.com/ru/blog/fotosessiya-novorozhdennykh-dubai-2026",
-    languages: {
-      ru: "https://www.backyardstudioofficial.com/ru/blog/fotosessiya-novorozhdennykh-dubai-2026",
-      en: "https://www.backyardstudioofficial.com/blog/newborn-photographer-dubai-2026",
-    },
   },
   openGraph: {
     locale: "ru_RU",

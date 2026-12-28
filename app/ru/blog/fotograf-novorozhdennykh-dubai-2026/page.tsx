@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { blogLanguages } from "@/lib/blogTranslations";
 import { PostExtras, PostPrices } from "@/components/blog/LocalizedPostParts";
 
 export const metadata: Metadata = {
@@ -6,11 +7,8 @@ export const metadata: Metadata = {
   description:
     "Профессиональная съёмка новорождённых в Дубае от 1 500 AED. Тёплая студия, безопасные позы, нежные кадры. Бронируйте за 4 недели до родов.",
   alternates: {
+    languages: blogLanguages("ru", "fotograf-novorozhdennykh-dubai-2026"),
     canonical: "https://www.backyardstudioofficial.com/ru/blog/fotograf-novorozhdennykh-dubai-2026",
-    languages: {
-      ru: "https://www.backyardstudioofficial.com/ru/blog/fotograf-novorozhdennykh-dubai-2026",
-      en: "https://www.backyardstudioofficial.com/blog/newborn-photographer-dubai-2026",
-    },
   },
   openGraph: {
     locale: "ru_RU",
@@ -82,8 +80,6 @@ export default function NewbornPhotographerRuPage() {
           <span>8 минут чтения</span>
         </div>
 
-        <div style={{ width: "100%", height: "420px", borderRadius: "4px", marginBottom: "3rem", overflow: "hidden" }}>
-        </div>
 
         <p style={{ fontSize: "1.1rem", marginBottom: "1.5rem" }}>
           Первые две недели жизни ребёнка проходят так быстро, что потом кажется — всё это
@@ -92,8 +88,7 @@ export default function NewbornPhotographerRuPage() {
         </p>
 
         <p style={{ marginBottom: "2.5rem" }}>
-          Backyard Studio снимает новорождённых в Дубае с 2017 года. За это время мы провели
-          более 400 newborn-сессий. Мы знаем, как успокоить беспокойного малыша, как выставить
+          Backyard Studio снимает новорождённых в Дубае дома и в студии. Мы знаем, как успокоить беспокойного малыша, как выставить
           позу безопасно, и как получить те самые кадры — нежные, тихие, настоящие.
         </p>
 

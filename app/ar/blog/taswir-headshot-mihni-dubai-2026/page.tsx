@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { blogLanguages } from "@/lib/blogTranslations";
 import { PostExtras, PostPrices } from "@/components/blog/LocalizedPostParts";
 
 export const metadata: Metadata = {
@@ -6,11 +7,8 @@ export const metadata: Metadata = {
   description:
     "تصوير البورتريه والهيد شوت الاحترافي في دبي من 500 درهم. صور لينكد إن، جواز سفر المهني، ملف الممثل. تسليم خلال 48 ساعة.",
   alternates: {
+    languages: blogLanguages("ar", "taswir-headshot-mihni-dubai-2026"),
     canonical: "https://www.backyardstudioofficial.com/ar/blog/taswir-headshot-mihni-dubai-2026",
-    languages: {
-      ar: "https://www.backyardstudioofficial.com/ar/blog/taswir-headshot-mihni-dubai-2026",
-      en: "https://www.backyardstudioofficial.com/blog/headshot-photographer-dubai-2026",
-    },
   },
   openGraph: {
     locale: "ar_AE",

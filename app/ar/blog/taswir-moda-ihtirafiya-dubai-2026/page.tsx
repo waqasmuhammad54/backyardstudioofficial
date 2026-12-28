@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { blogLanguages } from "@/lib/blogTranslations";
 import { PostExtras, PostHero, PostPrices } from "@/components/blog/LocalizedPostParts";
 
 export const metadata: Metadata = {
@@ -6,11 +7,8 @@ export const metadata: Metadata = {
   description:
     "تصوير موضة احترافي في دبي للعلامات التجارية والمصممين والمؤثرين. استديو وخارجي، أسعار من 1,950 درهم. تسليم خلال 72 ساعة.",
   alternates: {
+    languages: blogLanguages("ar", "taswir-moda-ihtirafiya-dubai-2026"),
     canonical: "https://www.backyardstudioofficial.com/ar/blog/taswir-moda-ihtirafiya-dubai-2026",
-    languages: {
-      ar: "https://www.backyardstudioofficial.com/ar/blog/taswir-moda-ihtirafiya-dubai-2026",
-      en: "https://www.backyardstudioofficial.com/blog/fashion-photography-dubai-2026",
-    },
   },
   openGraph: {
     locale: "ar_AE",

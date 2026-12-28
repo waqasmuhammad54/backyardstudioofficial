@@ -1,16 +1,14 @@
 import type { Metadata } from "next";
+import { blogLanguages } from "@/lib/blogTranslations";
 import { PostExtras, PostHero, PostPrices } from "@/components/blog/LocalizedPostParts";
 
 export const metadata: Metadata = {
   title: "迪拜餐厅与菜单摄影指南2026",
   description:
-    "迪拜专业美食摄影1,500 迪拉姆起——菜单拍摄、Talabat/Deliveroo外卖图、社交媒体内容。48小时交付。Backyard Studio为200+餐厅服务。",
+    "迪拜专业美食摄影1,500 迪拉姆起——菜单拍摄、Talabat/Deliveroo外卖图、社交媒体内容。48小时交付。迪拜及七个酋长国可上门。",
   alternates: {
+    languages: blogLanguages("zh", "meishi-paizhao-dubai-2026"),
     canonical: "https://www.backyardstudioofficial.com/zh/blog/meishi-paizhao-dubai-2026",
-    languages: {
-      zh: "https://www.backyardstudioofficial.com/zh/blog/meishi-paizhao-dubai-2026",
-      en: "https://www.backyardstudioofficial.com/blog/food-photography-dubai-2026",
-    },
   },
   openGraph: {
     locale: "zh_CN",
@@ -53,8 +51,8 @@ export default function FoodPhotoZhPage() {
           <span>Fahad Iqbal Butt</span><span>2026年6月</span><span>6分钟阅读</span>
         </div>
         <PostHero src="/images/work/restaurant-bts.webp" alt="迪拜美食摄影2026 让每道菜都像它最美味的那一刻" />
-        <p style={{ fontSize: "1.05rem", marginBottom: "1.5rem" }}>迪拜是全球餐饮竞争最激烈的城市之一。仅Talabat平台就有数千家餐厅，顾客的选择就在0.5秒内完成。外卖平台数据显示：拥有专业菜品照片的餐厅，订单量比无图或低质图片的同类餐厅高出25-40%。</p>
-        <p style={{ marginBottom: "2.5rem" }}>Backyard Studio为迪拜200+餐厅、咖啡厅和食品品牌提供美食摄影服务，涵盖从快餐连锁到米其林级别的高端餐厅。我们理解不同风格的美食呈现逻辑——暗调高端感、清爽极简风、生活化场景感——并根据您的品牌定位量身打造视觉语言。</p>
+        <p style={{ fontSize: "1.05rem", marginBottom: "1.5rem" }}>迪拜是全球餐饮竞争最激烈的城市之一。仅Talabat平台就有数千家餐厅，顾客滑动屏幕时先看照片，再看菜名和价格。</p>
+        <p style={{ marginBottom: "2.5rem" }}>Backyard Studio 为迪拜的餐厅、咖啡厅和食品品牌提供美食摄影服务。我们理解不同风格的美食呈现逻辑——暗调高端感、清爽极简风、生活化场景感——并根据您的品牌定位量身打造视觉语言。</p>
 
         <h2 style={{ fontSize: "1.4rem", fontWeight: 700, color: "var(--gold)", marginBottom: "1rem", marginTop: "3rem" }}>我们服务的客户类型</h2>
         <div style={{ display: "flex", flexDirection: "column", gap: "0.875rem", marginBottom: "2.5rem" }}>
